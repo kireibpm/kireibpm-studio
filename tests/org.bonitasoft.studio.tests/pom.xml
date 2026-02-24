@@ -4,11 +4,11 @@
 	xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>org.bonitasoft.studio.tests</groupId>
+		<groupId>org.kireibpm.studio.tests</groupId>
 		<artifactId>tests</artifactId>
         <version>10.1.0</version>
 	</parent>
-	<groupId>org.bonitasoft.studio.tests</groupId>
+	<groupId>org.kireibpm.studio.tests</groupId>
 	<artifactId>org.bonitasoft.studio.tests</artifactId>
 	<packaging>eclipse-plugin</packaging>
 

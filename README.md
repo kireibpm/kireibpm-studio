@@ -1,6 +1,6 @@
-# Bonita Studio
+# Kirei Studio
 
-This repository contains the source code of the Bonita Studio component from Bonita Platform.  
+This repository contains the source code of the Kirei Studio component.  
 In order to build this repository it is required to build its dependencies. To help you achieve this there is a dedicated repository [here](https://github.com/Bonitasoft-Community/Build-Bonita).
 
 ## Prerequisites
@@ -29,7 +29,7 @@ By default active profiles are: _default_ and _all-in-one_
 
 It is possible to include additional localizations but it requires a rebuild of the Studio for now. Above are the instructions to update the source code to include a new localization. Additional languages will be automaticaly detected at runtime.
 
-> :blue_book: Only the Studio part of the Bonita platform is invovled here. UI Designer and applications use other mechanisms.
+> :blue_book: Only the Studio part of the platform is invovled here. UI Designer and applications use other mechanisms.
 
 ### Bonita localization from Crowdin 
 

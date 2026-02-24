@@ -3,11 +3,11 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <modelVersion>4.0.0</modelVersion>
     <parent>
-    <groupId>org.bonitasoft.studio</groupId>
+      <groupId>org.kireibpm.studio</groupId>
     <artifactId>patched-plugins</artifactId>
     <version>10.1.0</version>
     </parent>
-  <groupId>org.bonitasoft.studio.patched-plugins</groupId>
+  <groupId>org.kireibpm.studio.patched-plugins</groupId>
   <artifactId>org.eclipse.ui.views.properties.tabbed</artifactId>
   <version>3.10.100.v20230727-0604</version>
   <packaging>eclipse-plugin</packaging>

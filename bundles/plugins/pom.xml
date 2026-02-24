@@ -5,12 +5,12 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.bonitasoft.studio</groupId>
+		<groupId>org.kireibpm.studio</groupId>
         <artifactId>bundles</artifactId>
         <version>10.1.0</version>
     </parent>
-    <name>Bonita Studio Community Plugins</name>
-    <groupId>org.bonitasoft.studio.bundles</groupId>
+	<name>Kirei Studio Community Plugins</name>
+	<groupId>org.kireibpm.studio.bundles</groupId>
     <artifactId>plugins</artifactId>
     <packaging>pom</packaging>
 

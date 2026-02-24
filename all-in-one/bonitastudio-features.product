@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?pde version="3.5"?>
 
-<product name="Bonita Studio" uid="org.bonitasoft.studio.product" id="org.bonitasoft.studio.product" application="org.bonitasoft.studio.application.application" version="10.1.0" useFeatures="true" includeLaunchers="true" autoIncludeRequirements="true">
+<product name="Kirei Studio" uid="org.bonitasoft.studio.product" id="org.bonitasoft.studio.product" application="org.bonitasoft.studio.application.application" version="10.1.0" useFeatures="true" includeLaunchers="true" autoIncludeRequirements="true">
 
    <configIni use="default">
    </configIni>
@@ -22,7 +22,7 @@
       startupProgressRect="4,345,679,5"
       startupMessageRect="223,190,250,25"
       startupForegroundColor="FFFCFC" />
-   <launcher name="BonitaStudioCommunity">
+   <launcher name="KireiStudioCommunity">
       <macosx icon="icons/bonitasoft-icon-128-128-transparent.icns"/>
       <win useIco="true">
          <ico path="icons/bonitasoft.ico"/>
