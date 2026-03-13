@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.importer.bos" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.importer.bos" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.importer.bos" id="org.bonitasoft.studio.importer.bos.validator" name="org.bonitasoft.studio.importer.bos.validator"/>
+         <meta.schema plugin="org.kireibpm.studio.importer.bos" id="org.kireibpm.studio.importer.bos.validator" name="org.kireibpm.studio.importer.bos.validator"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]

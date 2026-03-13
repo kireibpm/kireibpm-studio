@@ -144,9 +144,9 @@ public class BonitaProjectExplorer extends CommonNavigator {
                 String[] fileArrayToImport = (String[]) event.data;
                 if (fileArrayToImport.length == 1 && fileArrayToImport[0].endsWith(".bos")) {
                     final ICommandService service = PlatformUI.getWorkbench().getService(ICommandService.class);
-                    Command command = service.getCommand("org.bonitasoft.studio.importer.bos.command");
+                    Command command = service.getCommand("org.kireibpm.studio.importer.bos.command");
                     Map<String, String> parameters = new HashMap<>();
-                    parameters.put("org.bonitasoft.studio.importer.bos.commandparameter.file", fileArrayToImport[0]);
+                    parameters.put("org.kireibpm.studio.importer.bos.commandparameter.file", fileArrayToImport[0]);
                     final ParameterizedCommand pcmd = ParameterizedCommand.generateCommand(command, parameters);
                     final IHandlerService handlerService = PlatformUI.getWorkbench()
                             .getActiveWorkbenchWindow().getActivePage().getActivePart().getSite()

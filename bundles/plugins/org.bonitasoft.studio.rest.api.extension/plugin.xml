@@ -296,7 +296,7 @@
          </menuContribution>
       </extension>
       <extension
-            point="org.bonitasoft.studio.importer.bos.validator">
+         point="org.kireibpm.studio.importer.bos.validator">
          <bosImporterValidator
                class="org.bonitasoft.studio.rest.api.extension.core.validation.RestAPIExtensionBosValidator">
          </bosImporterValidator>

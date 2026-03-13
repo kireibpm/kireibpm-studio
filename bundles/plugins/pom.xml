@@ -63,7 +63,7 @@
         <module>org.bonitasoft.studio.groovy.ui</module>
         <module>org.bonitasoft.studio.identity</module>
         <module>org.bonitasoft.studio.importer</module>
-        <module>org.bonitasoft.studio.importer.bos</module>
+        <module>org.kireibpm.studio.importer.bos</module>
         <module>org.bonitasoft.studio.intro</module>
         <module>org.kireibpm.studio.la</module>
         <module>org.kireibpm.studio.local.repository</module>
@@ -108,7 +108,7 @@
         <module>org.bonitasoft.studio.groovy.ui.tests</module>
         <module>org.bonitasoft.studio.identity.tests</module>
         <module>org.bonitasoft.studio.importer.tests</module>
-        <module>org.bonitasoft.studio.importer.bos.tests</module>
+        <module>org.kireibpm.studio.importer.bos.tests</module>
         <module>org.kireibpm.studio.la.tests</module>
         <module>org.bonitasoft.studio.refactoring.tests</module>
         <module>org.kireibpm.studio.parameters.tests</module>

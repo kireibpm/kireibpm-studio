@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin>
 
-   <extension-point id="validator" name="org.bonitasoft.studio.importer.bos.validator" schema="schema/org.bonitasoft.studio.importer.bos.validator.exsd"/>
+      <extension-point id="validator" name="org.kireibpm.studio.importer.bos.validator" schema="schema/org.bonitasoft.studio.importer.bos.validator.exsd"/>
 
    <extension
-         point="org.bonitasoft.studio.importer.bos.validator">
+         point="org.kireibpm.studio.importer.bos.validator">
       <bosImporterValidator
             class="org.bonitasoft.studio.importer.bos.validator.DiagramValidator">
       </bosImporterValidator>
@@ -13,7 +13,7 @@
       </bosImporterValidator>
    </extension>
    <extension
-         id="org.bonitasoft.studio.importer.bos.fragment"
+         id="org.kireibpm.studio.importer.bos.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi">
@@ -22,7 +22,7 @@
    <extension
          point="org.eclipse.ui.commandImages">
       <image
-            commandId="org.bonitasoft.studio.importer.bos.command"
+            commandId="org.kireibpm.studio.importer.bos.command"
             icon="icons/import.png">
       </image>
    </extension>

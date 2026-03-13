@@ -62,7 +62,7 @@
                   visible="true">
             </separator>
             <command
-                  commandId="org.bonitasoft.studio.importer.bos.command"
+                  commandId="org.kireibpm.studio.importer.bos.command"
                   style="push">
             </command>
             <command
@@ -488,7 +488,7 @@
          </visibleWhen>
       </command>
       <command
-            commandId="org.bonitasoft.studio.importer.bos.command"
+            commandId="org.kireibpm.studio.importer.bos.command"
             style="push">
          <visibleWhen
                checkEnabled="false">

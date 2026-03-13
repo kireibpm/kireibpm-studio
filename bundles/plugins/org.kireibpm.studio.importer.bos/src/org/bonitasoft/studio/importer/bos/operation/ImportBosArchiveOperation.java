@@ -579,7 +579,7 @@ public class ImportBosArchiveOperation implements IRunnableWithProgress {
     protected List<BosImporterStatusProvider> getValidators() {
         final List<BosImporterStatusProvider> validators = new ArrayList<>();
         for (final IConfigurationElement element : BonitaStudioExtensionRegistryManager.getInstance()
-                .getConfigurationElements("org.bonitasoft.studio.importer.bos.validator")) {
+                .getConfigurationElements("org.kireibpm.studio.importer.bos.validator")) {
             try {
                 validators.add((BosImporterStatusProvider) element.createExecutableExtension("class"));
             } catch (final CoreException e) {

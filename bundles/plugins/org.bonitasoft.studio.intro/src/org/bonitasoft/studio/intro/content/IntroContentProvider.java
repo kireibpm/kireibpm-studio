@@ -55,39 +55,39 @@ public class IntroContentProvider implements IIntroXHTMLContentProvider {
         CONTENT_PROVIDERS.add(new ButtonLinkContentProvider("clone-action",
                 "org.kireibpm.studio.team.git.command.clone", Messages.clone, "git.svg"));
         CONTENT_PROVIDERS.add(new ButtonLinkContentProvider("import-action",
-                "org.bonitasoft.studio.importer.bos.command", Messages.importLabel, "import.svg"));
+                "org.kireibpm.studio.importer.bos.command", Messages.importLabel, "import.svg"));
 
         try {
             CONTENT_PROVIDERS.add(new ExecuteCommandContentProvider("procurement-example-link",
-                    "org.bonitasoft.studio.importer.bos.command", Messages.procurementExample,
+                    "org.kireibpm.studio.importer.bos.command", Messages.procurementExample,
                     buildImportParameters("704", "procurement-example")));
         } catch (IOException e) {
             BonitaStudioLog.error(e);
         }
         try {
             CONTENT_PROVIDERS.add(new ExecuteCommandContentProvider("expense-report-example-link",
-                    "org.bonitasoft.studio.importer.bos.command", Messages.expenseReportExample,
+                    "org.kireibpm.studio.importer.bos.command", Messages.expenseReportExample,
                     buildImportParameters("707", "expense-report-example")));
         } catch (IOException e) {
             BonitaStudioLog.error(e);
         }
         try {
             CONTENT_PROVIDERS.add(new ExecuteCommandContentProvider("user-application-link",
-                    "org.bonitasoft.studio.importer.bos.command", Messages.importUserApplication,
+                    "org.kireibpm.studio.importer.bos.command", Messages.importUserApplication,
                     buildImportParameters("713", null)));
         } catch (IOException e) {
             BonitaStudioLog.error(e);
         }
         try {
             CONTENT_PROVIDERS.add(new ExecuteCommandContentProvider("admin-application-link",
-                    "org.bonitasoft.studio.importer.bos.command", Messages.importAdminApplication,
+                    "org.kireibpm.studio.importer.bos.command", Messages.importAdminApplication,
                     buildImportParameters("720", productId(), null)));
         } catch (IOException e) {
             BonitaStudioLog.error(e);
         }
         try {
             CONTENT_PROVIDERS.add(new ExecuteCommandContentProvider("getting-started-bos-link",
-                    "org.bonitasoft.studio.importer.bos.command", Messages.importGettingStarted,
+                    "org.kireibpm.studio.importer.bos.command", Messages.importGettingStarted,
                     buildImportParameters("734", null)));
         } catch (IOException e) {
             BonitaStudioLog.error(e);
@@ -152,9 +152,9 @@ public class IntroContentProvider implements IIntroXHTMLContentProvider {
     protected static Map<String, Object> buildImportParameters(String redirectId, String product, String projectName)
             throws IOException {
         Map<String, Object> procurementParam = new HashMap<>();
-        procurementParam.put("org.bonitasoft.studio.importer.bos.commandparameter.file",
+        procurementParam.put("org.kireibpm.studio.importer.bos.commandparameter.file",
                 URLEncoder.encode(new URL(redirectUrl(redirectId, product, false)).toString(), "UTF-8"));
-        procurementParam.put("org.bonitasoft.studio.importer.bos.commandparameter.targetProjectName", projectName);
+        procurementParam.put("org.kireibpm.studio.importer.bos.commandparameter.targetProjectName", projectName);
         return procurementParam;
     }
 

@@ -69,8 +69,8 @@ public class ImportBosHandler {
 
     @Execute
     public void execute(Shell activeShell,
-            @org.eclipse.e4.core.di.annotations.Optional @Named("org.bonitasoft.studio.importer.bos.commandparameter.file") String file,
-            @org.eclipse.e4.core.di.annotations.Optional @Named("org.bonitasoft.studio.importer.bos.commandparameter.targetProjectName") String projectName) {
+            @org.eclipse.e4.core.di.annotations.Optional @Named("org.kireibpm.studio.importer.bos.commandparameter.file") String file,
+            @org.eclipse.e4.core.di.annotations.Optional @Named("org.kireibpm.studio.importer.bos.commandparameter.targetProjectName") String projectName) {
         IObservableList<DependencyLookup> dependenciesLookup = new WritableList<>();
         IObservableList<IRepository> mavenRepositories = new WritableList<>();
         String targetProject = switchRepositoryStrategy.getTargetRepository();
