@@ -23,7 +23,7 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.resource.JFaceResources;
 import org.eclipse.swt.SWT;

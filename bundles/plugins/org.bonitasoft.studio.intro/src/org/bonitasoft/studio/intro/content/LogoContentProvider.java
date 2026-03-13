@@ -20,7 +20,7 @@ import java.net.URLEncoder;
 import org.bonitasoft.studio.common.ProductVersion;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.intro.content.actions.OpenInExternalBrowserIntroAction;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.w3c.dom.DOMException;
 import org.w3c.dom.Document;
 import org.w3c.dom.Element;

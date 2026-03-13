@@ -16,7 +16,7 @@ package org.bonitasoft.studio.ui.widget;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.bonitasoft.studio.ui.ColorConstants;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.jface.dialogs.Dialog;

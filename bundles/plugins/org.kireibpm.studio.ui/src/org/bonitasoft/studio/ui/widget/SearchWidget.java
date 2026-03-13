@@ -16,7 +16,7 @@ package org.bonitasoft.studio.ui.widget;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.value.ComputedValue;
 import org.eclipse.jface.fieldassist.IContentProposalProvider;

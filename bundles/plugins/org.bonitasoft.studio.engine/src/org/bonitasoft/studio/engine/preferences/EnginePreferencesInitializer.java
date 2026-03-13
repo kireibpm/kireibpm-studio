@@ -19,7 +19,7 @@ import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManag
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.designer.core.preference.DesignerPreferenceConstants;
 import org.bonitasoft.studio.engine.EnginePlugin;
-import org.bonitasoft.studio.preferences.extension.IPreferenceInitializerExtension;
+import org.kireibpm.studio.preferences.extension.IPreferenceInitializerExtension;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.preferences.AbstractPreferenceInitializer;

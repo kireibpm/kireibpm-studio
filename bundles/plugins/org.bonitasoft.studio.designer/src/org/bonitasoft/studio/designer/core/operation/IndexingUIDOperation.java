@@ -27,7 +27,7 @@ import org.bonitasoft.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.preferences.IEclipsePreferences;
 import org.eclipse.core.runtime.preferences.InstanceScope;

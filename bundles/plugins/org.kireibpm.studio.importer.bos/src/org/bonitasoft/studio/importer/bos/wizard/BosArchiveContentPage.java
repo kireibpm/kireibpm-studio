@@ -25,7 +25,7 @@ import org.bonitasoft.studio.importer.bos.model.SmartImportFileStoreModel;
 import org.bonitasoft.studio.importer.bos.provider.ArchiveTreeContentProvider;
 import org.bonitasoft.studio.importer.bos.provider.ImportActionEditingSupport;
 import org.bonitasoft.studio.importer.bos.provider.ImportModelLabelProvider;
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.bonitasoft.studio.ui.ColorConstants;
 import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
 import org.bonitasoft.studio.ui.widget.ButtonWidget;

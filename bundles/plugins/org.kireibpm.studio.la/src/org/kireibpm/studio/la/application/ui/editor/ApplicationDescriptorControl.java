@@ -45,8 +45,8 @@ import org.kireibpm.studio.la.application.ui.editor.listener.DeleteApplicationDe
 import org.kireibpm.studio.la.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
-import org.bonitasoft.studio.preferences.browser.OpenBrowserOperation;
+import org.kireibpm.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

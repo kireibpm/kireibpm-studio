@@ -54,7 +54,7 @@ import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProv
 import org.bonitasoft.studio.designer.ui.contribution.CreateAndEditFormContributionItem;
 import org.bonitasoft.studio.document.ui.DocumentProposalListener;
 import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;

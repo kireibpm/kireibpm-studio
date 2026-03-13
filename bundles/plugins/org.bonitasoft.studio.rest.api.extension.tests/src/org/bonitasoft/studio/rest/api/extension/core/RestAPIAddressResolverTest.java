@@ -11,7 +11,7 @@ package org.bonitasoft.studio.rest.api.extension.core;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.runtime.preferences.IEclipsePreferences;
 import org.junit.Test;
 import org.junit.runner.RunWith;

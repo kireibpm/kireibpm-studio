@@ -49,7 +49,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.bonitasoft.studio.ui.notification.BonitaNotificator;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.core.runtime.IProgressMonitor;

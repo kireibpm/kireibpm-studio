@@ -21,7 +21,7 @@ import static org.mockito.Mockito.verify;
 
 import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
-import org.bonitasoft.studio.preferences.browser.OpenBrowserOperation;
+import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.core.runtime.preferences.IEclipsePreferences;
 import org.junit.After;
 import org.junit.Before;

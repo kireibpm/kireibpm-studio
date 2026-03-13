@@ -57,9 +57,9 @@ import org.bonitasoft.studio.groovy.ui.viewer.proposal.model.ScriptExpressionCon
 import org.bonitasoft.studio.groovy.ui.viewer.proposal.model.ScriptProposal;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
-import org.bonitasoft.studio.preferences.browser.OpenBrowserOperation;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.bonitasoft.studio.ui.widget.SearchWidget;
 import org.bonitasoft.studio.ui.widget.TextWidget;
 import org.codehaus.groovy.eclipse.editor.GroovyEditor;

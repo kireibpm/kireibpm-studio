@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.application.views.extension.card.zoom;
 
 import org.bonitasoft.studio.application.i18n.Messages;
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.eclipse.e4.ui.css.swt.theme.IThemeEngine;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.events.MouseEvent;

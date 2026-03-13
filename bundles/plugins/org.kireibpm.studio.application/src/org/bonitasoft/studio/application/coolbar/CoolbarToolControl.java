@@ -24,8 +24,8 @@ import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManag
 import org.bonitasoft.studio.common.extension.IBonitaContributionItem;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.preferences.BonitaCoolBarPreferenceConstant;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaCoolBarPreferenceConstant;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.e4.core.contexts.IEclipseContext;

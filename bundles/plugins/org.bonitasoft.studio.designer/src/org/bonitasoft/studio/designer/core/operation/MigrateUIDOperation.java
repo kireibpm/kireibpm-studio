@@ -41,7 +41,7 @@ import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebWidgetFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

@@ -26,7 +26,7 @@ import static org.mockito.Mockito.when;
 
 import java.io.IOException;
 
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.jface.preference.IPreferenceStore;

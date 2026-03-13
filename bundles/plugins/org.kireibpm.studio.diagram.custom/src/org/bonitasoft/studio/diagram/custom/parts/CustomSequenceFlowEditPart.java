@@ -24,7 +24,7 @@ import org.bonitasoft.bpm.model.process.SequenceFlow;
 import org.bonitasoft.bpm.model.process.SequenceFlowConditionType;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.Connection;
 import org.eclipse.draw2d.PolygonDecoration;

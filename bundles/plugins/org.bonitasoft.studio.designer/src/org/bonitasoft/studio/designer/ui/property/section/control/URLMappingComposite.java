@@ -18,7 +18,7 @@ import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.observable.Realm;

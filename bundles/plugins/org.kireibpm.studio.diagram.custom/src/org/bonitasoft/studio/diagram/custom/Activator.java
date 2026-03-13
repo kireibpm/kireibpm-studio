@@ -1,6 +1,6 @@
 package org.kireibpm.studio.diagram.custom;
 
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.eclipse.ui.plugin.AbstractUIPlugin;
 import org.osgi.framework.BundleContext;

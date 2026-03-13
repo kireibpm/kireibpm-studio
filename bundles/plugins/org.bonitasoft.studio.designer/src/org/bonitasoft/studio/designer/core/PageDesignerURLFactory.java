@@ -21,8 +21,8 @@ import java.util.Objects;
 import jakarta.inject.Inject;
 import jakarta.inject.Singleton;
 
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
-import org.bonitasoft.studio.preferences.LocaleUtil;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.LocaleUtil;
 import org.eclipse.core.runtime.preferences.IEclipsePreferences;
 import org.eclipse.e4.core.di.annotations.Creatable;
 import org.eclipse.e4.core.di.extensions.Preference;

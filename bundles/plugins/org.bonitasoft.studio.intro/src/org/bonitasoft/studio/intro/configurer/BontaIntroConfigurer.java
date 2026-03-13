@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.intro.configurer;
 
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.ui.intro.config.IntroConfigurer;
 import org.eclipse.ui.intro.config.IntroElement;
 

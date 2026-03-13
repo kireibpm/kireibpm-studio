@@ -17,7 +17,7 @@ package org.bonitasoft.studio.decision.ui;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.jface.resource.JFaceResources;
 import org.eclipse.jface.resource.LocalResourceManager;
 import org.eclipse.swt.SWT;

@@ -21,7 +21,7 @@ import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.MavenProjectConfiguration;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.maven.ui.WidgetFactory;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.bonitasoft.studio.rest.api.extension.core.RestAPIAddressResolver;
 import org.bonitasoft.studio.rest.api.extension.ui.wizard.NewRestAPIExtensionWizard;
 import org.eclipse.core.commands.AbstractHandler;

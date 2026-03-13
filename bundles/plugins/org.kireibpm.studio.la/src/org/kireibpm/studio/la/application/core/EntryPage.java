@@ -8,8 +8,8 @@
  *******************************************************************************/
 package org.kireibpm.studio.la.application.core;
 
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 
 public class EntryPage implements Comparable<EntryPage> {
 

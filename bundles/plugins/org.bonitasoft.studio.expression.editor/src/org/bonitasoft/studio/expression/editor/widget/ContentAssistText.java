@@ -26,7 +26,7 @@ import org.bonitasoft.studio.expression.editor.autocompletion.IExpressionProposa
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.jface.fieldassist.TextContentAdapter;
 import org.eclipse.jface.layout.GridDataFactory;

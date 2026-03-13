@@ -22,7 +22,7 @@ import java.util.List;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.engine.EnginePlugin;
 import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
-import org.bonitasoft.studio.preferences.extension.IPreferenceFieldEditorContribution;
+import org.kireibpm.studio.preferences.extension.IPreferenceFieldEditorContribution;
 import org.eclipse.jface.preference.BooleanFieldEditor;
 import org.eclipse.jface.preference.FieldEditor;
 import org.eclipse.swt.widgets.Composite;

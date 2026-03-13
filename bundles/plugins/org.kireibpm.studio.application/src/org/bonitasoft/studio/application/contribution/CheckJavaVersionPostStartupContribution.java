@@ -20,7 +20,7 @@ import java.util.List;
 
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.common.extension.IPostStartupContribution;
-import org.bonitasoft.studio.preferences.dialog.BonitaPreferenceDialog;
+import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.eclipse.jdt.launching.IVMInstall;
 import org.eclipse.jdt.launching.IVMInstallType;
 import org.eclipse.jdt.launching.JavaRuntime;

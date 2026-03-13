@@ -21,7 +21,7 @@ import jakarta.inject.Named;
 
 import org.bonitasoft.studio.common.RedirectURLBuilder;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.preferences.browser.OpenBrowserOperation;
+import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.e4.core.di.annotations.Execute;
 
 public class OpenExternalBrowserHandler {

@@ -16,7 +16,7 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart;
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.Graphics;
 import org.eclipse.draw2d.IFigure;

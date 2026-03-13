@@ -39,8 +39,8 @@ import org.bonitasoft.studio.common.repository.core.maven.migration.model.Depend
 import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup.Status;
 import org.bonitasoft.studio.common.repository.ui.validator.MavenIdValidator;
 import org.bonitasoft.studio.common.ui.widgets.CustomStackLayout;
-import org.bonitasoft.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.preferences.dialog.BonitaPreferenceDialog;
+import org.kireibpm.studio.preferences.BonitaThemeConstants;
+import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
 import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
 import org.bonitasoft.studio.ui.validator.MultiValidator;

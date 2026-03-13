@@ -6,7 +6,7 @@ package org.bonitasoft.studio.properties.sections.appearance;
 import java.util.HashMap;
 import java.util.Iterator;
 
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.gmf.runtime.common.ui.util.WindowUtil;
 import org.eclipse.gmf.runtime.diagram.ui.properties.internal.l10n.DiagramUIPropertiesMessages;
 import org.eclipse.gmf.runtime.draw2d.ui.figures.FigureUtilities;

@@ -15,7 +15,7 @@ import static com.google.common.base.Strings.isNullOrEmpty;
 import jakarta.annotation.PostConstruct;
 import jakarta.inject.Singleton;
 
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.runtime.preferences.IEclipsePreferences;
 import org.eclipse.e4.core.di.annotations.Creatable;
 import org.eclipse.e4.core.di.extensions.Preference;

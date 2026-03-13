@@ -17,7 +17,7 @@ package org.bonitasoft.studio.common.diagram.palette;
 import java.util.Iterator;
 import java.util.List;
 
-import org.bonitasoft.studio.preferences.PreferenceUtil;
+import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.draw2d.Border;
 import org.eclipse.draw2d.BorderLayout;
 import org.eclipse.draw2d.Clickable;

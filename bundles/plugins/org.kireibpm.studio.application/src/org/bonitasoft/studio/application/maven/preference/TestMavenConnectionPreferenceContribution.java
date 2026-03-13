@@ -19,7 +19,7 @@ import java.util.List;
 import org.bonitasoft.studio.application.ApplicationPlugin;
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.maven.BonitaMavenConfigurationManager;
-import org.bonitasoft.studio.preferences.extension.IPreferenceFieldEditorContribution;
+import org.kireibpm.studio.preferences.extension.IPreferenceFieldEditorContribution;
 import org.eclipse.jface.preference.BooleanFieldEditor;
 import org.eclipse.jface.preference.FieldEditor;
 import org.eclipse.swt.widgets.Composite;

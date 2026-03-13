@@ -15,9 +15,9 @@
 package org.bonitasoft.studio.application.dialog;
 
 import org.bonitasoft.studio.application.i18n.Messages;
-import org.bonitasoft.studio.preferences.BonitaPreferenceConstants;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
-import org.bonitasoft.studio.preferences.dialog.BonitaPreferenceDialog;
+import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.eclipse.core.runtime.IProduct;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.jface.dialogs.IDialogConstants;
