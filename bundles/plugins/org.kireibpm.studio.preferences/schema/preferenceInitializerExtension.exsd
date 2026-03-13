@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.preferences.extension.IPreferenceInitializerExtension"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.preferences.extension.IPreferenceInitializerExtension"/>
                </appinfo>
             </annotation>
          </attribute>

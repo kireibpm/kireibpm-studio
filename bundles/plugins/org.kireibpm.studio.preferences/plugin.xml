@@ -8,7 +8,7 @@
          point="org.eclipse.ui.preferencePages">
       <page
                         category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.preferences.pages.BonitaAdvancedPreferencePage"
+            class="org.kireibpm.studio.preferences.pages.BonitaAdvancedPreferencePage"
                         id="org.kireibpm.studio.preferences.advanced"
             name="advanced preference page">
          <keywordReference
@@ -17,7 +17,7 @@
       </page>
       <page
                         category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.preferences.pages.BonitaDatabasePreferencePage"
+            class="org.kireibpm.studio.preferences.pages.BonitaDatabasePreferencePage"
                         id="org.kireibpm.studio.preferences.database"
             name="Database">
          <keywordReference
@@ -26,7 +26,7 @@
       </page>
       <page
                         category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.preferences.pages.BonitaAppearancePreferencePage"
+            class="org.kireibpm.studio.preferences.pages.BonitaAppearancePreferencePage"
                         id="org.kireibpm.studio.preferences.appearance"
             name="Appearance">
          <keywordReference
@@ -35,7 +35,7 @@
       </page>
       <page
                         category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.preferences.pages.BonitaLanguagePreferencePage"
+            class="org.kireibpm.studio.preferences.pages.BonitaLanguagePreferencePage"
                         id="org.kireibpm.studio.preferences.language"
             name="Language">
          <keywordReference
@@ -44,7 +44,7 @@
       </page>
       <page
                         category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.preferences.pages.BonitaRunPreferencePage"
+            class="org.kireibpm.studio.preferences.pages.BonitaRunPreferencePage"
                         id="org.kireibpm.studio.preferences.run"
             name="Run">
          <keywordReference
@@ -53,7 +53,7 @@
       </page>
       <page
             category="org.eclipse.ui.preferencePages.Workbench"
-            class="org.bonitasoft.studio.preferences.pages.CustomProxyPreferencePage"
+            class="org.kireibpm.studio.preferences.pages.CustomProxyPreferencePage"
             id="org.eclipse.ui.net.custom.NetPreferences"
             name="Network Connections">
          <keywordReference
@@ -61,7 +61,7 @@
          </keywordReference>
       </page>
       <page
-            class="org.bonitasoft.studio.preferences.pages.ParentBPMPreferencePage"
+            class="org.kireibpm.studio.preferences.pages.ParentBPMPreferencePage"
             id="org.kireibpm.studio.preferences.pages.BPM"
             name="BPM">
       </page>
@@ -69,13 +69,13 @@
    <extension
          point="org.eclipse.core.runtime.preferences">
       <initializer
-            class="org.bonitasoft.studio.preferences.PreferenceInitializer">
+            class="org.kireibpm.studio.preferences.PreferenceInitializer">
       </initializer>
    </extension>
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.preferences.ShowBonitaPreferenceHandler"
+            class="org.kireibpm.studio.preferences.ShowBonitaPreferenceHandler"
             commandId="org.eclipse.ui.window.preferences">
          <activeWhen>
             <reference
@@ -114,7 +114,7 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.preferences.manager.ActivityPropertyTester"
+            class="org.kireibpm.studio.preferences.manager.ActivityPropertyTester"
             id="org.eclipse.ui.activityPropertyTester"
             namespace="org.bonitasoft"
             properties="is6XLegacyEnabled"

@@ -4,15 +4,15 @@ Bundle-Name: Kirei Studio Preferences
 Bundle-SymbolicName: org.kireibpm.studio.preferences;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
-Bundle-Activator: org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin
+Bundle-Activator: org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.preferences,
- org.bonitasoft.studio.preferences.browser,
- org.bonitasoft.studio.preferences.dialog,
- org.bonitasoft.studio.preferences.extension,
- org.bonitasoft.studio.preferences.i18n,
- org.bonitasoft.studio.preferences.pages
+Export-Package: org.kireibpm.studio.preferences,
+ org.kireibpm.studio.preferences.browser,
+ org.kireibpm.studio.preferences.dialog,
+ org.kireibpm.studio.preferences.extension,
+ org.kireibpm.studio.preferences.i18n,
+ org.kireibpm.studio.preferences.pages
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.ui.browser,
