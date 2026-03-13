@@ -10,7 +10,7 @@
 		<version>10.1.0</version>
 	</parent>
 	<groupId>org.kireibpm.studio.bundles.plugins</groupId>
-	<artifactId>org.bonitasoft.studio.connector.wizard.sapjco3</artifactId>
+	<artifactId>org.kireibpm.studio.connector.wizard.sapjco3</artifactId>
 	<packaging>eclipse-plugin</packaging>
 
 	<build>
@@ -22,7 +22,7 @@
 						<filters>
 							<filter>
 								<type>eclipse-plugin</type>
-								<id>org.bonitasoft.studio.sap.dependency</id>
+								<id>org.kireibpm.studio.sap.dependency</id>
 								<removeAll />
 							</filter>
 						</filters>

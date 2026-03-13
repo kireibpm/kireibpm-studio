@@ -443,11 +443,11 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.sap.dependency"
+         id="org.kireibpm.studio.sap.dependency"
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.connector.wizard.sapjco3"
+         id="org.kireibpm.studio.connector.wizard.sapjco3"
          version="0.0.0"/>
 
    <plugin
