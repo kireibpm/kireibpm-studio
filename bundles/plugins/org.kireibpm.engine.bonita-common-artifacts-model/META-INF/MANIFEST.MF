@@ -1,0 +1,24 @@
+Manifest-Version: 1.0
+Automatic-Module-Name: org.kireibpm.engine.bonita-common-artifacts-model
+Build-Jdk-Spec: 11
+Bundle-ClassPath: .,
+ lib/bonita-common-artifacts-model.jar
+Bundle-ManifestVersion: 2
+Bundle-Name: Kirei Engine Common Artifacts Model Bundle
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-SymbolicName: org.kireibpm.engine.bonita-common-artifacts-model
+Bundle-Vendor: KireiBPM
+Bundle-Version: 10.1.0
+Export-Package: org.bonitasoft.engine.bpm,
+ org.bonitasoft.engine.bpm.internal,
+ org.bonitasoft.engine.xml.parser
+Import-Package: java.io;resolution:=optional,
+ java.lang;resolution:=optional,
+ java.lang.invoke;resolution:=optional,
+ java.net;resolution:=optional,
+ java.util;resolution:=optional,
+ javax.xml.bind;resolution:=optional;version="[2.3,3)",
+ javax.xml.bind.annotation;resolution:=optional;version="[2.3,3)",
+ javax.xml.bind.annotation.adapters;resolution:=optional;version="[2.3,3)",
+ javax.xml.validation;resolution:=optional,
+ org.xml.sax;resolution:=optional

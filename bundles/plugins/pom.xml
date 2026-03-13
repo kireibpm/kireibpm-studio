@@ -17,6 +17,14 @@
 
     <modules>
         <module>bonita-studio-watchdog</module>
+        <module>org.kireibpm.engine.bonita-application-model</module>
+        <module>org.kireibpm.engine.bonita-business-archive</module>
+        <module>org.kireibpm.engine.bonita-business-object-model</module>
+        <module>org.kireibpm.engine.bonita-common-artifacts-model</module>
+        <module>org.kireibpm.engine.bonita-form-mapping-model</module>
+        <module>org.kireibpm.engine.bonita-organization-model</module>
+        <module>org.kireibpm.engine.bonita-profile-model</module>
+        <module>org.kireibpm.engine.bonita-process-definition-model</module>
         <module>org.kireibpm.engine.bonita-client</module>
         <module>org.kireibpm.engine.bonita-common</module>
         <module>org.bonitasoft.studio-models</module>

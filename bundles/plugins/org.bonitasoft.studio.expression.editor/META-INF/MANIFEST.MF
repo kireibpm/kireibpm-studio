@@ -63,7 +63,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.nebula.widgets.richtext,
  org.eclipse.e4.ui.services,
  org.bonitasoft.studio.common.ui,
- org.bonitasoft.engine.bonita-process-definition-model
+ org.kireibpm.engine.bonita-process-definition-model
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Import-Package: jakarta.annotation;version="2.1.1",
  jakarta.inject;version="2.0.1"

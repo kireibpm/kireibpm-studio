@@ -15,6 +15,7 @@
         <os-jvm-flags></os-jvm-flags>
         <branding.version>2024.2-u0</branding.version>
         <bonita-runtime.version>10.1.0</bonita-runtime.version>
+        <bonita-artifacts-model.version>1.0.0</bonita-artifacts-model.version>
         <ui.designer.version>1.19.0</ui.designer.version>
         <business.data.repository.version>1.0.0</business.data.repository.version>
         <platform.version>${project.parent.version}</platform.version>
