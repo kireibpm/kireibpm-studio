@@ -163,7 +163,7 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
                             Pics.getImage(PicsConstants.restApi));
                     listener.addSeparator();
                     
-                    listener.add("org.bonitasoft.studio.la.new.command", Messages.applicationDescriptor,
+                    listener.add("org.kireibpm.studio.la.new.command", Messages.applicationDescriptor,
                             Pics.getImage(PicsConstants.application));
                     listener.addSeparator();
                     

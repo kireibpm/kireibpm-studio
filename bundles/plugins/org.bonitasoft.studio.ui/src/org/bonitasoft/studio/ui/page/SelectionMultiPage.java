@@ -22,7 +22,7 @@ import org.eclipse.swt.widgets.Composite;
 
 public class SelectionMultiPage<T extends IRepositoryStore<?>> extends SelectionPage<T> {
 
-    public static final String TABLE_ID = "org.bonitasoft.studio.la.ui.control.SelectionMultiPageTable";
+    public static final String TABLE_ID = "org.kireibpm.studio.la.ui.control.SelectionMultiPageTable";
 
     public SelectionMultiPage(T store, FileStoreLabelProvider provider) {
         super(store, provider);

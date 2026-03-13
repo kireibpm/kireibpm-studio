@@ -996,7 +996,7 @@
          <with
                variable="activeWorkbenchWindow.activePerspective">
            <equals
-                  value="org.bonitasoft.studio.la.perspective">
+                  value="org.kireibpm.studio.la.perspective">
             </equals>
          </with>
           <with

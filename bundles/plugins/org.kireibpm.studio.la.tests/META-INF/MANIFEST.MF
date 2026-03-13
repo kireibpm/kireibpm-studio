@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: LA TestsFragment
+Bundle-SymbolicName: org.kireibpm.studio.la.tests
+Bundle-Version: 10.1.0
+Bundle-Vendor: Bonitasoft S.A.
+Fragment-Host: org.kireibpm.studio.la;bundle-version="7.16.0"
+Automatic-Module-Name: org.kireibpm.studio.la.tests
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Require-Bundle: org.junit,
+ assertj-core,
+ org.mockito.mockito-core,
+ org.bonitasoft.studio.tests-utils,
+ net.bytebuddy.byte-buddy,
+ org.objenesis

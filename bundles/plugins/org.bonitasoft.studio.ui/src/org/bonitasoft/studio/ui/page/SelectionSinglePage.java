@@ -25,7 +25,7 @@ import org.eclipse.swt.widgets.Composite;
 
 public class SelectionSinglePage<T extends IRepositoryStore<?>> extends SelectionPage<T> {
 
-    public static final String TABLE_ID = "org.bonitasoft.studio.la.ui.control.SelectionSinglePageTable";
+    public static final String TABLE_ID = "org.kireibpm.studio.la.ui.control.SelectionSinglePageTable";
 
     public SelectionSinglePage(T store, FileStoreLabelProvider provider) {
         super(store, provider);

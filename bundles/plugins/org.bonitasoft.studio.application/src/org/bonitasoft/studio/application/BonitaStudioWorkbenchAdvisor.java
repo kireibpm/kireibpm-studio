@@ -106,7 +106,7 @@ public class BonitaStudioWorkbenchAdvisor extends WorkbenchAdvisor implements IS
 
     static {
         EDITOR_TYPE_TO_CLOSE_ON_EXIT.add("org.bonitasoft.studio.customProfile.editor");
-        EDITOR_TYPE_TO_CLOSE_ON_EXIT.add("org.bonitasoft.studio.la.editor");
+        EDITOR_TYPE_TO_CLOSE_ON_EXIT.add("org.kireibpm.studio.la.editor");
     }
 
     private final class PreShutdownStudio implements IRunnableWithProgress {
