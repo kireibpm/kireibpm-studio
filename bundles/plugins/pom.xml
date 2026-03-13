@@ -40,7 +40,7 @@
         <module>org.bonitasoft.studio.configuration</module>
         <module>org.kireibpm.studio.connector.wizard.office</module>
         <module>org.kireibpm.studio.connector.wizard.sapjco3</module>
-        <module>org.bonitasoft.studio.connector.wizard.sforce</module>
+        <module>org.kireibpm.studio.connector.wizard.sforce</module>
         <module>org.kireibpm.studio.connector.wizard.uipath</module>
         <module>org.bonitasoft.studio.connectors</module>
         <module>org.bonitasoft.studio.connectors.model.edit</module>
