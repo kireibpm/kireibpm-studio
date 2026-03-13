@@ -23,7 +23,7 @@ import org.osgi.framework.BundleContext;
 public class UIPathPlugin extends AbstractUIPlugin {
 
     // The plug-in ID
-    public static final String PLUGIN_ID = "org.bonitasoft.studio.connector.wizard.uipath"; //$NON-NLS-1$
+    public static final String PLUGIN_ID = "org.kireibpm.studio.connector.wizard.uipath"; //$NON-NLS-1$
 
     // The shared instance
     private static UIPathPlugin plugin;
