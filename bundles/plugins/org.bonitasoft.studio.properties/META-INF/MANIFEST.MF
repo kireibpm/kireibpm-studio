@@ -45,7 +45,7 @@ Require-Bundle: org.bonitasoft.studio.diagram,
  org.bonitasoft.studio.ui,
  org.bonitasoft.studio.common.ui,
  org.bonitasoft.engine.bonita-process-definition-model,
- org.bonitasoft.engine.bonita-common
+ org.kireibpm.engine.bonita-common
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-Localization: plugin
 Export-Package: org.bonitasoft.studio.properties.filters,

@@ -37,7 +37,7 @@ Require-Bundle: org.eclipse.ui,
  org.bonitasoft.studio.identity,
  org.bonitasoft.studio.properties,
  org.eclipse.m2e.maven.runtime,
- org.bonitasoft.engine.bonita-common
+ org.kireibpm.engine.bonita-common
 Bundle-ActivationPolicy: lazy
 Bundle-Localization: plugin
 Bundle-RequiredExecutionEnvironment: JavaSE-17

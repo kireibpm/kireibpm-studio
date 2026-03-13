@@ -87,7 +87,7 @@ Require-Bundle: org.bonitasoft.bpm.model,
  org.eclipse.wst.sse.ui,
  org.bonitasoft.studio.common.ui,
  org.eclipse.m2e.core.ui,
- org.bonitasoft.engine.bonita-client
+ org.kireibpm.engine.bonita-client
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Import-Package: jakarta.annotation;version="2.1.1",

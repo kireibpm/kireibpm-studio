@@ -62,7 +62,7 @@ Require-Bundle: org.eclipse.jface,
  org.bonitasoft.studio.pics,
  org.eclipse.e4.ui.css.swt.theme,
  org.bonitasoft.studio.common.ui;visibility:=reexport,
- org.bonitasoft.engine.bonita-common
+ org.kireibpm.engine.bonita-common
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Import-Package: jakarta.inject;version="2.0.1"

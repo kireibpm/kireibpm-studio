@@ -1,5 +1,5 @@
 Manifest-Version: 1.0
-Automatic-Module-Name: org.bonitasoft.engine.bonita-client
+Automatic-Module-Name: org.kireibpm.engine.bonita-client
 Build-Jdk-Spec: 11
 Bundle-ClassPath: 
  .,
@@ -8,10 +8,10 @@ Bundle-ClassPath:
  lib/xmlpull.jar,
  lib/xstream.jar
 Bundle-ManifestVersion: 2
-Bundle-Name: Bonita Client Bundle
+Bundle-Name: Kirei Engine Client Bundle
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Bundle-SymbolicName: org.bonitasoft.engine.bonita-client;singleton:=true
-Bundle-Vendor: Bonitasoft S.A.
+Bundle-SymbolicName: org.kireibpm.engine.bonita-client;singleton:=true
+Bundle-Vendor: KireiBPM
 Bundle-Version: 10.1.0
 Export-Package: org.bonitasoft.engine.api,
  org.bonitasoft.engine.api.impl,
@@ -21,6 +21,6 @@ Export-Package: org.bonitasoft.engine.api,
 Require-Bundle: com.sun.xml.bind.jaxb-osgi,
  org.glassfish.hk2.osgi-resource-locator,
  com.sun.activation.jakarta.activation,
- org.bonitasoft.engine.bonita-common;visibility:=reexport,
+ org.kireibpm.engine.bonita-common;visibility:=reexport,
  org.apache.httpcomponents.httpclient,
  org.apache.httpcomponents.httpcore

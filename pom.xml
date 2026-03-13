@@ -262,12 +262,12 @@
     <dependencyManagement>
         <dependencies>
             <dependency>
-                <groupId>org.bonitasoft.engine</groupId>
+                <groupId>org.kireibpm.engine</groupId>
                 <artifactId>bonita-client</artifactId>
                 <version>${bonita-runtime.version}</version>
             </dependency>
             <dependency>
-                <groupId>org.bonitasoft.engine</groupId>
+                <groupId>org.kireibpm.engine</groupId>
                 <artifactId>bonita-common</artifactId>
                 <version>${bonita-runtime.version}</version>
             </dependency>

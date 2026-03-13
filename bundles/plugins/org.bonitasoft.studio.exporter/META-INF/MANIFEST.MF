@@ -46,7 +46,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.bonitasoft.studio.ui,
  org.bonitasoft.bonita2bpmn,
  org.bonitasoft.bpm.connector.model,
- org.bonitasoft.engine.bonita-common
+ org.kireibpm.engine.bonita-common
 Import-Package: jakarta.inject;version="2.0.1"
 Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-17

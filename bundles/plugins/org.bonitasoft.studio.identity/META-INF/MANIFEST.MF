@@ -51,7 +51,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.e4.core.contexts,
  org.eclipse.wst.sse.core,
  org.eclipse.osgi.services,
- org.bonitasoft.engine.bonita-client
+ org.kireibpm.engine.bonita-client
 Import-Package: jakarta.inject;version="2.0.1",
  org.bonitasoft.studio.common.databinding.validator,
  org.bonitasoft.studio.common.ui.jface,

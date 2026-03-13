@@ -17,8 +17,8 @@
 
     <modules>
         <module>bonita-studio-watchdog</module>
-        <module>org.bonitasoft.engine.bonita-client</module>
-        <module>org.bonitasoft.engine.bonita-common</module>
+        <module>org.kireibpm.engine.bonita-client</module>
+        <module>org.kireibpm.engine.bonita-common</module>
         <module>org.bonitasoft.studio-models</module>
         <module>org.bonitasoft.studio.application</module>
         <module>org.bonitasoft.studio.runtime-bundle</module>
