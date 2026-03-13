@@ -28,8 +28,8 @@ import org.bonitasoft.studio.application.ui.control.model.dependency.BonitaArtif
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.eclipse.core.runtime.IProgressMonitor;
 
 public class AddDatabaseDriverHandler extends OpenMarketplaceHandler {

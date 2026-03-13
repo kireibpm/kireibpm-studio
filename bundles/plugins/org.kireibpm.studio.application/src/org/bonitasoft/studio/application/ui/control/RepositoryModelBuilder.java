@@ -34,7 +34,7 @@ import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.model.ITenantResource;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
 import org.eclipse.core.runtime.IStatus;
 

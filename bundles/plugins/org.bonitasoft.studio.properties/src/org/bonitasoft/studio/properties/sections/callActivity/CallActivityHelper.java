@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.eclipse.emf.ecore.EObject;
 
 public class CallActivityHelper {

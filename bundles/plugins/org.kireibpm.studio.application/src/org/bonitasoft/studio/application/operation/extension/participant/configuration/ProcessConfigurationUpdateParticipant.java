@@ -44,7 +44,7 @@ import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePr
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewResult;
 import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.NullProgressMonitor;

@@ -5,7 +5,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.ui.editpolicyProviders">
       <editpolicyProvider
-            class="org.bonitasoft.studio.diagram.custom.providers.CustomProcessEditPolicyProvider">
+            class="org.kireibpm.studio.diagram.custom.providers.CustomProcessEditPolicyProvider">
          <Priority
                name="Lowest">
          </Priority>
@@ -21,8 +21,8 @@
    <extension
          point="org.eclipse.gmf.runtime.common.ui.services.action.globalActionHandlerProviders">
       <GlobalActionHandlerProvider
-            class="org.bonitasoft.studio.diagram.custom.clipboard.CustomGlobalActionHandlerProvider"
-            id="org.bonitasoft.studio.diagram.custom.BonitaGlobalActionHandlerProvider">
+            class="org.kireibpm.studio.diagram.custom.clipboard.CustomGlobalActionHandlerProvider"
+            id="org.kireibpm.studio.diagram.custom.BonitaGlobalActionHandlerProvider">
          <Priority
                name="Medium">
          </Priority>
@@ -49,7 +49,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.ui.editpartProviders">
       <editpartProvider
-            class="org.bonitasoft.studio.diagram.custom.providers.CustomProcessEditPartProvider">
+            class="org.kireibpm.studio.diagram.custom.providers.CustomProcessEditPartProvider">
          <Priority
                name="Medium">
          </Priority>
@@ -58,7 +58,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.ui.decoratorProviders">
       <decoratorProvider
-            class="org.bonitasoft.studio.diagram.custom.decorator.ActivityDecoratorProvider">
+            class="org.kireibpm.studio.diagram.custom.decorator.ActivityDecoratorProvider">
          <Priority
                name="Lowest">
          </Priority>
@@ -69,7 +69,7 @@
       <propertyContributor
             overridableTabListContentProvider="false"
             contributorId="org.bonitasoft.studio.diagram"
-            labelProvider="org.bonitasoft.studio.diagram.custom.ProcessElementLabelProvider">
+            labelProvider="org.kireibpm.studio.diagram.custom.ProcessElementLabelProvider">
          <propertyCategory
                category="domain">
          </propertyCategory>
@@ -106,7 +106,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.ui.layoutProviders">
       <layoutProvider
-            class="org.bonitasoft.studio.diagram.custom.providers.LeftRightLayoutProvider">
+            class="org.kireibpm.studio.diagram.custom.providers.LeftRightLayoutProvider">
          <Priority
                name="High">
          </Priority>
@@ -235,7 +235,7 @@
                style="push">
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator0"
+               name="org.kireibpm.studio.diagram.custom.separator0"
                visible="true">
          </separator>
          <command
@@ -247,7 +247,7 @@
                style="push">
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator0"
+               name="org.kireibpm.studio.diagram.custom.separator0"
                visible="true">
          </separator>
          <command
@@ -287,7 +287,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.command.resetZoom"
+               commandId="org.kireibpm.studio.diagram.custom.command.resetZoom"
                label="%resetZoom"
                icon="icons/menuIcons/zoom100.gif"
                style="push"
@@ -305,11 +305,11 @@
             </visibleWhen>
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator3"
+               name="org.kireibpm.studio.diagram.custom.separator3"
                visible="true">
          </separator>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.command.arrangVertical"
+               commandId="org.kireibpm.studio.diagram.custom.command.arrangVertical"
                label="%verticalAlignment"
                icon="icons/menuIcons/align-vertical.png"
                style="push">
@@ -318,7 +318,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.command.arrangeHorizontal"
+               commandId="org.kireibpm.studio.diagram.custom.command.arrangeHorizontal"
                label="%horizontalAlignment"
                icon="icons/menuIcons/align-horizontal.png"
                style="push">
@@ -327,11 +327,11 @@
             </visibleWhen>
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator2"
+               name="org.kireibpm.studio.diagram.custom.separator2"
                visible="true">
          </separator>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.extractSubprocess"
+               commandId="org.kireibpm.studio.diagram.custom.extractSubprocess"
                icon="icons/menuIcons/extractSubProcess.png"
                style="push">
             <visibleWhen
@@ -345,14 +345,14 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.openLatestSubprocess"
+               commandId="org.kireibpm.studio.diagram.custom.openLatestSubprocess"
                style="push">
             <visibleWhen
                   checkEnabled="true">
             </visibleWhen>
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator4"
+               name="org.kireibpm.studio.diagram.custom.separator4"
                visible="true">
          </separator>
          <command
@@ -374,7 +374,7 @@
                style="push">
          </command>
          <separator
-               name="org.bonitasoft.studio.diagram.custom.separator5"
+               name="org.kireibpm.studio.diagram.custom.separator5"
                visible="true">
          </separator>
          <command
@@ -382,7 +382,7 @@
                style="push">
          </command>
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.saveasimage"
+               commandId="org.kireibpm.studio.diagram.custom.saveasimage"
                icon="icons/menuIcons/save-as-image.png"
                style="push">
          </command>
@@ -391,8 +391,8 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.diagram">
          <dynamic
-               class="org.bonitasoft.studio.diagram.custom.menu.NewDiagramContributionItem"
-               id="org.bonitasoft.studio.diagram.custom.menu.new">
+               class="org.kireibpm.studio.diagram.custom.menu.NewDiagramContributionItem"
+               id="org.kireibpm.studio.diagram.custom.menu.new">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -422,8 +422,8 @@
                icon="icons/run.png"
                id="org.bonitasoft.studio.diagram.run">
             <dynamic
-                  class="org.bonitasoft.studio.diagram.custom.contributionItem.RunProcessContributionItem"
-                  id="org.bonitasoft.studio.diagram.custom.runContributionItem">
+                  class="org.kireibpm.studio.diagram.custom.contributionItem.RunProcessContributionItem"
+                  id="org.kireibpm.studio.diagram.custom.runContributionItem">
             </dynamic>
             <visibleWhen
                   checkEnabled="false">
@@ -472,7 +472,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.edit">
          <command
-               commandId="org.bonitasoft.studio.diagram.custom.command.duplicate"
+               commandId="org.kireibpm.studio.diagram.custom.command.duplicate"
                style="push">
             <visibleWhen
                   checkEnabled="false">
@@ -521,7 +521,7 @@
       allPopups="false"
       locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.export">
    <command
-         commandId="org.bonitasoft.studio.diagram.custom.saveasimage"
+         commandId="org.kireibpm.studio.diagram.custom.saveasimage"
          style="push">
       <visibleWhen
             checkEnabled="false">
@@ -603,50 +603,50 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.actions.OpenLatestSubprocessCommand"
+            defaultHandler="org.kireibpm.studio.diagram.custom.actions.OpenLatestSubprocessCommand"
             name="%openLatestSubprocess"
-            id="org.bonitasoft.studio.diagram.custom.openLatestSubprocess">
+            id="org.kireibpm.studio.diagram.custom.openLatestSubprocess">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.actions.OpenSpecificProcessCommand"
+            defaultHandler="org.kireibpm.studio.diagram.custom.actions.OpenSpecificProcessCommand"
             name="%openSpecificProcess"
-            id="org.bonitasoft.studio.diagram.custom.openProcessComman">
+            id="org.kireibpm.studio.diagram.custom.openProcessComman">
       </command>
       <command
             name="%saveAsImage"
-            id="org.bonitasoft.studio.diagram.custom.saveasimage">
+            id="org.kireibpm.studio.diagram.custom.saveasimage">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.VerticalArrangeCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.VerticalArrangeCommandHandler"
             name="arrangeVertical"
-            id="org.bonitasoft.studio.diagram.custom.command.arrangVertical">
+            id="org.kireibpm.studio.diagram.custom.command.arrangVertical">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.HorizontalArrangeCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.HorizontalArrangeCommandHandler"
             name="arrangeHorizontal"
-            id="org.bonitasoft.studio.diagram.custom.command.arrangeHorizontal">
+            id="org.kireibpm.studio.diagram.custom.command.arrangeHorizontal">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.ResetZoomCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.ResetZoomCommandHandler"
             name="resetZoom"
-            id="org.bonitasoft.studio.diagram.custom.command.resetZoom">
+            id="org.kireibpm.studio.diagram.custom.command.resetZoom">
       </command>
       <command
             name="%extractSubprocess"
-            id="org.bonitasoft.studio.diagram.custom.extractSubprocess">
+            id="org.kireibpm.studio.diagram.custom.extractSubprocess">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.NewDiagramCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler"
             name="%newDiagram"
             id="org.bonitasoft.studio.diagram.command.newDiagram">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.OpenDiagramCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.OpenDiagramCommandHandler"
             name="Open diagram"
             id="org.bonitasoft.studio.diagram.command.openDiagram">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.diagram.custom.commands.DeleteDiagramCommandHandler"
+            defaultHandler="org.kireibpm.studio.diagram.custom.commands.DeleteDiagramCommandHandler"
             name="Delete diagram"
             id="org.bonitasoft.studio.diagram.command.deleteDiagram">
       </command>
@@ -655,10 +655,10 @@
          point="org.eclipse.ui.handlers">
       <handler
             commandId="org.eclipse.ui.edit.delete"
-            class="org.bonitasoft.studio.diagram.custom.handlers.DeleteHandler">
+            class="org.kireibpm.studio.diagram.custom.handlers.DeleteHandler">
          <activeWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.processWithASelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.processWithASelection">
             </reference>
          </activeWhen>
       </handler>
@@ -667,36 +667,36 @@
             class="org.bonitasoft.studio.common.handlers.CopyHandler">
          <activeWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.copySelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.copySelection">
             </reference>
          </activeWhen>
          <enabledWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.copySelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.copySelection">
             </reference>
          </enabledWhen>
       </handler>
       <handler
             commandId="org.eclipse.ui.edit.paste"
-            class="org.bonitasoft.studio.diagram.custom.handlers.PasteHandler">
+            class="org.kireibpm.studio.diagram.custom.handlers.PasteHandler">
          <activeWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.processWithASelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.processWithASelection">
             </reference>
          </activeWhen>
          <enabledWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.pasteSelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.pasteSelection">
             </reference>
          </enabledWhen>
       </handler>
       <handler
-            commandId="org.bonitasoft.studio.diagram.custom.saveasimage"
+            commandId="org.kireibpm.studio.diagram.custom.saveasimage"
             class="org.bonitasoft.studio.common.handlers.SaveAsImageHandler">
       </handler>
       <handler
             commandId="org.eclipse.gef.zoom_in"
-            class="org.bonitasoft.studio.diagram.custom.commands.ZoomInCommandHandler">
+            class="org.kireibpm.studio.diagram.custom.commands.ZoomInCommandHandler">
          <activeWhen>
             <reference
                   definitionId="isActiveEditorAnInstanceOfProcessEditor">
@@ -705,7 +705,7 @@
       </handler>
       <handler
             commandId="org.eclipse.gef.zoom_out"
-            class="org.bonitasoft.studio.diagram.custom.commands.ZoomOutCommandHandler">
+            class="org.kireibpm.studio.diagram.custom.commands.ZoomOutCommandHandler">
          <activeWhen>
             <reference
                   definitionId="isActiveEditorAnInstanceOfProcessEditor">
@@ -713,17 +713,17 @@
          </activeWhen>
       </handler>
       <handler
-            commandId="org.bonitasoft.studio.diagram.custom.extractSubprocess"
-            class="org.bonitasoft.studio.diagram.custom.refactoring.ExtractAsCallActivityHandler">
+            commandId="org.kireibpm.studio.diagram.custom.extractSubprocess"
+            class="org.kireibpm.studio.diagram.custom.refactoring.ExtractAsCallActivityHandler">
          <activeWhen>
             <reference
-                  definitionId="org.bonitasoft.studio.diagram.custom.definition.extractSubprocessSelection">
+                  definitionId="org.kireibpm.studio.diagram.custom.definition.extractSubprocessSelection">
             </reference>
          </activeWhen>
       </handler>
       <handler
             commandId="org.kireibpm.studio.application.new"
-            class="org.bonitasoft.studio.diagram.custom.commands.NewDiagramCommandHandler">
+            class="org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -744,7 +744,7 @@
    <extension
          point="org.eclipse.core.expressions.definitions">
       <definition
-            id="org.bonitasoft.studio.diagram.custom.definition.processWithASelection">
+            id="org.kireibpm.studio.diagram.custom.definition.processWithASelection">
          <and>
             <with
                   variable="activeEditor">
@@ -765,7 +765,7 @@
          </and>
       </definition>
       <definition
-            id="org.bonitasoft.studio.diagram.custom.definition.copySelection">
+            id="org.kireibpm.studio.diagram.custom.definition.copySelection">
          <and>
             <with
                   variable="activeEditor">
@@ -803,7 +803,7 @@
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart">
+                           value="org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart">
                      </instanceof>
                   </not>
                   <not>
@@ -826,7 +826,7 @@
          </and>
       </definition>
       <definition
-            id="org.bonitasoft.studio.diagram.custom.definition.pasteSelection">
+            id="org.kireibpm.studio.diagram.custom.definition.pasteSelection">
          <and>
             <with
                   variable="activeEditor">
@@ -859,7 +859,7 @@
                            value="org.bonitasoft.studio.model.process.diagram.edit.parts.Lane2EditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart">
+                           value="org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart">
                      </instanceof>
                   </or>
                </iterate>
@@ -867,7 +867,7 @@
          </and>
       </definition>
       <definition
-            id="org.bonitasoft.studio.diagram.custom.definition.extractSubprocessSelection">
+            id="org.kireibpm.studio.diagram.custom.definition.extractSubprocessSelection">
          <and>
             <with
                   variable="activeEditor">
@@ -921,7 +921,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.core.viewProviders">
       <viewProvider
-            class="org.bonitasoft.studio.diagram.custom.providers.CustomProcessViewProvider">
+            class="org.kireibpm.studio.diagram.custom.providers.CustomProcessViewProvider">
          <Priority
                name="Medium">
          </Priority>
@@ -930,7 +930,7 @@
    <extension
          point="org.eclipse.gmf.runtime.diagram.ui.layoutProviders">
       <layoutProvider
-            class="org.bonitasoft.studio.diagram.custom.providers.TopDownLayoutProvider">
+            class="org.kireibpm.studio.diagram.custom.providers.TopDownLayoutProvider">
          <Priority
                name="Low">
          </Priority>
@@ -939,36 +939,36 @@
    <extension
          point="org.kireibpm.studio.preferences.preferenceFieldEditorContribution">
       <fieldEditor
-            class="org.bonitasoft.studio.diagram.custom.preferences.ShowDiagramGridField">
+            class="org.kireibpm.studio.diagram.custom.preferences.ShowDiagramGridField">
       </fieldEditor>
    </extension>
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore">
+            class="org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore">
+            class="org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore">
       </repositoryStore>
    </extension>
    <extension
          point="org.bonitasoft.studio.bosArchiveProvider">
       <bosArchiveProvider
-            providerClass="org.bonitasoft.studio.diagram.custom.repository.DiagramFileStoreBOSArchiveProvider">
+            providerClass="org.kireibpm.studio.diagram.custom.repository.DiagramFileStoreBOSArchiveProvider">
       </bosArchiveProvider>
    </extension>
    <extension
          point="org.eclipse.ui.perspectives">
       <perspective
             name="%processPerspective"
-            class="org.bonitasoft.studio.diagram.custom.perspective.PerspectiveProcessFactory"
+            class="org.kireibpm.studio.diagram.custom.perspective.PerspectiveProcessFactory"
             id="org.bonitasoft.studio.perspective.process">
       </perspective>
       </extension>
 <extension
       point="org.eclipse.gmf.runtime.common.ui.services.editorProviders">
    <EditorProvider
-         class="org.bonitasoft.studio.diagram.custom.providers.DiagramEditorProvider">
+         class="org.kireibpm.studio.diagram.custom.providers.DiagramEditorProvider">
       <Priority
             name="Medium">
       </Priority>
@@ -977,15 +977,15 @@
 <extension
       point="org.eclipse.core.expressions.propertyTesters">
    <propertyTester
-         class="org.bonitasoft.studio.diagram.custom.DiagramPropertyTester"
-         id="org.bonitasoft.studio.diagram.custom.propertyTester"
+         class="org.kireibpm.studio.diagram.custom.DiagramPropertyTester"
+         id="org.kireibpm.studio.diagram.custom.propertyTester"
          namespace="org.bonitasoft.studio.diagram"
          properties="isDiagramFolder,isDiagramFile,isSelectedDiagramActive"
          type="org.eclipse.core.runtime.IAdaptable">
    </propertyTester>
 </extension>
 <extension
-         id="org.bonitasoft.studio.diagram.custom.fragment"
+         id="org.kireibpm.studio.diagram.custom.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi">
@@ -994,8 +994,8 @@
 <extension
       point="org.eclipse.ui.editors">
    <editor
-         class="org.bonitasoft.studio.diagram.custom.parts.CustomProcessDiagramEditor"
-         contributorClass="org.bonitasoft.studio.diagram.custom.parts.CustomProcessDiagramActionBarContributor"
+         class="org.kireibpm.studio.diagram.custom.parts.CustomProcessDiagramEditor"
+         contributorClass="org.kireibpm.studio.diagram.custom.parts.CustomProcessDiagramActionBarContributor"
          default="true"
          extensions="proc"
          id="org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID"
@@ -1006,7 +1006,7 @@
 <extension
       point="org.eclipse.ui.commandImages">
    <image
-         commandId="org.bonitasoft.studio.diagram.custom.saveasimage"
+         commandId="org.kireibpm.studio.diagram.custom.saveasimage"
          icon="icons/menuIcons/save-as-image.png">
    </image>
 </extension>

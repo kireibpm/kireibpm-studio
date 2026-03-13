@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -28,14 +28,14 @@ import java.util.Map;
 import org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool;
 import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.gmf.tools.EMFtoGEFCommandWrapper;
-import org.bonitasoft.studio.diagram.custom.figures.IEventSelectionListener;
-import org.bonitasoft.studio.diagram.custom.figures.MenuEventFigure;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneNameEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.figures.IEventSelectionListener;
+import org.kireibpm.studio.diagram.custom.figures.MenuEventFigure;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneNameEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.Container;
 import org.bonitasoft.bpm.model.process.Element;

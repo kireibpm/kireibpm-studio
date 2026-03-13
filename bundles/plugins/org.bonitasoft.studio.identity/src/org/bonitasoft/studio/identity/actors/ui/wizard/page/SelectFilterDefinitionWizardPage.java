@@ -22,8 +22,8 @@ import org.bonitasoft.bpm.connector.model.definition.UnloadableConnectorDefiniti
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfigurationPackage;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.connector.model.definition.wizard.ConnectorDefinitionTreeLabelProvider;
-import org.bonitasoft.studio.connectors.ui.wizard.page.SelectConnectorDefinitionWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.ConnectorDefinitionTreeLabelProvider;
+import org.kireibpm.studio.connectors.ui.wizard.page.SelectConnectorDefinitionWizardPage;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;

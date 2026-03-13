@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -22,10 +22,10 @@ import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.figures.CustomSVGFigure;
 import org.bonitasoft.studio.common.figures.EventSubprocessFigureWrapper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
 import org.bonitasoft.bpm.model.process.Container;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.Pool;

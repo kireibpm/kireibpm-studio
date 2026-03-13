@@ -21,7 +21,7 @@ import java.util.List;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.bonitasoft.studio.importer.bos.status.BosImportStatusDialogHandler;
 import org.bonitasoft.studio.importer.handler.ImportStatusDialogHandler;

@@ -21,7 +21,7 @@ import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.core.runtime.Adapters;

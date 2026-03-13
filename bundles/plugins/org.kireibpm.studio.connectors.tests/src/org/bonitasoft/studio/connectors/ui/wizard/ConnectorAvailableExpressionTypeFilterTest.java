@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connectors.ui.wizard;
+package org.kireibpm.studio.connectors.ui.wizard;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.bonitasoft.bpm.model.parameter.builders.ParameterBuilder.aParameter;

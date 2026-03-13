@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.clipboard;
+package org.kireibpm.studio.diagram.custom.clipboard;
 
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -31,10 +31,10 @@ import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.Actor;

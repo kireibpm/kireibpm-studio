@@ -15,10 +15,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.diagram.custom.actions.OpenLatestSubprocessCommand;
+import org.kireibpm.studio.diagram.custom.actions.OpenLatestSubprocessCommand;
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.emf.ecore.EObject;

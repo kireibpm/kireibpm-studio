@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.connectors.model.edit" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.connectors.model.edit" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appInfo>
-         <meta.schema plugin="org.bonitasoft.studio.connectors.model.edit" id="testConfigurationListener" name="org.bonitasoft.studio.testConfigurationListener"/>
+         <meta.schema plugin="org.kireibpm.studio.connectors.model.edit" id="testConfigurationListener" name="org.bonitasoft.studio.testConfigurationListener"/>
       </appInfo>
       <documentation>
          [Enter description of this extension point.]
@@ -55,7 +55,7 @@
                   
                </documentation>
                <appInfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.connector.model.definition.dialog.ITestConfigurationListener"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.connector.model.definition.dialog.ITestConfigurationListener"/>
                </appInfo>
             </annotation>
          </attribute>

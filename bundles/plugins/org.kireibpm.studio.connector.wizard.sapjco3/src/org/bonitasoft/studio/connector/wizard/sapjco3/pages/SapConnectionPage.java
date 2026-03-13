@@ -20,7 +20,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Page;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
 import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.bonitasoft.bpm.model.expression.Expression;

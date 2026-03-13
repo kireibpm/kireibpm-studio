@@ -13,10 +13,10 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.editPolicies.SequenceFlowCreationEditPolicy;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.editPolicies.SequenceFlowCreationEditPolicy;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.Gateway;
 import org.bonitasoft.bpm.model.process.ProcessPackage;

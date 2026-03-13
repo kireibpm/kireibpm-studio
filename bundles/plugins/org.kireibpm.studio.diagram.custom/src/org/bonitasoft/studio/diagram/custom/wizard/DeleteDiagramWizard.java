@@ -12,12 +12,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.wizard;
+package org.kireibpm.studio.diagram.custom.wizard;
 
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 
 public class DeleteDiagramWizard extends AbstractManageDiagramWizard {
 

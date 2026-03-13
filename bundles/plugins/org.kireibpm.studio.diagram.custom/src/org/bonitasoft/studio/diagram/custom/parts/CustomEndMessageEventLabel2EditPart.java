@@ -6,9 +6,9 @@
  * BonitaSoft, 32 rue Gustave Eiffel – 38000 Grenoble
  * or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.EndMessageEventLabel2EditPart;
 import org.eclipse.gmf.runtime.notation.View;
 import org.eclipse.jface.preference.IPreferenceStore;

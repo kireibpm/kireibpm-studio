@@ -17,9 +17,9 @@ package org.bonitasoft.studio.application.operation.extension.participant.defini
 import java.util.List;
 
 import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
-import org.bonitasoft.studio.connector.model.definition.migration.model.DefinitionInputChange;
-import org.bonitasoft.studio.connector.model.definition.migration.model.NewInputChange;
-import org.bonitasoft.studio.connector.model.definition.migration.model.RemovedInputChange;
+import org.kireibpm.studio.connector.model.definition.migration.model.DefinitionInputChange;
+import org.kireibpm.studio.connector.model.definition.migration.model.NewInputChange;
+import org.kireibpm.studio.connector.model.definition.migration.model.RemovedInputChange;
 
 public class InputChange implements ChangePreview {
 

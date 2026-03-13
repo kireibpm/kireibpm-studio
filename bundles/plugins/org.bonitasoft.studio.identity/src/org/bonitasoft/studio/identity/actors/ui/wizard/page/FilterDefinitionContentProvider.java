@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.identity.actors.ui.wizard.page;
 
-import org.bonitasoft.studio.connector.model.definition.AbstractDefinitionContentProvider;
+import org.kireibpm.studio.connector.model.definition.AbstractDefinitionContentProvider;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.osgi.framework.Bundle;

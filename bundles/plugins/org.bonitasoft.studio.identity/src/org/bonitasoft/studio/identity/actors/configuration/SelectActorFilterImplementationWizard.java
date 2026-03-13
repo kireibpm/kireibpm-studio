@@ -17,7 +17,7 @@ package org.bonitasoft.studio.identity.actors.configuration;
 import org.bonitasoft.bpm.model.configuration.DefinitionMapping;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.connector.model.implementation.provider.ConnectorImplementationContentProvider;
+import org.kireibpm.studio.connector.model.implementation.provider.ConnectorImplementationContentProvider;
 import org.bonitasoft.studio.identity.actors.ui.wizard.SelectUserFilterImplementationWizard;
 import org.eclipse.jface.viewers.IContentProvider;
 

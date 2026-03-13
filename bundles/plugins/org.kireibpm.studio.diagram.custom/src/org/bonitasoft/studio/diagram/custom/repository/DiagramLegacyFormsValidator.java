@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.repository;
+package org.kireibpm.studio.diagram.custom.repository;
 
 import java.io.InputStream;
 import java.nio.channels.Channels;
@@ -21,8 +21,8 @@ import java.util.Objects;
 import java.util.Scanner;
 
 import org.bonitasoft.studio.common.emf.tools.EMFResourceUtil;
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

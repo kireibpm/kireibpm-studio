@@ -72,7 +72,7 @@ Export-Package: org.bonitasoft.studio.identity;uses:="org.osgi.framework,org.ecl
    org.osgi.framework,
    org.eclipse.ui,
    org.eclipse.core.runtime,
-   org.bonitasoft.studio.connectors.repository,
+   org.kireibpm.studio.connectors.repository,
    org.bonitasoft.studio.common.repository.filestore,
    org.eclipse.emf.edit.provider,
    org.eclipse.emf.ecore.resource,

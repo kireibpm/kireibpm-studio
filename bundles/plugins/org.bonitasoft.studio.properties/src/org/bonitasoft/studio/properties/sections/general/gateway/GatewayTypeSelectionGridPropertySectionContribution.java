@@ -20,7 +20,7 @@ package org.bonitasoft.studio.properties.sections.general.gateway;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
 import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
-import org.bonitasoft.studio.diagram.custom.BonitaNodesElementTypeResolver;
+import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
 import org.bonitasoft.bpm.model.process.Gateway;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;

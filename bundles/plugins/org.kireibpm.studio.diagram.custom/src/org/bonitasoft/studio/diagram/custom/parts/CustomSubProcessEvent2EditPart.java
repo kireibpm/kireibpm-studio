@@ -12,11 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
 import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.figures.CollapsableEventSubprocessFigure;
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.GridData;

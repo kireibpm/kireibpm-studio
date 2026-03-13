@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.repository;
+package org.kireibpm.studio.diagram.custom.repository;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -27,9 +27,9 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.diagram.custom.providers.CustomProcessViewProvider;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.providers.CustomProcessViewProvider;
 import org.bonitasoft.bpm.model.actormapping.ActorMapping;
 import org.bonitasoft.bpm.model.actormapping.ActorMappingFactory;
 import org.bonitasoft.bpm.model.actormapping.ActorMappingsType;
@@ -267,7 +267,7 @@ public class NewDiagramFactory {
         final Map<Class<?>, EObject> domainElements = new HashMap<>();
         final String diagramName = NamingUtils
                 .convertToValidURI(
-                        org.bonitasoft.studio.diagram.custom.i18n.Messages.newFilePrefix + diagramIdentifier);
+                        org.kireibpm.studio.diagram.custom.i18n.Messages.newFilePrefix + diagramIdentifier);
         final MainProcess mainProcess = processFactory.createMainProcess();
         mainProcess.setName(diagramName);
         mainProcess.setVersion(BASE_VERSION);

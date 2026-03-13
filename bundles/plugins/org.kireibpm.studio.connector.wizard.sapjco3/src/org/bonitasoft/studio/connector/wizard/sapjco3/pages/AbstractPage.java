@@ -10,7 +10,7 @@ package org.bonitasoft.studio.connector.wizard.sapjco3.pages;
 
 import java.io.File;
 
-import org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
 import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.eclipse.core.resources.ResourcesPlugin;
 

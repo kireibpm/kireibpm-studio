@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.figures;
+package org.kireibpm.studio.diagram.custom.figures;
 
 import java.util.ArrayList;
 import java.util.List;

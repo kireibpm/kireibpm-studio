@@ -13,11 +13,11 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import org.bonitasoft.studio.common.gmf.ChangeBoundsRequestUtil;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.BoundaryEvent;
 import org.bonitasoft.bpm.model.process.Lane;

@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.refactoring;
+package org.kireibpm.studio.diagram.custom.refactoring;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -30,9 +30,9 @@ import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSequenceFlowEditPart;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSequenceFlowEditPart;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.bonitasoft.bpm.model.process.Connection;

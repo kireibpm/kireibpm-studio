@@ -20,9 +20,9 @@ import java.util.HashSet;
 import java.util.Set;
 
 import org.bonitasoft.bpm.connector.model.definition.Component;
-import org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
+import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.swt.widgets.Composite;
@@ -37,7 +37,7 @@ public class FilteredGeneratedConnectorConfigurationWizardPage extends Generated
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage#getPageComponentSwitch(org.eclipse.emf.databinding.
+     * @see org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage#getPageComponentSwitch(org.eclipse.emf.databinding.
      * EMFDataBindingContext, org.eclipse.swt.widgets.Composite)
      */
     @Override

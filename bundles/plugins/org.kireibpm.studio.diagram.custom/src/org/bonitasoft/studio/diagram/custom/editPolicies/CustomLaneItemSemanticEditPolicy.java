@@ -16,15 +16,15 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.ProcessPackage;

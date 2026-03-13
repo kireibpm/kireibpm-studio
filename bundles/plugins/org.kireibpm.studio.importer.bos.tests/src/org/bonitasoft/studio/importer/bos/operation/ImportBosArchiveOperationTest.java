@@ -19,7 +19,7 @@ import org.bonitasoft.studio.common.repository.core.migration.dependencies.opera
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperation;
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.importer.bos.model.ImportArchiveModel;
 import org.bonitasoft.studio.importer.bos.status.ImportBosArchiveStatusBuilder;
 import org.eclipse.core.runtime.IProgressMonitor;

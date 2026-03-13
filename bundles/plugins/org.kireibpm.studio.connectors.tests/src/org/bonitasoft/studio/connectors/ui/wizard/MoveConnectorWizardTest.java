@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connectors.ui.wizard;
+package org.kireibpm.studio.connectors.ui.wizard;
 
 import static com.google.common.collect.Lists.newArrayList;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -23,7 +23,7 @@ import static org.mockito.ArgumentMatchers.notNull;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 
-import org.bonitasoft.studio.connectors.ui.wizard.page.MoveConnectorWizardPage;
+import org.kireibpm.studio.connectors.ui.wizard.page.MoveConnectorWizardPage;
 import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.commands.operations.IOperationHistory;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;

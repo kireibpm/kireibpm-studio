@@ -18,7 +18,7 @@ import java.util.Optional;
 
 import org.bonitasoft.studio.common.repository.model.IRenamable;
 import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
-import org.bonitasoft.studio.connector.model.definition.AbstractDefFileStore;
+import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.eclipse.ui.IWorkbenchPart;
 import org.osgi.framework.Bundle;

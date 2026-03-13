@@ -12,14 +12,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.handlers;
+package org.kireibpm.studio.diagram.custom.handlers;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.actions.DuplicateDiagramAction;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.actions.DuplicateDiagramAction;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.eclipse.e4.core.di.annotations.Execute;
 
 public class DuplicateDiagramHandler {

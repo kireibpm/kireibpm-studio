@@ -32,7 +32,7 @@ import org.bonitasoft.studio.dependencies.repository.DependencyRepositoryStore;
 import org.bonitasoft.studio.designer.core.operation.DeleteUIDArtifactOperation;
 import org.bonitasoft.studio.designer.core.repository.InFolderJSONFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebResource;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

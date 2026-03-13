@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.tools;
+package org.kireibpm.studio.diagram.custom.tools;
 
 import org.eclipse.gef.Tool;
 import org.eclipse.gef.palette.ToolEntry;

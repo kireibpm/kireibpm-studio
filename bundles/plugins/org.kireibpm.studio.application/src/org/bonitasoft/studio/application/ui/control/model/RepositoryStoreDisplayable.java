@@ -18,17 +18,17 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelR
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
-import org.bonitasoft.studio.connectors.ConnectorPlugin;
-import org.bonitasoft.studio.connectors.repository.ConnectorConfRepositoryStore;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.connectors.repository.ConnectorImplRepositoryStore;
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
+import org.kireibpm.studio.connectors.ConnectorPlugin;
+import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.bonitasoft.studio.dependencies.repository.DependencyRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebFragmentRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
@@ -56,23 +56,23 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         if (repositoryStore instanceof ActorFilterImplRepositoryStore) {
             return org.bonitasoft.studio.identity.i18n.Messages.filterImplRepositoryName;
         } else if (repositoryStore instanceof ConnectorImplRepositoryStore) {
-            return org.bonitasoft.studio.connectors.i18n.Messages.connectorImplRepositoryName;
+            return org.kireibpm.studio.connectors.i18n.Messages.connectorImplRepositoryName;
         } else if (repositoryStore instanceof ActorFilterDefRepositoryStore) {
             return org.bonitasoft.studio.identity.i18n.Messages.filterDefRepositoryName;
         } else if (repositoryStore instanceof ConnectorDefRepositoryStore) {
-            return org.bonitasoft.studio.connectors.i18n.Messages.connectorDefRepositoryName;
+            return org.kireibpm.studio.connectors.i18n.Messages.connectorDefRepositoryName;
         } else if (repositoryStore instanceof ActorFilterConfRepositoryStore) {
             return org.bonitasoft.studio.identity.i18n.Messages.filterConfRepositoryName;
         } else if (repositoryStore instanceof ConnectorConfRepositoryStore) {
-            return org.bonitasoft.studio.connectors.i18n.Messages.connectorConfRepositoryName;
+            return org.kireibpm.studio.connectors.i18n.Messages.connectorConfRepositoryName;
         } else if (repositoryStore instanceof DiagramRepositoryStore) {
-            return org.bonitasoft.studio.diagram.custom.i18n.Messages.diagrams;
+            return org.kireibpm.studio.diagram.custom.i18n.Messages.diagrams;
         } else if (repositoryStore instanceof EnvironmentRepositoryStore) {
             return org.bonitasoft.studio.configuration.i18n.Messages.environments;
         } else if (repositoryStore instanceof OrganizationRepositoryStore) {
             return org.bonitasoft.studio.identity.i18n.Messages.organizations;
         } else if (repositoryStore instanceof ProcessConfigurationRepositoryStore) {
-            return org.bonitasoft.studio.diagram.custom.i18n.Messages.configurations;
+            return org.kireibpm.studio.diagram.custom.i18n.Messages.configurations;
         } else if (repositoryStore instanceof WebFragmentRepositoryStore) {
             return org.bonitasoft.studio.designer.i18n.Messages.fragmentRepository;
         } else if (repositoryStore instanceof WebPageRepositoryStore) {
@@ -82,7 +82,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof BusinessObjectModelRepositoryStore<?>) {
             return org.bonitasoft.studio.businessobject.i18n.Messages.businessObjectRepositoryStoreName;
         } else if (repositoryStore instanceof DatabaseConnectorPropertiesRepositoryStore) {
-            return org.bonitasoft.studio.connectors.i18n.Messages.databaseConnectorsProperties;
+            return org.kireibpm.studio.connectors.i18n.Messages.databaseConnectorsProperties;
         } else if (repositoryStore instanceof DependencyRepositoryStore) {
             return DependencyRepositoryStore.STORE_NAME;
         } else if (repositoryStore instanceof ActorFilterSourceRepositoryStore) {

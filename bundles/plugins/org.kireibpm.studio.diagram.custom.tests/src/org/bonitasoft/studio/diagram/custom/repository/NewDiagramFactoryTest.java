@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.repository;
+package org.kireibpm.studio.diagram.custom.repository;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.spy;
@@ -65,7 +65,7 @@ public class NewDiagramFactoryTest {
     }
 
     /**
-     * Test method for {@link org.bonitasoft.studio.diagram.custom.repository.NewDiagramFactory#create(org.eclipse.core.runtime.IProgressMonitor)}.
+     * Test method for {@link org.kireibpm.studio.diagram.custom.repository.NewDiagramFactory#create(org.eclipse.core.runtime.IProgressMonitor)}.
      */
     @Test
     public void should_createModel_create_a_basic_initial_model() throws Exception {

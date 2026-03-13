@@ -13,7 +13,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.clipboard;
+package org.kireibpm.studio.diagram.custom.clipboard;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.when;
@@ -111,7 +111,7 @@ public class CustomPasteCommandTest {
 
     /**
      * Test method for
-     * {@link org.bonitasoft.studio.diagram.custom.clipboard.CustomPasteCommand#copyOnePart(org.eclipse.core.runtime.IProgressMonitor, org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart, java.util.List)}
+     * {@link org.kireibpm.studio.diagram.custom.clipboard.CustomPasteCommand#copyOnePart(org.eclipse.core.runtime.IProgressMonitor, org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart, java.util.List)}
      * .
      */
     @Test

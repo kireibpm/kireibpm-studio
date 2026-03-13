@@ -33,10 +33,10 @@ import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate
 import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
 import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
 import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
-import org.bonitasoft.studio.connectors.repository.ConnectorConfRepositoryStore;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
+import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 

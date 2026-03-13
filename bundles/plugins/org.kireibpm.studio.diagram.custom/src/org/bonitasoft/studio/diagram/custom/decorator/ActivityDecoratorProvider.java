@@ -16,12 +16,12 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.decorator;
+package org.kireibpm.studio.diagram.custom.decorator;
 
-import org.bonitasoft.studio.diagram.custom.decorator.subprocessevent.ErrorSubProcessEventStartDecorator;
-import org.bonitasoft.studio.diagram.custom.decorator.subprocessevent.MessageSubProcessEventDecorator;
-import org.bonitasoft.studio.diagram.custom.decorator.subprocessevent.SignalSubProcessEventDecorator;
-import org.bonitasoft.studio.diagram.custom.decorator.subprocessevent.TimerSubProcessEventDecorator;
+import org.kireibpm.studio.diagram.custom.decorator.subprocessevent.ErrorSubProcessEventStartDecorator;
+import org.kireibpm.studio.diagram.custom.decorator.subprocessevent.MessageSubProcessEventDecorator;
+import org.kireibpm.studio.diagram.custom.decorator.subprocessevent.SignalSubProcessEventDecorator;
+import org.kireibpm.studio.diagram.custom.decorator.subprocessevent.TimerSubProcessEventDecorator;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
 import org.eclipse.core.runtime.Assert;

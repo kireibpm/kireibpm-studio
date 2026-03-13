@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
  
-package org.bonitasoft.studio.diagram.custom.providers;
+package org.kireibpm.studio.diagram.custom.providers;
 
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.IAdaptable;

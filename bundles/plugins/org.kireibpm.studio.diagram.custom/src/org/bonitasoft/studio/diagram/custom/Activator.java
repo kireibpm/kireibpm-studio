@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.diagram.custom;
+package org.kireibpm.studio.diagram.custom;
 
 import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.jface.preference.IPreferenceStore;
@@ -11,7 +11,7 @@ import org.osgi.framework.BundleContext;
 public class Activator extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.diagram.custom";
+	public static final String PLUGIN_ID = "org.kireibpm.studio.diagram.custom";
 
 	// The shared instance
 	private static Activator plugin;

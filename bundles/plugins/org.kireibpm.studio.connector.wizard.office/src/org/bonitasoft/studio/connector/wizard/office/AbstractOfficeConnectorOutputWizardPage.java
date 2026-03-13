@@ -22,11 +22,11 @@ import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.bpm.connector.model.definition.Widget;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.bonitasoft.studio.connector.wizard.office.i18n.Messages;
-import org.bonitasoft.studio.connectors.ui.wizard.ConnectorAvailableExpressionTypeFilter;
-import org.bonitasoft.studio.connectors.ui.wizard.page.ConnectorOutputWizardPage;
+import org.kireibpm.studio.connectors.ui.wizard.ConnectorAvailableExpressionTypeFilter;
+import org.kireibpm.studio.connectors.ui.wizard.page.ConnectorOutputWizardPage;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
@@ -43,7 +43,7 @@ public abstract class AbstractOfficeConnectorOutputWizardPage extends ConnectorO
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.connectors.ui.wizard.page.ConnectorOutputWizardPage#doCreateControl(org.eclipse.swt.widgets.Composite,
+     * @see org.kireibpm.studio.connectors.ui.wizard.page.ConnectorOutputWizardPage#doCreateControl(org.eclipse.swt.widgets.Composite,
      * org.eclipse.emf.databinding.EMFDataBindingContext)
      */
     @Override

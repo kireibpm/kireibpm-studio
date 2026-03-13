@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connectors.ui.wizard.page;
+package org.kireibpm.studio.connectors.ui.wizard.page;
 
 import static org.bonitasoft.bpm.model.process.builders.LaneBuilder.aLane;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;

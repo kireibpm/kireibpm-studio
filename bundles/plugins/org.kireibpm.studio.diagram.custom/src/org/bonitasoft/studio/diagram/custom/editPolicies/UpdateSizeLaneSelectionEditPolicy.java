@@ -15,16 +15,16 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.commands.UpdatePoolSizeCommand;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomMainProcessEditPart;
+import org.kireibpm.studio.diagram.custom.commands.UpdatePoolSizeCommand;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomMainProcessEditPart;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.bonitasoft.studio.pics.Pics;

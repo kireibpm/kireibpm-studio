@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.studio.application.operation.extension.participant.configuration;
 
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 
 public interface DatabaseConnectorConfigurationChange {
 

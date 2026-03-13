@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
  
-package org.bonitasoft.studio.diagram.custom.decorator;
+package org.kireibpm.studio.diagram.custom.decorator;
 
 import org.eclipse.gmf.runtime.diagram.ui.services.decorator.IDecorator;
 

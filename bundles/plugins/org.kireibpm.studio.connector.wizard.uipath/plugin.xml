@@ -12,10 +12,10 @@
                page="org.bonitasoft.studio.connector.wizard.uipath.page.UiPathAuthenticationWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -27,7 +27,7 @@
                page="org.bonitasoft.studio.connector.wizard.uipath.page.UiPathAuthenticationWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -42,7 +42,7 @@
                page="org.bonitasoft.studio.connector.wizard.uipath.page.UIPathStartJobConfigurationPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>

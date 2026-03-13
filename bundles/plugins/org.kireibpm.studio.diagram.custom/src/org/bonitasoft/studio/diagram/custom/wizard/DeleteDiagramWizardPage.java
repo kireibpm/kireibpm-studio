@@ -12,13 +12,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.wizard;
+package org.kireibpm.studio.diagram.custom.wizard;
 
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.studio.pics.Pics;
 import org.eclipse.core.databinding.DataBindingContext;
@@ -53,7 +53,7 @@ public class DeleteDiagramWizardPage extends AbstractManageDiagramWizardPage {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.diagram.custom.wizard.AbstractManageDiagramWizardPage#createControl(org.eclipse.swt.widgets.Composite)
+     * @see org.kireibpm.studio.diagram.custom.wizard.AbstractManageDiagramWizardPage#createControl(org.eclipse.swt.widgets.Composite)
      */
     @Override
     public void createControl(final Composite parent) {

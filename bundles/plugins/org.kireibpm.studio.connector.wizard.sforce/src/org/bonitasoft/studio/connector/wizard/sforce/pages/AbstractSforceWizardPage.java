@@ -17,7 +17,7 @@
 package org.bonitasoft.studio.connector.wizard.sforce.pages;
 
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
 import org.bonitasoft.studio.connector.wizard.sforce.tooling.SalesforceTool;
 
 import com.sforce.ws.ConnectionException;

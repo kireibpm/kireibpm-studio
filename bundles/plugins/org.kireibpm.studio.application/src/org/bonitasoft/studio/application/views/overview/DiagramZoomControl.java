@@ -21,8 +21,8 @@ import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.views.extension.card.zoom.ZoomListener;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.preferences.BonitaThemeConstants;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.resource.JFaceResources;
@@ -45,7 +45,7 @@ public class DiagramZoomControl extends AbstractOverviewZoomControl<DiagramFileS
 
     @Override
     protected String getElementName() {
-        return org.bonitasoft.studio.diagram.custom.i18n.Messages.dashboardDiagramName.toLowerCase();
+        return org.kireibpm.studio.diagram.custom.i18n.Messages.dashboardDiagramName.toLowerCase();
     }
 
     @Override

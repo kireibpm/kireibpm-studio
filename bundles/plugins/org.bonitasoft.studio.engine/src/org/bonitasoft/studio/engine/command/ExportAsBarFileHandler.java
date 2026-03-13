@@ -19,7 +19,7 @@ import java.util.ArrayList;
 
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.engine.ui.wizard.ExportBarWizard;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.eclipse.core.commands.AbstractHandler;

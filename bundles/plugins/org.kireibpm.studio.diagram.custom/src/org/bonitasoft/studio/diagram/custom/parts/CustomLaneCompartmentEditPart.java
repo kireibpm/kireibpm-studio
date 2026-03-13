@@ -15,13 +15,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
 import org.bonitasoft.studio.common.gmf.tools.CustomRubberbandDragTracker;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
-import org.bonitasoft.studio.diagram.custom.figures.CustomShapeCompartmentFigure;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
+import org.kireibpm.studio.diagram.custom.figures.CustomShapeCompartmentFigure;
 import org.bonitasoft.bpm.model.process.Container;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.LaneLaneCompartmentCanonicalEditPolicy;

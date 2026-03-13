@@ -16,14 +16,14 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.studio.common.Pair;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
-import org.bonitasoft.studio.diagram.custom.BonitaNodesElementTypeResolver;
+import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
 import org.bonitasoft.bpm.model.process.BoundaryTimerEvent;
 import org.bonitasoft.bpm.model.process.NonInterruptingBoundaryTimerEvent;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;

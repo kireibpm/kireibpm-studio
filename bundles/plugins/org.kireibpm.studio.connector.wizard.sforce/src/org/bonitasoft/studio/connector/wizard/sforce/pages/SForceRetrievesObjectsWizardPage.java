@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.studio.connector.wizard.sforce.pages;
 
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.bonitasoft.studio.connector.wizard.sforce.componentSwitch.SForceRetrievesObjectsComponentSwitch;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.swt.widgets.Composite;

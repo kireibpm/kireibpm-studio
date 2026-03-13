@@ -15,14 +15,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.commands;
+package org.kireibpm.studio.diagram.custom.commands;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.editPolicies.SwitchPoolSelectionEditPolicy;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.editPolicies.SwitchPoolSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.core.runtime.IProgressMonitor;

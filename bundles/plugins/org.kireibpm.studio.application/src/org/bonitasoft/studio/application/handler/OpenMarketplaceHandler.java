@@ -54,7 +54,7 @@ import org.eclipse.swt.widgets.Shell;
 
 public class OpenMarketplaceHandler {
 
-    private static final String ADD_DRIVER_COMMAND_ID = "org.bonitasoft.studio.connectors.database.driver.add.command";
+    private static final String ADD_DRIVER_COMMAND_ID = "org.kireibpm.studio.connectors.database.driver.add.command";
     private static final Object BONITA_CONNECTOR_GROUP_ID = "org.bonitasoft.connectors";
     private static final Object BONITA_CONNECTOR_DATABASE_ARTIFACT_ID = "bonita-connector-database";
     private MavenProjectHelper mavenProjectHelper;

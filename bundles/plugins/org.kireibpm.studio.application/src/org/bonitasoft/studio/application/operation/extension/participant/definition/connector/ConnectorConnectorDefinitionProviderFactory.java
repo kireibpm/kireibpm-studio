@@ -16,7 +16,7 @@ package org.bonitasoft.studio.application.operation.extension.participant.defini
 
 import org.bonitasoft.studio.application.operation.extension.participant.definition.ConnectorDefinitionProvider;
 import org.bonitasoft.studio.application.operation.extension.participant.definition.ConnectorDefinitionProviderFactory;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 
 public class ConnectorConnectorDefinitionProviderFactory implements ConnectorDefinitionProviderFactory {
     

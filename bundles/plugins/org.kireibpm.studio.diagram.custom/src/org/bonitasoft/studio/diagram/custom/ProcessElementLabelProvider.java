@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.diagram.custom;
+package org.kireibpm.studio.diagram.custom;
 /**
  * Copyright (C) 2009 BonitaSoft S.A.
  * BonitaSoft, 31 rue Gustave Eiffel - 38000 Grenoble

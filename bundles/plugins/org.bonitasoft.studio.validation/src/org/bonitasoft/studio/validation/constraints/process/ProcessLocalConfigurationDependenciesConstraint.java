@@ -19,8 +19,8 @@ import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.validation.IValidationContext;
 

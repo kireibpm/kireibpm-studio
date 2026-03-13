@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.figures;
+package org.kireibpm.studio.diagram.custom.figures;
 
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;

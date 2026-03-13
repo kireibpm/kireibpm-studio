@@ -39,11 +39,11 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.ProjectDependenciesStore;
 import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationMigrator;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
-import org.bonitasoft.studio.connectors.ui.property.section.SelectDefinitionVersionDialog;
-import org.bonitasoft.studio.connectors.ui.provider.StyledConnectorLabelProvider;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigrator;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
+import org.kireibpm.studio.connectors.ui.property.section.SelectDefinitionVersionDialog;
+import org.kireibpm.studio.connectors.ui.provider.StyledConnectorLabelProvider;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.bonitasoft.studio.identity.actors.ui.wizard.ActorFilterDefinitionWizardDialog;
 import org.bonitasoft.studio.identity.actors.ui.wizard.AddActorWizard;
@@ -478,7 +478,7 @@ public abstract class AbstractActorsPropertySection extends AbstractBonitaDescri
                             .count();
                     updateConnectorButton.setEnabled(def != null || nbOfDefinitions > 0);
                     updateConnectorButton.setText(def == null && nbOfDefinitions > 0
-                            ? org.bonitasoft.studio.connectors.i18n.Messages.update
+                            ? org.kireibpm.studio.connectors.i18n.Messages.update
                             : Messages.edit);
                 } else {
                     updateConnectorButton.setEnabled(false);

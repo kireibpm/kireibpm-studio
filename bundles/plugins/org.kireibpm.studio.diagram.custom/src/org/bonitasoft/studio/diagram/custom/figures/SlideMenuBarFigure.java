@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.diagram.custom.figures;
+package org.kireibpm.studio.diagram.custom.figures;
 
 import java.util.ArrayList;
 import java.util.List;

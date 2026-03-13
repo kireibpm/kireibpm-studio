@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies.command;
+package org.kireibpm.studio.diagram.custom.editPolicies.command;
 
 import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
 import static org.mockito.ArgumentMatchers.anyString;

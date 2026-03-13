@@ -20,8 +20,8 @@ import java.util.Objects;
 
 import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Text;
-import org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionNatureProvider;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;

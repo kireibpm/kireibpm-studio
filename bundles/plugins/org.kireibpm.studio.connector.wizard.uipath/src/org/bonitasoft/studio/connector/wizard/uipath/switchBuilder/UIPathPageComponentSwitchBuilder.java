@@ -20,7 +20,7 @@ import java.util.Map;
 import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Text;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;

@@ -16,12 +16,12 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.Iterator;
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.commands.CompartmentChildCreateCommand;
+import org.kireibpm.studio.diagram.custom.commands.CompartmentChildCreateCommand;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.ToolbarLayout;
 import org.eclipse.draw2d.geometry.Point;

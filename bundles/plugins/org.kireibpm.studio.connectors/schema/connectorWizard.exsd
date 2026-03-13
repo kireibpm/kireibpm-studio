@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.connectors" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.connectors" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.connectors" id="connectorWizard" name="Custom Connector Wizard"/>
+         <meta.schema plugin="org.kireibpm.studio.connectors" id="connectorWizard" name="Custom Connector Wizard"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
@@ -113,7 +113,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.connectors.extension.ICanFinishProvider"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.connectors.extension.ICanFinishProvider"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -123,7 +123,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.connectors.extension.ICanBeUsedProvider"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.connectors.extension.ICanBeUsedProvider"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -138,7 +138,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn="org.bonitasoft.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage:"/>
+                  <meta.attribute kind="java" basedOn="org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage:"/>
                </appinfo>
             </annotation>
          </attribute>
@@ -153,7 +153,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn="org.bonitasoft.studio.connectors.ui.wizard.page.AbstractConnectorOutputWizardPage:"/>
+                  <meta.attribute kind="java" basedOn="org.kireibpm.studio.connectors.ui.wizard.page.AbstractConnectorOutputWizardPage:"/>
                </appinfo>
             </annotation>
          </attribute>

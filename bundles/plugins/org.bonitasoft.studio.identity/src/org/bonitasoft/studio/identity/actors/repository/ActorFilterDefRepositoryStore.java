@@ -26,7 +26,7 @@ import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidat
 import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
+import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;

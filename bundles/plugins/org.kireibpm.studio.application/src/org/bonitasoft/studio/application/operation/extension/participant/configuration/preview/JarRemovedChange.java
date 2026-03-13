@@ -24,7 +24,7 @@ import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.operation.extension.participant.configuration.DatabaseConnectorConfigurationChange;
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationChange;
 import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
-import org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
+import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 
 public class JarRemovedChange
         implements ChangePreview, ProcessConfigurationChange, DatabaseConnectorConfigurationChange {

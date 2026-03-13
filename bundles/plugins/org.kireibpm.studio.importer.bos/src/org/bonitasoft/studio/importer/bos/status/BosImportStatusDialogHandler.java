@@ -16,8 +16,8 @@ package org.bonitasoft.studio.importer.bos.status;
 
 import java.util.HashMap;
 
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.importer.handler.DefaultImportStatusDialogHandler;
 import org.bonitasoft.studio.importer.handler.ImportStatusDialog;
 import org.bonitasoft.bpm.model.process.AbstractProcess;

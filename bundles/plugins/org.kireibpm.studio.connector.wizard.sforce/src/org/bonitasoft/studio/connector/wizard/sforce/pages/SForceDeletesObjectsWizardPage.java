@@ -20,7 +20,7 @@ import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinit
 import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.List;
 import org.bonitasoft.bpm.connector.model.definition.Page;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.bonitasoft.studio.connector.wizard.sforce.componentSwitch.AbstractSforceComponentSwitch;
 import org.bonitasoft.studio.connector.wizard.sforce.componentSwitch.ExpressionNameNatureProvider;
 import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;

@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.diagram.custom.decorator;
+package org.kireibpm.studio.diagram.custom.decorator;
 
 import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.figures.DecoratorSVGFigure;

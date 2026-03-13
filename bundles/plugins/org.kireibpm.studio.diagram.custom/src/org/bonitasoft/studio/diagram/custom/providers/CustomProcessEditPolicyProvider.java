@@ -15,22 +15,22 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.providers;
+package org.kireibpm.studio.diagram.custom.providers;
 
-import org.bonitasoft.studio.diagram.custom.editPolicies.AbstractSwitchLaneSelectionEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.ActivitySwitchEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.BoundaryEventSwitchEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.BoundaryEventToolEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomCreationEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomFeedbackXYLayoutPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.NextElementEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.OpenDetailsOrGoToSubProcessEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.SelectionFeedbackEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.SwitchLaneSelectionEditpolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.SwitchPoolSelectionEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.UpdateSizeLaneSelectionEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.AbstractSwitchLaneSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.ActivitySwitchEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.BoundaryEventSwitchEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.BoundaryEventToolEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomCreationEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomFeedbackXYLayoutPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.OpenDetailsOrGoToSubProcessEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.SelectionFeedbackEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.SwitchLaneSelectionEditpolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.SwitchPoolSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizeLaneSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.BoundaryEvent;
 import org.bonitasoft.bpm.model.process.BoundaryTimerEvent;

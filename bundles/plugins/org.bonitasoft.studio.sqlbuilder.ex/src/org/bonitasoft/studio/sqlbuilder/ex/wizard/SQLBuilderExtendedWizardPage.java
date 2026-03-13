@@ -17,9 +17,9 @@
  */
 package org.bonitasoft.studio.sqlbuilder.ex.wizard;
 
-import org.bonitasoft.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
-import org.bonitasoft.studio.connectors.ui.wizard.page.AbstractConnectorOutputWizardPage;
-import org.bonitasoft.studio.connectors.ui.wizard.page.SelectDatabaseOutputTypeWizardPage;
+import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
+import org.kireibpm.studio.connectors.ui.wizard.page.AbstractConnectorOutputWizardPage;
+import org.kireibpm.studio.connectors.ui.wizard.page.SelectDatabaseOutputTypeWizardPage;
 import org.bonitasoft.studio.sqlbuilder.ex.Messages;
 import org.bonitasoft.studio.sqlbuilder.ex.builder.BonitaSQLBuilder;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

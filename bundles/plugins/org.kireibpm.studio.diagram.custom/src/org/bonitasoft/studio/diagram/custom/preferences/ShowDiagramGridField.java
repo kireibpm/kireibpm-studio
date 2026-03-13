@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.preferences;
+package org.kireibpm.studio.diagram.custom.preferences;
 
 import java.text.NumberFormat;
 import java.text.ParseException;
@@ -23,7 +23,7 @@ import java.text.ParsePosition;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
 import org.bonitasoft.studio.preferences.extension.IPreferenceFieldEditorContribution;
 import org.eclipse.gmf.runtime.diagram.ui.l10n.DiagramUIMessages;

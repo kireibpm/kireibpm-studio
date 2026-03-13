@@ -29,7 +29,7 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
-import org.bonitasoft.studio.diagram.custom.refactoring.ProcessNamingTools;
+import org.kireibpm.studio.diagram.custom.refactoring.ProcessNamingTools;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
 import org.bonitasoft.studio.ui.validator.LengthValidator;

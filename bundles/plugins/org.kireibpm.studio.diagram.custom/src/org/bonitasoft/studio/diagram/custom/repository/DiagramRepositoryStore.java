@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.repository;
+package org.kireibpm.studio.diagram.custom.repository;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -48,8 +48,8 @@ import org.bonitasoft.studio.common.platform.tools.CopyInputStream;
 import org.bonitasoft.studio.common.repository.ImportArchiveData;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IFolder;

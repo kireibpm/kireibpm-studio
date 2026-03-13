@@ -15,13 +15,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.handlers;
+package org.kireibpm.studio.diagram.custom.handlers;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.studio.common.handlers.DefaultPasteHandler;
-import org.bonitasoft.studio.diagram.custom.clipboard.Clipboard;
+import org.kireibpm.studio.diagram.custom.clipboard.Clipboard;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.eclipse.core.commands.ExecutionEvent;

@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.List;
 
@@ -24,13 +24,13 @@ import org.bonitasoft.bpm.model.process.SubProcessEvent;
 import org.bonitasoft.bpm.model.process.TextAnnotation;
 import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.diagram.custom.editPolicies.command.OverlapSetBoundsCommand;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomTextAnnotation2EditPart;
+import org.kireibpm.studio.diagram.custom.editPolicies.command.OverlapSetBoundsCommand;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomTextAnnotation2EditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowEditPart;
 import org.eclipse.draw2d.ColorConstants;

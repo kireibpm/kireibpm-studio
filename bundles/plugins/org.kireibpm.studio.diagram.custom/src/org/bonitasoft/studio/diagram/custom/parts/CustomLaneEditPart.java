@@ -13,18 +13,18 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
 import java.util.List;
 
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomLaneItemSemanticEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomResizableEditPolicyEx;
-import org.bonitasoft.studio.diagram.custom.figures.VerticalLabel;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolEditPart.CustomPoolFigure;
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomLaneItemSemanticEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomResizableEditPolicyEx;
+import org.kireibpm.studio.diagram.custom.figures.VerticalLabel;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart.CustomPoolFigure;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;

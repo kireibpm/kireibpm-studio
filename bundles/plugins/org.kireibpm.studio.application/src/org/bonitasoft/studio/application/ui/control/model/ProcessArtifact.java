@@ -20,7 +20,7 @@ import java.util.List;
 import java.util.Objects;
 
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 
 public class ProcessArtifact implements VersionedArtifact {
 

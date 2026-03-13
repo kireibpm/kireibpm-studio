@@ -8,13 +8,13 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.connectors.handler.TestConnectorWizardHandler"
-            id="org.bonitasoft.studio.connectors.testConnector"
+            defaultHandler="org.kireibpm.studio.connectors.handler.TestConnectorWizardHandler"
+            id="org.kireibpm.studio.connectors.testConnector"
             name="%testConnector">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.connectors.handler.EditConnectorConfigurationHandler"
-            id="org.bonitasoft.studio.connectors.editConnectorConfiguration"
+            defaultHandler="org.kireibpm.studio.connectors.handler.EditConnectorConfigurationHandler"
+            id="org.kireibpm.studio.connectors.editConnectorConfiguration"
             name="%editConnectorConfiguration">
       </command>
    </extension>
@@ -40,17 +40,17 @@
       <propertySections
             contributorId="org.bonitasoft.studio.diagram">
          <propertySection
-               class="org.bonitasoft.studio.connectors.ui.property.section.ConnectorOutSection"
+               class="org.kireibpm.studio.connectors.ui.property.section.ConnectorOutSection"
                enablesFor="1"
-               filter="org.bonitasoft.studio.connectors.ui.property.filter.ConnectableElementWithoutSendTaskAndSubProcessEvent"
+               filter="org.kireibpm.studio.connectors.ui.property.filter.ConnectableElementWithoutSendTaskAndSubProcessEvent"
                id="ConnectorsOutSection"
                tab="tab.connectors.out"
                viewID="org.bonitasoft.studio.views.properties.process.execution">
          </propertySection>
          <propertySection
-               class="org.bonitasoft.studio.connectors.ui.property.section.ConnectorInSection"
+               class="org.kireibpm.studio.connectors.ui.property.section.ConnectorInSection"
                enablesFor="1"
-               filter="org.bonitasoft.studio.connectors.ui.property.filter.ConnectableElementWithoutSendTaskAndSubProcessEvent"
+               filter="org.kireibpm.studio.connectors.ui.property.filter.ConnectableElementWithoutSendTaskAndSubProcessEvent"
                id="ConnectorsInSection"
                tab="tab.connectors.in"
                viewID="org.bonitasoft.studio.views.properties.process.execution">
@@ -60,57 +60,57 @@
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.connectors.repository.ConnectorImplRepositoryStore">
+            class="org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.connectors.repository.ConnectorConfRepositoryStore">
+            class="org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore">
+            class="org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore">
+            class="org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore">
       </repositoryStore>
    </extension>
    <extension
          point="org.bonitasoft.studio.expression.expressionProvider">
       <expressionProvider
-            providerClass="org.bonitasoft.studio.connectors.expression.ConnectorOutputExpressionProvider">
+            providerClass="org.kireibpm.studio.connectors.expression.ConnectorOutputExpressionProvider">
       </expressionProvider>
       <expressionProvider
-            providerClass="org.bonitasoft.studio.connectors.expression.ConnectorExpressionProvider">
+            providerClass="org.kireibpm.studio.connectors.expression.ConnectorExpressionProvider">
       </expressionProvider>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.synchronizer">
       <synchronier
-            class="org.bonitasoft.studio.connectors.configuration.ConnectorsConfigurationSynchronizer">
+            class="org.kireibpm.studio.connectors.configuration.ConnectorsConfigurationSynchronizer">
       </synchronier>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.wizardPage">
       <configurationWizardPage
-            class="org.bonitasoft.studio.connectors.configuration.ConnectorConfigurationWizardPage"
+            class="org.kireibpm.studio.connectors.configuration.ConnectorConfigurationWizardPage"
             priority="3">
       </configurationWizardPage>
    </extension>
    <extension
          point="org.bonitasoft.studio.bosArchiveProvider">
       <bosArchiveProvider
-            providerClass="org.bonitasoft.studio.connectors.repository.ConnectorResourceProvider">
+            providerClass="org.kireibpm.studio.connectors.repository.ConnectorResourceProvider">
       </bosArchiveProvider>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
-            class="org.bonitasoft.studio.connectors.configuration.ExportConnectorAction">
+            class="org.kireibpm.studio.connectors.configuration.ExportConnectorAction">
       </exportConfigurationAction>
    </extension>
    <extension
          point="org.eclipse.ui.preferencePages">
       <page
             category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.connectors.ui.preferences.DBConnectorsPreferencePage"
+            class="org.kireibpm.studio.connectors.ui.preferences.DBConnectorsPreferencePage"
             id="org.kireibpm.studio.preferences.dbconnectors"
             name="DBConnectors">
       </page>
@@ -119,21 +119,21 @@
          point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="scripting-groovy-script"
-            canFinishProvider="org.bonitasoft.studio.connectors.ui.wizard.custom.GroovyScriptConfigurationWizardPage"
+            canFinishProvider="org.kireibpm.studio.connectors.ui.wizard.custom.GroovyScriptConfigurationWizardPage"
             priority="1"
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connectors.ui.wizard.custom.GroovyScriptConfigurationWizardPage">
+               page="org.kireibpm.studio.connectors.ui.wizard.custom.GroovyScriptConfigurationWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.connectors.propertyTester.ConnectorPropertyTester"
-            id="org.bonitasoft.studio.connectors.propertyTester"
-            namespace="org.bonitasoft.studio.connectors"
+            class="org.kireibpm.studio.connectors.propertyTester.ConnectorPropertyTester"
+            id="org.kireibpm.studio.connectors.propertyTester"
+            namespace="org.kireibpm.studio.connectors"
             properties="isConnectorDefFolder,isConnectorDefFile,isConnectorImplFolder,isConnectorImplFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
@@ -141,7 +141,7 @@
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.connectors.handler.ExportConnectorHandler"
+            class="org.kireibpm.studio.connectors.handler.ExportConnectorHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
@@ -152,7 +152,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.connectors.isConnectorImplFolder">
+                           property="org.kireibpm.studio.connectors.isConnectorImplFolder">
                      </test>
                   </iterate>
                </and>
@@ -160,7 +160,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.connectors.handler.ExportSingleConnectorHandler"
+            class="org.kireibpm.studio.connectors.handler.ExportSingleConnectorHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
@@ -171,7 +171,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.connectors.isConnectorImplFile">
+                           property="org.kireibpm.studio.connectors.isConnectorImplFile">
                      </test>
                   </iterate>
                </and>
@@ -179,7 +179,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.connectors.handler.ExportConnectorFromDefinitionHandler"
+            class="org.kireibpm.studio.connectors.handler.ExportConnectorFromDefinitionHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
@@ -190,7 +190,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.connectors.isConnectorDefFile">
+                           property="org.kireibpm.studio.connectors.isConnectorDefFile">
                      </test>
                   </iterate>
                </and>
@@ -202,12 +202,12 @@
          point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="webservice"
-            canBeUsedProvider="org.bonitasoft.studio.connectors.ui.wizard.custom.webservice.IsConnectorEditing"
+            canBeUsedProvider="org.kireibpm.studio.connectors.ui.wizard.custom.webservice.IsConnectorEditing"
             priority="1"
             useDefaultGeneratedPages="true"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connectors.ui.wizard.custom.webservice.SecuredWSConnectorWizardPage">
+               page="org.kireibpm.studio.connectors.ui.wizard.custom.webservice.SecuredWSConnectorWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
@@ -219,21 +219,21 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connectors.ui.wizard.custom.MailContentWizardPage">
+               page="org.kireibpm.studio.connectors.ui.wizard.custom.MailContentWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
+               page="org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
    <extension
-         id="org.bonitasoft.studio.connectors.fragment"
+         id="org.kireibpm.studio.connectors.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi"

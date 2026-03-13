@@ -37,7 +37,7 @@ import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate
 import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewResult;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;

@@ -2,7 +2,7 @@ package org.bonitasoft.studio.application.views.process;
 
 import org.bonitasoft.studio.application.views.BonitaPropertiesView;
 import org.bonitasoft.studio.common.ui.views.BonitaPropertiesBrowserPage;
-import org.bonitasoft.studio.diagram.custom.part.BonitaDataPropertiesBrowserPage;
+import org.kireibpm.studio.diagram.custom.part.BonitaDataPropertiesBrowserPage;
 import org.eclipse.ui.views.properties.tabbed.ITabbedPropertySheetPageContributor;
 
 public class BonitaDataPropertiesView extends BonitaPropertiesView {

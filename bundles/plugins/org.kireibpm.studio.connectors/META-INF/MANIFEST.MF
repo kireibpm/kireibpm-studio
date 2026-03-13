@@ -5,24 +5,24 @@ Bundle-SymbolicName: org.kireibpm.studio.connectors;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .,
  lib/saaj-impl-1.3.jar
-Bundle-Activator: org.bonitasoft.studio.connectors.ConnectorPlugin
+Bundle-Activator: org.kireibpm.studio.connectors.ConnectorPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.connectors,
- org.bonitasoft.studio.connectors.configuration,
- org.bonitasoft.studio.connectors.expression,
- org.bonitasoft.studio.connectors.extension,
- org.bonitasoft.studio.connectors.handler,
- org.bonitasoft.studio.connectors.i18n,
- org.bonitasoft.studio.connectors.operation,
- org.bonitasoft.studio.connectors.repository,
- org.bonitasoft.studio.connectors.ui.property.section,
- org.bonitasoft.studio.connectors.ui.provider,
- org.bonitasoft.studio.connectors.ui.wizard,
- org.bonitasoft.studio.connectors.ui.wizard.custom.webservice,
- org.bonitasoft.studio.connectors.ui.wizard.page,
- org.bonitasoft.studio.connectors.ui.wizard.page.sqlutil,
- org.bonitasoft.studio.connectors.util
+Export-Package: org.kireibpm.studio.connectors,
+ org.kireibpm.studio.connectors.configuration,
+ org.kireibpm.studio.connectors.expression,
+ org.kireibpm.studio.connectors.extension,
+ org.kireibpm.studio.connectors.handler,
+ org.kireibpm.studio.connectors.i18n,
+ org.kireibpm.studio.connectors.operation,
+ org.kireibpm.studio.connectors.repository,
+ org.kireibpm.studio.connectors.ui.property.section,
+ org.kireibpm.studio.connectors.ui.provider,
+ org.kireibpm.studio.connectors.ui.wizard,
+ org.kireibpm.studio.connectors.ui.wizard.custom.webservice,
+ org.kireibpm.studio.connectors.ui.wizard.page,
+ org.kireibpm.studio.connectors.ui.wizard.page.sqlutil,
+ org.kireibpm.studio.connectors.util
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.bonitasoft.studio.pics,

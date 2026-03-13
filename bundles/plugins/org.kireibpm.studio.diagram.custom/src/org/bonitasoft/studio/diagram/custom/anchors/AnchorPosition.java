@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
  
-package org.bonitasoft.studio.diagram.custom.anchors;
+package org.kireibpm.studio.diagram.custom.anchors;
 
 /**
  * @author Romain Bioteau

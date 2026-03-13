@@ -14,15 +14,15 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connectors.ui.property.section;
+package org.kireibpm.studio.connectors.ui.property.section;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
-import org.bonitasoft.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
-import org.bonitasoft.studio.connectors.ui.wizard.ConnectorWizard;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
+import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
+import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;
 import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
 import org.junit.Rule;
 import org.junit.Test;

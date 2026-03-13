@@ -37,9 +37,9 @@ import org.bonitasoft.studio.common.repository.core.migration.dependencies.Confi
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.DependentArtifactCollector;
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.DependentArtifactCollectorRegistry;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.eclipse.e4.core.contexts.IEclipseContext;
 import org.eclipse.e4.core.di.annotations.Creatable;
 

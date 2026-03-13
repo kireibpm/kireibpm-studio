@@ -12,9 +12,9 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart;
 import org.bonitasoft.studio.preferences.PreferenceUtil;
 import org.eclipse.draw2d.ColorConstants;

@@ -13,7 +13,7 @@ import java.util.List;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.bpm.connector.model.definition.Array;
 import org.bonitasoft.bpm.connector.model.definition.Input;
-import org.bonitasoft.studio.connector.model.definition.wizard.PageComponentSwitch;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
 import org.bonitasoft.studio.connector.wizard.sapjco3.pages.dialogs.SapNewOutputDialog;
 import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapFunctionField;

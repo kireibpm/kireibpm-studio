@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.validation.constraints.connector;
 
-import static org.bonitasoft.studio.connector.model.definition.CloudProblematicsConnectors.WARNING_CONNECTORS;
+import static org.kireibpm.studio.connector.model.definition.CloudProblematicsConnectors.WARNING_CONNECTORS;
 
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;

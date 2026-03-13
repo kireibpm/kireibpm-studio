@@ -15,13 +15,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.actions;
+package org.kireibpm.studio.diagram.custom.actions;
 
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
@@ -33,7 +33,7 @@ import org.eclipse.core.commands.ExecutionException;
  */
 public class OpenSpecificProcessCommand extends AbstractHandler {
 
-	public static final String ID = "org.bonitasoft.studio.diagram.custom.openProcessComman";
+	public static final String ID = "org.kireibpm.studio.diagram.custom.openProcessComman";
 
 	public static final String PARAMETER_PROCESS_NAME = "processName";
 	public static final String PARAMETER_PROCESS_VERSION = "processVersion";

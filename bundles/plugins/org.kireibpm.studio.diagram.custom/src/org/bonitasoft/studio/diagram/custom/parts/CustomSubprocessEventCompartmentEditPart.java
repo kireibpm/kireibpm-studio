@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -23,11 +23,11 @@ import org.bonitasoft.studio.common.figures.CollapsableEventSubprocessFigure;
 import org.bonitasoft.studio.common.gmf.tools.CustomRubberbandDragTracker;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.common.gmf.tools.MultipleShapesHorizontalMoveTool;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomSubProcessResizableCompartmentEditPolicy;
-import org.bonitasoft.studio.diagram.custom.figures.CustomSubprocessShapeCompartmentFigure;
-import org.bonitasoft.studio.diagram.custom.providers.DiagramColorProvider;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomSubProcessResizableCompartmentEditPolicy;
+import org.kireibpm.studio.diagram.custom.figures.CustomSubprocessShapeCompartmentFigure;
+import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Container;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEventSubProcessCompartment2EditPart;
 import org.eclipse.draw2d.ColorConstants;

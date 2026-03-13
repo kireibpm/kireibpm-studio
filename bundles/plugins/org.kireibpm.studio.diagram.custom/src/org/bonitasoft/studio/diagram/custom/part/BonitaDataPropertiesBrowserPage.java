@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.diagram.custom.part;
+package org.kireibpm.studio.diagram.custom.part;
 
 import static com.google.common.base.Predicates.and;
 import static com.google.common.base.Predicates.instanceOf;

@@ -16,14 +16,14 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.parts;
+package org.kireibpm.studio.diagram.custom.parts;
 
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CompartmentChildCreationEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CompartmentEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomMainProcessItemSemanticEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
-import org.bonitasoft.studio.diagram.custom.layout.CustomGravityConstrainedFlowLayout;
+import org.kireibpm.studio.diagram.custom.editPolicies.CompartmentChildCreationEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CompartmentEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomMainProcessItemSemanticEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
+import org.kireibpm.studio.diagram.custom.layout.CustomGravityConstrainedFlowLayout;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.eclipse.draw2d.IFigure;

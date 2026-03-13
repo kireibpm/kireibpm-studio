@@ -13,12 +13,12 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.providers;
+package org.kireibpm.studio.diagram.custom.providers;
 
 import java.io.IOException;
 
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.diagram.custom.parts.CustomProcessDiagramEditor;
+import org.kireibpm.studio.diagram.custom.parts.CustomProcessDiagramEditor;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.eclipse.emf.common.ui.URIEditorInput;
 import org.eclipse.emf.common.util.URI;

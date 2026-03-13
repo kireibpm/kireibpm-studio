@@ -25,7 +25,7 @@
 //import org.bonitasoft.studio.common.log.BonitaStudioLog;
 //import org.bonitasoft.studio.common.repository.RepositoryManager;
 //import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-//import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+//import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 //import org.bonitasoft.studio.engine.command.RunProcessCommand;
 //import org.bonitasoft.studio.engine.i18n.Messages;
 //import org.bonitasoft.bpm.model.process.AbstractProcess;

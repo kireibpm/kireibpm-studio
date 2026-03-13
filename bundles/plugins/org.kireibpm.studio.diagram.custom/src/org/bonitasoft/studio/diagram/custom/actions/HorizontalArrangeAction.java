@@ -15,9 +15,9 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.actions;
+package org.kireibpm.studio.diagram.custom.actions;
 
-import org.bonitasoft.studio.diagram.custom.providers.LeftRightLayoutProvider;
+import org.kireibpm.studio.diagram.custom.providers.LeftRightLayoutProvider;
 import org.eclipse.gef.Request;
 import org.eclipse.gmf.runtime.diagram.ui.actions.internal.ArrangeAction;
 import org.eclipse.gmf.runtime.diagram.ui.requests.ArrangeRequest;

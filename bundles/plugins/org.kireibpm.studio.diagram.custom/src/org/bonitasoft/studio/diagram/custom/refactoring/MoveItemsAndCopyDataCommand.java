@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.refactoring;
+package org.kireibpm.studio.diagram.custom.refactoring;
 
 import java.util.List;
 import java.util.Objects;
@@ -23,8 +23,8 @@ import org.bonitasoft.studio.common.NamingUtils;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.diagram.custom.clipboard.CustomPasteCommand;
-import org.bonitasoft.studio.diagram.custom.clipboard.CustomPasteCommand.LocationStrategy;
+import org.kireibpm.studio.diagram.custom.clipboard.CustomPasteCommand;
+import org.kireibpm.studio.diagram.custom.clipboard.CustomPasteCommand.LocationStrategy;
 import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;

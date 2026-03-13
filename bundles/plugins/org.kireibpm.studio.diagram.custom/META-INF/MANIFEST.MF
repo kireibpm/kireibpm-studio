@@ -3,29 +3,29 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Bonita Process Editor customization classes
 Bundle-SymbolicName: org.kireibpm.studio.diagram.custom;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.diagram.custom.Activator
+Bundle-Activator: org.kireibpm.studio.diagram.custom.Activator
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.diagram.custom;
+Export-Package: org.kireibpm.studio.diagram.custom;
   x-friends:="org.bonitasoft.studio.properties.test,
    org.bonitasoft.studio.tests,
    org.bonitasoft.studio.diagram.test,
    org.bonitasoft.studio.tests.ex",
- org.bonitasoft.studio.diagram.custom.actions,
- org.bonitasoft.studio.diagram.custom.clipboard,
- org.bonitasoft.studio.diagram.custom.commands,
- org.bonitasoft.studio.diagram.custom.contributionItem,
- org.bonitasoft.studio.diagram.custom.editPolicies,
- org.bonitasoft.studio.diagram.custom.figures,
- org.bonitasoft.studio.diagram.custom.i18n,
- org.bonitasoft.studio.diagram.custom.operation,
- org.bonitasoft.studio.diagram.custom.part,
- org.bonitasoft.studio.diagram.custom.parts,
- org.bonitasoft.studio.diagram.custom.perspective,
- org.bonitasoft.studio.diagram.custom.providers,
- org.bonitasoft.studio.diagram.custom.refactoring,
- org.bonitasoft.studio.diagram.custom.repository,
- org.bonitasoft.studio.diagram.custom.wizard
+ org.kireibpm.studio.diagram.custom.actions,
+ org.kireibpm.studio.diagram.custom.clipboard,
+ org.kireibpm.studio.diagram.custom.commands,
+ org.kireibpm.studio.diagram.custom.contributionItem,
+ org.kireibpm.studio.diagram.custom.editPolicies,
+ org.kireibpm.studio.diagram.custom.figures,
+ org.kireibpm.studio.diagram.custom.i18n,
+ org.kireibpm.studio.diagram.custom.operation,
+ org.kireibpm.studio.diagram.custom.part,
+ org.kireibpm.studio.diagram.custom.parts,
+ org.kireibpm.studio.diagram.custom.perspective,
+ org.kireibpm.studio.diagram.custom.providers,
+ org.kireibpm.studio.diagram.custom.refactoring,
+ org.kireibpm.studio.diagram.custom.repository,
+ org.kireibpm.studio.diagram.custom.wizard
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.emf.common,

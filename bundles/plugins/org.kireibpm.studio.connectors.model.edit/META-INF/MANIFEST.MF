@@ -8,15 +8,15 @@ Bundle-ClassPath: .
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Export-Package: org.bonitasoft.studio.connector.model.definition,
- org.bonitasoft.studio.connector.model.definition.dialog,
- org.bonitasoft.studio.connector.model.definition.migration,
- org.bonitasoft.studio.connector.model.definition.migration.model,
- org.bonitasoft.studio.connector.model.definition.wizard,
- org.bonitasoft.studio.connector.model.i18n,
- org.bonitasoft.studio.connector.model.implementation,
- org.bonitasoft.studio.connector.model.implementation.provider,
- org.bonitasoft.studio.connector.model.implementation.wizard
+Export-Package: org.kireibpm.studio.connector.model.definition,
+ org.kireibpm.studio.connector.model.definition.dialog,
+ org.kireibpm.studio.connector.model.definition.migration,
+ org.kireibpm.studio.connector.model.definition.migration.model,
+ org.kireibpm.studio.connector.model.definition.wizard,
+ org.kireibpm.studio.connector.model.i18n,
+ org.kireibpm.studio.connector.model.implementation,
+ org.kireibpm.studio.connector.model.implementation.provider,
+ org.kireibpm.studio.connector.model.implementation.wizard
 Require-Bundle: org.eclipse.core.runtime,
  org.bonitasoft.bpm.connector.model;visibility:=reexport,
  org.bonitasoft.bpm.model,

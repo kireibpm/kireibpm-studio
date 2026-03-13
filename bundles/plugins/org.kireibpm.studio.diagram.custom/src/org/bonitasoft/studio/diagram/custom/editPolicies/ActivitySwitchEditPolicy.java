@@ -16,7 +16,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -57,12 +57,12 @@ import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
 import org.bonitasoft.studio.common.palette.ProcessPaletteLabelProvider;
-import org.bonitasoft.studio.diagram.custom.Activator;
-import org.bonitasoft.studio.diagram.custom.BonitaNodesElementTypeResolver;
-import org.bonitasoft.studio.diagram.custom.figures.DropDownMenuEventFigure;
-import org.bonitasoft.studio.diagram.custom.figures.DropDownMenuFigure;
-import org.bonitasoft.studio.diagram.custom.figures.SlideMenuBarFigure;
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.Activator;
+import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
+import org.kireibpm.studio.diagram.custom.figures.DropDownMenuEventFigure;
+import org.kireibpm.studio.diagram.custom.figures.DropDownMenuFigure;
+import org.kireibpm.studio.diagram.custom.figures.SlideMenuBarFigure;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.bonitasoft.studio.pics.Pics;

@@ -27,7 +27,7 @@ import org.bonitasoft.bpm.model.process.OutputMapping;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.properties.sections.callActivity.CallActivityHelper;
 import org.bonitasoft.studio.properties.sections.callActivity.CallActivitySelectionProvider;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;

@@ -15,12 +15,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.diagram.custom.editPolicies;
+package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.diagram.custom.tools.ToolAndToolEntry;
+import org.kireibpm.studio.diagram.custom.tools.ToolAndToolEntry;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessPaletteFactory;
 import org.eclipse.emf.ecore.EClass;
