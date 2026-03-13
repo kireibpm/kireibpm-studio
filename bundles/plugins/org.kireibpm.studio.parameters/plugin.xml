@@ -18,9 +18,9 @@
       <propertySections
             contributorId="org.bonitasoft.studio.diagram">
          <propertySection
-               class="org.bonitasoft.studio.parameters.property.section.ParameterPropertySection"
+               class="org.kireibpm.studio.parameters.property.section.ParameterPropertySection"
                enablesFor="1"
-               filter="org.bonitasoft.studio.parameters.property.section.AbstractProcessFilter"
+               filter="org.kireibpm.studio.parameters.property.section.AbstractProcessFilter"
                id="parameter.section"
                tab="tab.parameter"
                viewID="org.bonitasoft.studio.views.properties.process.data">
@@ -30,39 +30,39 @@
    <extension
          point="org.bonitasoft.studio.expression.expressionProvider">
       <expressionProvider
-            providerClass="org.bonitasoft.studio.parameters.expression.ParameterExpressionProvider">
+            providerClass="org.kireibpm.studio.parameters.expression.ParameterExpressionProvider">
       </expressionProvider>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.wizardPage">
       <configurationWizardPage
-            class="org.bonitasoft.studio.parameters.wizard.page.ParametersConfigurationWizardPage"
+            class="org.kireibpm.studio.parameters.wizard.page.ParametersConfigurationWizardPage"
             priority="3">
       </configurationWizardPage>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.importConfigurationAction">
       <importConfigurationAction
-            class="org.bonitasoft.studio.parameters.action.ImportParametersAction">
+            class="org.kireibpm.studio.parameters.action.ImportParametersAction">
       </importConfigurationAction>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
-            class="org.bonitasoft.studio.parameters.action.ExportParametersAction">
+            class="org.kireibpm.studio.parameters.action.ExportParametersAction">
       </exportConfigurationAction>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.synchronizer">
       <synchronier
-            class="org.bonitasoft.studio.parameters.configuration.ParametersConfigurationSynchronizer">
+            class="org.kireibpm.studio.parameters.configuration.ParametersConfigurationSynchronizer">
       </synchronier>
    </extension>
    <extension
          point="org.bonitasoft.studio.expression.proposalListener">
       <proposalListner
             name="%createDataLabel"
-            providerClass="org.bonitasoft.studio.parameters.wizard.page.CreateParameterProposalListener"
+            providerClass="org.kireibpm.studio.parameters.wizard.page.CreateParameterProposalListener"
             type="TYPE_PARAMETER">
       </proposalListner>
    </extension>
