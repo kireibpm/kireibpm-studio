@@ -19,8 +19,8 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Properties;
 
-import org.bonitasoft.engine.api.ApiAccessType;
-import org.bonitasoft.engine.util.APITypeManager;
+import org.kireibpm.engine.api.ApiAccessType;
+import org.kireibpm.engine.util.APITypeManager;
 import org.bonitasoft.studio.common.Activator;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 
@@ -29,7 +29,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
  */
 public class ClientBonitaHomeBuildler {
 
-    private static final String API_TYPE = "org.bonitasoft.engine.api-type";
+    private static final String API_TYPE = "org.kireibpm.engine.api-type";
     private static final String HTTP = "HTTP";
     private static final String SERVER_URL = "server.url";
     private static final String APPLICATION_NAME = "application.name";

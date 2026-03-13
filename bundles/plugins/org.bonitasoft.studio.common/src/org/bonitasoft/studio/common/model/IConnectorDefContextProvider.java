@@ -17,7 +17,7 @@ package org.bonitasoft.studio.common.model;
 import java.util.List;
 import java.util.function.Supplier;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorDefinition;
+import org.kireibpm.engine.bpm.connector.ConnectorDefinition;
 
 /**
  * @deprecated just use {@link Supplier} instead

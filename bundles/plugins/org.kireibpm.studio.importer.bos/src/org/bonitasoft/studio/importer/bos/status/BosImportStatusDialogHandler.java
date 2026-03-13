@@ -56,7 +56,7 @@ public class BosImportStatusDialogHandler extends DefaultImportStatusDialogHandl
             if (result == IDialogConstants.OPEN_ID) {
                 openDiagrams((BosArchiveImportStatus) importStatus);
             } else if (result == IDialogConstants.PROCEED_ID) {
-                executeCommand("org.bonitasoft.studio.application.command.deployArtifacts");
+                executeCommand("org.kireibpm.studio.application.command.deployArtifacts");
             }
         }
         return result;

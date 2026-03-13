@@ -17,8 +17,8 @@ package org.bonitasoft.studio.contract.core.mapping;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;

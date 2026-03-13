@@ -10,9 +10,9 @@ package org.bonitasoft.studio.maven.ui.wizard;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.ui.IDisplayable;

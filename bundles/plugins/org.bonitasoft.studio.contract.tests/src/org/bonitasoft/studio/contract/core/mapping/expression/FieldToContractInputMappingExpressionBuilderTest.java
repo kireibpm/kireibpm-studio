@@ -28,10 +28,10 @@ import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 
-import org.bonitasoft.engine.bdm.model.field.FieldType;
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.field.FieldType;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;

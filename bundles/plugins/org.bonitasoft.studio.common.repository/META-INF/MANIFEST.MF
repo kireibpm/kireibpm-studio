@@ -85,9 +85,9 @@ Require-Bundle: org.bonitasoft.studio.common,
 Import-Package: jakarta.annotation;version="2.1.1",
  jakarta.inject;version="2.0.1",
  javax.xml.bind.annotation.adapters,
- org.bonitasoft.engine.connector,
- org.bonitasoft.engine.filter,
- org.bonitasoft.engine.session
+ org.kireibpm.engine.connector,
+ org.kireibpm.engine.filter,
+ org.kireibpm.engine.session
 Model-Fragment: fragment.e4xmi
 Bundle-ActivationPolicy: lazy
 Automatic-Module-Name: org.bonitasoft.studio.common.repository

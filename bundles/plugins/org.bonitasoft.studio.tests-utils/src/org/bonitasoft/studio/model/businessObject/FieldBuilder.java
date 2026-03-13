@@ -14,24 +14,24 @@
  */
 package org.bonitasoft.studio.model.businessObject;
 
-import static org.bonitasoft.engine.bdm.model.field.FieldType.BOOLEAN;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.DATE;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.DOUBLE;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.INTEGER;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.LOCALDATE;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.LOCALDATETIME;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.OFFSETDATETIME;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.STRING;
-import static org.bonitasoft.engine.bdm.model.field.FieldType.TEXT;
-import static org.bonitasoft.engine.bdm.model.field.RelationField.FetchType.LAZY;
+import static org.kireibpm.engine.bdm.model.field.FieldType.BOOLEAN;
+import static org.kireibpm.engine.bdm.model.field.FieldType.DATE;
+import static org.kireibpm.engine.bdm.model.field.FieldType.DOUBLE;
+import static org.kireibpm.engine.bdm.model.field.FieldType.INTEGER;
+import static org.kireibpm.engine.bdm.model.field.FieldType.LOCALDATE;
+import static org.kireibpm.engine.bdm.model.field.FieldType.LOCALDATETIME;
+import static org.kireibpm.engine.bdm.model.field.FieldType.OFFSETDATETIME;
+import static org.kireibpm.engine.bdm.model.field.FieldType.STRING;
+import static org.kireibpm.engine.bdm.model.field.FieldType.TEXT;
+import static org.kireibpm.engine.bdm.model.field.RelationField.FetchType.LAZY;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.field.Field;
-import org.bonitasoft.engine.bdm.model.field.FieldType;
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.RelationField.FetchType;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.field.FieldType;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField.FetchType;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 
 /**
  * @author aurelie

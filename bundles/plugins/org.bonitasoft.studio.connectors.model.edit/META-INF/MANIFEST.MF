@@ -47,7 +47,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.osgi.services,
  org.eclipse.emf.compare,
  org.eclipse.e4.core.di.annotations,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.bonitasoft.bpm.connector.model.edit
 Bundle-ActivationPolicy: lazy
 Import-Package: jakarta.inject;version="2.0.1"

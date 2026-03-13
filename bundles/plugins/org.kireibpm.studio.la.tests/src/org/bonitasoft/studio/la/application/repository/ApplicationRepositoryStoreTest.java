@@ -15,8 +15,8 @@
 package org.bonitasoft.studio.la.application.repository;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
-import static org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder.newApplicationContainer;
+import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
+import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplicationContainer;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
@@ -25,7 +25,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.junit.Test;
 

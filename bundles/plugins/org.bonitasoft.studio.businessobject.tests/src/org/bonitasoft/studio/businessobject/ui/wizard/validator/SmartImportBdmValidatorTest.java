@@ -1,7 +1,7 @@
 package org.bonitasoft.studio.businessobject.ui.wizard.validator;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.eclipse.core.runtime.IStatus;

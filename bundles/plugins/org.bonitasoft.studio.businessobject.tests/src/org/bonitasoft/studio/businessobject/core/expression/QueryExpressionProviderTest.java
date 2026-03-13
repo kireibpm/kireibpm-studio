@@ -20,11 +20,11 @@ import static org.mockito.Mockito.spy;
 
 import java.util.List;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
-import org.bonitasoft.engine.bdm.model.Query;
-import org.bonitasoft.engine.bdm.model.field.FieldType;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.model.Query;
+import org.kireibpm.engine.bdm.model.field.FieldType;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.businessobject.core.expression.model.BusinessObjectExpressionQuery;
 import org.bonitasoft.studio.businessobject.core.expression.model.QueryExpressionModel;
 import org.bonitasoft.studio.businessobject.ui.expression.QueryExpressionEditor;

@@ -29,9 +29,9 @@ import java.util.zip.ZipFile;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.bdm.BusinessObjectModelConverter;
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.BusinessObjectModelConverter;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.core.operation.DeployBDMOperation;
 import org.bonitasoft.studio.businessobject.core.operation.GenerateBDMOperation;

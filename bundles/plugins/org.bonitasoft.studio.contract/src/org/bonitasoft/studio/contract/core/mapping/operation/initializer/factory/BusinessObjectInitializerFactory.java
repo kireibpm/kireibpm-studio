@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.contract.core.mapping.operation.initializer.factory;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
 import org.bonitasoft.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.bonitasoft.studio.contract.core.mapping.operation.VariableNameResolver;
 import org.bonitasoft.studio.contract.core.mapping.operation.initializer.BusinessObjectQueryInitializer;

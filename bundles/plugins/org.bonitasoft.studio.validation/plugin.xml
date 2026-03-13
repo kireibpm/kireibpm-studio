@@ -1314,7 +1314,7 @@
             point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=additions">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
                commandId="org.bonitasoft.studio.validation.command.validateDiagram"
                style="push">
@@ -1347,7 +1347,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.application.isBonitaProject">
+                           property="org.kireibpm.studio.application.isBonitaProject">
                      </test>
                   </iterate>
                </and>
@@ -1394,7 +1394,7 @@
             point="org.eclipse.ui.views">
          <view
                allowMultiple="false"
-               category="org.bonitasoft.studio.application.bonita"
+               category="org.kireibpm.studio.application.bonita"
                class="org.bonitasoft.studio.validation.ui.view.ValidationViewPart"
                icon="icons/validate.png"
                id="org.bonitasoft.studio.validation.view"

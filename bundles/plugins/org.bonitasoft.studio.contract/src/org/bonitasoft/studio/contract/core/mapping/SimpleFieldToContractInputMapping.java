@@ -16,8 +16,8 @@ package org.bonitasoft.studio.contract.core.mapping;
 
 import java.util.List;
 
-import org.bonitasoft.engine.bdm.model.field.FieldType;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.field.FieldType;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 
 /**

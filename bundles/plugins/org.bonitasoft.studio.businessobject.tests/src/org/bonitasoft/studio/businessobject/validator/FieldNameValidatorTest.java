@@ -93,23 +93,23 @@ public class FieldNameValidatorTest {
 
     @Test
     public void should_validate_psersitenceId_name() {
-        String invalidName = org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_ID;
+        String invalidName = org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_ID;
         field.setName(invalidName);
         IStatus status = validator.validate(field);
         assertThat(Arrays.asList(status.getChildren()).stream().map(IStatus::getMessage))
                 .contains(
-                        Messages.bind(Messages.reservedKeyWord, org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_ID));
+                        Messages.bind(Messages.reservedKeyWord, org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_ID));
     }
 
     @Test
     public void should_validate_psersitencevERSION_name() {
-        String invalidName = org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_VERSION.toLowerCase();
+        String invalidName = org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_VERSION.toLowerCase();
         field.setName(invalidName);
         IStatus status = validator.validate(field);
         assertThat(Arrays.asList(status.getChildren()).stream().map(IStatus::getMessage))
                 .contains(
                         Messages.bind(Messages.reservedKeyWord,
-                                org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_VERSION));
+                                org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_VERSION));
     }
 
     @Test

@@ -20,7 +20,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.profile.xml.ProfileNode;
+import org.kireibpm.engine.profile.xml.ProfileNode;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.la.application.ui.editor.ApplicationFormPage;
 import org.bonitasoft.studio.la.i18n.Messages;

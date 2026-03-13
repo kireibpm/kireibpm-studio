@@ -82,7 +82,7 @@ public class DocumentObjectExpressionProvider implements IExpressionProvider {
         if (d.isMultiple()) {
             exp.setReturnType(List.class.getName());
         } else {
-            exp.setReturnType(org.bonitasoft.engine.bpm.document.Document.class.getName());
+            exp.setReturnType(org.kireibpm.engine.bpm.document.Document.class.getName());
         }
         exp.getReferencedElements().add(ExpressionHelper.createDependencyFromEObject(d)) ;
         return exp;

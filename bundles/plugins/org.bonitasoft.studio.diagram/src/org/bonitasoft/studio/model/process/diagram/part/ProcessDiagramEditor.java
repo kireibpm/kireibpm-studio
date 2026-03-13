@@ -827,7 +827,7 @@ public class ProcessDiagramEditor extends DiagramDocumentEditor implements IGoto
                         ICommandService commandService = (ICommandService) PlatformUI.getWorkbench()
                                 .getService(ICommandService.class);
                         Command switchCommand = commandService
-                                .getCommand("org.bonitasoft.studio.application.switchPalette");
+                                .getCommand("org.kireibpm.studio.application.switchPalette");
                         ExecutionEvent executionEvent = new ExecutionEvent(switchCommand, Collections.EMPTY_MAP, null,
                                 handlerService.getClass());
                         try {

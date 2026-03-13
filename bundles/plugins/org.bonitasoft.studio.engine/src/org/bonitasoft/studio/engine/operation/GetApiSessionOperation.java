@@ -16,11 +16,11 @@ package org.bonitasoft.studio.engine.operation;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
-import org.bonitasoft.engine.platform.LoginException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.platform.LoginException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.i18n.Messages;
 import org.eclipse.core.runtime.IProgressMonitor;

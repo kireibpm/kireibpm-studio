@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.contract.core.mapping.operation;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.bonitasoft.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.bonitasoft.studio.contract.core.mapping.SimpleFieldToContractInputMapping;

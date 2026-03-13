@@ -17,9 +17,9 @@ package org.bonitasoft.studio.businessobject.core.status;
 import java.util.Arrays;
 import java.util.List;
 
-import org.bonitasoft.engine.api.result.Status;
-import org.bonitasoft.engine.api.result.StatusContext;
-import org.bonitasoft.engine.bdm.BDMQueryUtil;
+import org.kireibpm.engine.api.result.Status;
+import org.kireibpm.engine.api.result.StatusContext;
+import org.kireibpm.engine.bdm.BDMQueryUtil;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.ui.dialog.EngineStatusMapper;
 

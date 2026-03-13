@@ -23,11 +23,11 @@ import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.engine.bpm.contract.Type;
-import org.bonitasoft.engine.bpm.process.impl.ContractDefinitionBuilder;
-import org.bonitasoft.engine.bpm.process.impl.ContractInputDefinitionBuilder;
-import org.bonitasoft.engine.bpm.process.impl.ProcessDefinitionBuilder;
-import org.bonitasoft.engine.bpm.process.impl.UserTaskDefinitionBuilder;
+import org.kireibpm.engine.bpm.contract.Type;
+import org.kireibpm.engine.bpm.process.impl.ContractDefinitionBuilder;
+import org.kireibpm.engine.bpm.process.impl.ContractInputDefinitionBuilder;
+import org.kireibpm.engine.bpm.process.impl.ProcessDefinitionBuilder;
+import org.kireibpm.engine.bpm.process.impl.UserTaskDefinitionBuilder;
 import org.bonitasoft.studio.common.Messages;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractInput;

@@ -43,7 +43,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.e4.ui.workbench,
  org.eclipse.osgi.services,
  org.eclipse.e4.ui.services,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.bonitasoft.bonita2bpmn,
  org.bonitasoft.bpm.connector.model,
  org.kireibpm.engine.bonita-common

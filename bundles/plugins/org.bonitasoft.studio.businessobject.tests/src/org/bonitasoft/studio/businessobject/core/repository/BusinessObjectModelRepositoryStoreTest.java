@@ -23,7 +23,7 @@ import static org.mockito.Mockito.when;
 import java.io.InputStream;
 import java.util.Optional;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.eclipse.core.runtime.Status;
 import org.junit.Before;
 import org.junit.Test;

@@ -64,7 +64,7 @@ import org.eclipse.ui.intro.config.CustomizableIntroPart;
  */
 public class PlatformUtil {
 
-    private static final String OPEN_DASHBOARD_COMMAND = "org.bonitasoft.studio.application.show.overview.command";
+    private static final String OPEN_DASHBOARD_COMMAND = "org.kireibpm.studio.application.show.overview.command";
     private static final String INTROVIEW_ID = "org.eclipse.ui.internal.introview";
     private static IFileSystem fileSystem; // SINGLETON
     private static boolean openingIntro;
@@ -444,8 +444,8 @@ public class PlatformUtil {
     public static boolean isHeadless() {
         if (Platform.getCommandLineArgs().length > 1) {
             for (final String arg : Platform.getCommandLineArgs()) {
-                if (arg.equals("org.bonitasoft.studio.application.InitializerApplication")
-                        || arg.equals("org.bonitasoft.studio.application.WorkspaceRecovery")
+                if (arg.equals("org.kireibpm.studio.application.InitializerApplication")
+                        || arg.equals("org.kireibpm.studio.application.WorkspaceRecovery")
                         || arg.equals("org.bonitasoft.studio.initializer")
                         || arg.equals("org.bonitasoft.studio.workspaceRecovery")
                         || arg.equals("org.bonitasoft.studio.workspaceAPI")

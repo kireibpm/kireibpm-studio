@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.common.gmf.tools.tree.selection.provider.process;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessPackage;

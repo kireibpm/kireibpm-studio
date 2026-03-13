@@ -18,10 +18,10 @@ import java.lang.reflect.InvocationTargetException;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.core.maven.model.GAV;

@@ -17,7 +17,7 @@ package org.bonitasoft.studio.contract.core.mapping;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.field.Field;
 import org.bonitasoft.studio.contract.core.mapping.operation.MappingOperationScriptBuilder;
 import org.bonitasoft.studio.contract.core.mapping.operation.PropertySetter;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;

@@ -28,17 +28,17 @@ import java.util.stream.Stream;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.api.ApplicationAPI;
-import org.bonitasoft.engine.api.ImportError;
-import org.bonitasoft.engine.api.ImportStatus;
-import org.bonitasoft.engine.api.result.StatusCode;
-import org.bonitasoft.engine.business.application.ApplicationImportPolicy;
-import org.bonitasoft.engine.business.application.exporter.ApplicationNodeContainerConverter;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.engine.business.application.xml.ApplicationPageNode;
-import org.bonitasoft.engine.exception.AlreadyExistsException;
-import org.bonitasoft.engine.exception.ImportException;
+import org.kireibpm.engine.api.ApplicationAPI;
+import org.kireibpm.engine.api.ImportError;
+import org.kireibpm.engine.api.ImportStatus;
+import org.kireibpm.engine.api.result.StatusCode;
+import org.kireibpm.engine.business.application.ApplicationImportPolicy;
+import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
+import org.kireibpm.engine.exception.AlreadyExistsException;
+import org.kireibpm.engine.exception.ImportException;
 import org.bonitasoft.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.la.LivingApplicationPlugin;

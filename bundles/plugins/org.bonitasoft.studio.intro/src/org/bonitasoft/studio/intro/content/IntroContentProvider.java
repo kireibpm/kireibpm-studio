@@ -50,7 +50,7 @@ public class IntroContentProvider implements IIntroXHTMLContentProvider {
         CONTENT_PROVIDERS.add(new LogoContentProvider());
 
         CONTENT_PROVIDERS.add(new ButtonLinkContentProvider("new-project-action",
-                "org.bonitasoft.studio.application.newproject.command",
+                "org.kireibpm.studio.application.newproject.command",
                 Messages.newProject, "new-project.svg"));
         CONTENT_PROVIDERS.add(new ButtonLinkContentProvider("clone-action",
                 "org.kireibpm.studio.team.git.command.clone", Messages.clone, "git.svg"));

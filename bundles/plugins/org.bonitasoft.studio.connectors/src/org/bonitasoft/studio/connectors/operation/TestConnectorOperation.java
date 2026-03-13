@@ -59,21 +59,21 @@ import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.util.ProcessAdapterFactory;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.bpm.model.util.FragmentTypes;
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.engine.bpm.process.ActivationState;
-import org.bonitasoft.engine.bpm.process.IllegalProcessStateException;
-import org.bonitasoft.engine.bpm.process.ProcessActivationException;
-import org.bonitasoft.engine.bpm.process.ProcessDefinition;
-import org.bonitasoft.engine.bpm.process.ProcessDefinitionNotFoundException;
-import org.bonitasoft.engine.bpm.process.ProcessDeploymentInfo;
-import org.bonitasoft.engine.bpm.process.ProcessDeploymentInfoCriterion;
-import org.bonitasoft.engine.exception.DeletionException;
-import org.bonitasoft.engine.expression.Expression;
-import org.bonitasoft.engine.expression.InvalidExpressionException;
-import org.bonitasoft.engine.session.APISession;
-import org.bonitasoft.engine.session.InvalidSessionException;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.process.ActivationState;
+import org.kireibpm.engine.bpm.process.IllegalProcessStateException;
+import org.kireibpm.engine.bpm.process.ProcessActivationException;
+import org.kireibpm.engine.bpm.process.ProcessDefinition;
+import org.kireibpm.engine.bpm.process.ProcessDefinitionNotFoundException;
+import org.kireibpm.engine.bpm.process.ProcessDeploymentInfo;
+import org.kireibpm.engine.bpm.process.ProcessDeploymentInfoCriterion;
+import org.kireibpm.engine.exception.DeletionException;
+import org.kireibpm.engine.expression.Expression;
+import org.kireibpm.engine.expression.InvalidExpressionException;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.engine.session.InvalidSessionException;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
@@ -112,7 +112,7 @@ public class TestConnectorOperation implements IRunnableWithProgress {
 
     private static final String OUTPUT_NAME = "output";
     private static final String TEST_CONNECTOR_POOL = "TEST_CONNECTOR_POOL";
-    private final Map<String, org.bonitasoft.engine.expression.Expression> inputParameters = new HashMap<String, org.bonitasoft.engine.expression.Expression>();
+    private final Map<String, org.kireibpm.engine.expression.Expression> inputParameters = new HashMap<String, org.kireibpm.engine.expression.Expression>();
     private Map<String, Serializable> result;
     private ConnectorImplementation implementation;
     private ConnectorConfiguration connectorConfiguration;
@@ -120,7 +120,7 @@ public class TestConnectorOperation implements IRunnableWithProgress {
     private final Map<String, Serializable> outputValues = new HashMap<String, Serializable>();
     private static final ConnectorsConfigurationSynchronizer CONNECTORS_CONFIGURATION_SYNCHRONIZER = new ConnectorsConfigurationSynchronizer();
     private Set<DependencyFileStore> additionalJars = new HashSet<>();
-    private final List<org.bonitasoft.engine.operation.Operation> outputOperations = new ArrayList<org.bonitasoft.engine.operation.Operation>();
+    private final List<org.kireibpm.engine.operation.Operation> outputOperations = new ArrayList<org.kireibpm.engine.operation.Operation>();
     private final Map<String, org.bonitasoft.bpm.model.expression.Expression> invalidExpressionForTest = new HashMap<String, org.bonitasoft.bpm.model.expression.Expression>();
     private IStatus status;
 
@@ -310,11 +310,11 @@ public class TestConnectorOperation implements IRunnableWithProgress {
     }
 
     private void addDatasOnProcess(final AbstractProcess process) {
-        final Iterator<org.bonitasoft.engine.operation.Operation> it = outputOperations.iterator();
+        final Iterator<org.kireibpm.engine.operation.Operation> it = outputOperations.iterator();
         final JavaType type = ProcessFactory.eINSTANCE.createJavaType();
 
         while (it.hasNext()) {
-            final org.bonitasoft.engine.operation.Operation output = it.next();
+            final org.kireibpm.engine.operation.Operation output = it.next();
             final JavaObjectData data = ProcessFactory.eINSTANCE.createJavaObjectData();
             data.setName(output.getLeftOperand().getName());
             data.setDataType(type);
@@ -340,7 +340,7 @@ public class TestConnectorOperation implements IRunnableWithProgress {
         final Operator operator = ExpressionFactory.eINSTANCE.createOperator();
         operator.setType(ExpressionConstants.ASSIGNMENT_OPERATOR);
         operationCopy.setOperator(operator);
-        final org.bonitasoft.engine.operation.Operation op = EngineExpressionUtil.createOperation(operationCopy, true);
+        final org.kireibpm.engine.operation.Operation op = EngineExpressionUtil.createOperation(operationCopy, true);
         if (op != null) {
             outputOperations.add(op);
         }

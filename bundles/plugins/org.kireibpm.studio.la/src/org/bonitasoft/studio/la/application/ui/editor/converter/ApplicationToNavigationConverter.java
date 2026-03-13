@@ -12,9 +12,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationMenuNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationPageNode;
+import org.kireibpm.engine.business.application.xml.ApplicationMenuNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
 import org.bonitasoft.studio.la.application.ui.editor.NavigationPageNode;
 
 import com.google.common.base.Objects;

@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.la.application.core;
 
-import static org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
+import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.notNull;
@@ -28,14 +28,14 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.engine.api.ApplicationAPI;
-import org.bonitasoft.engine.business.application.Application;
-import org.bonitasoft.engine.business.application.ApplicationSearchDescriptor;
-import org.bonitasoft.engine.exception.DeletionException;
-import org.bonitasoft.engine.search.SearchOptions;
-import org.bonitasoft.engine.search.SearchOptionsBuilder;
-import org.bonitasoft.engine.search.SearchResult;
-import org.bonitasoft.engine.search.impl.SearchResultImpl;
+import org.kireibpm.engine.api.ApplicationAPI;
+import org.kireibpm.engine.business.application.Application;
+import org.kireibpm.engine.business.application.ApplicationSearchDescriptor;
+import org.kireibpm.engine.exception.DeletionException;
+import org.kireibpm.engine.search.SearchOptions;
+import org.kireibpm.engine.search.SearchOptionsBuilder;
+import org.kireibpm.engine.search.SearchResult;
+import org.kireibpm.engine.search.impl.SearchResultImpl;
 import org.bonitasoft.studio.assertions.StatusAssert;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.Rule;

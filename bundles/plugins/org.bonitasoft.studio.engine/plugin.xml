@@ -68,7 +68,7 @@
         point="org.eclipse.ui.menus">
      <menuContribution
            allPopups="false"
-           locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.build">
+           locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.build">
         <menu
               icon="icons/export.png"
               id="org.bonitasoft.studio.engine.buildDiagram"
@@ -97,7 +97,7 @@
      </menuContribution>
      <menuContribution
            allPopups="false"
-           locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.edit">
+           locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.edit">
         <command
               commandId="org.bonitasoft.studio.engine.exportAsBarCommand"
               style="push">

@@ -18,7 +18,7 @@ import static org.bonitasoft.bpm.model.process.builders.LaneBuilder.aLane;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.common.databinding.validator.MultiValidator;
 import org.bonitasoft.bpm.model.process.Connector;

@@ -18,11 +18,11 @@ import java.util.Optional;
 import java.util.stream.Collectors;
 
 import org.apache.http.HttpException;
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
-import org.bonitasoft.engine.platform.LoginException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.platform.LoginException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.bonitasoft.studio.la.i18n.Messages;

@@ -16,8 +16,8 @@ import java.util.stream.Collectors;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.la.application.ui.editor.customPage.CustomPageProvider;

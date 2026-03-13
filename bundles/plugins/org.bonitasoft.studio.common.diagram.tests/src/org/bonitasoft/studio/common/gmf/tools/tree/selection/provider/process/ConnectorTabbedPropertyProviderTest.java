@@ -19,7 +19,7 @@ import static org.bonitasoft.bpm.model.process.builders.ActorFilterBuilder.anAct
 import static org.bonitasoft.bpm.model.process.builders.ConnectorBuilder.aConnector;
 import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.junit.Test;
 
 public class ConnectorTabbedPropertyProviderTest {

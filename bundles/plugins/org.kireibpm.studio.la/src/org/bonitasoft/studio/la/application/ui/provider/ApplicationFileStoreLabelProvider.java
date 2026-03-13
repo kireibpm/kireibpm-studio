@@ -17,7 +17,7 @@ package org.bonitasoft.studio.la.application.ui.provider;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.la.application.repository.ApplicationFileStore;

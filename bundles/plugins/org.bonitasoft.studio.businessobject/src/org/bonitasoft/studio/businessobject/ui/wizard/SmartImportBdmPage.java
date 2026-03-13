@@ -19,7 +19,7 @@ import java.io.IOException;
 import java.util.List;
 import java.util.Objects;
 
-import org.bonitasoft.engine.bdm.BusinessObjectModelConverter;
+import org.kireibpm.engine.bdm.BusinessObjectModelConverter;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;

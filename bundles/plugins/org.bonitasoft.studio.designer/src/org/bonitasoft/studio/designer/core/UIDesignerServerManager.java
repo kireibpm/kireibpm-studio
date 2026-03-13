@@ -187,7 +187,7 @@ public class UIDesignerServerManager implements IBonitaProjectListener {
                             SWT.NONE,
                             IDialogConstants.CLOSE_LABEL, Messages.openLogFile);
                     if (res == 1) {
-                        new CommandExecutor().executeCommand("org.bonitasoft.studio.application.openUidLog",
+                        new CommandExecutor().executeCommand("org.kireibpm.studio.application.openUidLog",
                                 Map.of());
                     }
                 });

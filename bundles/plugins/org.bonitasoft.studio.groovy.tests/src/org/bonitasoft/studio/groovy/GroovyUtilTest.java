@@ -21,7 +21,7 @@ import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
 import java.util.List;
 
-import org.bonitasoft.engine.expression.ExpressionConstants;
+import org.kireibpm.engine.expression.ExpressionConstants;
 import org.bonitasoft.bpm.model.process.MultiInstanceType;
 import org.junit.Test;
 

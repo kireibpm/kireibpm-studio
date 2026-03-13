@@ -21,8 +21,8 @@ import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aSimpleFie
 import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder.aBusinessData;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 
-import org.bonitasoft.engine.bdm.model.field.FieldType;
-import org.bonitasoft.engine.bdm.model.field.SimpleField;
+import org.kireibpm.engine.bdm.model.field.FieldType;
+import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.junit.Rule;

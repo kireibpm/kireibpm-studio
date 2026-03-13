@@ -19,7 +19,7 @@ import static org.bonitasoft.bpm.model.parameter.builders.ParameterBuilder.aPara
 import static org.bonitasoft.bpm.model.process.builders.DataBuilder.aData;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;

@@ -14,12 +14,12 @@
  */
 package org.bonitasoft.studio.model.businessObject;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.Index;
-import org.bonitasoft.engine.bdm.model.Query;
-import org.bonitasoft.engine.bdm.model.QueryParameter;
-import org.bonitasoft.engine.bdm.model.UniqueConstraint;
-import org.bonitasoft.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.Index;
+import org.kireibpm.engine.bdm.model.Query;
+import org.kireibpm.engine.bdm.model.QueryParameter;
+import org.kireibpm.engine.bdm.model.UniqueConstraint;
+import org.kireibpm.engine.bdm.model.field.Field;
 
 /*
  * @author aurelie

@@ -18,7 +18,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
 import org.eclipse.core.databinding.validation.IValidator;
 
 public class BusinessArchiveValidatorProvider {

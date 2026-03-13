@@ -16,7 +16,7 @@ package org.bonitasoft.studio.contract.core.mapping.operation.initializer;
 
 import static com.google.common.base.Preconditions.checkNotNull;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.bonitasoft.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.Data;

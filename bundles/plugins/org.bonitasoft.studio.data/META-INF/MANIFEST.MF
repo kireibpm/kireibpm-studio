@@ -40,7 +40,7 @@ Require-Bundle: org.eclipse.ui,
  org.bonitasoft.studio.common.diagram,
  org.bonitasoft.studio.diagram.custom,
  org.eclipse.e4.core.di,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.bonitasoft.studio.groovy.ui,
  org.bonitasoft.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
@@ -55,5 +55,5 @@ Export-Package: org.bonitasoft.studio.data.i18n;
  org.bonitasoft.studio.data.ui.property.section,
  org.bonitasoft.studio.data.util
 Import-Package: jakarta.inject;version="2.0.1",
- org.bonitasoft.engine.bpm.bar,
- org.bonitasoft.engine.bpm.document
+ org.kireibpm.engine.bpm.bar,
+ org.kireibpm.engine.bpm.document

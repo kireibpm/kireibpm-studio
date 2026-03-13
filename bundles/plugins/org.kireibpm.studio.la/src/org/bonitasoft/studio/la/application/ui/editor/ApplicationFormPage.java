@@ -11,9 +11,9 @@ package org.bonitasoft.studio.la.application.ui.editor;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.engine.business.application.exporter.ApplicationNodeContainerConverter;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.la.application.core.ApplicationDependencyResolver;
 import org.bonitasoft.studio.la.application.ui.editor.contribution.AddApplicationDescriptorContributionItem;
 import org.bonitasoft.studio.la.application.ui.editor.contribution.DeleteContributionItem;

@@ -28,7 +28,7 @@
         <module>org.kireibpm.engine.bonita-client</module>
         <module>org.kireibpm.engine.bonita-common</module>
         <module>org.bonitasoft.studio-models</module>
-        <module>org.bonitasoft.studio.application</module>
+        <module>org.kireibpm.studio.application</module>
         <module>org.bonitasoft.studio.runtime-bundle</module>
         <module>org.bonitasoft.studio.tests-utils</module>
         <module>org.bonitasoft.studio.diagram</module>
@@ -79,14 +79,14 @@
         <module>org.bonitasoft.studio.scripting</module>
         <module>org.bonitasoft.studio.sqlbuilder.ex</module>
         <module>org.kireibpm.studio.team.git</module>
-        <module>org.bonitasoft.studio.ui</module>
+        <module>org.kireibpm.studio.ui</module>
         <module>org.bonitasoft.studio.validation</module>
         <module>org.bonitasoft.studio.validation.common</module>
         <module>org.bonitasoft.studio.xml</module>
         <module>org.bonitasoft.studio-product</module>
         
         <!-- Test fragments -->
-        <module>org.bonitasoft.studio.application.tests</module>
+        <module>org.kireibpm.studio.application.tests</module>
         <module>org.bonitasoft.studio.businessobject.tests</module>
         <module>org.bonitasoft.studio.common.tests</module>
         <module>org.bonitasoft.studio.common.ui.tests</module>
@@ -115,7 +115,7 @@
         <module>org.kireibpm.studio.preferences.tests</module>
         <module>org.bonitasoft.studio.properties.tests</module>
         <module>org.bonitasoft.studio.rest.api.extension.tests</module>
-        <module>org.bonitasoft.studio.ui.tests</module>
+        <module>org.kireibpm.studio.ui.tests</module>
         <module>org.bonitasoft.studio.validation.tests</module>
         
     </modules>

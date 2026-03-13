@@ -243,7 +243,7 @@
                style="push">
          </command>
          <command
-               commandId="org.bonitasoft.studio.application.find.command"
+               commandId="org.kireibpm.studio.application.find.command"
                style="push">
          </command>
          <separator
@@ -389,7 +389,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer.new?after=org.bonitasoft.studio.application.placeholder.diagram">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.diagram">
          <dynamic
                class="org.bonitasoft.studio.diagram.custom.menu.NewDiagramContributionItem"
                id="org.bonitasoft.studio.diagram.custom.menu.new">
@@ -406,7 +406,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </iterate>
                   </and>
@@ -416,7 +416,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.build">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.build">
          <menu
                label="%run"
                icon="icons/run.png"
@@ -445,9 +445,9 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=additions">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
-               commandId="org.bonitasoft.studio.application.printCommand"
+               commandId="org.kireibpm.studio.application.printCommand"
                icon="icons/menuIcons/print.png"
                style="push">
             <visibleWhen
@@ -470,7 +470,7 @@
       </menuContribution>
 <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.edit">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.edit">
          <command
                commandId="org.bonitasoft.studio.diagram.custom.command.duplicate"
                style="push">
@@ -492,7 +492,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.application.find.command"
+               commandId="org.kireibpm.studio.application.find.command"
                style="push">
             <visibleWhen
                   checkEnabled="false">
@@ -519,7 +519,7 @@
       </menuContribution>
 <menuContribution
       allPopups="false"
-      locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.export">
+      locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.export">
    <command
          commandId="org.bonitasoft.studio.diagram.custom.saveasimage"
          style="push">
@@ -567,7 +567,7 @@
 </menuContribution>
 <menuContribution
       allPopups="false"
-      locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.import">
+      locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.import">
    <command
          commandId="org.bonitasoft.studio.importer.other.command"
          style="push">
@@ -589,7 +589,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </and>
                   </or>
@@ -722,7 +722,7 @@
          </activeWhen>
       </handler>
       <handler
-            commandId="org.bonitasoft.studio.application.new"
+            commandId="org.kireibpm.studio.application.new"
             class="org.bonitasoft.studio.diagram.custom.commands.NewDiagramCommandHandler">
          <activeWhen>
             <with

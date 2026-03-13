@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.businessobject.core;
 
-import org.bonitasoft.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.field.Field;
 import org.bonitasoft.studio.businessobject.converter.BusinessDataModelConverter;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.editor.model.Query;

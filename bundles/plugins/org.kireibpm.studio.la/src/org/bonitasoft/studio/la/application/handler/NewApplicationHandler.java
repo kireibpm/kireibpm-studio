@@ -14,9 +14,9 @@
  */
 package org.bonitasoft.studio.la.application.handler;
 
-import static org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder.newApplicationContainer;
+import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplicationContainer;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;

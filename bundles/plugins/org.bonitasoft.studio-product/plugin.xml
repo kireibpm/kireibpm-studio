@@ -6,7 +6,7 @@
          name="Kirei Studio"
          point="org.eclipse.core.runtime.products">
       <product
-            application="org.bonitasoft.studio.application.application"
+            application="org.kireibpm.studio.application.application"
             name="Kirei Studio">
             <property
                   name="windowImages"
@@ -42,11 +42,11 @@
          </property>
          <property
                name="applicationXMI"
-               value="platform:/plugin/org.bonitasoft.studio.application/LegacyIDE.e4xmi">
+               value="platform:/plugin/org.kireibpm.studio.application/LegacyIDE.e4xmi">
          </property>
          <property
                name="lifeCycleURI"
-               value="bundleclass://org.bonitasoft.studio.application/org.bonitasoft.studio.application.LifeCycleManager">
+               value="bundleclass://org.kireibpm.studio.application/org.bonitasoft.studio.application.LifeCycleManager">
          </property>
          
       </product>

@@ -142,7 +142,7 @@
          point="org.eclipse.ui.handlers">
       <handler
             class="org.bonitasoft.studio.connectors.handler.ExportConnectorHandler"
-            commandId="org.bonitasoft.studio.application.export">
+            commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -161,7 +161,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.connectors.handler.ExportSingleConnectorHandler"
-            commandId="org.bonitasoft.studio.application.export">
+            commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -180,7 +180,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.connectors.handler.ExportConnectorFromDefinitionHandler"
-            commandId="org.bonitasoft.studio.application.export">
+            commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
                   variable="activeMenuSelection">

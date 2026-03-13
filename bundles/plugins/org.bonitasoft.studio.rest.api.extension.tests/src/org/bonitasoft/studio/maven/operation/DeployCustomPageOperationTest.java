@@ -17,10 +17,10 @@ import static org.mockito.Mockito.when;
 
 import java.io.File;
 
-import org.bonitasoft.engine.api.PageAPI;
-import org.bonitasoft.engine.page.Page;
-import org.bonitasoft.engine.page.PageNotFoundException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.PageAPI;
+import org.kireibpm.engine.page.Page;
+import org.kireibpm.engine.page.PageNotFoundException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.engine.http.AddCustomPageRequest;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.bonitasoft.studio.engine.http.LoginRequest;

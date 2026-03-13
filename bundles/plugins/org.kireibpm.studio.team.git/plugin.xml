@@ -5,7 +5,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=team.main">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=team.main">
          <command
                commandId="org.kireibpm.studio.team.git.command.share"
                icon="icons/git.png"
@@ -23,7 +23,7 @@
 	                              value="org.eclipse.core.resources.IProject">
 	                        </instanceof>
 	                        <test
-	                              property="org.bonitasoft.studio.application.isBonitaProject">
+	                              property="org.kireibpm.studio.application.isBonitaProject">
 	                        </test>
 	                        <test
                                     property="org.kireibpm.studio.team.git.isProjectNotShared">

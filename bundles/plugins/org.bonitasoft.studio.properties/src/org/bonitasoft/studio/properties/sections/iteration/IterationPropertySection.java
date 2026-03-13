@@ -233,7 +233,7 @@ public class IterationPropertySection extends AbstractBonitaDescriptionSection {
         loopConditionExpressionViewer.addFilter(new AvailableExpressionTypeFilter(ExpressionConstants.CONSTANT_TYPE, ExpressionConstants.VARIABLE_TYPE,
                         ExpressionConstants.PARAMETER_TYPE, ExpressionConstants.SCRIPT_TYPE));
         loopConditionExpressionViewer.addFilter(new DisplayEngineExpressionWithName(new String[] {
-                org.bonitasoft.engine.expression.ExpressionConstants.LOOP_COUNTER.getEngineConstantName() }));
+                org.kireibpm.engine.expression.ExpressionConstants.LOOP_COUNTER.getEngineConstantName() }));
         loopConditionExpressionViewer.addFilter(new OnlyProcessDataViewerFilter());
         loopConditionExpressionViewer.setExpressionNameResolver(new DefaultExpressionNameResolver("loopWhile"));
         context.bindValue(ViewerProperties.input().observe(Realm.getDefault(), loopConditionExpressionViewer), selectionObservable);
@@ -333,11 +333,11 @@ public class IterationPropertySection extends AbstractBonitaDescriptionSection {
         completionConditionViewer.getControl().setLayoutData(GridDataFactory.fillDefaults().grab(true, false).create());
         completionConditionViewer.addFilter(new CompletionConditionFilter(selectionProvider));
         completionConditionViewer.addFilter(new DisplayEngineExpressionWithName(new String[] {
-                org.bonitasoft.engine.expression.ExpressionConstants.NUMBER_OF_ACTIVE_INSTANCES.getEngineConstantName(),
-                org.bonitasoft.engine.expression.ExpressionConstants.NUMBER_OF_COMPLETED_INSTANCES
+                org.kireibpm.engine.expression.ExpressionConstants.NUMBER_OF_ACTIVE_INSTANCES.getEngineConstantName(),
+                org.kireibpm.engine.expression.ExpressionConstants.NUMBER_OF_COMPLETED_INSTANCES
                         .getEngineConstantName(),
-                org.bonitasoft.engine.expression.ExpressionConstants.NUMBER_OF_INSTANCES.getEngineConstantName(),
-                org.bonitasoft.engine.expression.ExpressionConstants.NUMBER_OF_TERMINATED_INSTANCES
+                org.kireibpm.engine.expression.ExpressionConstants.NUMBER_OF_INSTANCES.getEngineConstantName(),
+                org.kireibpm.engine.expression.ExpressionConstants.NUMBER_OF_TERMINATED_INSTANCES
                         .getEngineConstantName() }));
         completionConditionViewer.setMessage(Messages.multiInstance_completionConditionDescription);
 

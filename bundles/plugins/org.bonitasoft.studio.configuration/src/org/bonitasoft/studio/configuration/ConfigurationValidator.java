@@ -54,7 +54,7 @@ public class ConfigurationValidator implements IValidator<Configuration> {
         ModelSearch modelSearch = new ModelSearch(() -> Collections.singletonList(process));
         return modelSearch.getAllItemsOfType(process, FormMapping.class).stream()
                 .filter(mapping -> formMappingType(
-                        mapping) != org.bonitasoft.engine.form.FormMappingType.PROCESS_OVERVIEW)
+                        mapping) != org.kireibpm.engine.form.FormMappingType.PROCESS_OVERVIEW)
                 .filter(this::emptyInternalMapping)
                 .map(mapping -> ValidationStatus.error(statusMessage(
                         String.format(Messages.missingInternalFormMapping,
@@ -77,15 +77,15 @@ public class ConfigurationValidator implements IValidator<Configuration> {
         return formMapping.eContainer() instanceof Task ? "task" : formType(formMapping);
     }
 
-    private org.bonitasoft.engine.form.FormMappingType formMappingType(final FormMapping formMapping) {
+    private org.kireibpm.engine.form.FormMappingType formMappingType(final FormMapping formMapping) {
         return ProcessPackage.Literals.PAGE_FLOW__FORM_MAPPING.equals(formMapping.eContainingFeature())
                 ? mappingScope(formMapping)
-                : org.bonitasoft.engine.form.FormMappingType.PROCESS_OVERVIEW;
+                : org.kireibpm.engine.form.FormMappingType.PROCESS_OVERVIEW;
     }
 
-    private org.bonitasoft.engine.form.FormMappingType mappingScope(final FormMapping formMapping) {
-        return formMapping.eContainer() instanceof Pool ? org.bonitasoft.engine.form.FormMappingType.PROCESS_START
-                : org.bonitasoft.engine.form.FormMappingType.TASK;
+    private org.kireibpm.engine.form.FormMappingType mappingScope(final FormMapping formMapping) {
+        return formMapping.eContainer() instanceof Pool ? org.kireibpm.engine.form.FormMappingType.PROCESS_START
+                : org.kireibpm.engine.form.FormMappingType.TASK;
     }
 
     private boolean emptyInternalMapping(FormMapping mapping) {

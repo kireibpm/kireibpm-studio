@@ -27,10 +27,10 @@ import java.util.stream.Stream;
 
 import jakarta.annotation.PostConstruct;
 
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
-import org.bonitasoft.engine.bpm.bar.form.model.FormMappingDefinition;
-import org.bonitasoft.engine.bpm.bar.form.model.FormMappingModel;
-import org.bonitasoft.engine.form.FormMappingTarget;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.form.model.FormMappingDefinition;
+import org.kireibpm.engine.bpm.bar.form.model.FormMappingModel;
+import org.kireibpm.engine.form.FormMappingTarget;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryManager;

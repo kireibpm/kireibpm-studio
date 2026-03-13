@@ -21,7 +21,7 @@ import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.bonitasoft.studio.common.ui.jface.ArrayTreeContentProvider;
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.la.application.ui.editor.converter.ApplicationToNavigationConverter;

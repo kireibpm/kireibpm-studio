@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.la.validator;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationPageNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
 import org.bonitasoft.studio.la.i18n.Messages;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

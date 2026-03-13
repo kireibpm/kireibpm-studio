@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.JavaObjectData;
 import org.bonitasoft.bpm.model.process.Task;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.engine.bpm.contract.FileInputValue;
+import org.kireibpm.engine.bpm.contract.FileInputValue;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;

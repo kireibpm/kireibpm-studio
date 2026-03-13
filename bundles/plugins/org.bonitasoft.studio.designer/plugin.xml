@@ -7,7 +7,7 @@
          point="org.eclipse.ui.menus">
 <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer.new?after=org.bonitasoft.studio.application.placeholder.application">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.application">
          <dynamic
                class="org.bonitasoft.studio.designer.menu.NewPageMenuContribution"
                id="org.bonitasoft.studio.designer.pop.menu.page.new">
@@ -24,7 +24,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </iterate>
                   </and>
@@ -47,7 +47,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </iterate>
                   </and>
@@ -70,7 +70,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </iterate>
                   </and>
@@ -93,7 +93,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                      </iterate>
                   </and>
@@ -103,7 +103,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer.new?after=additions">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=additions">
          <command
                commandId="org.bonitasoft.studio.designer.command.create.page"
                label="%newApplicationPage"
@@ -266,7 +266,7 @@
       point="org.eclipse.ui.handlers">
    <handler
          class="org.bonitasoft.studio.designer.ui.handler.CreateCustomWidgetHandler"
-         commandId="org.bonitasoft.studio.application.new">
+         commandId="org.kireibpm.studio.application.new">
       <activeWhen>
          <with
                variable="activeMenuSelection">

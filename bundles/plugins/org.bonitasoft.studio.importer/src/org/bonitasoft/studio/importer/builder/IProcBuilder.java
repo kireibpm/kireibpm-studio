@@ -17,7 +17,7 @@ package org.bonitasoft.studio.importer.builder;
 import java.io.File;
 import java.util.Set;
 
-import org.bonitasoft.engine.bpm.connector.ConnectorEvent;
+import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.draw2d.geometry.Dimension;
 import org.eclipse.draw2d.geometry.Point;

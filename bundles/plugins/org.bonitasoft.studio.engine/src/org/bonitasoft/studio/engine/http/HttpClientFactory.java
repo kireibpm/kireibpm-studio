@@ -26,7 +26,7 @@ import org.apache.http.client.config.RequestConfig;
 import org.apache.http.client.protocol.HttpClientContext;
 import org.apache.http.impl.client.BasicCookieStore;
 import org.apache.http.impl.client.HttpClients;
-import org.bonitasoft.engine.page.Page;
+import org.kireibpm.engine.page.Page;
 import org.eclipse.e4.core.di.annotations.Creatable;
 
 /**

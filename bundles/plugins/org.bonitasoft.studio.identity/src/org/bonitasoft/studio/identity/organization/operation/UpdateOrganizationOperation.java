@@ -18,9 +18,9 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 
-import org.bonitasoft.engine.api.IdentityAPI;
-import org.bonitasoft.engine.identity.ImportPolicy;
-import org.bonitasoft.engine.identity.OrganizationImportException;
+import org.kireibpm.engine.api.IdentityAPI;
+import org.kireibpm.engine.identity.ImportPolicy;
+import org.kireibpm.engine.identity.OrganizationImportException;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
 
 public class UpdateOrganizationOperation extends PublishOrganizationOperation {

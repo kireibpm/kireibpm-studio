@@ -17,9 +17,9 @@ package org.bonitasoft.studio.businessobject.model;
 import java.io.File;
 import java.util.List;
 
-import org.bonitasoft.engine.bdm.BusinessObjectModelConverter;
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.BusinessObjectModelConverter;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportable;
 import org.eclipse.core.databinding.validation.IValidator;
 

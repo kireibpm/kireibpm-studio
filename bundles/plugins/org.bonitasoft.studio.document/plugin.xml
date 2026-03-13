@@ -68,7 +68,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.import">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.import">
          <command
                commandId="org.bonitasoft.studio.document.import.command"
                style="push">
@@ -92,7 +92,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.manage.dependencies">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.manage.dependencies">
          <command
                commandId="org.bonitasoft.studio.document.manageResources.command"
                style="push">
@@ -110,7 +110,7 @@
                                  value="org.eclipse.core.resources.IProject">
                            </instanceof>
                            <test
-                                 property="org.bonitasoft.studio.application.isBonitaProject">
+                                 property="org.kireibpm.studio.application.isBonitaProject">
                            </test>
                         </iterate>
                      </or>

@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.common;
 
-import org.bonitasoft.engine.expression.ExpressionConstants;
+import org.kireibpm.engine.expression.ExpressionConstants;
 
 /**
  * @author Romain Bioteau

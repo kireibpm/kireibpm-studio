@@ -80,12 +80,12 @@ public class FieldNameValidator implements IBDMValidator<Field> {
     }
 
     private IStatus validateReservedFieldNames(String name) {
-        if (name.equalsIgnoreCase(org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_ID)) {
+        if (name.equalsIgnoreCase(org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_ID)) {
             return ValidationStatus.error(
-                    NLS.bind(Messages.reservedKeyWord, org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_ID));
-        } else if (name.equalsIgnoreCase(org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_VERSION)) {
+                    NLS.bind(Messages.reservedKeyWord, org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_ID));
+        } else if (name.equalsIgnoreCase(org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_VERSION)) {
             return ValidationStatus.error(NLS.bind(Messages.reservedKeyWord,
-                    org.bonitasoft.engine.bdm.model.field.Field.PERSISTENCE_VERSION));
+                    org.kireibpm.engine.bdm.model.field.Field.PERSISTENCE_VERSION));
         }
         return ValidationStatus.ok();
     }

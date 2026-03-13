@@ -98,7 +98,7 @@ import org.eclipse.ui.views.properties.tabbed.TabbedPropertySheetWidgetFactory;
 public abstract class AbstractActorsPropertySection extends AbstractBonitaDescriptionSection
         implements ISelectionChangedListener {
 
-    public static final String OPEN_MARKETPLACE_COMMAND = "org.bonitasoft.studio.application.marketplace.command";
+    public static final String OPEN_MARKETPLACE_COMMAND = "org.kireibpm.studio.application.marketplace.command";
 
     protected ComboViewer actorComboViewer;
     protected EMFDataBindingContext emfDatabindingContext;

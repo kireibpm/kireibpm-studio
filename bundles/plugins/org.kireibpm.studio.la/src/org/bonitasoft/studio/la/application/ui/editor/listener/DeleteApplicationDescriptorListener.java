@@ -19,14 +19,14 @@ import java.lang.reflect.InvocationTargetException;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.api.ApplicationAPI;
-import org.bonitasoft.engine.business.application.exporter.ApplicationNodeContainerConverter;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.ApplicationAPI;
+import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.GetApiSessionOperation;

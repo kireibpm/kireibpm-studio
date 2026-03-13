@@ -21,8 +21,8 @@ import java.nio.file.Files;
 import java.util.zip.ZipOutputStream;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
-import org.bonitasoft.engine.bpm.bar.BusinessArchiveFactory;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.BusinessArchiveFactory;
 import org.bonitasoft.studio.common.FileUtil;
 import org.bonitasoft.studio.common.NamingUtils;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;

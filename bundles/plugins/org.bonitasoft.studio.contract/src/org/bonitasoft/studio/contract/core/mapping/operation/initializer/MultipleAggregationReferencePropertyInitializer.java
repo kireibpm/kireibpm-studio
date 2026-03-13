@@ -19,7 +19,7 @@ import static org.bonitasoft.studio.common.predicate.ContractInputPredicates.wit
 
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.bonitasoft.studio.contract.core.mapping.operation.BusinessObjectInstantiationException;
 
 public class MultipleAggregationReferencePropertyInitializer extends MultipleAggregationBusinessObjectQueryInitializer {

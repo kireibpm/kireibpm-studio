@@ -98,7 +98,7 @@ public class ProjectDefaultConfiguration implements DefaultPluginVersions {
 
     private static Dependency bonitaBusinessDataGeneratorDependency() {
         var dep = new Dependency();
-        dep.setGroupId("org.bonitasoft.engine.data");
+        dep.setGroupId("org.kireibpm.engine.data");
         dep.setArtifactId("bonita-business-data-generator");
         dep.setVersion(String.format("${%s}", ProjectMetadata.BONITA_RUNTIME_VERSION));
         return dep;

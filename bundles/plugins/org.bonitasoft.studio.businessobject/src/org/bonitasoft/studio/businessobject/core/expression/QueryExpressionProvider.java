@@ -23,11 +23,11 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.bdm.BDMQueryUtil;
-import org.bonitasoft.engine.bdm.model.BusinessObject;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
-import org.bonitasoft.engine.bdm.model.Query;
-import org.bonitasoft.engine.bdm.model.QueryParameter;
+import org.kireibpm.engine.bdm.BDMQueryUtil;
+import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.model.Query;
+import org.kireibpm.engine.bdm.model.QueryParameter;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.core.expression.model.BusinessObjectExpressionQuery;
 import org.bonitasoft.studio.businessobject.core.expression.model.QueryExpressionModel;

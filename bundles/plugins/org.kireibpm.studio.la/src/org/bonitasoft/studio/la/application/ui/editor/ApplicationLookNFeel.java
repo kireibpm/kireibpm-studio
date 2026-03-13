@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.la.application.ui.editor;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.bonitasoft.studio.la.application.ui.validator.ApplicationDescriptorValidators;
 import org.bonitasoft.studio.la.application.ui.validator.CustomLayoutValidator;
 import org.bonitasoft.studio.la.application.ui.validator.CustomThemeValidator;

@@ -118,7 +118,7 @@ public class RefactorDocumentOperation extends AbstractRefactorOperation<Documen
             if (ExpressionConstants.DOCUMENT_REF_TYPE.equals(exp.getType())) {
                 newReturnType = String.class.getName();
             } else {
-                newReturnType = org.bonitasoft.engine.bpm.document.Document.class.getName();
+                newReturnType = org.kireibpm.engine.bpm.document.Document.class.getName();
             }
         }
         cc.append(SetCommand.create(getEditingDomain(), exp, ExpressionPackage.Literals.EXPRESSION__RETURN_TYPE,

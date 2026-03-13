@@ -27,7 +27,7 @@ Require-Bundle: org.eclipse.ui,
  org.bonitasoft.studio.groovy.ui,
  org.bonitasoft.studio.refactoring,
  org.eclipse.jdt.groovy.core,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.kireibpm.studio.preferences
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy

@@ -32,7 +32,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.engine.bpm.contract.FileInputValue;
+import org.kireibpm.engine.bpm.contract.FileInputValue;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.studio.common.Messages;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinitionFactory;
@@ -224,7 +224,7 @@ public class ExpressionHelperTest {
                 hasInterpreter("").
                 hasType(ExpressionConstants.DOCUMENT_TYPE).
                 hasName(document.getName()).
-                hasReturnType(org.bonitasoft.engine.bpm.document.Document.class.getName());
+                hasReturnType(org.kireibpm.engine.bpm.document.Document.class.getName());
         assertThat(expression.getReferencedElements()).hasSize(1);
         final EObject refElement = expression.getReferencedElements().get(0);
         assertThat(EcoreUtil.equals(document, refElement)).isTrue();

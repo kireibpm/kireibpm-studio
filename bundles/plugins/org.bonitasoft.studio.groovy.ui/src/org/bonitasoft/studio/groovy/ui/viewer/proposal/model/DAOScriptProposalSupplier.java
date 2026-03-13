@@ -18,8 +18,8 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
-import org.bonitasoft.engine.bdm.model.Query;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.model.Query;
 import org.bonitasoft.studio.groovy.library.GroovyFunction;
 import org.bonitasoft.studio.groovy.library.IFunction;
 import org.codehaus.groovy.eclipse.quickfix.GroovyQuickFixPlugin;

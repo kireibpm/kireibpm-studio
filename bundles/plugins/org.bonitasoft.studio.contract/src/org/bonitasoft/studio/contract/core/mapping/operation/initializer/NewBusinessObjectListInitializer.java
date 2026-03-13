@@ -18,8 +18,8 @@ import static org.bonitasoft.studio.common.functions.ContractInputFunctions.toAn
 
 import java.util.Objects;
 
-import org.bonitasoft.engine.bdm.BDMSimpleNameProvider;
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.BDMSimpleNameProvider;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.bonitasoft.studio.contract.core.mapping.FieldToContractInputMappingFactory;
 import org.bonitasoft.studio.contract.core.mapping.operation.BusinessObjectInstantiationException;
 import org.bonitasoft.bpm.model.process.ContractInput;

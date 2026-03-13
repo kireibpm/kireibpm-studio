@@ -55,7 +55,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.groovy.ui.handler.NewGroovyScript"
-            commandId="org.bonitasoft.studio.application.newWithWizard">
+            commandId="org.kireibpm.studio.application.newWithWizard">
          <activeWhen>
             <with
                   variable="activeMenuSelection">

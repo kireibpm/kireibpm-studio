@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.contract.core.mapping.operation.initializer;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.bonitasoft.studio.contract.core.mapping.operation.BusinessObjectInstantiationException;
 
 public class AggregationReferencePropertyInitializer extends BusinessObjectQueryInitializer {

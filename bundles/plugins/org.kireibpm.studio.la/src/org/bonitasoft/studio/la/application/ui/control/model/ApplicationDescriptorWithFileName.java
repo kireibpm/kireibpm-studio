@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.la.application.ui.control.model;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
 
 public class ApplicationDescriptorWithFileName {
 

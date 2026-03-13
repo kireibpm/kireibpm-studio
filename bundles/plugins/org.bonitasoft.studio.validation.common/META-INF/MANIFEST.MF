@@ -22,7 +22,7 @@ Require-Bundle: org.eclipse.ui,
  assertj-core;resolution:=optional,
  org.eclipse.ui.workbench,
  org.eclipse.ui.ide,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.eclipse.emf.validation
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy

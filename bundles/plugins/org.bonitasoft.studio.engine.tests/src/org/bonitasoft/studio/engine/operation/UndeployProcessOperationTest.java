@@ -30,8 +30,8 @@ import static org.mockito.Mockito.when;
 
 import java.net.HttpURLConnection;
 
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.NullProgressMonitor;

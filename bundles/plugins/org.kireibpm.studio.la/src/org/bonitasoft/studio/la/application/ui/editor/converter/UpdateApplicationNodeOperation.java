@@ -10,7 +10,7 @@ package org.bonitasoft.studio.la.application.ui.editor.converter;
 
 import java.util.List;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.bonitasoft.studio.la.application.ui.editor.NavigationPageNode;
 
 public class UpdateApplicationNodeOperation {

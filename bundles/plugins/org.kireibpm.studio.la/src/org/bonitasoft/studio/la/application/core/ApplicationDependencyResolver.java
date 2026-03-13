@@ -24,9 +24,9 @@ import java.util.stream.Stream;
 
 import jakarta.annotation.PostConstruct;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.engine.business.application.xml.ApplicationPageNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.model.DependencyResolver;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;

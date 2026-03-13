@@ -31,7 +31,7 @@ import org.eclipse.ui.PlatformUI;
 
 public class FileStoreFinder {
 
-    private static final String BONITA_PROJECT_EXPLORER_ID = "org.bonitasoft.studio.application.project.explorer";
+    private static final String BONITA_PROJECT_EXPLORER_ID = "org.kireibpm.studio.application.project.explorer";
 
     public Optional<IRenamable> findElementToRename(IRepository currentRepository) {
         return getCurrentStructuredSelection()

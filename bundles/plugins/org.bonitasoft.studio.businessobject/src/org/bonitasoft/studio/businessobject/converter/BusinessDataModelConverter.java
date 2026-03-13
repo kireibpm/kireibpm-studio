@@ -19,8 +19,8 @@ import java.util.Collection;
 import java.util.Objects;
 import java.util.stream.Stream;
 
-import org.bonitasoft.engine.bdm.BDMQueryUtil;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.BDMQueryUtil;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessDataModelFactory;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObjectModel;
@@ -49,7 +49,7 @@ public class BusinessDataModelConverter {
 
     private BusinessDataModelFactory factory = BusinessDataModelFactory.eINSTANCE;
 
-    public BusinessObjectModel toEmfModel(org.bonitasoft.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel) {
+    public BusinessObjectModel toEmfModel(org.kireibpm.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel) {
         BusinessObjectModel emfBusinessObjectModel = factory.createBusinessObjectModel();
 
         PackageHelper.getAllPackages(engineBusinessObjectModel)
@@ -77,8 +77,8 @@ public class BusinessDataModelConverter {
         return emfBusinessObjectModel;
     }
 
-    public org.bonitasoft.engine.bdm.model.BusinessObjectModel toEngineModel(BusinessObjectModel emfBusinessObjectModel) {
-        org.bonitasoft.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel = new org.bonitasoft.engine.bdm.model.BusinessObjectModel();
+    public org.kireibpm.engine.bdm.model.BusinessObjectModel toEngineModel(BusinessObjectModel emfBusinessObjectModel) {
+        org.kireibpm.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel = new org.kireibpm.engine.bdm.model.BusinessObjectModel();
         emfBusinessObjectModel.getPackages().stream()
                 .map(Package::getBusinessObjects)
                 .flatMap(Collection::stream)
@@ -87,16 +87,16 @@ public class BusinessDataModelConverter {
                 .forEach(engineBusinessObjectModel.getBusinessObjects()::add);
 
         engineBusinessObjectModel.getBusinessObjects().stream()
-                .map(org.bonitasoft.engine.bdm.model.BusinessObject::getFields)
+                .map(org.kireibpm.engine.bdm.model.BusinessObject::getFields)
                 .flatMap(Collection::stream)
-                .filter(org.bonitasoft.engine.bdm.model.field.RelationField.class::isInstance)
-                .map(org.bonitasoft.engine.bdm.model.field.RelationField.class::cast)
+                .filter(org.kireibpm.engine.bdm.model.field.RelationField.class::isInstance)
+                .map(org.kireibpm.engine.bdm.model.field.RelationField.class::cast)
                 .forEach(field -> findParentReference(field, engineBusinessObjectModel));
         return engineBusinessObjectModel;
     }
 
-    private int compare(org.bonitasoft.engine.bdm.model.BusinessObject bo1,
-            org.bonitasoft.engine.bdm.model.BusinessObject bo2) {
+    private int compare(org.kireibpm.engine.bdm.model.BusinessObject bo1,
+            org.kireibpm.engine.bdm.model.BusinessObject bo2) {
         String qualifiedName1 = bo1.getQualifiedName();
         String qualifiedName2 = bo2.getQualifiedName();
         return qualifiedName1.compareTo(qualifiedName2);
@@ -111,9 +111,9 @@ public class BusinessDataModelConverter {
                 .ifPresent(reference -> field.setReference(reference));
     }
 
-    private void findParentReference(org.bonitasoft.engine.bdm.model.field.RelationField field,
-            org.bonitasoft.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel) {
-        org.bonitasoft.engine.bdm.model.BusinessObject parentReference = engineBusinessObjectModel.getBusinessObjects()
+    private void findParentReference(org.kireibpm.engine.bdm.model.field.RelationField field,
+            org.kireibpm.engine.bdm.model.BusinessObjectModel engineBusinessObjectModel) {
+        org.kireibpm.engine.bdm.model.BusinessObject parentReference = engineBusinessObjectModel.getBusinessObjects()
                 .stream()
                 .filter(bo -> Objects.equals(bo.getQualifiedName(), field.getReference().getQualifiedName()))
                 .findFirst()
@@ -122,7 +122,7 @@ public class BusinessDataModelConverter {
         field.setReference(parentReference);
     }
 
-    public BusinessObject convertBusinessObject(org.bonitasoft.engine.bdm.model.BusinessObject businessObjectToConvert) {
+    public BusinessObject convertBusinessObject(org.kireibpm.engine.bdm.model.BusinessObject businessObjectToConvert) {
         BusinessObject businessObject = new BusinessObjectBuilder()
                 .withQualifiedName(businessObjectToConvert.getQualifiedName())
                 .withdescription(businessObjectToConvert.getDescription())
@@ -150,7 +150,7 @@ public class BusinessDataModelConverter {
         return businessObject;
     }
 
-    private Stream<Query> createDefaultQueries(org.bonitasoft.engine.bdm.model.BusinessObject businessObject) {
+    private Stream<Query> createDefaultQueries(org.kireibpm.engine.bdm.model.BusinessObject businessObject) {
         return BDMQueryUtil.createProvidedQueriesForBusinessObject(consistentBusinessObject(businessObject))
                 .stream()
                 .map(this::convertQuery);
@@ -160,9 +160,9 @@ public class BusinessDataModelConverter {
         return createDefaultQueries(convertBusinessObject(businessObject));
     }
 
-    private org.bonitasoft.engine.bdm.model.BusinessObject consistentBusinessObject(
-            org.bonitasoft.engine.bdm.model.BusinessObject businessObject) {
-        final org.bonitasoft.engine.bdm.model.BusinessObject result = new org.bonitasoft.engine.bdm.model.BusinessObject();
+    private org.kireibpm.engine.bdm.model.BusinessObject consistentBusinessObject(
+            org.kireibpm.engine.bdm.model.BusinessObject businessObject) {
+        final org.kireibpm.engine.bdm.model.BusinessObject result = new org.kireibpm.engine.bdm.model.BusinessObject();
         result.setQualifiedName(businessObject.getQualifiedName());
         result.getFields().addAll(new ArrayList<>(businessObject.getFields()));
         businessObject.getUniqueConstraints().stream()
@@ -171,8 +171,8 @@ public class BusinessDataModelConverter {
         return result;
     }
 
-    public org.bonitasoft.engine.bdm.model.BusinessObject convertBusinessObject(BusinessObject businessObjectToConvert) {
-        org.bonitasoft.engine.bdm.model.BusinessObject businessObject = new org.bonitasoft.engine.bdm.model.BusinessObject(
+    public org.kireibpm.engine.bdm.model.BusinessObject convertBusinessObject(BusinessObject businessObjectToConvert) {
+        org.kireibpm.engine.bdm.model.BusinessObject businessObject = new org.kireibpm.engine.bdm.model.BusinessObject(
                 businessObjectToConvert.getQualifiedName());
         businessObject.setDescription(businessObjectToConvert.getDescription());
 
@@ -195,21 +195,21 @@ public class BusinessDataModelConverter {
         return businessObject;
     }
 
-    private Field convertField(org.bonitasoft.engine.bdm.model.field.Field field) {
-        if (field instanceof org.bonitasoft.engine.bdm.model.field.SimpleField) {
-            return convertSimpleField((org.bonitasoft.engine.bdm.model.field.SimpleField) field);
+    private Field convertField(org.kireibpm.engine.bdm.model.field.Field field) {
+        if (field instanceof org.kireibpm.engine.bdm.model.field.SimpleField) {
+            return convertSimpleField((org.kireibpm.engine.bdm.model.field.SimpleField) field);
         }
-        return convertRelationField((org.bonitasoft.engine.bdm.model.field.RelationField) field);
+        return convertRelationField((org.kireibpm.engine.bdm.model.field.RelationField) field);
     }
 
-    private org.bonitasoft.engine.bdm.model.field.Field convertField(Field field) {
+    private org.kireibpm.engine.bdm.model.field.Field convertField(Field field) {
         if (field instanceof SimpleField) {
             return convertSimpleField((SimpleField) field);
         }
         return convertRelationField((RelationField) field);
     }
 
-    private RelationField convertRelationField(org.bonitasoft.engine.bdm.model.field.RelationField field) {
+    private RelationField convertRelationField(org.kireibpm.engine.bdm.model.field.RelationField field) {
         RelationField relationField = new RelationFieldBuilder()
                 .withName(field.getName())
                 .withDescription(field.getDescription())
@@ -224,13 +224,13 @@ public class BusinessDataModelConverter {
         return relationField;
     }
 
-    private org.bonitasoft.engine.bdm.model.field.RelationField convertRelationField(RelationField field) {
-        org.bonitasoft.engine.bdm.model.field.RelationField relationField = new org.bonitasoft.engine.bdm.model.field.RelationField();
+    private org.kireibpm.engine.bdm.model.field.RelationField convertRelationField(RelationField field) {
+        org.kireibpm.engine.bdm.model.field.RelationField relationField = new org.kireibpm.engine.bdm.model.field.RelationField();
         relationField.setName(field.getName());
         relationField.setDescription(field.getDescription());
         relationField.setNullable(field.isNullable());
         relationField.setCollection(field.isCollection());
-        org.bonitasoft.engine.bdm.model.BusinessObject tmpReference = new org.bonitasoft.engine.bdm.model.BusinessObject(
+        org.kireibpm.engine.bdm.model.BusinessObject tmpReference = new org.kireibpm.engine.bdm.model.BusinessObject(
                 field.getReference().getQualifiedName());
         relationField.setReference(tmpReference); // replaced with the real reference when all the business objects are created
         relationField.setType(convertRelationType(field.getType()));
@@ -239,16 +239,16 @@ public class BusinessDataModelConverter {
         return relationField;
     }
 
-    private FetchType convertFetchType(org.bonitasoft.engine.bdm.model.field.RelationField.FetchType fetchType) {
-        return Objects.equals(fetchType, org.bonitasoft.engine.bdm.model.field.RelationField.FetchType.LAZY)
+    private FetchType convertFetchType(org.kireibpm.engine.bdm.model.field.RelationField.FetchType fetchType) {
+        return Objects.equals(fetchType, org.kireibpm.engine.bdm.model.field.RelationField.FetchType.LAZY)
                 ? FetchType.LAZY
                 : FetchType.EAGER;
     }
 
-    private org.bonitasoft.engine.bdm.model.field.RelationField.FetchType convertFetchType(FetchType fetchType) {
+    private org.kireibpm.engine.bdm.model.field.RelationField.FetchType convertFetchType(FetchType fetchType) {
         return Objects.equals(fetchType, FetchType.LAZY)
-                ? org.bonitasoft.engine.bdm.model.field.RelationField.FetchType.LAZY
-                : org.bonitasoft.engine.bdm.model.field.RelationField.FetchType.EAGER;
+                ? org.kireibpm.engine.bdm.model.field.RelationField.FetchType.LAZY
+                : org.kireibpm.engine.bdm.model.field.RelationField.FetchType.EAGER;
     }
 
     private RelationType convertRelationType(Type type) {
@@ -263,7 +263,7 @@ public class BusinessDataModelConverter {
                 : Type.COMPOSITION;
     }
 
-    private SimpleField convertSimpleField(org.bonitasoft.engine.bdm.model.field.SimpleField field) {
+    private SimpleField convertSimpleField(org.kireibpm.engine.bdm.model.field.SimpleField field) {
         SimpleField simpleField = new SimpleFieldBuilder()
                 .withName(field.getName())
                 .withDescription(field.getDescription())
@@ -275,8 +275,8 @@ public class BusinessDataModelConverter {
         return simpleField;
     }
 
-    private org.bonitasoft.engine.bdm.model.field.SimpleField convertSimpleField(SimpleField field) {
-        org.bonitasoft.engine.bdm.model.field.SimpleField simpleField = new org.bonitasoft.engine.bdm.model.field.SimpleField();
+    private org.kireibpm.engine.bdm.model.field.SimpleField convertSimpleField(SimpleField field) {
+        org.kireibpm.engine.bdm.model.field.SimpleField simpleField = new org.kireibpm.engine.bdm.model.field.SimpleField();
         simpleField.setName(field.getName());
         simpleField.setDescription(field.getDescription());
         simpleField.setLength(field.getLength());
@@ -286,7 +286,7 @@ public class BusinessDataModelConverter {
         return simpleField;
     }
 
-    private FieldType convertFieldType(org.bonitasoft.engine.bdm.model.field.FieldType type) {
+    private FieldType convertFieldType(org.kireibpm.engine.bdm.model.field.FieldType type) {
         switch (type) {
             case BOOLEAN:
                 return FieldType.BOOLEAN;
@@ -320,41 +320,41 @@ public class BusinessDataModelConverter {
         }
     }
 
-    public org.bonitasoft.engine.bdm.model.field.FieldType convertFieldType(FieldType type) {
+    public org.kireibpm.engine.bdm.model.field.FieldType convertFieldType(FieldType type) {
         switch (type) {
             case BOOLEAN:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.BOOLEAN;
+                return org.kireibpm.engine.bdm.model.field.FieldType.BOOLEAN;
             case BYTE:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.BYTE;
+                return org.kireibpm.engine.bdm.model.field.FieldType.BYTE;
             case CHAR:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.CHAR;
+                return org.kireibpm.engine.bdm.model.field.FieldType.CHAR;
             case DATE:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.DATE;
+                return org.kireibpm.engine.bdm.model.field.FieldType.DATE;
             case DOUBLE:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.DOUBLE;
+                return org.kireibpm.engine.bdm.model.field.FieldType.DOUBLE;
             case FLOAT:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.FLOAT;
+                return org.kireibpm.engine.bdm.model.field.FieldType.FLOAT;
             case INTEGER:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.INTEGER;
+                return org.kireibpm.engine.bdm.model.field.FieldType.INTEGER;
             case LOCALDATE:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.LOCALDATE;
+                return org.kireibpm.engine.bdm.model.field.FieldType.LOCALDATE;
             case LOCALDATETIME:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.LOCALDATETIME;
+                return org.kireibpm.engine.bdm.model.field.FieldType.LOCALDATETIME;
             case LONG:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.LONG;
+                return org.kireibpm.engine.bdm.model.field.FieldType.LONG;
             case OFFSETDATETIME:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.OFFSETDATETIME;
+                return org.kireibpm.engine.bdm.model.field.FieldType.OFFSETDATETIME;
             case SHORT:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.SHORT;
+                return org.kireibpm.engine.bdm.model.field.FieldType.SHORT;
             case STRING:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.STRING;
+                return org.kireibpm.engine.bdm.model.field.FieldType.STRING;
             case TEXT:
             default:
-                return org.bonitasoft.engine.bdm.model.field.FieldType.TEXT;
+                return org.kireibpm.engine.bdm.model.field.FieldType.TEXT;
         }
     }
 
-    private Index convertIndex(org.bonitasoft.engine.bdm.model.Index index) {
+    private Index convertIndex(org.kireibpm.engine.bdm.model.Index index) {
         Index indx = new IndexBuilder()
                 .withName(index.getName())
                 .withDescription(index.getDescription())
@@ -363,15 +363,15 @@ public class BusinessDataModelConverter {
         return indx;
     }
 
-    private org.bonitasoft.engine.bdm.model.Index convertIndex(Index index) {
-        org.bonitasoft.engine.bdm.model.Index indx = new org.bonitasoft.engine.bdm.model.Index();
+    private org.kireibpm.engine.bdm.model.Index convertIndex(Index index) {
+        org.kireibpm.engine.bdm.model.Index indx = new org.kireibpm.engine.bdm.model.Index();
         indx.setName(index.getName());
         indx.setDescription(index.getDescription());
         indx.setFieldNames(index.getFieldNames());
         return indx;
     }
 
-    private Query convertQuery(org.bonitasoft.engine.bdm.model.Query query) {
+    private Query convertQuery(org.kireibpm.engine.bdm.model.Query query) {
         Query qury = new QueryBuilder()
                 .withName(query.getName())
                 .withDescription(query.getDescription())
@@ -382,15 +382,15 @@ public class BusinessDataModelConverter {
         return qury;
     }
 
-    private org.bonitasoft.engine.bdm.model.Query convertQuery(Query query) {
-        org.bonitasoft.engine.bdm.model.Query qury = new org.bonitasoft.engine.bdm.model.Query(query.getName(),
+    private org.kireibpm.engine.bdm.model.Query convertQuery(Query query) {
+        org.kireibpm.engine.bdm.model.Query qury = new org.kireibpm.engine.bdm.model.Query(query.getName(),
                 query.getContent(), query.getReturnType());
         qury.setDescription(query.getDescription());
         query.getQueryParameters().stream().map(this::convertQueryParameter).forEach(qury.getQueryParameters()::add);
         return qury;
     }
 
-    private QueryParameter convertQueryParameter(org.bonitasoft.engine.bdm.model.QueryParameter queryParameter) {
+    private QueryParameter convertQueryParameter(org.kireibpm.engine.bdm.model.QueryParameter queryParameter) {
         QueryParameter quryParameter = new QueryParameterBuilder()
                 .withName(queryParameter.getName())
                 .withDescription(queryParameter.getDescription())
@@ -399,14 +399,14 @@ public class BusinessDataModelConverter {
         return quryParameter;
     }
 
-    private org.bonitasoft.engine.bdm.model.QueryParameter convertQueryParameter(QueryParameter queryParameter) {
-        org.bonitasoft.engine.bdm.model.QueryParameter quryParameter = new org.bonitasoft.engine.bdm.model.QueryParameter(
+    private org.kireibpm.engine.bdm.model.QueryParameter convertQueryParameter(QueryParameter queryParameter) {
+        org.kireibpm.engine.bdm.model.QueryParameter quryParameter = new org.kireibpm.engine.bdm.model.QueryParameter(
                 queryParameter.getName(), queryParameter.getClassName());
         quryParameter.setDescription(queryParameter.getDescription());
         return quryParameter;
     }
 
-    private UniqueConstraint convertUniqueConstraint(org.bonitasoft.engine.bdm.model.UniqueConstraint uniqueConstraint) {
+    private UniqueConstraint convertUniqueConstraint(org.kireibpm.engine.bdm.model.UniqueConstraint uniqueConstraint) {
         UniqueConstraint constraint = new UniqueConstraintBuilder()
                 .withName(uniqueConstraint.getName())
                 .withDescription(uniqueConstraint.getDescription())
@@ -415,8 +415,8 @@ public class BusinessDataModelConverter {
         return constraint;
     }
 
-    private org.bonitasoft.engine.bdm.model.UniqueConstraint convertUniqueConstraint(UniqueConstraint uniqueConstraint) {
-        org.bonitasoft.engine.bdm.model.UniqueConstraint constraint = new org.bonitasoft.engine.bdm.model.UniqueConstraint();
+    private org.kireibpm.engine.bdm.model.UniqueConstraint convertUniqueConstraint(UniqueConstraint uniqueConstraint) {
+        org.kireibpm.engine.bdm.model.UniqueConstraint constraint = new org.kireibpm.engine.bdm.model.UniqueConstraint();
         constraint.setName(uniqueConstraint.getName());
         constraint.setDescription(uniqueConstraint.getDescription());
         constraint.setFieldNames(uniqueConstraint.getFieldNames());

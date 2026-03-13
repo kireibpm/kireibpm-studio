@@ -17,8 +17,8 @@ package org.bonitasoft.studio.contract.core.mapping;
 import java.util.List;
 import java.util.Objects;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
-import org.bonitasoft.engine.bdm.model.field.RelationField.Type;
+import org.kireibpm.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField.Type;
 
 
 public class RemoveAggregateReferencesChildren {

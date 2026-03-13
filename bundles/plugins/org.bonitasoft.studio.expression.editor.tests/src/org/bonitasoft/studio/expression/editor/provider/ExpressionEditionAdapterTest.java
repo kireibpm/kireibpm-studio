@@ -200,7 +200,7 @@ public class ExpressionEditionAdapterTest {
 
         assertThat(expression)
                 .hasType(ExpressionConstants.SCRIPT_TYPE)
-                .hasReturnType(org.bonitasoft.engine.bpm.document.Document.class.getName())
+                .hasReturnType(org.kireibpm.engine.bpm.document.Document.class.getName())
                 .hasContent(content)
                 .hasName(content)
                 .hasReferencedElements(documentExpression.getReferencedElements().get(0));

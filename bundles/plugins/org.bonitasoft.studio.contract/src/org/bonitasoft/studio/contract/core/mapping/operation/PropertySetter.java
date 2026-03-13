@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.contract.core.mapping.operation;
 
-import org.bonitasoft.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.field.Field;
 import org.eclipse.emf.codegen.ecore.genmodel.GenClass;
 import org.eclipse.emf.codegen.ecore.genmodel.GenFeature;
 import org.eclipse.emf.codegen.ecore.genmodel.GenModel;

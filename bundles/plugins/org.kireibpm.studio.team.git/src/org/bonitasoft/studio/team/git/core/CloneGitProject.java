@@ -87,7 +87,7 @@ public class CloneGitProject extends AbstractHandler {
                                 : migrationAfterCloneMessage(wizard, metadata.getName()),
                         MessageDialog.INFORMATION, 0, org.bonitasoft.studio.importer.i18n.Messages.deploy,
                         IDialogConstants.CLOSE_LABEL).open() == 0) {
-                    executeCommand("org.bonitasoft.studio.application.command.deployArtifacts");
+                    executeCommand("org.kireibpm.studio.application.command.deployArtifacts");
                 }
 
             }

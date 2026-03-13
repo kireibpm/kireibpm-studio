@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.common.repository.extension;
 
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 
 public interface IEngineAction {

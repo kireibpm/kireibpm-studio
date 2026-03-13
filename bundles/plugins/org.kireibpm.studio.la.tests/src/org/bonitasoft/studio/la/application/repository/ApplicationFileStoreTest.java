@@ -29,10 +29,10 @@ import java.io.InputStream;
 import java.io.UncheckedIOException;
 import java.net.URL;
 
-import org.bonitasoft.engine.business.application.ApplicationState;
-import org.bonitasoft.engine.business.application.exporter.ApplicationNodeContainerConverter;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.ApplicationState;
+import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IFile;

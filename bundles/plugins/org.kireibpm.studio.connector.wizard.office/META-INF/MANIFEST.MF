@@ -25,5 +25,5 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.bonitasoft.studio.connector.wizard.office,
  org.bonitasoft.studio.connector.wizard.office.templating
-Import-Package: org.bonitasoft.engine.bdm.model,
- org.bonitasoft.engine.bdm.model.field
+Import-Package: org.kireibpm.engine.bdm.model,
+ org.kireibpm.engine.bdm.model.field

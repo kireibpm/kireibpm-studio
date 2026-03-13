@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.businessobject.ui.wizard;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.eclipse.gef.dnd.SimpleObjectTransfer;
 
 public class BusinessObjectTransfer extends SimpleObjectTransfer {

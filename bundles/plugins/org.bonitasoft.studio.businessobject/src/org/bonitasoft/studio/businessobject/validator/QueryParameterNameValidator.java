@@ -16,7 +16,7 @@ package org.bonitasoft.studio.businessobject.validator;
 
 import java.util.Objects;
 
-import org.bonitasoft.engine.bdm.BDMQueryUtil;
+import org.kireibpm.engine.bdm.BDMQueryUtil;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.editor.model.Query;
 import org.bonitasoft.studio.businessobject.editor.model.QueryParameter;

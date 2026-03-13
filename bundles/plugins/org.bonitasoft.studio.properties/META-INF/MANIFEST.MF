@@ -42,7 +42,7 @@ Require-Bundle: org.bonitasoft.studio.diagram,
  org.eclipse.e4.ui.model.workbench,
  org.eclipse.e4.ui.workbench,
  org.eclipse.e4.core.contexts,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.bonitasoft.studio.common.ui,
  org.kireibpm.engine.bonita-process-definition-model,
  org.kireibpm.engine.bonita-common

@@ -27,11 +27,11 @@ import java.sql.Statement;
 import java.util.Optional;
 import java.util.stream.Stream;
 
-import org.bonitasoft.engine.api.TenantAdministrationAPI;
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
-import org.bonitasoft.engine.business.data.BusinessDataRepositoryDeploymentException;
-import org.bonitasoft.engine.exception.UpdateException;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.TenantAdministrationAPI;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.business.data.BusinessDataRepositoryDeploymentException;
+import org.kireibpm.engine.exception.UpdateException;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.i18n.Messages;

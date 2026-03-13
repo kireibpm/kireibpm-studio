@@ -23,8 +23,8 @@ import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aStringFie
 import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder.aBusinessData;
 import static org.mockito.Mockito.verify;
 
-import org.bonitasoft.engine.bdm.model.field.Field;
-import org.bonitasoft.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.Field;
+import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.bonitasoft.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.bonitasoft.studio.contract.core.mapping.operation.FieldToContractInputMappingBuilder;
 import org.bonitasoft.studio.contract.core.mapping.operation.initializer.IPropertyInitializer;

@@ -16,7 +16,7 @@ package org.bonitasoft.studio.businessobject.model;
 
 import java.util.Objects;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.helper.PackageHelper;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.common.model.ConflictStatus;

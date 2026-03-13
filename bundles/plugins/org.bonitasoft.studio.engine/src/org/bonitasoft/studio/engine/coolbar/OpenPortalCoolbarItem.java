@@ -39,7 +39,7 @@ public class OpenPortalCoolbarItem extends ContributionItem implements IBonitaCo
 
     private Command getCommand() {
         final ICommandService service = PlatformUI.getWorkbench().getService(ICommandService.class);
-        return service.getCommand("org.bonitasoft.studio.application.openConsole");
+        return service.getCommand("org.kireibpm.studio.application.openConsole");
     }
 
     @Override

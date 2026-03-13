@@ -17,7 +17,7 @@ package org.bonitasoft.studio.businessobject.validator;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.bonitasoft.engine.bdm.validator.SQLNameValidator;
+import org.kireibpm.engine.bdm.validator.SQLNameValidator;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

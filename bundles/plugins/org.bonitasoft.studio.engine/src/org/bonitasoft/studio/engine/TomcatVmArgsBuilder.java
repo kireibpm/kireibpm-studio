@@ -57,7 +57,7 @@ public class TomcatVmArgsBuilder {
         addSystemProperty(args, "wtp.deploy", "\"" + tomcatInstanceLocation + File.separatorChar + "webapps\"");
         addSystemProperty(args, "sysprop.bonita.db.vendor", "h2");
         addSystemProperty(args, "sysprop.bonita.bdm.db.vendor", "h2");
-        addSystemProperty(args, "org.bonitasoft.engine.incident.folder",
+        addSystemProperty(args, "org.kireibpm.engine.incident.folder",
                 "\"" + tomcatInstanceLocation + File.separatorChar + "logs\"");
         addSystemProperty(args, "java.util.logging.manager", "org.apache.logging.log4j.jul.LogManager");
         if (tomcatExtraParams == null || !tomcatExtraParams.contains("-Dlog4j.configurationFile=")) {

@@ -37,7 +37,7 @@ import org.eclipse.ui.PlatformUI;
  */
 public class BonitaPerspectivesUtils {
 
-    private static final String VIEWS_EXTENSION_POINT = "org.bonitasoft.studio.application.PropertiesView";
+    private static final String VIEWS_EXTENSION_POINT = "org.kireibpm.studio.application.PropertiesView";
 
     private static final String PERSPECTIVES_EXTENSION_POINT = "org.eclipse.ui.perspectives";
 

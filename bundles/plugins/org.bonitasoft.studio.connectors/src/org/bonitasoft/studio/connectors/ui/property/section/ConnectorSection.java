@@ -100,7 +100,7 @@ import org.eclipse.ui.PlatformUI;
 public abstract class ConnectorSection extends AbstractBonitaDescriptionSection
         implements IDoubleClickListener, ISelectionChangedListener {
 
-    public static final String OPEN_MARKETPLACE_COMMAND = "org.bonitasoft.studio.application.marketplace.command";
+    public static final String OPEN_MARKETPLACE_COMMAND = "org.kireibpm.studio.application.marketplace.command";
 
     private Button removeConnectorButton;
     private Button updateConnectorButton;

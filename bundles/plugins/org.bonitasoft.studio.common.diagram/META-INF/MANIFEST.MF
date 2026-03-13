@@ -22,7 +22,7 @@ Require-Bundle: org.eclipse.gmf.runtime.lite.svg,
  org.eclipse.jdt.groovy.core,
  org.eclipse.core.databinding.property,
  org.kireibpm.studio.preferences,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.eclipse.gmf.runtime.diagram.ui,
  org.eclipse.ui.ide,
  org.bonitasoft.studio.common.ui,
@@ -40,4 +40,4 @@ Export-Package: org.bonitasoft.studio.common.diagram,
  org.bonitasoft.studio.common.gmfgraph,
  org.bonitasoft.studio.common.handlers,
  org.bonitasoft.studio.common.preferences
-Import-Package: org.bonitasoft.engine.bpm.connector
+Import-Package: org.kireibpm.engine.bpm.connector

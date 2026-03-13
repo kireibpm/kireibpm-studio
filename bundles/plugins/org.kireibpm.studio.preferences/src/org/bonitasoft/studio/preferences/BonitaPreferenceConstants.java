@@ -29,7 +29,7 @@ public interface BonitaPreferenceConstants {
     public static final String INTERNAL_BROWSER = "0"; //$NON-NLS-1$
     public static final String EXTERNAL_BROWSER = "1"; //$NON-NLS-1$
     public static final String CONSOLE_BROWSER_ID = "org.bonitasoft.studio.console.browser"; //$NON-NLS-1$
-    public static final String APPLICATION_BROWSER_ID = "org.bonitasoft.studio.application.browser"; //$NON-NLS-1$
+    public static final String APPLICATION_BROWSER_ID = "org.kireibpm.studio.application.browser"; //$NON-NLS-1$
     public static final String HELP_BROWSER_ID = "org.bonitasoft.studio.help.browser"; //$NON-NLS-1$
     public static final String DELETE_TENANT_ON_EXIT = "dropDataBase"; //$NON-NLS-1$
     public static final String LOAD_ORGANIZATION = "retrieveUsers"; //$NON-NLS-1$

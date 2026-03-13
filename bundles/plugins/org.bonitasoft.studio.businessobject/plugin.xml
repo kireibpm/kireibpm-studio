@@ -11,7 +11,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer.new?after=org.bonitasoft.studio.application.placeholder.bdm">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.bdm">
          <dynamic
                class="org.bonitasoft.studio.businessobject.menu.NewBdmContributionItem"
                id="org.bonitasoft.studio.businessobject.manage.popup.menu">
@@ -28,7 +28,7 @@
                               value="org.eclipse.core.resources.IProject">
                         </instanceof>
                         <test
-                              property="org.bonitasoft.studio.application.isBonitaProject">
+                              property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                         <test
                               property="org.bonitasoft.studio.businessobject.bdmExists">
@@ -41,7 +41,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=additions">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
                commandId="org.bonitasoft.studio.businessobject.openH2Console"
                mnemonic="h"
@@ -86,7 +86,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.deploy">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.deploy">
          <command
                commandId="org.bonitasoft.studio.businessobject.cleanDeployCommand"
                style="push">
@@ -110,7 +110,7 @@
       </menuContribution>
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer?after=group.import">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.import">
          <command
                commandId="org.bonitasoft.studio.businessobject.command.import"
                style="push">
@@ -183,7 +183,7 @@
          point="org.eclipse.ui.handlers">
       <handler
             class="org.bonitasoft.studio.businessobject.ui.handler.SmartImportBdmHandler"
-            commandId="org.bonitasoft.studio.application.import">
+            commandId="org.kireibpm.studio.application.import">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -210,7 +210,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.businessobject.ui.handler.ExportBusinessDataModelHandler"
-            commandId="org.bonitasoft.studio.application.export">
+            commandId="org.kireibpm.studio.application.export">
          <activeWhen>
          <with
                   variable="activeMenuSelection">

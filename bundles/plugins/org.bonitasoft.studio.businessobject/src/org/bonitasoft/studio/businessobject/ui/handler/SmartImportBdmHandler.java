@@ -95,7 +95,7 @@ public class SmartImportBdmHandler extends AbstractHandler {
                         .ifPresent(contribution -> {
                             retrieveBdmFileStore(repositoryAccessor).ifPresent(fStore -> {
                                 try {
-                                    org.bonitasoft.engine.bdm.model.BusinessObjectModel model = fStore.getContent();
+                                    org.kireibpm.engine.bdm.model.BusinessObjectModel model = fStore.getContent();
                                     BusinessObjectModel businessObjectModel = contribution.getConverter()
                                             .toEmfModel(model);
                                     IObservableValue<BusinessObjectModel> workingCopyObservable = contribution

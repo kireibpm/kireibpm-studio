@@ -30,7 +30,7 @@ public class OrganizationPerspectiveFactory extends AbstractPerspectiveFactory {
 
         final IFolderLayout leftFolder = layout.createFolder(
                 "left", IPageLayout.LEFT, getExplorerViewRatio(), editorArea);
-        leftFolder.addView("org.bonitasoft.studio.application.project.explorer");
+        leftFolder.addView("org.kireibpm.studio.application.project.explorer");
         leftFolder.addView(IPageLayout.ID_OUTLINE);
         IFolderLayout bottomLeft = layout.createFolder("bottomLeft", IPageLayout.BOTTOM, 0.7f, "left");
         bottomLeft.addView(PROBLEM_VIEW_ID);

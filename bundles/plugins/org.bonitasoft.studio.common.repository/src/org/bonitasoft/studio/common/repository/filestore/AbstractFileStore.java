@@ -248,7 +248,7 @@ public abstract class AbstractFileStore<T>
                     && PlatformUI.getWorkbench().getActiveWorkbenchWindow() != null
                     && PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage() != null) {
                 IViewPart viewPart = PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage()
-                        .findView("org.bonitasoft.studio.application.project.explorer");
+                        .findView("org.kireibpm.studio.application.project.explorer");
                 if (viewPart != null) {
                     CommonViewer viewer = viewPart.getAdapter(CommonViewer.class);
                     if (viewer != null && !viewer.getTree().isDisposed()) {

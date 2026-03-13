@@ -12,8 +12,8 @@ import java.io.File;
 import java.io.IOException;
 
 import org.apache.http.HttpException;
-import org.bonitasoft.engine.api.PageAPI;
-import org.bonitasoft.engine.page.Page;
+import org.kireibpm.engine.api.PageAPI;
+import org.kireibpm.engine.page.Page;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;

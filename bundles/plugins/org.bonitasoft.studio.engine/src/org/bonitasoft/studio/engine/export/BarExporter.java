@@ -39,7 +39,7 @@ import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
 import org.bonitasoft.plugin.analyze.report.model.DependencyReport;
 import org.bonitasoft.plugin.analyze.report.model.Implementation;
 import org.bonitasoft.studio.common.FileUtil;

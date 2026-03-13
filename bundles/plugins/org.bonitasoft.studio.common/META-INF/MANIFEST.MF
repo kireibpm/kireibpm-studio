@@ -47,7 +47,8 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.core.commands,
  org.bonitasoft.bpm.connector.model;visibility:=reexport,
  org.bonitasoft.bpm.model.edit;visibility:=reexport,
- org.kireibpm.engine.bonita-common
+ org.kireibpm.engine.bonita-common,
+ org.kireibpm.engine.bonita-process-definition-model
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Import-Package: jakarta.annotation;version="2.1.1",

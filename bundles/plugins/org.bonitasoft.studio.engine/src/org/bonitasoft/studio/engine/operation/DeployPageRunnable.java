@@ -22,8 +22,8 @@ import java.nio.file.Files;
 
 import org.apache.http.HttpException;
 import org.bonitasoft.bonita2bar.form.FormBuilder;
-import org.bonitasoft.engine.api.PageAPI;
-import org.bonitasoft.engine.page.Page;
+import org.kireibpm.engine.api.PageAPI;
+import org.kireibpm.engine.page.Page;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;

@@ -6,11 +6,11 @@
       <intro
             class="org.eclipse.ui.intro.config.CustomizableIntroPart"
             icon="icons/bonitasoft-icon-16-16-transparent.png"
-            id="org.bonitasoft.studio.application.intro"
+            id="org.kireibpm.studio.application.intro"
             label="%openWelcomePage_label">
       </intro>
       <introProductBinding
-            introId="org.bonitasoft.studio.application.intro"
+            introId="org.kireibpm.studio.application.intro"
             productId="org.bonitasoft.studio.product">
       </introProductBinding>
    </extension>
@@ -19,8 +19,8 @@
       <config
             configurer="org.bonitasoft.studio.intro.configurer.BontaIntroConfigurer"
             content="content/introContent.xml"
-            id="org.bonitasoft.studio.application.configId"
-            introId="org.bonitasoft.studio.application.intro">
+            id="org.kireibpm.studio.application.configId"
+            introId="org.kireibpm.studio.application.intro">
          <presentation
                home-page-id="root">
             <implementation

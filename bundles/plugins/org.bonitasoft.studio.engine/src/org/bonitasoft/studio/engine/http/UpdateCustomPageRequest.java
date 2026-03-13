@@ -17,7 +17,7 @@ import org.apache.http.client.HttpClient;
 import org.apache.http.client.entity.EntityBuilder;
 import org.apache.http.client.methods.HttpPut;
 import org.apache.http.entity.ContentType;
-import org.bonitasoft.engine.page.Page;
+import org.kireibpm.engine.page.Page;
 
 public class UpdateCustomPageRequest extends HttpRequest<String> {
 

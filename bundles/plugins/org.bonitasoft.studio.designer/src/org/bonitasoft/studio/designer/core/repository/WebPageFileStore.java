@@ -31,7 +31,7 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 import org.bonitasoft.bonita2bar.form.FormBuilder;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.common.repository.model.IBuildable;

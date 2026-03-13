@@ -40,7 +40,7 @@ public class BdmPerspectiveFactory extends AbstractPerspectiveFactory {
         String editorArea = layout.getEditorArea();
         final IFolderLayout leftFolder = layout.createFolder(
                 "left", IPageLayout.LEFT, 0.2f, editorArea);
-        leftFolder.addView("org.bonitasoft.studio.application.project.explorer");
+        leftFolder.addView("org.kireibpm.studio.application.project.explorer");
         IFolderLayout bottomLeft = layout.createFolder("bottomLeft", IPageLayout.BOTTOM, 0.7f, "left");
         bottomLeft.addView(PROBLEM_VIEW_ID);
         final IFolderLayout bottomfolder = layout.createFolder("bottom", IPageLayout.BOTTOM, 0.7f, editorArea); //$NON-NLS-1$

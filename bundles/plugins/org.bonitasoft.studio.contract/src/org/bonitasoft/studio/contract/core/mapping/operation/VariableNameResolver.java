@@ -21,8 +21,8 @@ import static com.google.common.base.Preconditions.checkArgument;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.engine.bdm.BDMSimpleNameProvider;
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.BDMSimpleNameProvider;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 
 public class VariableNameResolver {
 

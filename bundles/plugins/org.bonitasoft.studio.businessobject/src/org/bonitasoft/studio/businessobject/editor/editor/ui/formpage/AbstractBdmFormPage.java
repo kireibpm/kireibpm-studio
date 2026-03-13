@@ -19,7 +19,7 @@ import java.util.stream.Stream;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.bdm.BusinessObjectModelConverter;
+import org.kireibpm.engine.bdm.BusinessObjectModelConverter;
 import org.bonitasoft.studio.businessobject.converter.BusinessDataModelConverter;
 import org.bonitasoft.studio.businessobject.editor.editor.BusinessDataModelEditorContribution;
 import org.bonitasoft.studio.businessobject.editor.editor.ui.contribution.CleanDeployContributionItem;

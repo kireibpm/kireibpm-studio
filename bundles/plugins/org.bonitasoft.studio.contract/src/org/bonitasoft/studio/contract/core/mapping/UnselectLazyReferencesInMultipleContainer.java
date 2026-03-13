@@ -18,7 +18,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.engine.bdm.model.field.RelationField;
+import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.bonitasoft.studio.contract.i18n.Messages;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.eclipse.core.databinding.validation.ValidationStatus;

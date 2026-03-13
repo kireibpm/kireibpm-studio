@@ -24,8 +24,8 @@ Require-Bundle: assertj-core,
  org.mockito.mockito-core,
  org.eclipse.swtbot.swt.finder,
  org.bonitasoft.bpm.model.tests-utils;visibility:=reexport
-Import-Package: org.bonitasoft.engine.bdm.model,
- org.bonitasoft.engine.bdm.model.field,
- org.bonitasoft.engine.expression,
- org.bonitasoft.engine.operation
+Import-Package: org.kireibpm.engine.bdm.model,
+ org.kireibpm.engine.bdm.model.field,
+ org.kireibpm.engine.expression,
+ org.kireibpm.engine.operation
 Automatic-Module-Name: org.bonitasoft.studio.tests.utils

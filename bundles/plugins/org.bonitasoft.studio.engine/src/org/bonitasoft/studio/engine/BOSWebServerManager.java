@@ -31,9 +31,9 @@ import java.util.Map;
 import java.util.concurrent.locks.ReentrantLock;
 import java.util.stream.Stream;
 
-import org.bonitasoft.engine.api.ApiAccessType;
-import org.bonitasoft.engine.session.APISession;
-import org.bonitasoft.engine.util.APITypeManager;
+import org.kireibpm.engine.api.ApiAccessType;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.engine.util.APITypeManager;
 import org.bonitasoft.studio.common.Activator;
 import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;

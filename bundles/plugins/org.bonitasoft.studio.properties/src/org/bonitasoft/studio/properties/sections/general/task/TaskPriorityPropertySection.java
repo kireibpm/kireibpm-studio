@@ -17,7 +17,7 @@
  */
 package org.bonitasoft.studio.properties.sections.general.task;
 
-import org.bonitasoft.engine.bpm.flownode.TaskPriority;
+import org.kireibpm.engine.bpm.flownode.TaskPriority;
 import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
 import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.bonitasoft.bpm.model.process.ProcessPackage;

@@ -36,7 +36,7 @@ public class PerspectiveProcessFactory extends AbstractPerspectiveFactory {
                 IPageLayout.LEFT,
                 getExplorerViewRatio(),
                 editorArea);
-        left.addView("org.bonitasoft.studio.application.project.explorer");
+        left.addView("org.kireibpm.studio.application.project.explorer");
         left.addView("org.bonitasoft.studio.views.overview.tree");
 
         IFolderLayout bottomLeft = layout.createFolder("bottomLeft", IPageLayout.BOTTOM, 0.7f, "left");

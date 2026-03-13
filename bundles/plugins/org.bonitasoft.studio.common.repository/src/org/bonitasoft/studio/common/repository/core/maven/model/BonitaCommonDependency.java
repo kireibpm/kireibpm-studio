@@ -25,7 +25,7 @@ public class BonitaCommonDependency extends MavenDependency {
     }
 
     private static String groupId() {
-        return PlatformUtil.isACommunityBonitaProduct() ? "org.bonitasoft.engine" : "com.bonitasoft.engine";
+        return PlatformUtil.isACommunityBonitaProduct() ? "org.kireibpm.engine" : "com.bonitasoft.engine";
     }
 
     private static String artifactId() {

@@ -54,7 +54,7 @@ public interface SWTBotConstants {
 
     public static final String SQLBUILDER_CRITERIA_TREE_ID = "sqlBuilderCriteriaTreeId";
 
-    public static final String APPLICATION_SECTION_FORMS_SELECTION_TREE = "org.bonitasoft.studio.application.formTree";
+    public static final String APPLICATION_SECTION_FORMS_SELECTION_TREE = "org.kireibpm.studio.application.formTree";
 
     public static final String SWTBOT_ID_INPUT_NAME_TEXTEDITOR = "SWTBOT_ID_INPUT_NAME_TEXTEDITOR";
     public static final String SWTBOT_ID_INPUT_DESCRIPTION_TEXTEDITOR = "SWTBOT_ID_INPUT_DESCRIPTION_TEXTEDITOR";
@@ -134,11 +134,11 @@ public interface SWTBotConstants {
 
     public static final String SWTBOT_ID_CONSTRAINT_DESCRIPTION_TEXTEDITOR = "SWTBOT_ID_CONSTRAINT_DESCRIPTION_TEXTEDITOR";
 
-    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_EDIT_BUTTON = "org.bonitasoft.studio.ui.widget.textWidget.editButton";
+    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_EDIT_BUTTON = "org.kireibpm.studio.ui.widget.textWidget.editButton";
 
-    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_OK_BUTTON = "org.bonitasoft.studio.ui.widget.textWidget.validateEdit";
+    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_OK_BUTTON = "org.kireibpm.studio.ui.widget.textWidget.validateEdit";
 
-    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_CANCEL_BUTTON = "org.bonitasoft.studio.ui.widget.textWidget.cancelEdit";
+    public static final String SWTBOT_ID_TRANSACTIONAL_TEXT_CANCEL_BUTTON = "org.kireibpm.studio.ui.widget.textWidget.cancelEdit";
 
     public static final String SWTBOT_ID_BOS_IMPORT_PROJECT_COMBO = "SWTBOT_ID_BOS_IMPORT_PROJECT_COMBO";
 

@@ -46,7 +46,7 @@ import org.eclipse.ui.commands.ICommandService;
 public class BonitaAppearancePreferencePage extends AbstractBonitaPreferencePage {
 
     private static final String APPEARANCE_CONTRIBUTOR_ID = "Appearance";
-    private static final String NOTIFY_RESTART_COMMAND = "org.bonitasoft.studio.ui.notify.restart.command";
+    private static final String NOTIFY_RESTART_COMMAND = "org.kireibpm.studio.ui.notify.restart.command";
 
     private RadioGroupFieldEditor coolbarFiled;
 
@@ -135,10 +135,10 @@ public class BonitaAppearancePreferencePage extends AbstractBonitaPreferencePage
         try {
             final ICommandService service = PlatformUI.getWorkbench().getService(ICommandService.class);
             if (value.equals(BonitaCoolBarPreferenceConstant.SMALL)) {
-                service.getCommand("org.bonitasoft.studio.application.smallCoolbar")
+                service.getCommand("org.kireibpm.studio.application.smallCoolbar")
                         .executeWithChecks(new ExecutionEvent());
             } else if (value.equals(BonitaCoolBarPreferenceConstant.NORMAL)) {
-                service.getCommand("org.bonitasoft.studio.application.normalCoolbar")
+                service.getCommand("org.kireibpm.studio.application.normalCoolbar")
                         .executeWithChecks(new ExecutionEvent());
 
             }

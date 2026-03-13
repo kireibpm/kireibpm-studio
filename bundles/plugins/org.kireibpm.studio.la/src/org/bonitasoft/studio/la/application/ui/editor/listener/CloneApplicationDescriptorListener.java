@@ -14,11 +14,11 @@ import java.util.stream.Collectors;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.business.application.xml.ApplicationMenuNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.engine.business.application.xml.ApplicationPageNode;
+import org.kireibpm.engine.business.application.xml.ApplicationMenuNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.la.application.repository.ApplicationRepositoryStore;
 import org.bonitasoft.studio.la.application.ui.editor.ApplicationFormPage;

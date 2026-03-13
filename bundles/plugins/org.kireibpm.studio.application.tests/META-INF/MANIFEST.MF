@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Application Plugin Tests Fragment
+Bundle-SymbolicName: org.kireibpm.studio.application.tests
+Bundle-Version: 10.1.0
+Bundle-Vendor: Bonitasoft S.A.
+Fragment-Host: org.kireibpm.studio.application;bundle-version="7.16.0"
+Automatic-Module-Name: org.kireibpm.studio.application.tests
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Require-Bundle: assertj-core,
+ org.mockito.mockito-core,
+ org.mockito.junit-jupiter,
+ org.bonitasoft.studio.tests-utils,
+ org.objenesis,
+ net.bytebuddy.byte-buddy,
+ org.bonitasoft.studio,
+ junit-jupiter-api

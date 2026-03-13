@@ -21,27 +21,27 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
 
-import org.bonitasoft.engine.api.ApplicationAPI;
-import org.bonitasoft.engine.api.CommandAPI;
-import org.bonitasoft.engine.api.IdentityAPI;
-import org.bonitasoft.engine.api.LoginAPI;
-import org.bonitasoft.engine.api.PageAPI;
-import org.bonitasoft.engine.api.PlatformAPI;
-import org.bonitasoft.engine.api.PlatformAPIAccessor;
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.api.ProfileAPI;
-import org.bonitasoft.engine.api.TenantAPIAccessor;
-import org.bonitasoft.engine.api.TenantAdministrationAPI;
-import org.bonitasoft.engine.exception.BonitaHomeNotSetException;
-import org.bonitasoft.engine.exception.ServerAPIException;
-import org.bonitasoft.engine.exception.UnknownAPITypeException;
-import org.bonitasoft.engine.exception.UpdateException;
-import org.bonitasoft.engine.platform.LoginException;
-import org.bonitasoft.engine.platform.PlatformLoginException;
-import org.bonitasoft.engine.platform.PlatformLogoutException;
-import org.bonitasoft.engine.session.APISession;
-import org.bonitasoft.engine.session.PlatformSession;
-import org.bonitasoft.engine.session.SessionNotFoundException;
+import org.kireibpm.engine.api.ApplicationAPI;
+import org.kireibpm.engine.api.CommandAPI;
+import org.kireibpm.engine.api.IdentityAPI;
+import org.kireibpm.engine.api.LoginAPI;
+import org.kireibpm.engine.api.PageAPI;
+import org.kireibpm.engine.api.PlatformAPI;
+import org.kireibpm.engine.api.PlatformAPIAccessor;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.api.ProfileAPI;
+import org.kireibpm.engine.api.TenantAPIAccessor;
+import org.kireibpm.engine.api.TenantAdministrationAPI;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.exception.UpdateException;
+import org.kireibpm.engine.platform.LoginException;
+import org.kireibpm.engine.platform.PlatformLoginException;
+import org.kireibpm.engine.platform.PlatformLogoutException;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.engine.session.PlatformSession;
+import org.kireibpm.engine.session.SessionNotFoundException;
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
@@ -82,7 +82,7 @@ public class BOSEngineManager {
 
 	public static final String BONITA_TECHNICAL_USER_PASSWORD = "install";
 
-	public static final String API_TYPE_PROPERTY_NAME = "org.bonitasoft.engine.api-type";
+	public static final String API_TYPE_PROPERTY_NAME = "org.kireibpm.engine.api-type";
 
 	public static final String DEFAULT_TENANT_NAME = "default";
 

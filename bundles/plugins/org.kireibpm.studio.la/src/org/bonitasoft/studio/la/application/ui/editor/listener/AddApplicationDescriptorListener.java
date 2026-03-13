@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.la.application.ui.editor.listener;
 
-import static org.bonitasoft.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
+import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
 import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
 import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
 
@@ -19,9 +19,9 @@ import java.util.Optional;
 
 import javax.xml.bind.JAXBException;
 
-import org.bonitasoft.engine.business.application.exporter.ApplicationNodeContainerConverter;
-import org.bonitasoft.engine.business.application.xml.ApplicationNode;
-import org.bonitasoft.engine.business.application.xml.ApplicationNodeContainer;
+import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
+import org.kireibpm.engine.business.application.xml.ApplicationNode;
+import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.la.application.repository.ApplicationRepositoryStore;
 import org.bonitasoft.studio.la.application.ui.control.AddApplicationDescriptorPage;

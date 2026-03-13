@@ -12,7 +12,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="popup:org.bonitasoft.studio.application.project.explorer.new?after=org.bonitasoft.studio.application.placeholder.organization">
+            locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.organization">
          <dynamic
                class="org.bonitasoft.studio.identity.organization.menu.NewOrganizationContributionItem"
                id="org.bonitasoft.studio.identity.popup.menu.organization.new">
@@ -30,7 +30,7 @@
                                  value="org.eclipse.core.resources.IProject">
                            </instanceof>
                            <test
-                                 property="org.bonitasoft.studio.application.isBonitaProject">
+                                 property="org.kireibpm.studio.application.isBonitaProject">
                            </test>
                         </iterate>
                      </or>
@@ -203,7 +203,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.identity.organization.handler.ImportOrganizationHandler"
-            commandId="org.bonitasoft.studio.application.import">
+            commandId="org.kireibpm.studio.application.import">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -222,7 +222,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.identity.organization.handler.ExportOrganizationHandler"
-            commandId="org.bonitasoft.studio.application.export">
+            commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
                   variable="activeMenuSelection">
@@ -246,7 +246,7 @@
       </handler>
       <handler
             class="org.bonitasoft.studio.identity.organization.handler.CreateOrganizationHandler"
-            commandId="org.bonitasoft.studio.application.new">
+            commandId="org.kireibpm.studio.application.new">
          <activeWhen>
             <with
                   variable="activeMenuSelection">

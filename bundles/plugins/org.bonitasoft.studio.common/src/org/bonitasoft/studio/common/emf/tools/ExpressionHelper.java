@@ -321,7 +321,7 @@ public class ExpressionHelper {
         if (document.isMultiple()) {
             expression.setReturnType(List.class.getName());
         } else {
-            expression.setReturnType(org.bonitasoft.engine.bpm.document.Document.class.getName());
+            expression.setReturnType(org.kireibpm.engine.bpm.document.Document.class.getName());
         }
         expression.getReferencedElements().add(ExpressionHelper.createDependencyFromEObject(document));
         return expression;

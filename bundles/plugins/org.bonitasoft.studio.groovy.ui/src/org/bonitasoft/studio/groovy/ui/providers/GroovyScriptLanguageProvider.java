@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.groovy.ui.providers;
 
-import org.bonitasoft.engine.expression.ExpressionInterpreter;
+import org.kireibpm.engine.expression.ExpressionInterpreter;
 import org.bonitasoft.studio.expression.editor.ExpressionEditorPlugin;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
 import org.bonitasoft.studio.pics.Pics;

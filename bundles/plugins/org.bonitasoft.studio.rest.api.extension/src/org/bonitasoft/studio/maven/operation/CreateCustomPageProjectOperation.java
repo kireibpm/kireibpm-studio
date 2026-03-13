@@ -148,7 +148,7 @@ public abstract class CreateCustomPageProjectOperation extends AbstractMavenProj
 
 	private void refreshProjectExplorerView() {
         IViewPart viewPart = PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage()
-                .findView("org.bonitasoft.studio.application.project.explorer");
+                .findView("org.kireibpm.studio.application.project.explorer");
         if (viewPart != null) {
             CommonViewer viewer = viewPart.getAdapter(CommonViewer.class);
             var store = RepositoryManager.getInstance().getCurrentRepository().orElseThrow().getRepositoryStore(ExtensionRepositoryStore.class);

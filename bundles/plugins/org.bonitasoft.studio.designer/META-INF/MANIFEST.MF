@@ -52,7 +52,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.debug.ui,
  org.eclipse.jdt.core,
  org.eclipse.e4.ui.workbench,
- org.bonitasoft.studio.ui,
+ org.kireibpm.studio.ui,
  org.eclipse.core.expressions,
  org.eclipse.wst.server.core,
  org.eclipse.osgi.services,
@@ -63,9 +63,9 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Import-Package: jakarta.annotation;version="2.1.1",
  jakarta.inject;version="2.0.1",
- org.bonitasoft.engine.bdm.model,
- org.bonitasoft.engine.bpm.bar,
- org.bonitasoft.engine.bpm.bar.form.model,
- org.bonitasoft.engine.form,
- org.bonitasoft.engine.session
+ org.kireibpm.engine.bdm.model,
+ org.kireibpm.engine.bpm.bar,
+ org.kireibpm.engine.bpm.bar.form.model,
+ org.kireibpm.engine.form,
+ org.kireibpm.engine.session
 Automatic-Module-Name: org.bonitasoft.studio.designer

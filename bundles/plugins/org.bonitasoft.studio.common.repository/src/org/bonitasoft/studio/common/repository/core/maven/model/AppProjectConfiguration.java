@@ -225,7 +225,7 @@ public class AppProjectConfiguration implements DefaultPluginVersions {
         var internalDependencies = new ArrayList<>(PROVIDED_DEPENDENCIES);
         // legacy internal dependency 
         internalDependencies.add(new MavenDependency("com.bonitasoft.engine", "bonita-common-sp", null, "jar", null, Artifact.SCOPE_PROVIDED));
-        internalDependencies.add(new MavenDependency("org.bonitasoft.engine", "bonita-common", null, "jar", null, Artifact.SCOPE_PROVIDED));
+        internalDependencies.add(new MavenDependency("org.kireibpm.engine", "bonita-common", null, "jar", null, Artifact.SCOPE_PROVIDED));
         internalDependencies.add(new MavenDependency(CODEHAUS_GROOVY_GROUPID, "groovy-all", null, "pom", null, Artifact.SCOPE_PROVIDED));
         return internalDependencies.stream().map(MavenDependency::toGAV).anyMatch(new GAV(dependency)::isSameAs);
     }

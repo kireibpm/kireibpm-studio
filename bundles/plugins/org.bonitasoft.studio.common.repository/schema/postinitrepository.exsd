@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.application" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.application" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.application" id="postinitrepository" name="Actions to hook at the end of the initialization repository job"/>
+         <meta.schema plugin="org.kireibpm.studio.application" id="postinitrepository" name="Actions to hook at the end of the initialization repository job"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
