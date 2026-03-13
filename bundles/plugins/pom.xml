@@ -42,8 +42,8 @@
         <module>org.kireibpm.studio.connector.wizard.sapjco3</module>
         <module>org.kireibpm.studio.connector.wizard.sforce</module>
         <module>org.kireibpm.studio.connector.wizard.uipath</module>
-        <module>org.bonitasoft.studio.connectors</module>
-        <module>org.bonitasoft.studio.connectors.model.edit</module>
+        <module>org.kireibpm.studio.connectors</module>
+        <module>org.kireibpm.studio.connectors.model.edit</module>
         <module>org.bonitasoft.studio.contract</module>
         <module>org.bonitasoft.studio.data</module>
         <module>org.bonitasoft.studio.datatools</module>
@@ -54,7 +54,7 @@
         <module>org.bonitasoft.studio.designer.macosx</module>
         <module>org.bonitasoft.studio.designer.war</module>
         <module>org.bonitasoft.studio.designer.win32</module>
-        <module>org.bonitasoft.studio.diagram.custom</module>
+        <module>org.kireibpm.studio.diagram.custom</module>
         <module>org.bonitasoft.studio.document</module>
         <module>org.bonitasoft.studio.engine</module>
         <module>org.bonitasoft.studio.exporter</module>
@@ -94,13 +94,13 @@
         <module>org.bonitasoft.studio.common.repository.tests</module>
         <module>org.bonitasoft.studio.configuration.tests</module>
         <module>org.kireibpm.studio.connector.wizard.office.tests</module>
-        <module>org.bonitasoft.studio.connectors.model.edit.tests</module>
-        <module>org.bonitasoft.studio.connectors.tests</module>
+        <module>org.kireibpm.studio.connectors.model.edit.tests</module>
+        <module>org.kireibpm.studio.connectors.tests</module>
         <module>org.bonitasoft.studio.contract.tests</module>
         <module>org.bonitasoft.studio.data.tests</module>
         <module>org.bonitasoft.studio.dependencies.tests</module>
         <module>org.bonitasoft.studio.designer.tests</module>
-        <module>org.bonitasoft.studio.diagram.custom.tests</module>
+        <module>org.kireibpm.studio.diagram.custom.tests</module>
         <module>org.bonitasoft.studio.document.tests</module>
         <module>org.bonitasoft.studio.engine.tests</module>
         <module>org.bonitasoft.studio.expression.editor.tests</module>

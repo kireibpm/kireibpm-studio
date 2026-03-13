@@ -116,7 +116,7 @@
       </page>
    </extension>
    <extension
-         point="org.bonitasoft.studio.connectors.connectorWizard">
+         point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="scripting-groovy-script"
             canFinishProvider="org.bonitasoft.studio.connectors.ui.wizard.custom.GroovyScriptConfigurationWizardPage"
@@ -199,7 +199,7 @@
       </handler>
    </extension>
    <extension
-         point="org.bonitasoft.studio.connectors.connectorWizard">
+         point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="webservice"
             canBeUsedProvider="org.bonitasoft.studio.connectors.ui.wizard.custom.webservice.IsConnectorEditing"
@@ -212,7 +212,7 @@
       </connectorWizard>
    </extension>
    <extension
-         point="org.bonitasoft.studio.connectors.connectorWizard">
+         point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="email"
             priority="5"

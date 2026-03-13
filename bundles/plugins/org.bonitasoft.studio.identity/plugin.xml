@@ -179,7 +179,7 @@
       </action>
    </extension>
    <extension
-         point="org.bonitasoft.studio.connectors.connectorWizard">
+         point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="custom-user-info"
             useDefaultOutputPage="true"

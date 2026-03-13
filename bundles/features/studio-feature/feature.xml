@@ -279,7 +279,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.diagram.custom"
+         id="org.kireibpm.studio.diagram.custom"
          version="0.0.0"/>
 
    <plugin
@@ -367,11 +367,11 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.connectors"
+         id="org.kireibpm.studio.connectors"
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.connectors.model.edit"
+         id="org.kireibpm.studio.connectors.model.edit"
          version="0.0.0"/>
 
    <plugin

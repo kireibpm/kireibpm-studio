@@ -1,8 +1,8 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
-Bundle-SymbolicName: org.bonitasoft.studio.connectors.model.edit;singleton:=true
-Automatic-Module-Name: org.bonitasoft.studio.connectors.model.edit
+Bundle-SymbolicName: org.kireibpm.studio.connectors.model.edit;singleton:=true
+Automatic-Module-Name: org.kireibpm.studio.connectors.model.edit
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
 Bundle-Vendor: %providerName

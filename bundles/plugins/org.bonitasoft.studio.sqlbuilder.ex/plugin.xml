@@ -2,7 +2,7 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="org.bonitasoft.studio.connectors.connectorWizard">
+         point="org.kireibpm.studio.connectors.connectorWizard">
       <connectorWizard
             DefinitionId="database-mysql"
             priority="3"
