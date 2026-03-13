@@ -41,7 +41,7 @@ public class PageDesignerURLFactory implements BonitaPreferenceConstants {
 
     @Inject
     public PageDesignerURLFactory(
-            @Preference(nodePath = "org.bonitasoft.studio.preferences") final IEclipsePreferences preferenceStore) {
+            @Preference(nodePath = "org.kireibpm.studio.preferences") final IEclipsePreferences preferenceStore) {
         this.preferenceStore = Objects.requireNonNull(preferenceStore);
         INSTANCE = this;
     }

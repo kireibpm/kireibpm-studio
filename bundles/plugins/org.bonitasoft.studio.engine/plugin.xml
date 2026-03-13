@@ -50,10 +50,10 @@
          point="org.eclipse.ui.preferencePages">
          <page
             class="org.bonitasoft.studio.engine.preferences.ServerPreferencePage"
-            id="org.bonitasoft.studio.preferences.server"
+                        id="org.kireibpm.studio.preferences.server"
             name="Server preference page">
          <keywordReference
-               id="org.bonitasoft.studio.preferences.keywordReference.server">
+                              id="org.kireibpm.studio.preferences.keywordReference.server">
          </keywordReference>       
       </page>
    </extension>
@@ -147,7 +147,7 @@
   <extension
         point="org.eclipse.ui.keywords">
      <keyword
-           id="org.bonitasoft.studio.preferences.keywordReference.server"
+           id="org.kireibpm.studio.preferences.keywordReference.server"
            label="%serverKeywords">
      </keyword>
   </extension>

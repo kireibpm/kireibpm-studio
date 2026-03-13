@@ -47,7 +47,7 @@ public class EntryFormMappingPropertySection extends AbstractBonitaDescriptionSe
     private PageFlowAdaptableSelectionProvider selectionProvider;
 
     @Inject
-    @Preference(nodePath = "org.bonitasoft.studio.preferences")
+    @Preference(nodePath = "org.kireibpm.studio.preferences")
     private IEclipsePreferences preferenceStore;
 
     @Inject

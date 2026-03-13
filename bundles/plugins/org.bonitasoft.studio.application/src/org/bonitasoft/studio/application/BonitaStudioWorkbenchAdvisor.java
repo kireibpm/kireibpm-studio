@@ -419,7 +419,7 @@ public class BonitaStudioWorkbenchAdvisor extends WorkbenchAdvisor implements IS
 
     @Override
     public String getMainPreferencePageId() {
-        return "org.bonitasoft.studio.preferences.preferences.UIPreferencePage";
+        return "org.kireibpm.studio.preferences.preferences.UIPreferencePage";
     }
 
     @Override

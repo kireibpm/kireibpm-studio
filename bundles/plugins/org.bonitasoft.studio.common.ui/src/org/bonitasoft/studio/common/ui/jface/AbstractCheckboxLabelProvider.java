@@ -44,7 +44,7 @@ public abstract class AbstractCheckboxLabelProvider extends StyledCellLabelProvi
         try {
             IThemeEngine engine = PlatformUI.getWorkbench().getService(IThemeEngine.class);
             if (engine.getActiveTheme() != null
-                    && Objects.equals(engine.getActiveTheme().getId(), "org.bonitasoft.studio.preferences.theme.dark")) {
+                    && Objects.equals(engine.getActiveTheme().getId(), "org.kireibpm.studio.preferences.theme.dark")) {
                 isDarkTheme = true;
             }
         } catch (IllegalStateException e) {

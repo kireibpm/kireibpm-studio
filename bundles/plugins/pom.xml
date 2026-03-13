@@ -71,7 +71,7 @@
         <module>org.kireibpm.studio.parameters</module>
         <module>org.bonitasoft.studio.pics</module>
         <module>org.bonitasoft.studio.pics.bonitasoft</module>
-        <module>org.bonitasoft.studio.preferences</module>
+        <module>org.kireibpm.studio.preferences</module>
         <module>org.bonitasoft.studio.properties</module>
         <module>org.bonitasoft.studio.rest.api.extension</module>
         <module>org.kireibpm.studio.sap.dependency</module>
@@ -112,7 +112,7 @@
         <module>org.bonitasoft.studio.la.tests</module>
         <module>org.bonitasoft.studio.refactoring.tests</module>
         <module>org.kireibpm.studio.parameters.tests</module>
-        <module>org.bonitasoft.studio.preferences.tests</module>
+        <module>org.kireibpm.studio.preferences.tests</module>
         <module>org.bonitasoft.studio.properties.tests</module>
         <module>org.bonitasoft.studio.rest.api.extension.tests</module>
         <module>org.bonitasoft.studio.ui.tests</module>

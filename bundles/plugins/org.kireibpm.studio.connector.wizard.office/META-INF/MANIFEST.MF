@@ -17,7 +17,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.jface.databinding,
  org.bonitasoft.studio.businessobject,
  org.eclipse.ui.forms,
- org.bonitasoft.studio.preferences,
+ org.kireibpm.studio.preferences,
  org.bonitasoft.studio.validation,
  org.eclipse.emf.validation,
  org.bonitasoft.studio.common.ui

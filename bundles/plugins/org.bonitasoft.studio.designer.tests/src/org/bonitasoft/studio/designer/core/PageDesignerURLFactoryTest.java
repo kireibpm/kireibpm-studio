@@ -40,7 +40,7 @@ public class PageDesignerURLFactoryTest implements BonitaPreferenceConstants {
 
     @Before
     public void setUp() throws Exception {
-        preferenceStore = InstanceScope.INSTANCE.getNode("org.bonitasoft.studio.preferences");
+        preferenceStore = InstanceScope.INSTANCE.getNode("org.kireibpm.studio.preferences");
         preferenceStore.put(CURRENT_STUDIO_LOCALE, "en");
         pageDesignerURLBuilder = spy(new PageDesignerURLFactory(preferenceStore));
         doReturn(8080).when(uidesignerServerManager).getPort();

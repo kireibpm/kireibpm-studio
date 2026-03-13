@@ -1653,9 +1653,9 @@
    <extension
          point="org.eclipse.ui.preferencePages">
       <page
-            category="org.bonitasoft.studio.preferences.pages.BPM"
+            category="org.kireibpm.studio.preferences.pages.BPM"
             class="org.bonitasoft.studio.application.maven.preference.MavenPreferencePage"
-            id="org.bonitasoft.studio.preferences.maven"
+            id="org.kireibpm.studio.preferences.maven"
             name="Maven">
          <keywordReference
                id="org.bonitasoft.studio.application.extension.keyword">
@@ -1771,7 +1771,7 @@
          </extension>
       </extension>
       <extension
-            point="org.bonitasoft.studio.preferences.preferenceFieldEditorContribution">
+            point="org.kireibpm.studio.preferences.preferenceFieldEditorContribution">
          <fieldEditor
                class="org.bonitasoft.studio.application.maven.preference.TestMavenConnectionPreferenceContribution">
          </fieldEditor>

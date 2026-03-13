@@ -109,9 +109,9 @@
    <extension
          point="org.eclipse.ui.preferencePages">
       <page
-            category="org.bonitasoft.studio.preferences.pages.BPM"
+            category="org.kireibpm.studio.preferences.pages.BPM"
             class="org.bonitasoft.studio.connectors.ui.preferences.DBConnectorsPreferencePage"
-            id="org.bonitasoft.studio.preferences.dbconnectors"
+            id="org.kireibpm.studio.preferences.dbconnectors"
             name="DBConnectors">
       </page>
    </extension>

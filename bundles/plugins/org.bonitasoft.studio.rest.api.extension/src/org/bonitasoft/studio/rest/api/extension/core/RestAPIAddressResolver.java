@@ -35,7 +35,7 @@ public class RestAPIAddressResolver implements BonitaPreferenceConstants {
     }
 
     @PostConstruct
-    public void init(@Preference(nodePath = "org.bonitasoft.studio.preferences") final IEclipsePreferences preferenceStore) {
+    public void init(@Preference(nodePath = "org.kireibpm.studio.preferences") final IEclipsePreferences preferenceStore) {
         this.preferenceStore = preferenceStore;
     }
 
