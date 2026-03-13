@@ -407,7 +407,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.parameters"
+         id="org.kireibpm.studio.parameters"
          version="0.0.0"/>
 
    <plugin

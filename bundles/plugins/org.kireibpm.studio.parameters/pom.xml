@@ -8,6 +8,6 @@
     <version>10.1.0</version>
   </parent>
   <groupId>org.kireibpm.studio.bundles.plugins</groupId>
-  <artifactId>org.bonitasoft.studio.parameters.tests</artifactId>
-  <packaging>eclipse-test-plugin</packaging>
+  <artifactId>org.kireibpm.studio.parameters</artifactId>
+  <packaging>eclipse-plugin</packaging>
 </project>

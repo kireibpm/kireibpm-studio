@@ -1,11 +1,11 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Parameters Tests
-Bundle-SymbolicName: org.bonitasoft.studio.parameters.tests
+Bundle-SymbolicName: org.kireibpm.studio.parameters.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.parameters;bundle-version="7.16.0"
-Automatic-Module-Name: org.bonitasoft.studio.parameters.tests
+Fragment-Host: org.kireibpm.studio.parameters;bundle-version="7.16.0"
+Automatic-Module-Name: org.kireibpm.studio.parameters.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,
  assertj-core,

@@ -68,7 +68,7 @@
         <module>org.bonitasoft.studio.la</module>
         <module>org.kireibpm.studio.local.repository</module>
         <module>org.bonitasoft.studio.refactoring</module>
-        <module>org.bonitasoft.studio.parameters</module>
+        <module>org.kireibpm.studio.parameters</module>
         <module>org.bonitasoft.studio.pics</module>
         <module>org.bonitasoft.studio.pics.bonitasoft</module>
         <module>org.bonitasoft.studio.preferences</module>
@@ -111,7 +111,7 @@
         <module>org.bonitasoft.studio.importer.bos.tests</module>
         <module>org.bonitasoft.studio.la.tests</module>
         <module>org.bonitasoft.studio.refactoring.tests</module>
-        <module>org.bonitasoft.studio.parameters.tests</module>
+        <module>org.kireibpm.studio.parameters.tests</module>
         <module>org.bonitasoft.studio.preferences.tests</module>
         <module>org.bonitasoft.studio.properties.tests</module>
         <module>org.bonitasoft.studio.rest.api.extension.tests</module>
