@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Living application support plugin-in
 Bundle-SymbolicName: org.kireibpm.studio.la;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.la.LivingApplicationPlugin
+Bundle-Activator: org.kireibpm.studio.la.LivingApplicationPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
 Require-Bundle: org.bonitasoft.studio.common.repository,
@@ -46,15 +46,15 @@ Import-Package: javax.activation;version="1.1.0",
  org.bonitasoft.plugin.analyze.report.model,
  org.eclipse.ui.forms.editor
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.la,
- org.bonitasoft.studio.la.application.core,
- org.bonitasoft.studio.la.application.handler,
- org.bonitasoft.studio.la.application.repository,
- org.bonitasoft.studio.la.application.ui.control,
- org.bonitasoft.studio.la.application.ui.editor,
- org.bonitasoft.studio.la.application.ui.editor.converter,
- org.bonitasoft.studio.la.application.ui.editor.customPage,
- org.bonitasoft.studio.la.application.ui.provider,
- org.bonitasoft.studio.la.application.ui.validator,
- org.bonitasoft.studio.la.i18n,
- org.bonitasoft.studio.la.validator
+Export-Package: org.kireibpm.studio.la,
+ org.kireibpm.studio.la.application.core,
+ org.kireibpm.studio.la.application.handler,
+ org.kireibpm.studio.la.application.repository,
+ org.kireibpm.studio.la.application.ui.control,
+ org.kireibpm.studio.la.application.ui.editor,
+ org.kireibpm.studio.la.application.ui.editor.converter,
+ org.kireibpm.studio.la.application.ui.editor.customPage,
+ org.kireibpm.studio.la.application.ui.provider,
+ org.kireibpm.studio.la.application.ui.validator,
+ org.kireibpm.studio.la.i18n,
+ org.kireibpm.studio.la.validator

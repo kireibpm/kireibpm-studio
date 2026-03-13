@@ -4,7 +4,7 @@
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.la.application.repository.ApplicationRepositoryStore">
+            class="org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore">
       </repositoryStore>
    </extension>
    <extension
@@ -20,7 +20,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.restapi">
          <dynamic
-               class="org.bonitasoft.studio.la.application.menu.NewApplicationMenuContribution"
+               class="org.kireibpm.studio.la.application.menu.NewApplicationMenuContribution"
                id="org.kireibpm.studio.la.popup.menu.new">
             <visibleWhen
                   checkEnabled="false">
@@ -57,7 +57,7 @@
    <extension
          point="org.eclipse.ui.perspectives">
       <perspective
-            class="org.bonitasoft.studio.la.application.ui.ApplicationPerspectiveFactory"
+            class="org.kireibpm.studio.la.application.ui.ApplicationPerspectiveFactory"
             id="org.kireibpm.studio.la.perspective"
             name="%ApplicationPerspective">
       </perspective>
@@ -72,14 +72,14 @@
             name="Application Descriptor"
             priority="normal">
          <describer
-               class="org.bonitasoft.studio.la.application.core.ApplicationContentDescriber">
+               class="org.kireibpm.studio.la.application.core.ApplicationContentDescriber">
          </describer>
       </content-type>
    </extension>
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.la.application.handler.ImportApplicationhandler"
+            class="org.kireibpm.studio.la.application.handler.ImportApplicationhandler"
             commandId="org.kireibpm.studio.application.import">
          <activeWhen>
          	<with
@@ -98,7 +98,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.la.application.handler.ExportApplicationHandler"
+            class="org.kireibpm.studio.la.application.handler.ExportApplicationHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
          	<with
@@ -117,7 +117,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.la.application.handler.ExportSingleApplicationHandler"
+            class="org.kireibpm.studio.la.application.handler.ExportSingleApplicationHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
          	<with
@@ -136,7 +136,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.la.application.handler.NewApplicationHandler"
+            class="org.kireibpm.studio.la.application.handler.NewApplicationHandler"
             commandId="org.kireibpm.studio.application.new">
          <activeWhen>
          	<with
@@ -158,7 +158,7 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.la.application.ui.ApplicationPropertyTester"
+            class="org.kireibpm.studio.la.application.ui.ApplicationPropertyTester"
             id="org.kireibpm.studio.la.applicationPropertyTester"
             namespace="org.kireibpm.studio.la"
             properties="isApplicationFolder,isApplicationFile"
@@ -168,7 +168,7 @@
    <extension
          point="org.eclipse.ui.editors">
       <editor
-            class="org.bonitasoft.studio.la.application.ui.editor.ApplicationEditor"
+            class="org.kireibpm.studio.la.application.ui.editor.ApplicationEditor"
             default="false"
             extensions="xml"
             icon="icons/application.png"
@@ -182,21 +182,21 @@
    <extension
          point="org.bonitasoft.studio.common.ui.dashboardContribution">
       <dashboardContribution
-            class="org.bonitasoft.studio.la.application.ui.overview.ApplicationOverviewContribution">
+            class="org.kireibpm.studio.la.application.ui.overview.ApplicationOverviewContribution">
       </dashboardContribution>
    </extension>
    <extension
          point="org.eclipse.core.runtime.adapters">
      <factory
-           adaptableType="org.bonitasoft.studio.la.application.repository.ApplicationFileStore"
-           class="org.bonitasoft.studio.la.internal.DisplayableAdapterFactory">
+           adaptableType="org.kireibpm.studio.la.application.repository.ApplicationFileStore"
+           class="org.kireibpm.studio.la.internal.DisplayableAdapterFactory">
         <adapter
               type="org.bonitasoft.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
      <factory
-           adaptableType="org.bonitasoft.studio.la.application.repository.ApplicationRepositoryStore"
-           class="org.bonitasoft.studio.la.internal.DisplayableAdapterFactory">
+           adaptableType="org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore"
+           class="org.kireibpm.studio.la.internal.DisplayableAdapterFactory">
         <adapter
               type="org.bonitasoft.studio.common.ui.IDisplayable">
         </adapter>
