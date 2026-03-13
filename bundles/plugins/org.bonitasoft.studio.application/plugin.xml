@@ -54,7 +54,7 @@
                   style="push">
             </command>
             <command
-                  commandId="org.bonitasoft.studio.team.git.command.clone"
+                  commandId="org.kireibpm.studio.team.git.command.clone"
                   style="push">
             </command>
             <separator
@@ -70,7 +70,7 @@
                   style="push">
             </command>
             <command
-                  commandId="org.bonitasoft.studio.team.git.command.share"
+                  commandId="org.kireibpm.studio.team.git.command.share"
                   style="push">
             </command>
             <separator

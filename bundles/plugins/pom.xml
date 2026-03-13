@@ -66,7 +66,7 @@
         <module>org.bonitasoft.studio.importer.bos</module>
         <module>org.bonitasoft.studio.intro</module>
         <module>org.bonitasoft.studio.la</module>
-        <module>org.bonitasoft.studio.local.repository</module>
+        <module>org.kireibpm.studio.local.repository</module>
         <module>org.bonitasoft.studio.refactoring</module>
         <module>org.bonitasoft.studio.parameters</module>
         <module>org.bonitasoft.studio.pics</module>
@@ -78,7 +78,7 @@
         <module>org.kireibpm.studio.sap.mock</module>
         <module>org.bonitasoft.studio.scripting</module>
         <module>org.bonitasoft.studio.sqlbuilder.ex</module>
-        <module>org.bonitasoft.studio.team.git</module>
+        <module>org.kireibpm.studio.team.git</module>
         <module>org.bonitasoft.studio.ui</module>
         <module>org.bonitasoft.studio.validation</module>
         <module>org.bonitasoft.studio.validation.common</module>

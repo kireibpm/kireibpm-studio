@@ -51,9 +51,9 @@ import org.eclipse.jgit.treewalk.WorkingTreeIterator;
 public class RepositoryValidator implements IRunnableWithStatus {
 
     /** The type of marker for repository validation when an ignored file is committed */
-    public static final String GIT_COMMITTED_IGNORED_MARKER_TYPE = "org.bonitasoft.studio.team.git.validation.committedIgnoredMarker";
+    public static final String GIT_COMMITTED_IGNORED_MARKER_TYPE = "org.kireibpm.studio.team.git.validation.committedIgnoredMarker";
     /** The type of marker for repository validation when .gitignore file is not aligned with the template */
-    public static final String GIT_IGNORE_NOT_ALIGNED_MARKER_TYPE = "org.bonitasoft.studio.team.git.validation.ignoreNotAlignedMarker";
+    public static final String GIT_IGNORE_NOT_ALIGNED_MARKER_TYPE = "org.kireibpm.studio.team.git.validation.ignoreNotAlignedMarker";
 
     /** repo to validate */
     private IRepository repository;

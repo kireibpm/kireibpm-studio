@@ -16,7 +16,7 @@ package org.bonitasoft.studio.common.repository.core.maven.model;
 
 /**
  * List of the Maven plugins and their version used in the Bonita project
- * Please make sure to keep it consistent with the declared versions in org.bonitasoft.studio.local.repository/src/main/resources/pom.xml
+ * Please make sure to keep it consistent with the declared versions in org.kireibpm.studio.local.repository/src/main/resources/pom.xml
  */
 public interface DefaultPluginVersions {
 
