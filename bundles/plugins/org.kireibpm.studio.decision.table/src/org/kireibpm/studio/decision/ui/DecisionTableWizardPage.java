@@ -12,13 +12,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.decision.ui;
+package org.kireibpm.studio.decision.ui;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.decision.i18n.Messages;
+import org.kireibpm.studio.decision.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.expression.editor.viewer.IExpressionValidationListener;

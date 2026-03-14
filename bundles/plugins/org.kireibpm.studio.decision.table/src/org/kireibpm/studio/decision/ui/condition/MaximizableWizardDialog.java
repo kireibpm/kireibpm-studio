@@ -15,25 +15,26 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.decision.ui.condition;
+package org.kireibpm.studio.decision.ui.condition;
 
-import org.bonitasoft.studio.decision.i18n.Messages;
-import org.bonitasoft.bpm.model.process.decision.transitions.TakeTransitionAction;
-import org.eclipse.jface.viewers.IBaseLabelProvider;
-import org.eclipse.jface.viewers.LabelProvider;
+import org.eclipse.jface.wizard.IWizard;
+import org.eclipse.jface.wizard.WizardDialog;
+import org.eclipse.swt.SWT;
+import org.eclipse.swt.widgets.Shell;
 
 /**
  * @author Mickael Istria
  *
  */
-public class TakeTransitionLabelProvider extends LabelProvider implements IBaseLabelProvider {
+public class MaximizableWizardDialog extends WizardDialog {
 
-	@Override
-	public String getText(Object item) {
-		if (((TakeTransitionAction)item).isTakeTransition()) {
-			return Messages.takeTransition;
-		} else {
-			return Messages.dontTakeTransition;
-		}
+	/**
+	 * @param parentShell
+	 * @param newWizard
+	 */
+	public MaximizableWizardDialog(Shell parentShell, IWizard newWizard) {
+		super(parentShell, newWizard);
+		setShellStyle(getShellStyle() | SWT.MAX);
 	}
+
 }

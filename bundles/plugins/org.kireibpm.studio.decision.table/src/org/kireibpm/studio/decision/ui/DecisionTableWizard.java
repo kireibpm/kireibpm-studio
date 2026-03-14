@@ -15,10 +15,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.decision.ui;
+package org.kireibpm.studio.decision.ui;
 
-import org.bonitasoft.studio.decision.i18n.Messages;
-import org.bonitasoft.studio.decision.ui.condition.TakeTransitionLabelProvider;
+import org.kireibpm.studio.decision.i18n.Messages;
+import org.kireibpm.studio.decision.ui.condition.TakeTransitionLabelProvider;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.decision.DecisionFactory;
 import org.bonitasoft.bpm.model.process.decision.DecisionTable;

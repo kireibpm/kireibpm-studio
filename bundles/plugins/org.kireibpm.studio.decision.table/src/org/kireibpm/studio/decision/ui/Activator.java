@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.decision.ui;
+package org.kireibpm.studio.decision.ui;
 
 import org.osgi.framework.BundleActivator;
 import org.osgi.framework.BundleContext;

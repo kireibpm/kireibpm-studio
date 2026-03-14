@@ -1,11 +1,11 @@
-//package org.bonitasoft.studio.decision.ui.condition;
+//package org.kireibpm.studio.decision.ui.condition;
 //
 //import java.util.ArrayList;
 //import java.util.Collection;
 //import java.util.List;
 //
-//import org.bonitasoft.studio.decision.core.DecisionTableUtil;
-//import org.bonitasoft.studio.decision.ui.DecisionTableWizard;
+//import org.kireibpm.studio.decision.core.DecisionTableUtil;
+//import org.kireibpm.studio.decision.ui.DecisionTableWizard;
 //import org.bonitasoft.studio.groovy.ui.widgets.AbstractComboElementsProvider;
 //import org.bonitasoft.studio.groovy.ui.widgets.ComboElementsProvider;
 //import org.bonitasoft.studio.groovy.ui.widgets.TextOrData;

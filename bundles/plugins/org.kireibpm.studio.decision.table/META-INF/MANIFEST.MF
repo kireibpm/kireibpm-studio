@@ -13,6 +13,6 @@ Require-Bundle: org.bonitasoft.bpm.model,
  org.bonitasoft.studio.pics,
  org.kireibpm.studio.preferences,
  org.bonitasoft.studio.common.ui
-Export-Package: org.bonitasoft.studio.decision.i18n,
- org.bonitasoft.studio.decision.ui,
- org.bonitasoft.studio.decision.ui.condition
+Export-Package: org.kireibpm.studio.decision.i18n,
+ org.kireibpm.studio.decision.ui,
+ org.kireibpm.studio.decision.ui.condition
