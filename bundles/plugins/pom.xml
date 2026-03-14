@@ -64,7 +64,7 @@
         <module>org.bonitasoft.studio.identity</module>
         <module>org.bonitasoft.studio.importer</module>
         <module>org.kireibpm.studio.importer.bos</module>
-        <module>org.bonitasoft.studio.intro</module>
+        <module>org.kireibpm.studio.intro</module>
         <module>org.kireibpm.studio.la</module>
         <module>org.kireibpm.studio.local.repository</module>
         <module>org.bonitasoft.studio.refactoring</module>
