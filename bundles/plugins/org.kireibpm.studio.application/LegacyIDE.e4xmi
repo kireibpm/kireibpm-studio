@@ -3,7 +3,7 @@
   <children xsi:type="basic:TrimmedWindow" xmi:id="IDEWindow" elementId="IDEWindow">
     <tags>shellMaximized</tags>
     <trimBars xmi:id="_Xlit0PmrEeKmbqF_-KBA6g" elementId="org.eclipse.ui.main.toolbar">
-      <children xsi:type="menu:ToolControl" xmi:id="_YoyTgPmrEeKmbqF_-KBA6g" elementId="BonitaCoolbar" contributionURI="bundleclass://org.bonitasoft.studio.application/org.bonitasoft.studio.application.coolbar.CoolbarToolControl"/>
+      <children xsi:type="menu:ToolControl" xmi:id="_YoyTgPmrEeKmbqF_-KBA6g" elementId="BonitaCoolbar" contributionURI="bundleclass://org.kireibpm.studio.application/org.kireibpm.studio.application.coolbar.CoolbarToolControl"/>
     </trimBars>
   </children>
   <handlers xmi:id="_UW9TY_r3Ed6gmo7caOxU9g" elementId="_UW9TY_r3Ed6gmo7caOxU9g" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.handlers.ExitHandler" command="e4.exit"/>
@@ -21,22 +21,22 @@
     </children>
     <children xmi:id="_SeXUEO8EEd6FC9cDb6iV7x" elementId="org.eclipse.ui.contexts.dialog" name="%bindingcontext.name.dialogs"/>
   </rootContext>
-  <descriptors xmi:id="_7zkswPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview" label="%overviewViewName" iconURI="platform:/plugin/org.bonitasoft.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+  <descriptors xmi:id="_7zkswPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview" label="%overviewViewName" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <menus xmi:id="_7zkswfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70D08PgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.general" label="%General_process" iconURI="platform:/plugin/org.bonitasoft.studio.application/icons/details.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+  <descriptors xmi:id="_70D08PgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.general" label="%General_process" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/details.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <menus xmi:id="_70D08fgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.general">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70LwwPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.appearance" label="%Appearance" iconURI="platform:/plugin/org.bonitasoft.studio.application/icons/appearanceView.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+  <descriptors xmi:id="_70LwwPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.appearance" label="%Appearance" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/appearanceView.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <menus xmi:id="_70LwwfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.appearance">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70O0EPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree" label="%TreeOverView" iconURI="platform:/plugin/org.bonitasoft.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+  <descriptors xmi:id="_70O0EPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree" label="%TreeOverView" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <menus xmi:id="_70O0EfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree">
       <tags>ViewMenu</tags>
     </menus>
@@ -61,6 +61,6 @@
   <addons xmi:id="_bqcWME2EEd-DfN2vYY4Lew" elementId="DnD Addon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.dndaddon.DnDAddon"/>
   <addons xmi:id="_7GC6sGp-Ed-QyNZjH9g15Q" elementId="MinMax Addon" contributionURI="bundleclass://org.eclipse.e4.ui.workbench.addons.swt/org.eclipse.e4.ui.workbench.addons.minmax.MinMaxAddon"/>
   <addons xmi:id="_00yosOXqEeGugqEu_OWUGQ" elementId="org.eclipse.ui.workbench.addon.0" contributionURI="bundleclass://org.eclipse.e4.ui.workbench/org.eclipse.e4.ui.internal.workbench.addons.HandlerProcessingAddon"/>
-  <addons xmi:id="_s8MBsPtgEeKy1qSE7bOrWA" elementId="org.bonitasoft.studio.application.addon.0" contributionURI="bundleclass://org.bonitasoft.studio.application/org.bonitasoft.studio.application.OpenIntroAddon"/>
+  <addons xmi:id="_s8MBsPtgEeKy1qSE7bOrWA" elementId="org.kireibpm.studio.application.addon.0" contributionURI="bundleclass://org.kireibpm.studio.application/org.kireibpm.studio.application.OpenIntroAddon"/>
   <addons xmi:id="_LQpUgHr3EeSGZs6Rx6niag" elementId="org.bonitasoft.studio.common.log.LoggerAddon" contributionURI="bundleclass://org.bonitasoft.studio.common/org.bonitasoft.studio.common.log.BonitaStudioLogger"/>
 </application:Application>

@@ -55,7 +55,7 @@
                   
                </documentation>
                <appInfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.application.actions.barresource.BARResourcesProvider"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.application.actions.barresource.BARResourcesProvider"/>
                </appInfo>
             </annotation>
          </attribute>

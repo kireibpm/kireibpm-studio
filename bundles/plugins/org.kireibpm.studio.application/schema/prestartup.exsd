@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.application.contribution.IPreStartupContribution"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.application.contribution.IPreStartupContribution"/>
                </appinfo>
             </annotation>
          </attribute>

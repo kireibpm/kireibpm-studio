@@ -24,7 +24,7 @@ import java.util.stream.Collectors;
 
 import org.bonitasoft.plugin.analyze.report.model.Artifact;
 import org.bonitasoft.plugin.analyze.report.model.Theme;
-import org.bonitasoft.studio.application.operation.extension.participant.preview.PreviewResultImpl;
+import org.kireibpm.studio.application.operation.extension.participant.preview.PreviewResultImpl;
 import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
 import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;

@@ -26,7 +26,7 @@ import org.kireibpm.engine.exception.ServerAPIException;
 import org.kireibpm.engine.exception.UnknownAPITypeException;
 import org.kireibpm.engine.platform.LoginException;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.application.handler.DeployArtifactsHandler;
+import org.kireibpm.studio.application.handler.DeployArtifactsHandler;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;

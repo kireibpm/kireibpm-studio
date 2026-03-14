@@ -13,7 +13,7 @@ import jakarta.inject.Named;
 
 import org.apache.maven.model.Dependency;
 import org.apache.maven.model.Model;
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.core.BonitaProject;

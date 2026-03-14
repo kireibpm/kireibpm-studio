@@ -46,7 +46,7 @@
          </property>
          <property
                name="lifeCycleURI"
-               value="bundleclass://org.kireibpm.studio.application/org.bonitasoft.studio.application.LifeCycleManager">
+               value="bundleclass://org.kireibpm.studio.application/org.kireibpm.studio.application.LifeCycleManager">
          </property>
          
       </product>

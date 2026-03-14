@@ -29,7 +29,7 @@ import java.util.Properties;
 import org.apache.maven.model.Dependency;
 import org.apache.maven.project.MavenProject;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.application.views.BonitaProjectExplorer;
+import org.kireibpm.studio.application.views.BonitaProjectExplorer;
 import org.bonitasoft.studio.common.extension.properties.ExtensionPagePropertiesReader;
 import org.bonitasoft.studio.common.extension.properties.PagePropertyConstants;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;

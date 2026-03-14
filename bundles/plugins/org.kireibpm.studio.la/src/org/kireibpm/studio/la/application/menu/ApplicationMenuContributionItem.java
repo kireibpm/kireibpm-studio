@@ -46,7 +46,7 @@ public class ApplicationMenuContributionItem extends ContributionItem {
     @Override
     public void fill(Menu parent, int index) {
         var applicationMenuItem = new MenuItem(parent, SWT.CASCADE, index);
-        applicationMenuItem.setText(org.bonitasoft.studio.application.i18n.Messages.applicationDescriptor);
+        applicationMenuItem.setText(org.kireibpm.studio.application.i18n.Messages.applicationDescriptor);
         applicationMenuItem.setEnabled(isEnabled());
         applicationMenuItem.setImage(Pics.getImage(PicsConstants.application));
 

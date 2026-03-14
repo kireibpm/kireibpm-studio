@@ -18,7 +18,7 @@ import java.util.Collections;
 
 import jakarta.annotation.PostConstruct;
 
-import org.bonitasoft.studio.application.views.extension.card.ExtensionCard;
+import org.kireibpm.studio.application.views.extension.card.ExtensionCard;
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.repository.extension.ExtensionAction;
 import org.bonitasoft.studio.common.repository.extension.ExtensionActionRegistry;

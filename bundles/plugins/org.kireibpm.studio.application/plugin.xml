@@ -34,7 +34,7 @@
             thread="main"
             visible="true">
          <run
-               class="org.bonitasoft.studio.application.BonitaStudioApplication">
+               class="org.kireibpm.studio.application.BonitaStudioApplication">
          </run>
       </application>
    </extension>
@@ -448,7 +448,7 @@
             </visibleWhen>
          </command>
          <dynamic
-               class="org.bonitasoft.studio.application.ui.contribution.DeployArtifactsMenuContributionItem"
+               class="org.kireibpm.studio.application.ui.contribution.DeployArtifactsMenuContributionItem"
                id="org.kireibpm.studio.application.command.deployArtifacts">
             <visibleWhen
                   checkEnabled="false">
@@ -591,57 +591,57 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.SaveProcessAsCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.SaveProcessAsCommand"
             id="org.kireibpm.studio.application.command.saveAs"
             name="%saveAs_label">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenIntroCommandHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenIntroCommandHandler"
             id="org.kireibpm.studio.application.openIntroCommand"
             name="%openWelcomePage_label">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.ResetPerspectiveCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.ResetPerspectiveCommand"
             id="org.kireibpm.studio.application.resetWindowCommand"
             name="%resetPerspective_label">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.ShowHelpCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.ShowHelpCommand"
             id="org.kireibpm.studio.application.showHelp"
             name="%showHelp_label">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenConsoleCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenConsoleCommand"
             id="org.kireibpm.studio.application.openConsole"
             name="%openConsoleActionLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenApplicationCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenApplicationCommand"
             id="org.kireibpm.studio.application.openApplication"
             name="%openAppplicationActionLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenLogCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenLogCommand"
             id="org.kireibpm.studio.application.openLog"
             name="%openLog_commandLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.PrintCommandHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.PrintCommandHandler"
             id="org.kireibpm.studio.application.printCommand"
             name="%printLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenEngineLogCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenEngineLogCommand"
             id="org.kireibpm.studio.application.openEngineLog"
             name="%openEngineLog_commandLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.RefreshConnectorHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.RefreshConnectorHandler"
             id="org.kireibpm.studio.application.refreshconnectorcommand"
             name="%refreshConnectors_commandLabel">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.SwitchPaletteMode"
+            defaultHandler="org.kireibpm.studio.application.actions.SwitchPaletteMode"
             id="org.kireibpm.studio.application.switchPalette"
             name="switch palette">
          <commandParameter
@@ -651,32 +651,32 @@
          </commandParameter>
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.SwitchPaletteMode"
+            defaultHandler="org.kireibpm.studio.application.actions.SwitchPaletteMode"
             id="org.kireibpm.studio.application.paletteSimple"
             name="switch palette to simple">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.SwitchPaletteMode"
+            defaultHandler="org.kireibpm.studio.application.actions.SwitchPaletteMode"
             id="org.kireibpm.studio.application.paletteAdvanced"
             name="switch palette to advanced">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.coolbar.SmallCoolBarHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.coolbar.SmallCoolBarHandler"
             id="org.kireibpm.studio.application.smallCoolbar"
             name="%small">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.coolbar.NormalCoolBarHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.coolbar.NormalCoolBarHandler"
             id="org.kireibpm.studio.application.normalCoolbar"
             name="%normal">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.FullscreenHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.FullscreenHandler"
             id="org.kireibpm.studio.application.fullscreen"
             name="%fullscreen">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.RenameDiagramCommandHandler"
+            defaultHandler="org.kireibpm.studio.application.actions.RenameDiagramCommandHandler"
             id="org.kireibpm.studio.application.command.rename"
             name="Rename Command">
          <commandParameter
@@ -686,12 +686,12 @@
          </commandParameter>
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.handler.ImportArtifactsFromZipHandler"
+            defaultHandler="org.kireibpm.studio.application.handler.ImportArtifactsFromZipHandler"
             id="org.bonitasoft.studio.repository.importArtifacts"
             name="import artifacts">
       </command>
       <command
-            defaultHandler="org.bonitasoft.studio.application.actions.OpenUIDLogCommand"
+            defaultHandler="org.kireibpm.studio.application.actions.OpenUIDLogCommand"
             id="org.kireibpm.studio.application.openUidLog"
             name="%openUidLog">
       </command>
@@ -724,17 +724,17 @@
          name="%newWithWizard">
    </command>
    <command
-         defaultHandler="org.bonitasoft.studio.application.actions.FindHandler"
+         defaultHandler="org.kireibpm.studio.application.actions.FindHandler"
          id="org.kireibpm.studio.application.find.command"
          name="%findLabel">
    </command>
    <command
-         defaultHandler="org.bonitasoft.studio.application.actions.ShowOverviewHandler"
+         defaultHandler="org.kireibpm.studio.application.actions.ShowOverviewHandler"
          id="org.kireibpm.studio.application.showView.command"
          name="%showOverview_label">
    </command>
    <command
-         defaultHandler="org.bonitasoft.studio.application.handler.SwitchRepositoriesWorkspaceHandler"
+         defaultHandler="org.kireibpm.studio.application.handler.SwitchRepositoriesWorkspaceHandler"
          id="org.bonitasoft.studio.repository.switch"
          name="%Change_Repository">
    </command>
@@ -748,7 +748,7 @@
          point="org.eclipse.ui.views">
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.BonitaContentOutlineView"
+            class="org.kireibpm.studio.application.views.BonitaContentOutlineView"
             icon="icons/overview.png"
             id="org.bonitasoft.studio.views.overview"
             name="%overviewViewName"
@@ -756,7 +756,7 @@
       </view>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.process.BonitaGeneralProcessPropertiesView"
+            class="org.kireibpm.studio.application.views.process.BonitaGeneralProcessPropertiesView"
             icon="icons/details.png"
             id="org.bonitasoft.studio.views.properties.process.general"
             name="%General_process"
@@ -768,7 +768,7 @@
       </category>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.process.BonitaAppearencePropertiesView"
+            class="org.kireibpm.studio.application.views.process.BonitaAppearencePropertiesView"
             icon="icons/appearanceView.png"
             id="org.bonitasoft.studio.views.properties.process.appearance"
             name="%Appearance"
@@ -776,7 +776,7 @@
       </view>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.BonitaContentOutlineTreeView"
+            class="org.kireibpm.studio.application.views.BonitaContentOutlineTreeView"
             icon="icons/overview.png"
             id="org.bonitasoft.studio.views.overview.tree"
             name="%TreeOverView"
@@ -784,7 +784,7 @@
       </view>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.process.BonitaDataPropertiesView"
+            class="org.kireibpm.studio.application.views.process.BonitaDataPropertiesView"
             icon="icons/Picto_Studio_Data_16x16.png"
             id="org.bonitasoft.studio.views.properties.process.data"
             name="%Data"
@@ -792,7 +792,7 @@
       </view>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.process.BonitaExecutionPropertiesView"
+            class="org.kireibpm.studio.application.views.process.BonitaExecutionPropertiesView"
             icon="icons/Execution-D.png"
             id="org.bonitasoft.studio.views.properties.process.execution"
             name="%Execution"
@@ -800,7 +800,7 @@
       </view>
       <view
             category="org.kireibpm.studio.application.bonita"
-            class="org.bonitasoft.studio.application.views.BonitaProjectExplorer"
+            class="org.kireibpm.studio.application.views.BonitaProjectExplorer"
             icon="icons/bonitasoft-icon-16-16-transparent.png"
             id="org.kireibpm.studio.application.project.explorer"
             inject="true"
@@ -840,7 +840,7 @@
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.application.actions.UndoCommandHandler"
+            class="org.kireibpm.studio.application.actions.UndoCommandHandler"
             commandId="org.eclipse.ui.edit.undo">
          <enabledWhen>
             <reference
@@ -849,7 +849,7 @@
          </enabledWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.actions.RedoCommandHandler"
+            class="org.kireibpm.studio.application.actions.RedoCommandHandler"
             commandId="org.eclipse.ui.edit.redo">
          <enabledWhen>
             <reference
@@ -858,7 +858,7 @@
          </enabledWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.actions.SaveCommandHandler"
+            class="org.kireibpm.studio.application.actions.SaveCommandHandler"
             commandId="org.eclipse.ui.file.save">
          <activeWhen>
             <reference
@@ -867,7 +867,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.actions.RefreshHandler"
+            class="org.kireibpm.studio.application.actions.RefreshHandler"
             commandId="org.eclipse.ui.file.refresh">
          <activeWhen>
             <with
@@ -879,7 +879,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.actions.AboutDialogHandler"
+            class="org.kireibpm.studio.application.actions.AboutDialogHandler"
             commandId="org.eclipse.ui.help.aboutAction">
           <activeWhen>
              <and>
@@ -900,7 +900,7 @@
         </activeWhen>
     </handler>
       <handler
-            class="org.bonitasoft.studio.application.handler.RefreshProjectHandler"
+            class="org.kireibpm.studio.application.handler.RefreshProjectHandler"
             commandId="org.eclipse.ui.file.refresh">
             <activeWhen>
                <with
@@ -919,19 +919,19 @@
             </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.handler.OpenHandler"
+            class="org.kireibpm.studio.application.handler.OpenHandler"
             commandId="org.kireibpm.studio.application.open">
       </handler>
       <handler
-            class="org.bonitasoft.studio.application.handler.DeleteHandler"
+            class="org.kireibpm.studio.application.handler.DeleteHandler"
             commandId="org.eclipse.ui.edit.delete">
 	  </handler>
 	  <handler
-            class="org.bonitasoft.studio.application.handler.DeployHandler"
+            class="org.kireibpm.studio.application.handler.DeployHandler"
             commandId="org.bonitasoft.studio.deployCommand">
       </handler>
    <handler
-         class="org.bonitasoft.studio.application.handler.RenameHandler"
+         class="org.kireibpm.studio.application.handler.RenameHandler"
          commandId="org.bonitasoft.studio.renameCommand">
    </handler>
    </extension>
@@ -1090,14 +1090,14 @@
    <extension
          point="org.bonitasoft.studio.common.ui.poststartup">
       <contribution
-            class="org.bonitasoft.studio.application.contribution.CheckJavaVersionPostStartupContribution">
+            class="org.kireibpm.studio.application.contribution.CheckJavaVersionPostStartupContribution">
       </contribution>
    </extension>
    <extension
          id="id1"
          point="org.eclipse.equinox.security.secureStorage">
       <provider
-            class="org.bonitasoft.studio.application.security.BonitaStudioPasswordProvider"
+            class="org.kireibpm.studio.application.security.BonitaStudioPasswordProvider"
             description="Bonita Studio default password provider"
             priority="10">
       </provider>
@@ -1185,7 +1185,7 @@
             id="org.kireibpm.studio.application.refreshAction"
             targetID="#TextEditorContext">
          <action
-               class="org.bonitasoft.studio.application.actions.EditorRefreshActionDelegate"
+               class="org.kireibpm.studio.application.actions.EditorRefreshActionDelegate"
                icon="icons/refresh.png"
                id="org.kireibpm.studio.application.refreshAction"
                label="%Refresh"
@@ -1196,46 +1196,46 @@
    <extension
          point="org.bonitasoft.studio.common.ui.coolbarContributionItem">
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.NewCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.NewCoolbarItem"
             priority="0"
             toolbarPosition="0">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.ProjectOverviewCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.ProjectOverviewCoolbarItem"
             priority="0"
             toolbarPosition="2">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.DeployCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.DeployCoolbarItem"
             toolbarPosition="3">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.SaveCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.SaveCoolbarItem"
             priority="0"
             toolbarPosition="6">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.SeparatorCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.SeparatorCoolbarItem"
             priority="0"
             toolbarPosition="10">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.SeparatorCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.SeparatorCoolbarItem"
             priority="0"
             toolbarPosition="13">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.SeparatorCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.SeparatorCoolbarItem"
             priority="0"
             toolbarPosition="16">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.PreferenceCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.PreferenceCoolbarItem"
             priority="0"
             toolbarPosition="18">
       </coolbarItem>
       <coolbarItem
-            class="org.bonitasoft.studio.application.coolbar.HelpCoolbarItem"
+            class="org.kireibpm.studio.application.coolbar.HelpCoolbarItem"
             priority="0"
             toolbarPosition="19">
       </coolbarItem>
@@ -1243,10 +1243,10 @@
    <extension
          point="org.eclipse.ui.startup">
       <startup
-            class="org.bonitasoft.studio.application.BonitaStudioWorkbenchAdvisor">
+            class="org.kireibpm.studio.application.BonitaStudioWorkbenchAdvisor">
       </startup>
       <startup
-            class="org.bonitasoft.studio.application.maven.CheckMavenConfigurationStartup">
+            class="org.kireibpm.studio.application.maven.CheckMavenConfigurationStartup">
       </startup>
    </extension>
    <extension
@@ -1264,7 +1264,7 @@
       <processor
             apply="always"
             beforefragment="false"
-            class="org.bonitasoft.studio.application.RemoveQuickAccessProcessor">
+            class="org.kireibpm.studio.application.RemoveQuickAccessProcessor">
       </processor>
       <fragment
             uri="fragment.e4xmi">
@@ -1374,9 +1374,9 @@
          point="org.eclipse.ui.navigator.navigatorContent">
       <navigatorContent
             activeByDefault="true"
-            contentProvider="org.bonitasoft.studio.application.views.provider.BonitaExplorerContentProvider"
+            contentProvider="org.kireibpm.studio.application.views.provider.BonitaExplorerContentProvider"
             id="org.kireibpm.studio.application.navigatorContent"
-            labelProvider="org.bonitasoft.studio.application.views.provider.BonitaExplorerLabelProvider"
+            labelProvider="org.kireibpm.studio.application.views.provider.BonitaExplorerLabelProvider"
             name="Bonita Project Explorer Content"
             priority="highest">
          <triggerPoints>
@@ -1399,11 +1399,11 @@
                 </or>
             </possibleChildren> 
          <actionProvider
-               class="org.bonitasoft.studio.application.views.provider.CustomOpenActionProvider"
+               class="org.kireibpm.studio.application.views.provider.CustomOpenActionProvider"
                id="org.kireibpm.studio.application.views.OpenActionProvider">
          </actionProvider>
          <commonSorter
-               class="org.bonitasoft.studio.application.views.ProjectExplorerViewerComparator"
+               class="org.kireibpm.studio.application.views.ProjectExplorerViewerComparator"
                id="org.eclipse.ui.navigator.resources.sorters.defaultSorter">
          </commonSorter>
          <actionProvider
@@ -1452,7 +1452,7 @@
       </navigatorContent>
       <commonFilter
             activeByDefault="true"
-            class="org.bonitasoft.studio.application.views.filters.ProvidedContentFilter"
+            class="org.kireibpm.studio.application.views.filters.ProvidedContentFilter"
             description="Artifacts that are provided by Bonita and should nor be edited"
             id="org.kireibpm.studio.application.project.explorer.filters.providedContent"
             name="Provided content"
@@ -1460,14 +1460,14 @@
       </commonFilter>
       <commonFilter
             activeByDefault="true"
-            class="org.bonitasoft.studio.application.views.filters.HideTopLevelProjectIfNested"
+            class="org.kireibpm.studio.application.views.filters.HideTopLevelProjectIfNested"
             description="When a project is shown as nested under its container, hide the view of the project as immediate child of workspace or working set"
             id="org.kireibpm.studio.application.HideTopLevelProjectIfNested"
             name="Nested Projects: hide top-level project if shown as nested">
       </commonFilter>
       <commonFilter
             activeByDefault="true"
-            class="org.bonitasoft.studio.application.views.filters.HideFolderWhenProjectIsShownAsNested"
+            class="org.kireibpm.studio.application.views.filters.HideFolderWhenProjectIsShownAsNested"
             description="When a project is shown as nested under its container, folder is hidden to show only the corresponding project."
             id="org.kireibpm.studio.application.HideFolderWhenProjectIsShownAsNested"
             name="Nested Projects: hide folders when project is shown as nested"
@@ -1475,19 +1475,19 @@
       </commonFilter>
       <commonFilter
             activeByDefault="true"
-            class="org.bonitasoft.studio.application.views.filters.HideEmptyRepository"
+            class="org.kireibpm.studio.application.views.filters.HideEmptyRepository"
             id="org.kireibpm.studio.application.hideEmptyFolders"
             name="Hide empty repository"
             visibleInUI="true">
       </commonFilter>
       <commonFilter
             activeByDefault="true"
-            class="org.bonitasoft.studio.application.views.filters.HideClasspathContainer"
+            class="org.kireibpm.studio.application.views.filters.HideClasspathContainer"
             id="org.kireibpm.studio.application.hideClasspathContainers"
             name="Hide classpath containers">
       </commonFilter>
       <actionProvider
-            class="org.bonitasoft.studio.application.actions.ProjectActionProvider"
+            class="org.kireibpm.studio.application.actions.ProjectActionProvider"
             id="org.bonitasoft.studio.team.actionProvider">
          <enablement></enablement>
       </actionProvider>
@@ -1495,7 +1495,7 @@
    <extension
          point="org.eclipse.ui.navigator.linkHelper">
       <linkHelper
-            class="org.bonitasoft.studio.application.views.ExtendendResourceLinkHelper"
+            class="org.kireibpm.studio.application.views.ExtendendResourceLinkHelper"
             id="org.kireibpm.studio.application.extendedResourceLinkHelper">
          <editorInputEnablement>
             <instanceof
@@ -1511,14 +1511,14 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.application.property.tester.BonitaProjectPropertyTester"
+            class="org.kireibpm.studio.application.property.tester.BonitaProjectPropertyTester"
             id="org.kireibpm.studio.application.project.propertyTester"
             namespace="org.kireibpm.studio.application"
             properties="isBonitaProject,isBonitaStoreContainer,isContainer,isBonitaProjectActive"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
       <propertyTester
-            class="org.bonitasoft.studio.application.property.tester.GroovySrcPropertyTester"
+            class="org.kireibpm.studio.application.property.tester.GroovySrcPropertyTester"
             id="org.bonitasoft.studio.groovy.ui.GroovySrcPropertyTester"
             namespace="org.bonitasoft.studio.groovy.ui"
             properties="isGroovySrcFolder"
@@ -1528,28 +1528,28 @@
    <extension
          point="org.eclipse.ui.perspectives">
       <perspective
-            class="org.bonitasoft.studio.application.perspective.PerspectiveJavaFactory"
+            class="org.kireibpm.studio.application.perspective.PerspectiveJavaFactory"
             id="org.bonitasoft.studio.perspective.java"
             name="Java Perspective">
       </perspective>
       <perspective
-            class="org.bonitasoft.studio.application.perspective.WelcomePagePerspectiveFactory"
+            class="org.kireibpm.studio.application.perspective.WelcomePagePerspectiveFactory"
             id="org.bonitasoft.studio.perspective.welcomePage"
             name="No editor opened perspective">
       </perspective>
       <perspective
-            class="org.bonitasoft.studio.application.perspective.TextEditorPerspectiveFactory"
+            class="org.kireibpm.studio.application.perspective.TextEditorPerspectiveFactory"
             id="org.bonitasoft.studio.perspective.textEditor"
             name="Text Perspective">
       </perspective>
       <perspective
-            class="org.bonitasoft.studio.application.views.overview.ProjectOverviewPerspective"
+            class="org.kireibpm.studio.application.views.overview.ProjectOverviewPerspective"
             fixed="true"
             id="org.kireibpm.studio.application.extension.perspective"
             name="%projectExtensionPerspective">
       </perspective>
       <perspective
-            class="org.bonitasoft.studio.application.perspective.ComparePerspectiveFactory"
+            class="org.kireibpm.studio.application.perspective.ComparePerspectiveFactory"
             id="org.bonitasoft.studio.perspective.compare"
             name="Comapre perspective">
       </perspective>
@@ -1644,7 +1644,7 @@
    <extension
          point="org.eclipse.ui.editors">
       <editor
-            class="org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorPart"
+            class="org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart"
             default="false"
             id="org.kireibpm.studio.application.dashboard.editor"
             name="%projectOverviewView">
@@ -1654,7 +1654,7 @@
          point="org.eclipse.ui.preferencePages">
       <page
             category="org.kireibpm.studio.preferences.pages.BPM"
-            class="org.bonitasoft.studio.application.maven.preference.MavenPreferencePage"
+            class="org.kireibpm.studio.application.maven.preference.MavenPreferencePage"
             id="org.kireibpm.studio.preferences.maven"
             name="Maven">
          <keywordReference
@@ -1672,7 +1672,7 @@
       <extension
          point="org.bonitasoft.studio.common.ui.dashboardContribution">
       <dashboardContribution
-            class="org.bonitasoft.studio.application.views.overview.DiagramOverviewContribution">
+            class="org.kireibpm.studio.application.views.overview.DiagramOverviewContribution">
       </dashboardContribution>
    </extension>
       <extension
@@ -1697,36 +1697,36 @@
       <extension
             point="org.eclipse.core.runtime.adapters">
          <factory
-               adaptableType="org.bonitasoft.studio.application.ui.control.model.Artifact"
-               class="org.bonitasoft.studio.application.ui.control.model.DisplayableAdapterFactory">
+               adaptableType="org.kireibpm.studio.application.ui.control.model.Artifact"
+               class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
                   type="org.bonitasoft.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
                adaptableType="org.bonitasoft.studio.common.repository.model.IRepositoryFileStore"
-               class="org.bonitasoft.studio.application.ui.control.model.DisplayableAdapterFactory">
+               class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
                   type="org.bonitasoft.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
                adaptableType="org.bonitasoft.studio.common.repository.model.IRepositoryStore"
-               class="org.bonitasoft.studio.application.ui.control.model.DisplayableAdapterFactory">
+               class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
                   type="org.bonitasoft.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
                adaptableType="org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableModel"
-               class="org.bonitasoft.studio.application.ui.control.model.DisplayableAdapterFactory">
+               class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
                   type="org.bonitasoft.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
                adaptableType="org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit"
-               class="org.bonitasoft.studio.application.ui.control.model.DisplayableAdapterFactory">
+               class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
                   type="org.bonitasoft.studio.common.ui.IDisplayable">
             </adapter>
@@ -1773,7 +1773,7 @@
       <extension
             point="org.kireibpm.studio.preferences.preferenceFieldEditorContribution">
          <fieldEditor
-               class="org.bonitasoft.studio.application.maven.preference.TestMavenConnectionPreferenceContribution">
+               class="org.kireibpm.studio.application.maven.preference.TestMavenConnectionPreferenceContribution">
          </fieldEditor>
       </extension>
 

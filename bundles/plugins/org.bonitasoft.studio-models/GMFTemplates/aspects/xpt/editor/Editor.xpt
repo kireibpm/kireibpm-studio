@@ -589,7 +589,7 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
 
 						org.eclipse.ui.handlers.IHandlerService handlerService = (org.eclipse.ui.handlers.IHandlerService) PlatformUI.getWorkbench().getService(org.eclipse.ui.handlers.IHandlerService.class);
 						org.eclipse.ui.commands.ICommandService commandService = (org.eclipse.ui.commands.ICommandService) PlatformUI.getWorkbench().getService(org.eclipse.ui.commands.ICommandService.class);
-						org.eclipse.core.commands.Command switchCommand = commandService.getCommand("org.bonitasoft.studio.application.switchPalette");
+						org.eclipse.core.commands.Command switchCommand = commandService.getCommand("org.kireibpm.studio.application.switchPalette");
 						org.eclipse.core.commands.ExecutionEvent executionEvent = new org.eclipse.core.commands.ExecutionEvent(switchCommand, java.util.Collections.EMPTY_MAP, null, handlerService.getClass());
 						try {
 							switchCommand.executeWithChecks(executionEvent);

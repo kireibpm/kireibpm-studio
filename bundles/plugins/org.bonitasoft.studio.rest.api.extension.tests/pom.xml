@@ -25,7 +25,7 @@
                         <useUIThread>true</useUIThread>
                         <argLine>-Dbonita.noregister=1 -Dbonita.studio.skipReleaseNote</argLine>
                         <!-- We need these bindings to avoid DI exceptions 'Unable to create class' -->
-                        <appArgLine>-lifeCycleURI bundleclass://org.kireibpm.studio.application/org.bonitasoft.studio.application.LifeCycleManager</appArgLine>
+                        <appArgLine>-lifeCycleURI bundleclass://org.kireibpm.studio.application/org.kireibpm.studio.application.LifeCycleManager</appArgLine>
                     </configuration>
                 </plugin>
             </plugins>

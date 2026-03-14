@@ -18,8 +18,8 @@ import java.util.Collections;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.application.views.extension.card.zoom.ZoomListener;
-import org.bonitasoft.studio.application.views.overview.AbstractOverviewZoomControl;
+import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
+import org.kireibpm.studio.application.views.overview.AbstractOverviewZoomControl;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.extension.OverviewContribution;

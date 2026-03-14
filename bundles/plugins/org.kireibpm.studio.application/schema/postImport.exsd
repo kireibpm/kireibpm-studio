@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.application.contribution.IPostImportContribution"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.application.contribution.IPostImportContribution"/>
                </appinfo>
             </annotation>
          </attribute>

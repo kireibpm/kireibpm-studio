@@ -17,7 +17,7 @@ package org.kireibpm.studio.la.application.ui.editor.contribution;
 import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 
-import org.bonitasoft.studio.application.handler.DeployArtifactsHandler;
+import org.kireibpm.studio.application.handler.DeployArtifactsHandler;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.model.DependencyResolver;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;

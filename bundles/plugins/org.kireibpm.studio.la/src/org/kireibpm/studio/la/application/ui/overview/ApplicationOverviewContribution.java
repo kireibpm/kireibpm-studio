@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.la.application.ui.overview;
 
-import org.bonitasoft.studio.application.views.extension.card.zoom.ZoomListener;
-import org.bonitasoft.studio.application.views.extension.card.zoom.Zoomable;
+import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
+import org.kireibpm.studio.application.views.extension.card.zoom.Zoomable;
 import org.bonitasoft.studio.common.RedirectURLBuilder;
 import org.bonitasoft.studio.common.extension.OverviewContribution;
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;

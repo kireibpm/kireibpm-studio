@@ -120,13 +120,13 @@ public class BuildCustomPageProjectPage extends WizardPage {
         buttonComposite.setLayoutData(GridDataFactory.fillDefaults().create());
 
         new ButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.application.i18n.Messages.selectAll)
+                .withLabel(org.kireibpm.studio.application.i18n.Messages.selectAll)
                 .fill()
                 .onClick(e -> selectedFileStores.addAll(repositoryStore.getChildren()))
                 .createIn(buttonComposite);
 
         new ButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.application.i18n.Messages.selectNone)
+                .withLabel(org.kireibpm.studio.application.i18n.Messages.selectNone)
                 .fill()
                 .onClick(e -> selectedFileStores.clear())
                 .createIn(buttonComposite);

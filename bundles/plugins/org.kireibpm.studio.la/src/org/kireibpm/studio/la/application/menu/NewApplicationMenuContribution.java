@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.la.application.menu;
 
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
