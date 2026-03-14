@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.rest.api.extension.core.validation;
 
 import static com.google.common.collect.Lists.newArrayList;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
 
 import java.util.List;
 import java.util.Objects;

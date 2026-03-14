@@ -7,6 +7,6 @@
     </elements>
   </fragments>
   <fragments xsi:type="fragment:StringModelFragment" xmi:id="_uNoJoNQuEeafpJHNDSpq0Q" featurename="handlers" parentElementId="org.eclipse.e4.legacy.ide.application">
-    <elements xsi:type="commands:Handler" xmi:id="_2pLZoNQuEeafpJHNDSpq0Q" elementId="org.kireibpm.studio.importer.bos.handler" contributionURI="bundleclass://org.kireibpm.studio.importer.bos/org.bonitasoft.studio.importer.bos.handler.ImportBosHandler" command="_onx7cNQuEeafpJHNDSpq0Q"/>
+    <elements xsi:type="commands:Handler" xmi:id="_2pLZoNQuEeafpJHNDSpq0Q" elementId="org.kireibpm.studio.importer.bos.handler" contributionURI="bundleclass://org.kireibpm.studio.importer.bos/org.kireibpm.studio.importer.bos.handler.ImportBosHandler" command="_onx7cNQuEeafpJHNDSpq0Q"/>
   </fragments>
 </fragment:ModelFragments>

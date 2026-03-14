@@ -19,10 +19,10 @@ import static com.google.common.collect.Iterables.filter;
 
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.importer.bos.operation.ImportBosArchiveOperation;
-import org.bonitasoft.studio.importer.bos.status.ImportBosArchiveStatusBuilder;
-import org.bonitasoft.studio.importer.bos.validator.BosImporterStatusProvider;
-import org.bonitasoft.studio.importer.bos.validator.ValidationException;
+import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
+import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;
+import org.kireibpm.studio.importer.bos.validator.BosImporterStatusProvider;
+import org.kireibpm.studio.importer.bos.validator.ValidationException;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.rest.api.extension.core.repository.RestAPIExtensionFileStore;
 import org.eclipse.core.runtime.CoreException;

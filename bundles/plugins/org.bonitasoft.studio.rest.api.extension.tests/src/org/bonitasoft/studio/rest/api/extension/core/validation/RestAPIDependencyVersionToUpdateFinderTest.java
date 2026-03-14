@@ -1,7 +1,7 @@
 package org.bonitasoft.studio.rest.api.extension.core.validation;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.doReturn;
@@ -17,7 +17,7 @@ import java.util.Properties;
 
 import org.apache.maven.project.MavenProject;
 import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator;
+import org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator;
 import org.bonitasoft.studio.maven.builder.validator.DependencyToUpdate;
 import org.bonitasoft.studio.maven.builder.validator.Location;
 import org.bonitasoft.studio.maven.builder.validator.LocationResolver;

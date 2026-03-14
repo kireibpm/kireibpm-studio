@@ -3,17 +3,17 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Bar Import plugin
 Bundle-SymbolicName: org.kireibpm.studio.importer.bos;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.importer.bos.BosArchiveImporterPlugin
+Bundle-Activator: org.kireibpm.studio.importer.bos.BosArchiveImporterPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.importer.bos.factory,
- org.bonitasoft.studio.importer.bos.i18n,
- org.bonitasoft.studio.importer.bos.handler,
- org.bonitasoft.studio.importer.bos.model,
- org.bonitasoft.studio.importer.bos.operation,
- org.bonitasoft.studio.importer.bos.status,
- org.bonitasoft.studio.importer.bos.validator,
- org.bonitasoft.studio.importer.bos.wizard
+Export-Package: org.kireibpm.studio.importer.bos.factory,
+ org.kireibpm.studio.importer.bos.i18n,
+ org.kireibpm.studio.importer.bos.handler,
+ org.kireibpm.studio.importer.bos.model,
+ org.kireibpm.studio.importer.bos.operation,
+ org.kireibpm.studio.importer.bos.status,
+ org.kireibpm.studio.importer.bos.validator,
+ org.kireibpm.studio.importer.bos.wizard
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.bonitasoft.studio.importer,

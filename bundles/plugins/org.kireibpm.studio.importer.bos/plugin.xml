@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin>
 
-      <extension-point id="validator" name="org.kireibpm.studio.importer.bos.validator" schema="schema/org.bonitasoft.studio.importer.bos.validator.exsd"/>
+      <extension-point id="validator" name="org.kireibpm.studio.importer.bos.validator" schema="schema/org.kireibpm.studio.importer.bos.validator.exsd"/>
 
    <extension
          point="org.kireibpm.studio.importer.bos.validator">
       <bosImporterValidator
-            class="org.bonitasoft.studio.importer.bos.validator.DiagramValidator">
+            class="org.kireibpm.studio.importer.bos.validator.DiagramValidator">
       </bosImporterValidator>
        <bosImporterValidator
-            class="org.bonitasoft.studio.importer.bos.validator.BDMBosImporterStatusProvider">
+            class="org.kireibpm.studio.importer.bos.validator.BDMBosImporterStatusProvider">
       </bosImporterValidator>
    </extension>
    <extension
@@ -29,8 +29,8 @@
   <extension
         point="org.eclipse.core.runtime.adapters">
      <factory
-           adaptableType="org.bonitasoft.studio.importer.bos.model.AbstractImportModel"
-           class="org.bonitasoft.studio.importer.bos.internal.DisplayableAdapterFactory">
+           adaptableType="org.kireibpm.studio.importer.bos.model.AbstractImportModel"
+           class="org.kireibpm.studio.importer.bos.internal.DisplayableAdapterFactory">
         <adapter
               type="org.bonitasoft.studio.common.ui.IDisplayable">
         </adapter>

@@ -8,14 +8,14 @@
  *******************************************************************************/
 package org.bonitasoft.studio.rest.api.extension.core.validation;
 
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_RELEASE_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_SOURCE_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_TARGET_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_ALL_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_BATCH_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_COMPILER_STATUS_CODE;
-import static org.bonitasoft.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_MAVEN_COMPILER_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_BONITA_DEPENDENCY_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_RELEASE_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_SOURCE_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_COMPILER_TARGET_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_ALL_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_BATCH_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_GROOVY_COMPILER_STATUS_CODE;
+import static org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator.REST_API_JAVA_11_MAVEN_COMPILER_STATUS_CODE;
 
 import java.util.ArrayList;
 import java.util.List;
