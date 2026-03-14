@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Support for XML data
 Bundle-SymbolicName: org.kireibpm.studio.xml;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.xml.XMLPlugin
+Bundle-Activator: org.kireibpm.studio.xml.XMLPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -24,7 +24,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.core.databinding.property
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.xml.api,org.bonitasoft.studio.xm
- l.repository,org.bonitasoft.studio.xml.ui
+Export-Package: org.kireibpm.studio.xml.api,org.kireibpm.studio.xml.re
+ pository,org.kireibpm.studio.xml.ui
 Import-Package: org.eclipse.wst.xml.core.internal,
  org.eclipse.wst.xml.core.internal.catalog.provisional

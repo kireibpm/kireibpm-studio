@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.ui;
+package org.kireibpm.studio.xml.ui;
 
 import java.util.Collections;
 import java.util.HashSet;
@@ -28,7 +28,7 @@ import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.xml.Messages;
+import org.kireibpm.studio.xml.Messages;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.swt.graphics.Image;
 

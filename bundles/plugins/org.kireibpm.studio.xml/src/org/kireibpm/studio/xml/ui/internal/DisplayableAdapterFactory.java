@@ -12,14 +12,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.ui.internal;
+package org.kireibpm.studio.xml.ui.internal;
 
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.xml.Messages;
-import org.bonitasoft.studio.xml.repository.XSDFileStore;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.Messages;
+import org.kireibpm.studio.xml.repository.XSDFileStore;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
 import org.eclipse.core.runtime.IAdapterFactory;
 import org.eclipse.jface.viewers.StyledString;
 import org.eclipse.swt.graphics.Image;

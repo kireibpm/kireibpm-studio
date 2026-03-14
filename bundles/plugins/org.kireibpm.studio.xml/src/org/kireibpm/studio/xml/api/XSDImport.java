@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.api;
+package org.kireibpm.studio.xml.api;
 
 import java.io.File;
 import java.io.IOException;
@@ -25,14 +25,14 @@ import org.bonitasoft.studio.common.api.BonitaAPI;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
 import org.eclipse.emf.common.util.URI;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.xsd.XSDSchema;
 import org.eclipse.xsd.util.XSDResourceFactoryImpl;
 
 /**
- * @author Aurélien
+ * @author Aurï¿½lien
  *
  */
 public class XSDImport {

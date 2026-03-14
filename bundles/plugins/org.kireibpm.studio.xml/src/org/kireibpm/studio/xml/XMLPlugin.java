@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.xml;
+package org.kireibpm.studio.xml;
 
 import org.eclipse.ui.plugin.AbstractUIPlugin;
 import org.osgi.framework.BundleContext;

@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.ui;
+package org.kireibpm.studio.xml.ui;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -22,10 +22,10 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.xml.Messages;
-import org.bonitasoft.studio.xml.api.XSDImport;
-import org.bonitasoft.studio.xml.repository.XSDFileStore;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.Messages;
+import org.kireibpm.studio.xml.api.XSDImport;
+import org.kireibpm.studio.xml.repository.XSDFileStore;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
 import org.eclipse.jface.dialogs.Dialog;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.events.ModifyEvent;

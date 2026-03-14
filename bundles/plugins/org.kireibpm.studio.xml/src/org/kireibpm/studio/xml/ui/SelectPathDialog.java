@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.ui;
+package org.kireibpm.studio.xml.ui;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -23,9 +23,9 @@ import java.util.List;
 import org.bonitasoft.studio.common.BonitaConstants;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.bpm.model.process.XMLData;
-import org.bonitasoft.studio.xml.Messages;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
-import org.bonitasoft.studio.xml.ui.XSDContentProvider.Append;
+import org.kireibpm.studio.xml.Messages;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.ui.XSDContentProvider.Append;
 import org.eclipse.jface.dialogs.Dialog;
 import org.eclipse.jface.viewers.DecoratingLabelProvider;
 import org.eclipse.jface.viewers.ISelectionChangedListener;

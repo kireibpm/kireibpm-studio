@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.repository;
+package org.kireibpm.studio.xml.repository;
 
 import java.io.File;
 import java.util.Collections;
@@ -25,8 +25,8 @@ import org.bonitasoft.studio.common.repository.core.migration.report.MigrationRe
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
-import org.bonitasoft.studio.xml.Messages;
-import org.bonitasoft.studio.xml.XMLPlugin;
+import org.kireibpm.studio.xml.Messages;
+import org.kireibpm.studio.xml.XMLPlugin;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

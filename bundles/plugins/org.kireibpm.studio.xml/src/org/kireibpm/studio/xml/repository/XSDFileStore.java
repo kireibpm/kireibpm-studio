@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.repository;
+package org.kireibpm.studio.xml.repository;
 
 import java.io.IOException;
 import java.util.ArrayList;

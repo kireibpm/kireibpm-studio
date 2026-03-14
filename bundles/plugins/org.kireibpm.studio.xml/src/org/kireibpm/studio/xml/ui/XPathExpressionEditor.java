@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.ui;
+package org.kireibpm.studio.xml.ui;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -37,10 +37,10 @@ import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.studio.expression.editor.provider.SelectionAwareExpressionEditor;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.xml.Messages;
-import org.bonitasoft.studio.xml.api.XPathReturnType;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
-import org.bonitasoft.studio.xml.ui.XSDContentProvider.Append;
+import org.kireibpm.studio.xml.Messages;
+import org.kireibpm.studio.xml.api.XPathReturnType;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.ui.XSDContentProvider.Append;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.conversion.IConverter;

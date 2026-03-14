@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.xml.export;
+package org.kireibpm.studio.xml.export;
 
 import java.util.HashSet;
 import java.util.List;
@@ -27,8 +27,8 @@ import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.XMLData;
-import org.bonitasoft.studio.xml.repository.XSDFileStore;
-import org.bonitasoft.studio.xml.repository.XSDRepositoryStore;
+import org.kireibpm.studio.xml.repository.XSDFileStore;
+import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
 import org.eclipse.emf.ecore.EObject;
 
 /**

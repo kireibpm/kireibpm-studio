@@ -15,14 +15,14 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.xml.api;
+package org.kireibpm.studio.xml.api;
 
 import org.eclipse.xsd.XSDAttributeDeclaration;
 import org.eclipse.xsd.XSDElementDeclaration;
 import org.w3c.dom.NodeList;
 
 /**
- *@Author Aurélie Zara
+ *@Author Aurï¿½lie Zara
  *
  *
  */
