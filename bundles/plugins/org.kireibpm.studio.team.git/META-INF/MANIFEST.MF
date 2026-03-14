@@ -3,10 +3,10 @@ Bundle-ManifestVersion: 2
 Bundle-Name: GIT Team Plugin
 Bundle-SymbolicName: org.kireibpm.studio.team.git;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.team.git.TeamGitPlugin
+Bundle-Activator: org.kireibpm.studio.team.git.TeamGitPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.team.git.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework.ex"
+Export-Package: org.kireibpm.studio.team.git.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework.ex"
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.egit.ui,

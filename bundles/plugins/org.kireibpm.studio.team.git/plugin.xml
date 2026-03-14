@@ -41,7 +41,7 @@
             properties="isProjectNotShared"
             namespace="org.kireibpm.studio.team.git"
             type="org.eclipse.core.resources.IProject"
-            class="org.bonitasoft.studio.team.git.ProjectNotSharedPropertyTester"
+            class="org.kireibpm.studio.team.git.ProjectNotSharedPropertyTester"
             id="org.kireibpm.studio.team.git.projectNotSharedPropertyTester">
       </propertyTester>
    </extension>
@@ -55,18 +55,18 @@
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.team.git.core.ShareGitProject"
+            class="org.kireibpm.studio.team.git.core.ShareGitProject"
             commandId="org.kireibpm.studio.team.git.command.share">
       </handler>
       <handler
-            class="org.bonitasoft.studio.team.git.core.CloneGitProject"
+            class="org.kireibpm.studio.team.git.core.CloneGitProject"
             commandId="org.kireibpm.studio.team.git.command.clone">
       </handler>
    </extension>
    <extension
          point="org.eclipse.core.runtime.preferences">
       <initializer
-            class="org.bonitasoft.studio.team.git.PreferenceInitializer">
+            class="org.kireibpm.studio.team.git.PreferenceInitializer">
       </initializer>
    </extension>
    <extension
@@ -82,7 +82,7 @@
   icons/cloneGit.png </extension>
    <extension point="org.bonitasoft.studio.common.ui.coolbarContributionItem">
       <coolbarItem
-            class="org.bonitasoft.studio.team.git.ui.GitCoolbarItem"
+            class="org.kireibpm.studio.team.git.ui.GitCoolbarItem"
             priority="0"
             toolbarPosition="4">
       </coolbarItem>
@@ -91,9 +91,9 @@
          point="org.eclipse.core.runtime.adapters">
       <factory
             adaptableType="org.bonitasoft.studio.team.repository.Repository"
-            class="org.bonitasoft.studio.team.git.validation.RepositoryValidationAdapterFactory">
+            class="org.kireibpm.studio.team.git.validation.RepositoryValidationAdapterFactory">
          <adapter
-               type="org.bonitasoft.studio.team.git.validation.RepositoryValidator">
+               type="org.kireibpm.studio.team.git.validation.RepositoryValidator">
          </adapter>
          <adapter
                type="org.bonitasoft.studio.common.core.IRunnableWithStatus">
@@ -118,11 +118,11 @@
          point="org.eclipse.ui.ide.markerResolution">
       <markerResolutionGenerator
             markerType="org.kireibpm.studio.team.git.validation.committedIgnoredMarker"
-            class="org.bonitasoft.studio.team.git.ui.CommittedIgnoredResolutionGenerator">
+            class="org.kireibpm.studio.team.git.ui.CommittedIgnoredResolutionGenerator">
       </markerResolutionGenerator>
       <markerResolutionGenerator
             markerType="org.kireibpm.studio.team.git.validation.ignoreNotAlignedMarker"
-            class="org.bonitasoft.studio.team.git.ui.IgnoredNotAlignedResolutionGenerator">
+            class="org.kireibpm.studio.team.git.ui.IgnoredNotAlignedResolutionGenerator">
       </markerResolutionGenerator>
    </extension>
 
