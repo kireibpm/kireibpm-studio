@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.uipath.page;
+package org.kireibpm.studio.connector.wizard.uipath.page;
 
 import java.util.Objects;
 
@@ -28,8 +28,8 @@ import org.bonitasoft.studio.common.ui.widgets.CustomStackLayout;
 import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurationSupport;
 import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
-import org.bonitasoft.studio.connector.wizard.uipath.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.uipath.switchBuilder.UIPathPageComponentSwitchBuilder;
+import org.kireibpm.studio.connector.wizard.uipath.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.uipath.switchBuilder.UIPathPageComponentSwitchBuilder;
 import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.IConverter;

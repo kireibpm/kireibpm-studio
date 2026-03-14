@@ -12,18 +12,18 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.uipath.switchBuilder;
+package org.kireibpm.studio.connector.wizard.uipath.switchBuilder;
 
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Text;
-import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
+import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.ecore.EObject;
