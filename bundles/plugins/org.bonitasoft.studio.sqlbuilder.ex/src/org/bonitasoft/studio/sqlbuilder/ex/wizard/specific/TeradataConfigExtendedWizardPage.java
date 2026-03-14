@@ -20,7 +20,7 @@ package org.bonitasoft.studio.sqlbuilder.ex.wizard.specific;
 
 import java.io.UnsupportedEncodingException;
 
-import org.bonitasoft.studio.datatools.ConnectionProfileUtil;
+import org.kireibpm.studio.datatools.ConnectionProfileUtil;
 import org.bonitasoft.studio.sqlbuilder.ex.wizard.AbstractConnectDBWizardWizardPage;
 import org.eclipse.datatools.connectivity.ConnectionProfileException;
 import org.eclipse.datatools.connectivity.IConnectionProfile;

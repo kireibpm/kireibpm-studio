@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Datatools plugin
 Bundle-SymbolicName: org.kireibpm.studio.datatools
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.datatools.DatatoolsPlugin
+Bundle-Activator: org.kireibpm.studio.datatools.DatatoolsPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -29,6 +29,6 @@ Require-Bundle: org.eclipse.ui,
  assertj-core;resolution:=optional
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.datatools,
- org.bonitasoft.studio.datatools.i18n;x-friends:="org.bonitasoft.studio.tests.ex,org.bonitasoft.studio.swtbot.framework.ex",
- org.bonitasoft.studio.datatools.ui
+Export-Package: org.kireibpm.studio.datatools,
+ org.kireibpm.studio.datatools.i18n;x-friends:="org.bonitasoft.studio.tests.ex,org.bonitasoft.studio.swtbot.framework.ex",
+ org.kireibpm.studio.datatools.ui

@@ -35,7 +35,7 @@ import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
-import org.bonitasoft.studio.datatools.ConnectionProfileUtil;
+import org.kireibpm.studio.datatools.ConnectionProfileUtil;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.pattern.GroovyExpressionPartitioner;
 import org.bonitasoft.studio.expression.editor.pattern.PatternExpressionModelBuilder;
