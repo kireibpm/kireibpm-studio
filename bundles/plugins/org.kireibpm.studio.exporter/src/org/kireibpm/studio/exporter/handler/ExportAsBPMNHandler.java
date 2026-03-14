@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.exporter.handler;
+package org.kireibpm.studio.exporter.handler;
 
 import java.io.File;
 import java.lang.reflect.InvocationTargetException;
@@ -29,7 +29,7 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.exporter.Messages;
+import org.kireibpm.studio.exporter.Messages;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;

@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.exporter" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.exporter" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appInfo>
-         <meta.schema plugin="org.bonitasoft.studio.exporter" id="org.bonitasoft.studio.exporter.formsExporter" name="Forms Exporter"/>
+         <meta.schema plugin="org.kireibpm.studio.exporter" id="barApplicationResourcesProvider" name="Extension Point to add Application Resources to BAR at export"/>
       </appInfo>
       <documentation>
          [Enter description of this extension point.]
@@ -17,8 +17,8 @@
          </appInfo>
       </annotation>
       <complexType>
-         <sequence minOccurs="1" maxOccurs="unbounded">
-            <element ref="formsExporterExtension"/>
+         <sequence>
+            <element ref="barResourceProvider"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -47,46 +47,24 @@
       </complexType>
    </element>
 
-   <element name="formsExporterExtension">
+   <element name="barResourceProvider">
       <complexType>
-         <sequence>
-            <element ref="Priority"/>
-         </sequence>
-         <attribute name="class" type="string" use="required">
+         <attribute name="providerClass" type="string" use="required">
             <annotation>
                <documentation>
                   
                </documentation>
                <appInfo>
-                  <meta.attribute kind="java"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.application.actions.barresource.BARResourcesProvider"/>
                </appInfo>
             </annotation>
          </attribute>
-      </complexType>
-   </element>
-
-   <element name="Priority">
-      <complexType>
-         <attribute name="name" use="required">
+         <attribute name="priority" type="string">
             <annotation>
                <documentation>
                   
                </documentation>
             </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <enumeration value="Lowest">
-                  </enumeration>
-                  <enumeration value="Low">
-                  </enumeration>
-                  <enumeration value="Medium">
-                  </enumeration>
-                  <enumeration value="High">
-                  </enumeration>
-                  <enumeration value="Highest">
-                  </enumeration>
-               </restriction>
-            </simpleType>
          </attribute>
       </complexType>
    </element>

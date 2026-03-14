@@ -378,7 +378,7 @@
                visible="true">
          </separator>
          <command
-               commandId="org.bonitasoft.studio.exporter.exportAsBPMN"
+               commandId="org.kireibpm.studio.exporter.exportAsBPMN"
                style="push">
          </command>
          <command
@@ -543,7 +543,7 @@
       </visibleWhen>
    </command>
    <command
-         commandId="org.bonitasoft.studio.exporter.exportAsBPMN"
+         commandId="org.kireibpm.studio.exporter.exportAsBPMN"
          style="push">
       <visibleWhen
             checkEnabled="false">

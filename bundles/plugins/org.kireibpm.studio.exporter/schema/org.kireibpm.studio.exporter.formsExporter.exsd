@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.exporter" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.exporter" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appInfo>
-         <meta.schema plugin="org.bonitasoft.studio.exporter" id="exporterExtension" name="ExporterExtension"/>
+         <meta.schema plugin="org.kireibpm.studio.exporter" id="org.kireibpm.studio.exporter.formsExporter" name="Forms Exporter"/>
       </appInfo>
       <documentation>
          [Enter description of this extension point.]
@@ -15,17 +15,10 @@
          <appInfo>
             <meta.element />
          </appInfo>
-         <documentation>
-            Give a choice for service. They need to be an entry in SERVICE_TYPE and that the choice attribute have id class.
-         </documentation>
       </annotation>
       <complexType>
-         <sequence>
-            <choice minOccurs="1" maxOccurs="unbounded">
-               <element ref="HtmlTemplateGenerator"/>
-               <element ref="FormPreview"/>
-               <element ref="WarFactory"/>
-            </choice>
+         <sequence minOccurs="1" maxOccurs="unbounded">
+            <element ref="formsExporterExtension"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -54,8 +47,11 @@
       </complexType>
    </element>
 
-   <element name="HtmlTemplateGenerator">
+   <element name="formsExporterExtension">
       <complexType>
+         <sequence>
+            <element ref="Priority"/>
+         </sequence>
          <attribute name="class" type="string" use="required">
             <annotation>
                <documentation>
@@ -69,32 +65,28 @@
       </complexType>
    </element>
 
-   <element name="FormPreview">
+   <element name="Priority">
       <complexType>
-         <attribute name="class" type="string" use="required">
+         <attribute name="name" use="required">
             <annotation>
                <documentation>
                   
                </documentation>
-               <appInfo>
-                  <meta.attribute kind="java"/>
-               </appInfo>
             </annotation>
-         </attribute>
-      </complexType>
-   </element>
-
-   <element name="WarFactory">
-      <complexType>
-         <attribute name="class" type="string" use="required">
-            <annotation>
-               <documentation>
-                  
-               </documentation>
-               <appInfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.exporter.application.service.IWarFactory"/>
-               </appInfo>
-            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <enumeration value="Lowest">
+                  </enumeration>
+                  <enumeration value="Low">
+                  </enumeration>
+                  <enumeration value="Medium">
+                  </enumeration>
+                  <enumeration value="High">
+                  </enumeration>
+                  <enumeration value="Highest">
+                  </enumeration>
+               </restriction>
+            </simpleType>
          </attribute>
       </complexType>
    </element>

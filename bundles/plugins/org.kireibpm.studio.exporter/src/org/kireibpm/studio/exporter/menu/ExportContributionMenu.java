@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.exporter.menu;
+package org.kireibpm.studio.exporter.menu;
 
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.Messages;
@@ -25,7 +25,7 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class ExportContributionMenu extends ContributionItem {
 
-    private static final String EXPORT_COMMAND = "org.bonitasoft.studio.exportBosArchive";
+    private static final String EXPORT_COMMAND = "org.kireibpm.studio.exportBosArchive";
 
     private CommandExecutor commandExecutor;
 

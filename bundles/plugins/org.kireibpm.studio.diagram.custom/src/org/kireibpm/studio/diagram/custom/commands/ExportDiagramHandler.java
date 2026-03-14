@@ -29,7 +29,7 @@ import org.eclipse.ui.PlatformUI;
 
 public class ExportDiagramHandler extends AbstractHandler {
 
-    public static final String EXPORT_COMMAND = "org.bonitasoft.studio.exportBosArchive";
+    public static final String EXPORT_COMMAND = "org.kireibpm.studio.exportBosArchive";
     public static final String EXPORT_PARAMETER = "diagram";
 
     private ECommandService eCommandService;
