@@ -14,24 +14,25 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.sforce.pages;
+package org.kireibpm.studio.connector.wizard.sforce.pages;
 
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sforce.componentSwitch.SForceRetrievesObjectsComponentSwitch;
+import org.kireibpm.studio.connector.wizard.sforce.componentSwitch.SForceCreateObjectComponentSwitch;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.swt.widgets.Composite;
 
-public class SForceRetrievesObjectsWizardPage extends AbstractSforceWizardPage {
+/**
+ * @author Maxence Raoux
+ * 
+ */
+public class SForceCreateObjectWizardPage extends AbstractSforceWizardPage {
 
 	@Override
 	protected PageComponentSwitch getPageComponentSwitch(
 			EMFDataBindingContext context, Composite pageComposite) {
-		return new SForceRetrievesObjectsComponentSwitch(getContainer(),
-				pageComposite, 
-				getElementContainer(), 
-				getDefinition(),
-				getConfiguration(), 
-				context,
+		return new SForceCreateObjectComponentSwitch(getContainer(),
+				pageComposite, getElementContainer(), getDefinition(),
+				getConfiguration(), context, 
 				getExpressionTypeFilter());
 	}
 }

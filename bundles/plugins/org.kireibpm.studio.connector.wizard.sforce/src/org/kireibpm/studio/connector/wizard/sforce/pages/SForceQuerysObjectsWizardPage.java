@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.sforce.pages;
+package org.kireibpm.studio.connector.wizard.sforce.pages;
 
 import java.util.List;
 
@@ -23,10 +23,10 @@ import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.bpm.connector.model.definition.TextArea;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sforce.componentSwitch.AbstractSforceComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.sforce.querys.QueryCondition;
-import org.bonitasoft.studio.connector.wizard.sforce.querys.QueryHelper;
+import org.kireibpm.studio.connector.wizard.sforce.componentSwitch.AbstractSforceComponentSwitch;
+import org.kireibpm.studio.connector.wizard.sforce.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sforce.querys.QueryCondition;
+import org.kireibpm.studio.connector.wizard.sforce.querys.QueryHelper;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.pattern.ITextControl;
 import org.bonitasoft.studio.expression.editor.pattern.PatternExpressionViewer;

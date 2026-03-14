@@ -14,10 +14,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.sforce.componentSwitch;
+package org.kireibpm.studio.connector.wizard.sforce.componentSwitch;
 
 import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
-import org.bonitasoft.bpm.connector.model.definition.Array;
+import org.bonitasoft.bpm.connector.model.definition.List;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionLabelProvider;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
@@ -36,28 +36,30 @@ import org.eclipse.swt.widgets.Text;
  * @author Maxence Raoux
  * 
  */
-public class SForceUpdatesObjectComponentSwitch extends
+public class SForceRetrievesObjectsComponentSwitch extends
 		AbstractSforceComponentSwitch {
 
 	private ExpressionViewer nameExpViewer;
-	private ExpressionCollectionViewer expColViewer;
-	private ExpressionViewer idExpViewer;
+	private ExpressionCollectionViewer expFieldColViewer;
+	private ExpressionCollectionViewer expIdColViewer;
 
-	public SForceUpdatesObjectComponentSwitch(
-			IWizardContainer iWizardContainer, Composite parent,
-			EObject container, ExtendedConnectorDefinition definition,
+	public SForceRetrievesObjectsComponentSwitch(
+			IWizardContainer iWizardContainer,
+			Composite parent,
+			EObject container, 
+			ExtendedConnectorDefinition definition,
 			ConnectorConfiguration connectorConfiguration,
 			EMFDataBindingContext context,
 			AvailableExpressionTypeFilter connectorExpressionContentTypeFilter) {
 		super(iWizardContainer, parent, container, definition,
-				connectorConfiguration, context,
+				connectorConfiguration, context, 
 				connectorExpressionContentTypeFilter);
 	}
 
 	@Override
 	protected ExpressionViewer createTextControl(Composite composite,
 			org.bonitasoft.bpm.connector.model.definition.Text object) {
-		if (object.getInputName().equals(S_OBJECT_TYPE)
+		if (S_OBJECT_TYPE.equals(object.getInputName())
 				&& allSforceObject != null) {
 			nameExpViewer = super.createTextControl(composite, object);
 			autoCompleteToAllObjects(nameExpViewer);
@@ -66,15 +68,22 @@ public class SForceUpdatesObjectComponentSwitch extends
 						@Override
 						public void selectionChanged(SelectionChangedEvent event) {
 							autoCompleteToField(((Text) nameExpViewer.getTextControl())
-									.getText(), expColViewer);
+									.getText(), expFieldColViewer);
 							autoCompleteToId(((Text) nameExpViewer.getTextControl())
-									.getText(), idExpViewer);
+									.getText(), expIdColViewer);
 						}
 					});
 			return nameExpViewer;
-		} else if (object.getInputName().equals(S_OBJECT_ID)) {
-			idExpViewer = super.createTextControl(composite, object);
-			idExpViewer.setExpressionProposalLableProvider(new ExpressionLabelProvider(){
+		}
+		return super.createTextControl(composite, object);
+	}
+
+	@Override
+	protected ExpressionCollectionViewer createListControl(Composite composite,
+			List object) {
+		if (object.getInputName().equals(S_OBJECT_IDS)) {
+			expIdColViewer = super.createListControl(composite, object);
+			expIdColViewer.setExpressionProposalLableProvider(0, new ExpressionLabelProvider(){
 				@Override
 				public String getDescription(Expression expression) {
 					return expression.getContent();
@@ -89,28 +98,13 @@ public class SForceUpdatesObjectComponentSwitch extends
 					return string;
 				}
 			});
-			return idExpViewer;
+			return expIdColViewer;
+		} else if (object.getInputName().equals(FIELDS_TO_RETRIEVE)) {
+			expFieldColViewer = super.createListControl(composite, object);
+			return expFieldColViewer;
 		} else {
-			return super.createTextControl(composite, object);
+			return super.createListControl(composite, object);
 		}
 	}
 
-	@Override
-	protected ExpressionCollectionViewer createArrayControl(
-			Composite composite, Array object) {
-		if (object.getInputName().equals(FIELD_VALUES)) {
-			expColViewer = super.createArrayControl(composite, object);
-			expColViewer.getViewer().addSelectionChangedListener(
-					new ISelectionChangedListener() {
-						@Override
-						public void selectionChanged(SelectionChangedEvent event) {
-							autoCompleteToPickList(((Text) nameExpViewer
-									.getTextControl()).getText(), expColViewer);
-						}
-					});
-			return expColViewer;
-		} else {
-			return super.createArrayControl(composite, object);
-		}
-	}
 }

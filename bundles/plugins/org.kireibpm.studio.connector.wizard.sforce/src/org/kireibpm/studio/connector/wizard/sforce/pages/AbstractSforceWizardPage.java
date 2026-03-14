@@ -14,11 +14,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.sforce.pages;
+package org.kireibpm.studio.connector.wizard.sforce.pages;
 
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
-import org.bonitasoft.studio.connector.wizard.sforce.tooling.SalesforceTool;
+import org.kireibpm.studio.connector.wizard.sforce.tooling.SalesforceTool;
 
 import com.sforce.ws.ConnectionException;
 

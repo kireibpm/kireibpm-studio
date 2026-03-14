@@ -9,10 +9,10 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceCreateObjectWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceCreateObjectWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -21,10 +21,10 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceDeletesObjectsWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceDeletesObjectsWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -33,10 +33,10 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceQuerysObjectsWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceQuerysObjectsWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -45,10 +45,10 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceRetrievesObjectsWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceRetrievesObjectsWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -57,10 +57,10 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceConnectionWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sforce.pages.SForceUpdatesObjectWizardPage">
+               page="org.kireibpm.studio.connector.wizard.sforce.pages.SForceUpdatesObjectWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
