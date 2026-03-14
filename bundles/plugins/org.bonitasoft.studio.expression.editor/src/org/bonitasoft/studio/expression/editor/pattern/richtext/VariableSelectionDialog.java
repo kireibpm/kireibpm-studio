@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.expression.editor.pattern.richtext;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.List;
 
@@ -22,7 +22,7 @@ import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionLabelProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.validation.IValidator;

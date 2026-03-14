@@ -15,7 +15,7 @@
 package org.kireibpm.studio.importer.bos.status;
 
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.ui.util.ProcessValidationStatus;
+import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 
 /**

@@ -19,8 +19,8 @@ import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactor
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 import static org.eclipse.jface.layout.GridDataFactory.fillDefaults;
 
 import java.util.ArrayList;
@@ -40,7 +40,7 @@ import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.DataAware;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.ui.databinding.ValidatorEvent;
+import org.kireibpm.studio.ui.databinding.ValidatorEvent;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.conversion.IConverter;

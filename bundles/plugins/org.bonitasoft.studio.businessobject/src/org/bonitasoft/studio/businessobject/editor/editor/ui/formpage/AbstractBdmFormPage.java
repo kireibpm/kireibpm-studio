@@ -34,7 +34,7 @@ import org.bonitasoft.studio.businessobject.editor.model.Query;
 import org.bonitasoft.studio.businessobject.refactor.BDMRefactorQueue;
 import org.bonitasoft.studio.businessobject.refactor.DiffElement;
 import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractFormPage;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractFormPage;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.e4.core.contexts.IEclipseContext;

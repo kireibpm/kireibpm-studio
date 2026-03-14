@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.util.List;
 import java.util.stream.Collectors;
@@ -27,9 +27,9 @@ import org.bonitasoft.studio.application.ui.control.model.dependency.BonitaArtif
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
 import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
-import org.bonitasoft.studio.ui.wizard.WizardPageBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.wizard.WizardPageBuilder;
 import org.eclipse.core.runtime.IStatus;
 
 public class NewProjectHandler extends AbstractProjectMetadataHandler {

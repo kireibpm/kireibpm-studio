@@ -29,7 +29,7 @@ import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractEditor;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractEditor;
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.swt.graphics.Image;
 import org.eclipse.ui.IEditorInput;
@@ -66,7 +66,7 @@ public class ApplicationEditor extends AbstractEditor<ApplicationNodeContainer> 
     @Override
     protected void createFormPages() {
         applicationFormPage = new ApplicationFormPage("Editor",
-                org.bonitasoft.studio.ui.i18n.Messages.editor,
+                org.kireibpm.studio.ui.i18n.Messages.editor,
                 applicationNodeContainerConverter,
                 getContext());
         formPages.add(applicationFormPage);

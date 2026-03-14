@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.designer.ui.property.section.control;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.common.ui.properties.Well;
 import org.bonitasoft.bpm.model.process.FormMapping;

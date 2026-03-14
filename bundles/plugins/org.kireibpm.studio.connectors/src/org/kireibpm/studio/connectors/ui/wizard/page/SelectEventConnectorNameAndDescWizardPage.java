@@ -23,7 +23,7 @@ import org.bonitasoft.studio.common.ui.widgets.LifeCycleWidget;
 import org.kireibpm.studio.connector.model.definition.wizard.SelectNameAndDescWizardPage;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;
-import org.bonitasoft.studio.ui.widget.ComboWidget;
+import org.kireibpm.studio.ui.widget.ComboWidget;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

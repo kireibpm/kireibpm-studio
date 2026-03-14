@@ -23,7 +23,7 @@ import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.ui.control.model.FileStoreArtifact;
 import org.bonitasoft.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.ui.util.StatusCollectors;
+import org.kireibpm.studio.ui.util.StatusCollectors;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Status;

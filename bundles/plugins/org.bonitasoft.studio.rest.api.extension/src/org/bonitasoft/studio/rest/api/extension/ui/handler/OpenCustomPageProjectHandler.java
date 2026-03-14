@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.rest.api.extension.ui.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.util.Optional;
 
@@ -21,7 +21,7 @@ import org.bonitasoft.studio.maven.ui.WidgetFactory;
 import org.bonitasoft.studio.maven.ui.handler.CustomPageProjectSelectionProvider;
 import org.bonitasoft.studio.maven.ui.wizard.control.SelectRestAPIExtensionControlSupplier;
 import org.bonitasoft.studio.rest.api.extension.core.repository.RestAPIExtensionFileStore;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.e4.core.di.annotations.CanExecute;

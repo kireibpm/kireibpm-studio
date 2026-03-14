@@ -22,9 +22,9 @@ import org.kireibpm.studio.la.application.ui.editor.NavigationPageNode;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageDescriptor;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.validator.EmptyInputValidator;
-import org.bonitasoft.studio.ui.validator.MultiValidator;
-import org.bonitasoft.studio.ui.validator.RegExpValidator;
+import org.kireibpm.studio.ui.validator.EmptyInputValidator;
+import org.kireibpm.studio.ui.validator.MultiValidator;
+import org.kireibpm.studio.ui.validator.RegExpValidator;
 import org.eclipse.core.databinding.observable.value.SelectObservableValue;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
@@ -49,7 +49,7 @@ public class ApplicationDescriptorValidators {
         return node -> {
             final String menuLabel = node.getMenuLabel();
             return !node.isOrphan() && Strings.isNullOrEmpty(menuLabel)
-                    ? ValidationStatus.error(org.bonitasoft.studio.ui.i18n.Messages.required)
+                    ? ValidationStatus.error(org.kireibpm.studio.ui.i18n.Messages.required)
                     : menuLengthValidator.validate(menuLabel);
         };
     }
@@ -61,7 +61,7 @@ public class ApplicationDescriptorValidators {
             }
             final String applicationPage = node.getApplicationPage();
             if (Strings.isNullOrEmpty(applicationPage)) {
-                return ValidationStatus.error(org.bonitasoft.studio.ui.i18n.Messages.required);
+                return ValidationStatus.error(org.kireibpm.studio.ui.i18n.Messages.required);
             }
             final IStatus pageFormatStatus = customPageNameValidator().validate(applicationPage);
             if (!pageFormatStatus.isOK()) {
@@ -94,7 +94,7 @@ public class ApplicationDescriptorValidators {
             }
             final String applicationToken = node.getApplicationToken();
             if (Strings.isNullOrEmpty(applicationToken)) {
-                return ValidationStatus.error(org.bonitasoft.studio.ui.i18n.Messages.required);
+                return ValidationStatus.error(org.kireibpm.studio.ui.i18n.Messages.required);
             }
             final IStatus tokenLengthStatus = pageTokenLengthValidator.validate(applicationToken);
             if (!tokenLengthStatus.isOK()) {
@@ -132,7 +132,7 @@ public class ApplicationDescriptorValidators {
     public static IValidator appTokenValidator(final ApplicationTokenUnicityValidator applicationTokenUnicityValidator) {
         return new MultiValidator.Builder().havingValidators(
                 new EmptyInputValidator.Builder()
-                        .withMessage(org.bonitasoft.studio.ui.i18n.Messages.required).create(),
+                        .withMessage(org.kireibpm.studio.ui.i18n.Messages.required).create(),
                 new InputLengthValidator(Messages.applicationToken, TOKEN_MAX_LENGTH),
                 new RegExpValidator.Builder().matches("^[a-zA-Z0-9-_]+$")
                         .withMessage(org.kireibpm.studio.la.i18n.Messages.alphaNumericOnly).create(),
@@ -143,7 +143,7 @@ public class ApplicationDescriptorValidators {
     public static IValidator<String> appDisplayNameValidator() {
         return new MultiValidator.Builder().havingValidators(
                 new EmptyInputValidator.Builder()
-                        .withMessage(org.bonitasoft.studio.ui.i18n.Messages.required).create(),
+                        .withMessage(org.kireibpm.studio.ui.i18n.Messages.required).create(),
                 displayNameValidator).create();
     }
 

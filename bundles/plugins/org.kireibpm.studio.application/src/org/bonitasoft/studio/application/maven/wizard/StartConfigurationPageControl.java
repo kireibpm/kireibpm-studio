@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.application.maven.wizard;
 
 import org.bonitasoft.studio.application.i18n.Messages;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;

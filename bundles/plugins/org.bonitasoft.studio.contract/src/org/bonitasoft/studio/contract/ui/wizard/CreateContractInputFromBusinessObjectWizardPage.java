@@ -45,7 +45,7 @@ import org.bonitasoft.studio.contract.ui.wizard.labelProvider.FieldTypeColumnLab
 import org.bonitasoft.studio.contract.ui.wizard.labelProvider.InputTypeColumnLabelProvider;
 import org.bonitasoft.studio.contract.ui.wizard.labelProvider.MandatoryColumnLabelProvider;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.observable.list.WritableList;

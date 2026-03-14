@@ -55,7 +55,7 @@ import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.IProgressMonitor;

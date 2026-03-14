@@ -19,7 +19,7 @@ import java.util.Arrays;
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.ui.widget.ComboWidget;
+import org.kireibpm.studio.ui.widget.ComboWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.jface.dialogs.IDialogConstants;

@@ -16,7 +16,7 @@ package org.bonitasoft.studio.businessobject.editor.editor;
 
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractMultiSourceFormEditor;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractMultiSourceFormEditor;
 import org.eclipse.swt.graphics.Image;
 
 public class BusinessDataModelEditor extends AbstractMultiSourceFormEditor {

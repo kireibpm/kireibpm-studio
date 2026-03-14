@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.la.application.core;
 
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Optional;
@@ -38,10 +38,10 @@ import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.provider.DeployApplicationFileStoreLabelProvider;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
-import org.bonitasoft.studio.ui.page.SelectionSinglePage;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.page.SelectionSinglePage;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;
 import org.eclipse.jface.dialogs.Dialog;

@@ -19,7 +19,7 @@ import java.util.Map;
 
 import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.identity.organization.editor.formpage.AbstractOrganizationFormPage;
-import org.bonitasoft.studio.ui.editors.contribution.AbstractExportContributionItem;
+import org.kireibpm.studio.ui.editors.contribution.AbstractExportContributionItem;
 import org.eclipse.swt.widgets.Shell;
 
 public class ExportContributionItem extends AbstractExportContributionItem<AbstractOrganizationFormPage> {

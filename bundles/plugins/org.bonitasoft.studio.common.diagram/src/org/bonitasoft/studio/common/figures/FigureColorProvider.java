@@ -9,7 +9,7 @@
 package org.bonitasoft.studio.common.figures;
 
 import org.kireibpm.studio.preferences.PreferenceUtil;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.jface.resource.JFaceResources;
 import org.eclipse.jface.resource.LocalResourceManager;
 import org.eclipse.swt.graphics.Color;

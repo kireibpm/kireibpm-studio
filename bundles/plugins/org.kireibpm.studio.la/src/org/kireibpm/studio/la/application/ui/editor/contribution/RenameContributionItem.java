@@ -21,9 +21,9 @@ import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.dialog.RenameXMLFileDialog;
-import org.bonitasoft.studio.ui.validator.ExtensionSupported;
-import org.bonitasoft.studio.ui.validator.FileNameValidator;
+import org.kireibpm.studio.ui.dialog.RenameXMLFileDialog;
+import org.kireibpm.studio.ui.validator.ExtensionSupported;
+import org.kireibpm.studio.ui.validator.FileNameValidator;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.jface.action.ContributionItem;
 import org.eclipse.jface.dialogs.MessageDialog;
@@ -46,8 +46,8 @@ public class RenameContributionItem extends ContributionItem {
     public void fill(ToolBar parent, int index) {
         final ToolItem item = new ToolItem(parent, SWT.PUSH);
         item.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY, ID);
-        item.setText(org.bonitasoft.studio.ui.i18n.Messages.rename);
-        item.setToolTipText(org.bonitasoft.studio.ui.i18n.Messages.rename);
+        item.setText(org.kireibpm.studio.ui.i18n.Messages.rename);
+        item.setToolTipText(org.kireibpm.studio.ui.i18n.Messages.rename);
         item.setImage(Pics.getImage(PicsConstants.edit));
         item.addListener(SWT.Selection, event -> onClick(parent.getShell()));
     }
@@ -58,8 +58,8 @@ public class RenameContributionItem extends ContributionItem {
         ApplicationFileStore applicationFileStore = applicationRepositoryStore.getChild(name, true);
 
         if (!formPage.isDirty() || formPage.isDirty()
-                && MessageDialog.openQuestion(shell, org.bonitasoft.studio.ui.i18n.Messages.saveBeforeTitle,
-                        String.format(org.bonitasoft.studio.ui.i18n.Messages.saveBeforeMessage, name))) {
+                && MessageDialog.openQuestion(shell, org.kireibpm.studio.ui.i18n.Messages.saveBeforeTitle,
+                        String.format(org.kireibpm.studio.ui.i18n.Messages.saveBeforeMessage, name))) {
             formPage.doSave(new NullProgressMonitor());
             FileNameValidator validator = new FileNameValidator(appStore(), ExtensionSupported.XML,
                     name.endsWith(".xml") ? name.replace(".xml", "") : name);

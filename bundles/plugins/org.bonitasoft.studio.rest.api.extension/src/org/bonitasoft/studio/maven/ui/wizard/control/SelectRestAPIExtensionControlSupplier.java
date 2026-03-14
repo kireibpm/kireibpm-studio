@@ -8,15 +8,15 @@
  *******************************************************************************/
 package org.bonitasoft.studio.maven.ui.wizard.control;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.maven.ui.WidgetFactory;
 import org.bonitasoft.studio.rest.api.extension.core.repository.DependencyRestAPIExtensionFileStore;
 import org.bonitasoft.studio.rest.api.extension.ui.wizard.RestAPIExtensionLabelProvider;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
-import org.bonitasoft.studio.ui.wizard.listener.WizardDoubleClickListener;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.wizard.listener.WizardDoubleClickListener;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.validation.ValidationStatus;

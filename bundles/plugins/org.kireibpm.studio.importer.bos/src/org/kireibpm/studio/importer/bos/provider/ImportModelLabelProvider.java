@@ -17,7 +17,7 @@ import org.kireibpm.studio.importer.bos.model.AbstractFileModel;
 import org.kireibpm.studio.importer.bos.model.AbstractImportModel;
 import org.kireibpm.studio.importer.bos.model.LegacyStoreModel;
 import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.core.runtime.Adapters;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;

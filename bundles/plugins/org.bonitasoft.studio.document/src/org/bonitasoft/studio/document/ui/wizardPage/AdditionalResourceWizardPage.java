@@ -19,8 +19,8 @@ import org.bonitasoft.studio.document.ui.validator.AdditionalResourceBarPathVali
 import org.bonitasoft.bpm.model.process.AdditionalResource;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.databinding.EMFObservables;
 import org.eclipse.jface.databinding.wizard.WizardPageSupport;

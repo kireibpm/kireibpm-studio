@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.businessobject.editor.editor.ui.formpage.model;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.io.IOException;
 import java.util.function.Consumer;
@@ -33,8 +33,8 @@ import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.value.ComputedValue;

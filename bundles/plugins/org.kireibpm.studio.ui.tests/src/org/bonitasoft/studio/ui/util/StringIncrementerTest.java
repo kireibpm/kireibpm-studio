@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.ui.util;
+package org.kireibpm.studio.ui.util;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

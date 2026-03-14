@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
@@ -33,9 +33,9 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
 import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
-import org.bonitasoft.studio.ui.wizard.WizardPageBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.wizard.WizardPageBuilder;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.e4.core.di.annotations.Execute;

@@ -41,7 +41,7 @@ import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportable;
 import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableModel;
 import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IProgressMonitor;

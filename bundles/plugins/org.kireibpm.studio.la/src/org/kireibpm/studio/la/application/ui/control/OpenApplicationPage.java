@@ -17,7 +17,7 @@ package org.kireibpm.studio.la.application.ui.control;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.provider.ApplicationFileStoreLabelProvider;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.list.WritableList;
 import org.eclipse.core.databinding.validation.ValidationStatus;

@@ -41,7 +41,7 @@ import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;

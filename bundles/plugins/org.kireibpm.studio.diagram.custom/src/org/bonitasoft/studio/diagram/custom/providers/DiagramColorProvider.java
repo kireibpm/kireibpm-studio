@@ -11,7 +11,7 @@ package org.kireibpm.studio.diagram.custom.providers;
 import java.util.Objects;
 
 import org.kireibpm.studio.preferences.PreferenceUtil;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.gmf.runtime.diagram.ui.preferences.IPreferenceConstants;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.eclipse.jface.preference.PreferenceConverter;

@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.control.role;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.editor.formpage.role.RoleFormPage;
@@ -24,8 +24,8 @@ import org.bonitasoft.studio.identity.organization.model.organization.Organizati
 import org.bonitasoft.studio.identity.organization.model.organization.Role;
 import org.bonitasoft.studio.identity.organization.validator.DisplayNameValidator;
 import org.bonitasoft.studio.identity.organization.validator.RoleNameValidator;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.list.IObservableList;

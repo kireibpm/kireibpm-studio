@@ -18,7 +18,7 @@ import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.repository.WebFragmentFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebFragmentRepositoryStore;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.core.runtime.IProgressMonitor;
 
 public class CreateFragmentOperation extends CreateUIDArtifactOperation {

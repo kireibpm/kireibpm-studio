@@ -9,9 +9,9 @@
 package org.kireibpm.studio.team.git.ui.wizard;
 
 import org.kireibpm.studio.team.git.i18n.Messages;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.widget.BulletPointWidget;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.widget.BulletPointWidget;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.validation.ValidationStatus;
@@ -73,7 +73,7 @@ public class FirstCommitDialog extends MessageDialog {
 
     private IStatus validateCommitMessage(String message) {
         IStatus status = Strings.isNullOrEmpty(message)
-                ? ValidationStatus.error(org.bonitasoft.studio.ui.i18n.Messages.required)
+                ? ValidationStatus.error(org.kireibpm.studio.ui.i18n.Messages.required)
                 : ValidationStatus.ok();
         getButton(COMMIT_AND_PUSH_ID).setEnabled(status.isOK());
         return status;

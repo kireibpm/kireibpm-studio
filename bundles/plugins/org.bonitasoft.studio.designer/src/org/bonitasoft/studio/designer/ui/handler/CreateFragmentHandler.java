@@ -17,7 +17,7 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.operation.CreateFragmentOperation;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

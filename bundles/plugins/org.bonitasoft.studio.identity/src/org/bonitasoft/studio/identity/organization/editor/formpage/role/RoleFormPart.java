@@ -14,13 +14,13 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.formpage.role;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.identity.organization.editor.control.role.RoleEditionControl;
 import org.bonitasoft.studio.identity.organization.editor.control.role.RoleList;
 import org.bonitasoft.studio.identity.organization.model.organization.Role;
-import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
+import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

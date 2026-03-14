@@ -6,7 +6,7 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.configuration.i18n.Messages;
 import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
-import org.bonitasoft.studio.ui.widget.ComboWidget;
+import org.kireibpm.studio.ui.widget.ComboWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.jface.databinding.swt.typed.WidgetProperties;

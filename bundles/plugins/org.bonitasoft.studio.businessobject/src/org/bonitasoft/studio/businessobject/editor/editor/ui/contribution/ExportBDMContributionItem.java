@@ -10,7 +10,7 @@ package org.bonitasoft.studio.businessobject.editor.editor.ui.contribution;
 
 import org.bonitasoft.studio.businessobject.editor.editor.ui.formpage.AbstractBdmFormPage;
 import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.ui.editors.contribution.AbstractExportContributionItem;
+import org.kireibpm.studio.ui.editors.contribution.AbstractExportContributionItem;
 import org.eclipse.swt.widgets.Shell;
 
 public class ExportBDMContributionItem extends AbstractExportContributionItem<AbstractBdmFormPage> {

@@ -24,7 +24,7 @@ import org.bonitasoft.studio.businessobject.validator.BusinessObjectListValidato
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.MultiStatus;
 import org.eclipse.jface.action.ContributionItem;

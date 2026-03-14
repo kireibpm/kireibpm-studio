@@ -20,7 +20,7 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationXMLContentValidator;
 import org.kireibpm.studio.la.validator.ImportFileStoreConflictsValidator;
-import org.bonitasoft.studio.ui.page.AbstractImportPage;
+import org.kireibpm.studio.ui.page.AbstractImportPage;
 import org.eclipse.core.databinding.validation.IValidator;
 
 public class ImportApplicationPage extends AbstractImportPage {

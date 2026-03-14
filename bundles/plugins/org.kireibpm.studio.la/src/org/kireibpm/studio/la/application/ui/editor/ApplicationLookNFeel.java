@@ -13,10 +13,10 @@ import org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorVali
 import org.kireibpm.studio.la.application.ui.validator.CustomLayoutValidator;
 import org.kireibpm.studio.la.application.ui.validator.CustomThemeValidator;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.validator.EmptyInputValidator;
-import org.bonitasoft.studio.ui.validator.MultiValidator;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.validator.EmptyInputValidator;
+import org.kireibpm.studio.ui.validator.MultiValidator;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

@@ -14,14 +14,14 @@
  */
 package org.kireibpm.studio.connectors.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
 
 import jakarta.inject.Named;
 
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.preferences.DriverAssociationPage;
-import org.bonitasoft.studio.ui.wizard.WizardPageBuilder;
+import org.kireibpm.studio.ui.wizard.WizardPageBuilder;
 import org.eclipse.e4.core.di.annotations.Execute;
 import org.eclipse.e4.ui.services.IServiceConstants;
 import org.eclipse.swt.widgets.Shell;

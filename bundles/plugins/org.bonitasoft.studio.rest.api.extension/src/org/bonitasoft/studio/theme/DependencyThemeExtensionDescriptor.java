@@ -20,7 +20,7 @@ import java.util.Properties;
 
 import org.bonitasoft.plugin.analyze.report.model.Theme;
 import org.bonitasoft.studio.common.extension.properties.ExtensionPagePropertiesReader;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.swt.widgets.Display;
 
 public class DependencyThemeExtensionDescriptor extends ThemeExtensionDescriptor {

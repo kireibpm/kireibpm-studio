@@ -25,7 +25,7 @@ import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.handler.NewFileHandler;
+import org.kireibpm.studio.ui.handler.NewFileHandler;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.eclipse.swt.SWT;
@@ -45,7 +45,7 @@ public class NewApplicationHandler extends NewFileHandler {
                     activeShell,
                     Messages.newApplicationDescriptorTitle,
                     Messages.applicationInfo,
-                    org.bonitasoft.studio.ui.i18n.Messages.doNotShowMeAgain,
+                    org.kireibpm.studio.ui.i18n.Messages.doNotShowMeAgain,
                     Messages.applicationDetails,
                     false,
                     preferenceStore,

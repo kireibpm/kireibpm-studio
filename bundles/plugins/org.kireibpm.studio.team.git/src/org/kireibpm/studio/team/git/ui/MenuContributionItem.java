@@ -25,7 +25,7 @@ import org.kireibpm.studio.team.git.core.CustomHandlerService;
 import org.kireibpm.studio.team.git.core.CustomPushBranchActionHandler;
 import org.kireibpm.studio.team.git.core.ShareGitProject;
 import org.kireibpm.studio.team.git.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.expressions.IEvaluationContext;

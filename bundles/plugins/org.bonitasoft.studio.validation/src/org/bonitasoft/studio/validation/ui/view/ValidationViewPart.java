@@ -21,7 +21,7 @@ import org.bonitasoft.studio.common.ui.jface.TableColumnSorter;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.bonitasoft.studio.validation.i18n.Messages;
 import org.eclipse.core.resources.IMarker;
 import org.eclipse.emf.ecore.EObject;

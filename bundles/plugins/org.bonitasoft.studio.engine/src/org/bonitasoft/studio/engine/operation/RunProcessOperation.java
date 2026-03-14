@@ -41,7 +41,7 @@ import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;

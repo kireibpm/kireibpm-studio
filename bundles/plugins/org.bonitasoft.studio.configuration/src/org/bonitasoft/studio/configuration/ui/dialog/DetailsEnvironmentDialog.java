@@ -12,12 +12,12 @@ import org.bonitasoft.studio.configuration.environment.Environment;
 import org.bonitasoft.studio.configuration.i18n.Messages;
 import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.validator.EmptyInputValidator;
-import org.bonitasoft.studio.ui.validator.LengthValidator;
-import org.bonitasoft.studio.ui.validator.MultiValidator;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.validator.EmptyInputValidator;
+import org.kireibpm.studio.ui.validator.LengthValidator;
+import org.kireibpm.studio.ui.validator.MultiValidator;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.IConverter;
@@ -94,7 +94,7 @@ public class DetailsEnvironmentDialog extends Dialog {
                                         existingEnvValidator(RepositoryManager.getInstance()
                                                 .getRepositoryStore(EnvironmentRepositoryStore.class)),
                                         new EmptyInputValidator.Builder()
-                                                .withMessage(org.bonitasoft.studio.ui.i18n.Messages.required)
+                                                .withMessage(org.kireibpm.studio.ui.i18n.Messages.required)
                                                 .create(),
                                         new LengthValidator.Builder().maxLength(MAX_NAME_LENGTH)
                                                 .withMessage(String.format(Messages.maxNameLength, MAX_NAME_LENGTH))

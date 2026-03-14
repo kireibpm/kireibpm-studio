@@ -21,7 +21,7 @@ import java.util.List;
 
 import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.ui.util.ProcessValidationStatus;
+import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;
 

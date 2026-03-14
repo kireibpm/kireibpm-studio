@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?eclipse version="3.4"?>
 <plugin>
-   <extension-point id="org.bonitasoft.studio.editor.contribution" name="Editor multi source contribution" schema="schema/org.bonitasoft.studio.editor.contribution.exsd"/>
+   <extension-point id="org.kireibpm.studio.editor.contribution" name="Editor multi source contribution" schema="schema/org.kireibpm.studio.editor.contribution.exsd"/>
    <extension
          point="org.eclipse.ui.statusHandlers">
       <statusHandler
-            class="org.bonitasoft.studio.ui.handler.BonitaStatusHandler"
+            class="org.kireibpm.studio.ui.handler.BonitaStatusHandler"
             id="org.kireibpm.studio.ui.statusHandler">
       </statusHandler>
       <statusHandlerProductBinding
@@ -28,7 +28,7 @@
    <extension
          point="org.eclipse.core.runtime.preferences">
       <initializer
-            class="org.bonitasoft.studio.ui.preference.PreferenceInitializer">
+            class="org.kireibpm.studio.ui.preference.PreferenceInitializer">
       </initializer>
    </extension>
 

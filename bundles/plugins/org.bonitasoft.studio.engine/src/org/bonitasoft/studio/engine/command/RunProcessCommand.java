@@ -38,7 +38,7 @@ import org.bonitasoft.studio.engine.i18n.Messages;
 import org.bonitasoft.studio.engine.operation.ProcessSelector;
 import org.bonitasoft.studio.engine.operation.RunOperationExecutionContext;
 import org.bonitasoft.studio.engine.operation.RunProcessOperation;
-import org.bonitasoft.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
+import org.kireibpm.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
 import org.bonitasoft.studio.validation.common.operation.BatchValidationOperation;
 import org.bonitasoft.studio.validation.common.operation.BatchValidatorFactory;
 import org.bonitasoft.studio.validation.common.operation.OffscreenEditPartFactory;

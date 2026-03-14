@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.identity.organization.editor.control.user;
 
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.identity.i18n.Messages;
@@ -25,11 +25,11 @@ import org.bonitasoft.studio.identity.organization.model.organization.CustomUser
 import org.bonitasoft.studio.identity.organization.model.organization.CustomUserInfoValuesType;
 import org.bonitasoft.studio.identity.organization.model.organization.OrganizationPackage;
 import org.bonitasoft.studio.identity.organization.model.organization.User;
-import org.bonitasoft.studio.ui.viewer.EditingSupportBuilder;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.widget.NativeTabFolderWidget;
-import org.bonitasoft.studio.ui.widget.NativeTabItemWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.viewer.EditingSupportBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.widget.NativeTabFolderWidget;
+import org.kireibpm.studio.ui.widget.NativeTabItemWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.observable.list.IObservableList;

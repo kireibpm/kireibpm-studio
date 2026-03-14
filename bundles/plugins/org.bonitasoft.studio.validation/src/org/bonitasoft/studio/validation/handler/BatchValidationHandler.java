@@ -30,7 +30,7 @@ import org.bonitasoft.studio.common.ui.perspectives.ViewIds;
 import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
 import org.bonitasoft.studio.validation.ValidationPlugin;
 import org.bonitasoft.studio.validation.common.operation.ProcessValidationOperation;

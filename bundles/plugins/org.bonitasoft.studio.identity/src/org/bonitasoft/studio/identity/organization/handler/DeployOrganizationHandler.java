@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.identity.organization.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Optional;
@@ -36,9 +36,9 @@ import org.bonitasoft.studio.identity.organization.repository.OrganizationFileSt
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.identity.organization.ui.control.DeployOrganizationControlSupplier;
 import org.bonitasoft.studio.identity.organization.validator.OrganizationValidator;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.commands.Command;
 import org.eclipse.core.commands.Parameterization;
 import org.eclipse.core.commands.ParameterizedCommand;

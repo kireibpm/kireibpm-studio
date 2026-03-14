@@ -23,7 +23,7 @@ import org.bonitasoft.studio.businessobject.editor.model.SimpleField;
 import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
 import org.bonitasoft.studio.businessobject.validator.AttributeReferenceExitenceValidator;
 import org.kireibpm.studio.preferences.PreferenceUtil;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.jface.dialogs.Dialog;

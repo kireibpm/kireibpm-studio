@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.businessobject.ui.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.io.File;
 import java.io.IOException;
@@ -40,7 +40,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

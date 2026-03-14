@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.maven.ui.wizard;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.net.MalformedURLException;
 import java.net.URL;

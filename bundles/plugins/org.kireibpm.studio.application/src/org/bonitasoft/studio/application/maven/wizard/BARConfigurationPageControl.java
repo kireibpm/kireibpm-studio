@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.maven.wizard;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.awt.Desktop;
 import java.io.IOException;
@@ -31,10 +31,10 @@ import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
-import org.bonitasoft.studio.ui.validator.InputValidatorWrapper;
-import org.bonitasoft.studio.ui.widget.TextWidget;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
+import org.kireibpm.studio.ui.validator.InputValidatorWrapper;
+import org.kireibpm.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

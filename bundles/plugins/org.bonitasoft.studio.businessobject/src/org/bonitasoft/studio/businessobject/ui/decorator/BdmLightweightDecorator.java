@@ -26,7 +26,7 @@ import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.resources.IResourceChangeEvent;
 import org.eclipse.core.resources.IResourceChangeListener;

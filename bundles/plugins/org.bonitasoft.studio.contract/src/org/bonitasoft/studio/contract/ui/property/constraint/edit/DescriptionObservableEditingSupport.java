@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.contract.ui.property.constraint.edit;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
 
 import org.bonitasoft.studio.common.ui.jface.databinding.CustomTextEMFObservableValueEditingSupport;
 import org.bonitasoft.bpm.model.process.ProcessPackage;

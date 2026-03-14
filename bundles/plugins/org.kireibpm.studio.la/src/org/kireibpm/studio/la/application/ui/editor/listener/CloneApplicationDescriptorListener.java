@@ -23,7 +23,7 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationTokenUnicityValidator;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.swt.widgets.Event;
 import org.eclipse.swt.widgets.Listener;
 import org.xml.sax.SAXException;

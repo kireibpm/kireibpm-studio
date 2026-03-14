@@ -27,7 +27,7 @@ import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
-import org.bonitasoft.studio.ui.validator.ValidatorBuilder;
+import org.kireibpm.studio.ui.validator.ValidatorBuilder;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.runtime.IStatus;

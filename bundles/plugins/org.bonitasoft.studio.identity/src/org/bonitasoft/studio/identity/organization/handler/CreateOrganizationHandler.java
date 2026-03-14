@@ -24,7 +24,7 @@ import org.bonitasoft.studio.identity.organization.model.organization.Organizati
 import org.bonitasoft.studio.identity.organization.model.organization.OrganizationFactory;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
-import org.bonitasoft.studio.ui.handler.NewFileHandler;
+import org.kireibpm.studio.ui.handler.NewFileHandler;
 import org.eclipse.swt.widgets.Shell;
 
 public class CreateOrganizationHandler extends NewFileHandler {

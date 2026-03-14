@@ -34,7 +34,7 @@ import org.kireibpm.studio.la.application.core.DeleteApplicationRunnable;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.swt.widgets.Display;
 import org.eclipse.swt.widgets.Event;
@@ -59,7 +59,7 @@ public class DeleteApplicationDescriptorListener implements Listener {
     @Override
     public void handleEvent(Event event) {
         if (MessageDialog.openConfirm(Display.getCurrent().getActiveShell(),
-                org.bonitasoft.studio.ui.i18n.Messages.deleteConfirmation,
+                org.kireibpm.studio.ui.i18n.Messages.deleteConfirmation,
                 String.format(Messages.deleteDescriptor, application.getDisplayName(),
                         applicationFormPage.getEditorInput().getName()))) {
             final IProgressService progressService = PlatformUI.getWorkbench().getProgressService();
@@ -88,7 +88,7 @@ public class DeleteApplicationDescriptorListener implements Listener {
                 throw new RuntimeException("Fail to update the document", e);
             }
             MessageDialog.openInformation(Display.getCurrent().getActiveShell(),
-                    org.bonitasoft.studio.ui.i18n.Messages.deleteDoneTitle,
+                    org.kireibpm.studio.ui.i18n.Messages.deleteDoneTitle,
                     String.format(Messages.deleteDescriptorDone, application.getDisplayName()));
         }
     }

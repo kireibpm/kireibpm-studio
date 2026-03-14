@@ -1,7 +1,7 @@
 package org.kireibpm.studio.importer.bos.handler;
 
 import static org.bonitasoft.studio.common.Messages.bonitaStudioModuleName;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.io.File;
 import java.io.IOException;
@@ -29,10 +29,10 @@ import org.kireibpm.studio.importer.bos.validator.DependencyLookupConflictHandle
 import org.kireibpm.studio.importer.bos.wizard.BosArchiveContentPage;
 import org.kireibpm.studio.importer.bos.wizard.ExtensionsPreviewPage;
 import org.kireibpm.studio.importer.bos.wizard.ImportBosArchivePage;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
-import org.bonitasoft.studio.ui.wizard.CanFinishSupplier;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
+import org.kireibpm.studio.ui.wizard.CanFinishSupplier;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.databinding.observable.list.WritableList;
 import org.eclipse.core.runtime.IProgressMonitor;

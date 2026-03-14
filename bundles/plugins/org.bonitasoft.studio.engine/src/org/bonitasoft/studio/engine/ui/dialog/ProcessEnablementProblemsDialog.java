@@ -28,8 +28,8 @@ import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceCo
 import org.bonitasoft.studio.configuration.ui.handler.ConfigureHandler;
 import org.bonitasoft.studio.engine.i18n.Messages;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.ui.dialog.ProblemsDialog;
-import org.bonitasoft.studio.ui.provider.TypedLabelProvider;
+import org.kireibpm.studio.ui.dialog.ProblemsDialog;
+import org.kireibpm.studio.ui.provider.TypedLabelProvider;
 import org.eclipse.core.commands.Command;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

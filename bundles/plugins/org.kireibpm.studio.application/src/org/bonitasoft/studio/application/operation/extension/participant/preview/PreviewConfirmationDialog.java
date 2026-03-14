@@ -20,8 +20,8 @@ import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewM
 import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewResult;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.UIPlugin;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.UIPlugin;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.layout.GridDataFactory;

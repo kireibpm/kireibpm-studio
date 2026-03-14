@@ -14,13 +14,13 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.formpage.group;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.studio.identity.organization.editor.control.group.GroupEditionControl;
 import org.bonitasoft.studio.identity.organization.editor.control.group.GroupList;
 import org.bonitasoft.studio.identity.organization.model.organization.Group;
-import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
+import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

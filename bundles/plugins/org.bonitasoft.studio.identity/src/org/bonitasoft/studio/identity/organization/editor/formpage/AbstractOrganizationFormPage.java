@@ -31,7 +31,7 @@ import org.bonitasoft.studio.identity.organization.model.organization.Organizati
 import org.bonitasoft.studio.identity.organization.model.organization.User;
 import org.bonitasoft.studio.identity.organization.model.organization.Users;
 import org.bonitasoft.studio.identity.organization.model.organization.util.OrganizationXMLProcessor;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractFormPage;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractFormPage;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

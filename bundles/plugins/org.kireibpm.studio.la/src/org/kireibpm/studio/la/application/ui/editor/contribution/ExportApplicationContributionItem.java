@@ -17,7 +17,7 @@ package org.kireibpm.studio.la.application.ui.editor.contribution;
 import org.kireibpm.studio.la.application.handler.ExportApplicationFileAction;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
-import org.bonitasoft.studio.ui.editors.contribution.AbstractExportContributionItem;
+import org.kireibpm.studio.ui.editors.contribution.AbstractExportContributionItem;
 import org.eclipse.swt.widgets.Shell;
 
 public class ExportApplicationContributionItem extends AbstractExportContributionItem<ApplicationFormPage> {

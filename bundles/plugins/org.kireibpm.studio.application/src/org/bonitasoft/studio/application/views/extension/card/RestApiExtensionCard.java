@@ -29,8 +29,8 @@ import org.bonitasoft.studio.common.Strings;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget.Builder;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget.Builder;
 import org.eclipse.swt.widgets.Composite;
 import org.eclipse.swt.widgets.Control;
 

@@ -20,7 +20,7 @@ import org.bonitasoft.studio.businessobject.editor.editor.ui.styler.AttributeTyp
 import org.bonitasoft.studio.businessobject.editor.model.Field;
 import org.bonitasoft.studio.businessobject.editor.model.RelationField;
 import org.bonitasoft.studio.businessobject.editor.model.SimpleField;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.jface.viewers.StyledString;
 
 public class FieldStyleStringProvider implements Function<Field, StyledString> {

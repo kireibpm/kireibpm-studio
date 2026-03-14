@@ -276,7 +276,7 @@
       </catalogContribution>
    </extension>
    <extension
-         point="org.bonitasoft.studio.editor.contribution">
+         point="org.kireibpm.studio.editor.contribution">
       <contribution
             class="org.bonitasoft.studio.businessobject.editor.editor.BusinessDataModelEditorContribution"
             name="bdmEditorContribution">

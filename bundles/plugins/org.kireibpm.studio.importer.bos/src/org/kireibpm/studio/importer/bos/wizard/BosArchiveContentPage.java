@@ -8,8 +8,8 @@
  *******************************************************************************/
 package org.kireibpm.studio.importer.bos.wizard;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.Objects;
 import java.util.stream.Stream;
@@ -26,10 +26,10 @@ import org.kireibpm.studio.importer.bos.provider.ArchiveTreeContentProvider;
 import org.kireibpm.studio.importer.bos.provider.ImportActionEditingSupport;
 import org.kireibpm.studio.importer.bos.provider.ImportModelLabelProvider;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.ui.ColorConstants;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.widget.ButtonWidget;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.widget.ButtonWidget;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.Converter;

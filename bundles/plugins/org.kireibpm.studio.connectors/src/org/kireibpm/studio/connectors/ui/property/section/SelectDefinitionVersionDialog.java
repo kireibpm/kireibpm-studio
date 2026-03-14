@@ -19,7 +19,7 @@ import java.util.List;
 
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.ui.widget.ComboWidget;
+import org.kireibpm.studio.ui.widget.ComboWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.jface.dialogs.IDialogConstants;

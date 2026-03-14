@@ -27,7 +27,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.team.git.core.ImportClonedRepository;
 import org.kireibpm.studio.team.git.core.RetrieveHEADRefOperation;
 import org.kireibpm.studio.team.git.core.ValidateClonedRepository;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Status;

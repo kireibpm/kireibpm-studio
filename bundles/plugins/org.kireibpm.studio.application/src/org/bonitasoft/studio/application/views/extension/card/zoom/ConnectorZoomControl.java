@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.views.extension.card.zoom;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -52,8 +52,8 @@ import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;
 import org.eclipse.gmf.runtime.diagram.ui.parts.DiagramEditor;

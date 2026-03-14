@@ -28,7 +28,7 @@ import org.bonitasoft.studio.identity.organization.repository.OrganizationReposi
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;

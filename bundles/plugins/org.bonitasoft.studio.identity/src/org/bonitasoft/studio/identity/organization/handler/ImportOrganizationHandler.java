@@ -30,7 +30,7 @@ import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.identity.organization.validator.OrganizationValidator;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.application.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
@@ -70,10 +70,10 @@ import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.GetApiSessionOperation;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
-import org.bonitasoft.studio.ui.dialog.MultiStatusDialog;
-import org.bonitasoft.studio.ui.editors.DirtyEditorChecker;
-import org.bonitasoft.studio.ui.util.ProcessValidationStatus;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
+import org.kireibpm.studio.ui.editors.DirtyEditorChecker;
+import org.kireibpm.studio.ui.util.ProcessValidationStatus;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
 import org.bonitasoft.studio.validation.common.operation.RunProcessesValidationOperation;
 import org.eclipse.core.databinding.validation.ValidationStatus;
@@ -302,7 +302,7 @@ public class DeployArtifactsHandler {
                 List<ProcessValidationStatus> processValidationStatuses = new ArrayList<>();
                 findProcessValidationStaus(status, processValidationStatuses);
                 if (!processValidationStatuses.isEmpty()) {
-                    buttonLabels = new String[] { org.bonitasoft.studio.ui.i18n.Messages.seeDetails,
+                    buttonLabels = new String[] { org.kireibpm.studio.ui.i18n.Messages.seeDetails,
                             IDialogConstants.CLOSE_LABEL };
                 }
                 MultiStatusDialog multiStatusDialog = new MultiStatusDialog(activeShell, Messages.deployStatus,

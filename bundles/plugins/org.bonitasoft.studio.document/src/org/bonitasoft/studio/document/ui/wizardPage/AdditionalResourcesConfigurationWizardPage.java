@@ -23,7 +23,7 @@ import org.bonitasoft.studio.document.i18n.Messages;
 import org.bonitasoft.studio.document.ui.editingSupport.AdditionalResourcesFileEditingSupport;
 import org.bonitasoft.studio.document.ui.validator.AdditionalResourceProjectPathValidator;
 import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.jface.layout.GridDataFactory;

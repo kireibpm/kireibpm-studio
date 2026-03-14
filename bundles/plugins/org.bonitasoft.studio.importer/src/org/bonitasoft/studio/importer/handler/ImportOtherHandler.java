@@ -30,7 +30,7 @@ import org.bonitasoft.studio.importer.ImporterPlugin;
 import org.bonitasoft.studio.importer.i18n.Messages;
 import org.bonitasoft.studio.importer.processors.ImportFileOperation;
 import org.bonitasoft.studio.importer.ui.wizard.ImportFileWizard;
-import org.bonitasoft.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
+import org.kireibpm.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
 import org.eclipse.e4.core.di.annotations.CanExecute;
 import org.eclipse.e4.core.di.annotations.Execute;
 import org.eclipse.jface.dialogs.Dialog;

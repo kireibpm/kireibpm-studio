@@ -29,8 +29,8 @@ import org.bonitasoft.studio.identity.organization.validator.MembershipGroupVali
 import org.bonitasoft.studio.identity.organization.validator.MembershipRoleValidator;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

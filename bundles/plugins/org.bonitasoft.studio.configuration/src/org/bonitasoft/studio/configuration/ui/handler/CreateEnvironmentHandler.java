@@ -41,7 +41,7 @@ import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore
 import org.bonitasoft.studio.configuration.ui.dialog.NewEnvironmentDialog;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
-import org.bonitasoft.studio.ui.editors.DirtyEditorChecker;
+import org.kireibpm.studio.ui.editors.DirtyEditorChecker;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

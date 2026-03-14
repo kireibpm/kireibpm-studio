@@ -9,8 +9,8 @@
 package org.kireibpm.studio.la.application.ui.editor.listener;
 
 import static org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder.newApplication;
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.io.IOException;
 import java.util.Arrays;
@@ -29,8 +29,8 @@ import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageDescriptor;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationTokenUnicityValidator;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.swt.widgets.Event;
 import org.eclipse.swt.widgets.Listener;
 import org.eclipse.swt.widgets.Shell;

@@ -50,7 +50,7 @@ import org.bonitasoft.studio.engine.server.PortConfigurator;
 import org.bonitasoft.studio.engine.server.StartEngineJob;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IProject;

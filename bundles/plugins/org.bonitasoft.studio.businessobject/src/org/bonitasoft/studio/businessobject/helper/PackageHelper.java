@@ -23,7 +23,7 @@ import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.common.NamingUtils;
 import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
 import org.bonitasoft.studio.common.repository.preferences.RepositoryPreferenceConstant;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.util.StringIncrementer;
 
 public class PackageHelper {
 

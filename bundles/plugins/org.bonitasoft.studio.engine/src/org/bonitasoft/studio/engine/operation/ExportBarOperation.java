@@ -42,7 +42,7 @@ import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationReposit
 import org.bonitasoft.studio.engine.EnginePlugin;
 import org.bonitasoft.studio.engine.export.BarExporter;
 import org.bonitasoft.studio.engine.i18n.Messages;
-import org.bonitasoft.studio.ui.util.StatusCollectors;
+import org.kireibpm.studio.ui.util.StatusCollectors;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

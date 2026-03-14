@@ -39,10 +39,10 @@ import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinit
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.widget.SearchWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.widget.SearchWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.set.IObservableSet;
 import org.eclipse.core.databinding.observable.set.WritableSet;

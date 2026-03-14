@@ -30,7 +30,7 @@ public class AdditionalResourceProjectPathValidator implements IValidator<Resour
     public IStatus validate(Resource resource) {
         String projectPath = resource.getProjectPath();
         if (Strings.isNullOrEmpty(projectPath)) {
-            return ValidationStatus.error(org.bonitasoft.studio.ui.i18n.Messages.required);
+            return ValidationStatus.error(org.kireibpm.studio.ui.i18n.Messages.required);
         }
         return repositoryAccessor.getCurrentRepository().orElseThrow().getProject().getFile(projectPath).exists()
                 ? ValidationStatus.ok()

@@ -11,7 +11,7 @@ import org.bonitasoft.studio.businessobject.editor.editor.ui.styler.AttributeTyp
 import org.bonitasoft.studio.common.NamingUtils;
 import org.bonitasoft.studio.groovy.ui.viewer.proposal.model.Category;
 import org.bonitasoft.studio.groovy.ui.viewer.proposal.model.ScriptProposal;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.jface.viewers.StyledCellLabelProvider;
 import org.eclipse.jface.viewers.StyledString;
 import org.eclipse.jface.viewers.ViewerCell;

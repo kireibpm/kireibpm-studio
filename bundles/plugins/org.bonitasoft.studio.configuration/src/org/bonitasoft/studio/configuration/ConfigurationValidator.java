@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.Task;
 import org.bonitasoft.bpm.model.util.ModelSearch;
 import org.bonitasoft.studio.configuration.i18n.Messages;
-import org.bonitasoft.studio.ui.util.StatusCollectors;
+import org.kireibpm.studio.ui.util.StatusCollectors;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

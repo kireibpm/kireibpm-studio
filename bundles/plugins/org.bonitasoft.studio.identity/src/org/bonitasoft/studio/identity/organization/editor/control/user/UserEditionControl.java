@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.control.user;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -31,9 +31,9 @@ import org.bonitasoft.studio.identity.organization.model.organization.User;
 import org.bonitasoft.studio.identity.organization.validator.UserNameValidator;
 import org.bonitasoft.studio.identity.organization.validator.UserPasswordValidator;
 import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.widget.TextWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget.Builder;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.widget.TextWidget.Builder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

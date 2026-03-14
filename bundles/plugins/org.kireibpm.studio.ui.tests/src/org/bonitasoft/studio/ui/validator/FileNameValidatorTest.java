@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.ui.validator;
+package org.kireibpm.studio.ui.validator;
 
 import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
 import static org.mockito.Mockito.mock;

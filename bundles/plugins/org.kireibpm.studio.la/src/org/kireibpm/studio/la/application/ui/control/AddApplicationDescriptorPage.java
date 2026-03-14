@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.la.application.ui.control;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -34,11 +34,11 @@ import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorValidators;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationTokenUnicityValidator;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.validator.EmptyInputValidator;
-import org.bonitasoft.studio.ui.widget.TextWidget;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
-import org.bonitasoft.studio.ui.wizard.listener.WizardDoubleClickListener;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.validator.EmptyInputValidator;
+import org.kireibpm.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.wizard.listener.WizardDoubleClickListener;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.IConverter;
@@ -251,7 +251,7 @@ public class AddApplicationDescriptorPage implements ControlSupplier {
                 .bindTo(PojoProperties.value("version").observe(this))
                 .inContext(ctx)
                 .withTargetToModelStrategy(updateValueStrategy()
-                        .withValidator(new customEmptyInputValidator(org.bonitasoft.studio.ui.i18n.Messages.required,
+                        .withValidator(new customEmptyInputValidator(org.kireibpm.studio.ui.i18n.Messages.required,
                                 addModeObservable))
                         .create())
                 .createIn(addNewComposite);

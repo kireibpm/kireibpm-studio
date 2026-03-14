@@ -38,11 +38,11 @@ import org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorVali
 import org.kireibpm.studio.la.application.ui.validator.ApplicationTokenUnicityValidator;
 import org.kireibpm.studio.la.application.ui.validator.ProfileValidator;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.validator.EmptyInputValidator;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.validator.EmptyInputValidator;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
@@ -141,7 +141,7 @@ public class ApplicationOverview extends Composite implements IValueChangeListen
                 .bindTo(versionModelObservable)
                 .withTargetToModelStrategy(UpdateStrategyFactory.updateValueStrategy()
                         .withValidator(new EmptyInputValidator.Builder()
-                                .withMessage(org.bonitasoft.studio.ui.i18n.Messages.required)
+                                .withMessage(org.kireibpm.studio.ui.i18n.Messages.required)
                                 .create()))
                 .withDelay(500)
                 .inContext(ctx)

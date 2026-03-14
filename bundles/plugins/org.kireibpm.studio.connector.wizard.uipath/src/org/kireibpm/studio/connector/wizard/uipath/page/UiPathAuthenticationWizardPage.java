@@ -30,7 +30,7 @@ import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorW
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.kireibpm.studio.connector.wizard.uipath.i18n.Messages;
 import org.kireibpm.studio.connector.wizard.uipath.switchBuilder.UIPathPageComponentSwitchBuilder;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

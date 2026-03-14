@@ -21,8 +21,8 @@ import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactor
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
 import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.uniqueValidator;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.List;
 import java.util.Objects;

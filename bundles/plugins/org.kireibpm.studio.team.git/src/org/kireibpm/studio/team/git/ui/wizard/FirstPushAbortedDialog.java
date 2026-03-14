@@ -10,8 +10,8 @@ package org.kireibpm.studio.team.git.ui.wizard;
 
 import org.bonitasoft.studio.common.ProductVersion;
 import org.kireibpm.studio.team.git.i18n.Messages;
-import org.bonitasoft.studio.ui.browser.OpenSystemBrowserListener;
-import org.bonitasoft.studio.ui.widget.BulletPointWidget;
+import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;
+import org.kireibpm.studio.ui.widget.BulletPointWidget;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.layout.GridDataFactory;

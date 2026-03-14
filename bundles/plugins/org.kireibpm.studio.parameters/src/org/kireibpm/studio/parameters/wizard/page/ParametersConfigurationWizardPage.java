@@ -28,7 +28,7 @@ import org.kireibpm.studio.parameters.property.section.provider.ParameterNameLab
 import org.kireibpm.studio.parameters.property.section.provider.ParameterTypeLabelProvider;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;

@@ -22,7 +22,7 @@ import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageDescrip
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.application.ui.editor.customPage.ThemeProposalProvider;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.validator.TypedValidator;
+import org.kireibpm.studio.ui.validator.TypedValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 

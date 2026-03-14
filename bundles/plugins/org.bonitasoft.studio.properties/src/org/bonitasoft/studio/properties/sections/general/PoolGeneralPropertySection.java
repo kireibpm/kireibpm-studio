@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.properties.sections.general;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.convertUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Optional;
@@ -31,11 +31,11 @@ import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSecti
 import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
 import org.kireibpm.studio.diagram.custom.refactoring.ProcessNamingTools;
 import org.bonitasoft.studio.properties.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.validator.LengthValidator;
-import org.bonitasoft.studio.ui.validator.MultiValidator;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.validator.LengthValidator;
+import org.kireibpm.studio.ui.validator.MultiValidator;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.runtime.Status;

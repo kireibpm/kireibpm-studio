@@ -21,7 +21,7 @@ import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.EngineNotificationSemaphore;
 import org.bonitasoft.studio.engine.EnginePlugin;
 import org.bonitasoft.studio.engine.i18n.Messages;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

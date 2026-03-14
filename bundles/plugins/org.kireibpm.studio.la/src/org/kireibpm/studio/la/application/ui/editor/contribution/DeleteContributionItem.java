@@ -52,14 +52,14 @@ public class DeleteContributionItem extends ContributionItem {
 
     private void onClick(Shell shell) {
         String name = formEditor.getEditorInput().getName();
-        if (MessageDialog.openQuestion(shell, org.bonitasoft.studio.ui.i18n.Messages.deleteConfirmation,
-                String.format(org.bonitasoft.studio.ui.i18n.Messages.deleteConfirmationMessage, "\n" + name))) {
+        if (MessageDialog.openQuestion(shell, org.kireibpm.studio.ui.i18n.Messages.deleteConfirmation,
+                String.format(org.kireibpm.studio.ui.i18n.Messages.deleteConfirmationMessage, "\n" + name))) {
             ApplicationFileStore applicationFileStore = RepositoryManager.getInstance()
                     .getRepositoryStore(ApplicationRepositoryStore.class).getChild(name, true);
             applicationFileStore.close();
             applicationFileStore.delete();
             MessageDialog.openInformation(Display.getCurrent().getActiveShell(),
-                    org.bonitasoft.studio.ui.i18n.Messages.deleteDoneTitle,
+                    org.kireibpm.studio.ui.i18n.Messages.deleteDoneTitle,
                     Messages.deleteSingleDoneMessage);
         }
     }

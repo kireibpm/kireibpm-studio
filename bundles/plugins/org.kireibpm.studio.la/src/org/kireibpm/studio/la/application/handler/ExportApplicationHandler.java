@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.la.application.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardBuilder.newWizard;
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
@@ -23,8 +23,8 @@ import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.provider.ApplicationFileStoreLabelProvider;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.page.SelectionSinglePage;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.page.SelectionSinglePage;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

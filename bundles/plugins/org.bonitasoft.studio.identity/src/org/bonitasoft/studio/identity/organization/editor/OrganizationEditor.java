@@ -38,7 +38,7 @@ import org.bonitasoft.studio.identity.organization.repository.OrganizationFileSt
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractEditor;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractEditor;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.jface.text.IDocument;

@@ -39,7 +39,7 @@ import org.kireibpm.studio.la.application.core.DeployApplicationAction;
 import org.kireibpm.studio.la.application.core.DeployApplicationDescriptorOperation;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
-import org.bonitasoft.studio.ui.editors.DirtyEditorChecker;
+import org.kireibpm.studio.ui.editors.DirtyEditorChecker;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Status;

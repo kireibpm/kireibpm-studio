@@ -18,7 +18,7 @@ import org.eclipse.core.databinding.UpdateValueStrategy;
 
 /**
  * @author Romain Bioteau
- * @deprecated use {@link org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory} instead
+ * @deprecated use {@link org.kireibpm.studio.ui.databinding.UpdateStrategyFactory} instead
  */
 @Deprecated
 public class UpdateStrategyFactory {

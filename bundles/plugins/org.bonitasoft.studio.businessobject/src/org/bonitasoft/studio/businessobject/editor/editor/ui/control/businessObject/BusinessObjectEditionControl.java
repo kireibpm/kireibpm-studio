@@ -19,7 +19,7 @@ import org.bonitasoft.studio.businessobject.editor.editor.ui.formpage.model.Busi
 import org.bonitasoft.studio.businessobject.editor.model.BusinessDataModelPackage;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.ui.widget.TextAreaWidget;
+import org.kireibpm.studio.ui.widget.TextAreaWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.Realm;

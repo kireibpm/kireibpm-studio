@@ -14,7 +14,7 @@ import java.util.Optional;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.validator.TypedValidator;
+import org.kireibpm.studio.ui.validator.TypedValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 

@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.maven.preference;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.io.File;
 import java.util.Objects;
@@ -30,13 +30,13 @@ import org.bonitasoft.studio.common.ui.widgets.CustomStackLayout;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.browser.OpenSystemBrowserListener;
-import org.bonitasoft.studio.ui.databinding.ComputedValueBuilder;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.widget.ButtonWidget;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;
+import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.widget.ButtonWidget;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

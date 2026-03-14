@@ -33,7 +33,7 @@ import org.bonitasoft.studio.identity.organization.repository.OrganizationFileSt
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
 
 /**
  * @author Romain Bioteau

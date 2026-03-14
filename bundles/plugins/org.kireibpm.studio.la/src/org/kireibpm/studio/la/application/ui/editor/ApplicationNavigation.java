@@ -10,8 +10,8 @@ package org.kireibpm.studio.la.application.ui.editor;
 
 import static org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorValidators.applicationPageColumnValidator;
 import static org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorValidators.tokenPageColumnValidator;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.ArrayList;
 import java.util.EventObject;
@@ -33,10 +33,10 @@ import org.kireibpm.studio.la.application.ui.editor.listener.MoveMenuListener;
 import org.kireibpm.studio.la.application.ui.provider.NavigationPageTreeContentProvider;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationDescriptorValidators;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.ui.viewer.AutoCompleteTextCellEditor;
-import org.bonitasoft.studio.ui.viewer.EditingSupportBuilder;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.widget.TextWidget;
+import org.kireibpm.studio.ui.viewer.AutoCompleteTextCellEditor;
+import org.kireibpm.studio.ui.viewer.EditingSupportBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.widget.TextWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.databinding.observable.list.WritableList;

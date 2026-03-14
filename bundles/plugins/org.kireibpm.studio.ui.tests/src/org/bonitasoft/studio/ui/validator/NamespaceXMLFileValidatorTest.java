@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.ui.validator;
+package org.kireibpm.studio.ui.validator;
 
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;

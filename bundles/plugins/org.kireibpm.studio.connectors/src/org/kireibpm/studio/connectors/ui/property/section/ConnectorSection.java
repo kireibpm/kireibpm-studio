@@ -50,7 +50,7 @@ import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;
 import org.kireibpm.studio.connectors.ui.wizard.MoveConnectorWizard;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.core.commands.operations.OperationHistoryFactory;
 import org.eclipse.core.databinding.observable.ChangeEvent;
 import org.eclipse.core.databinding.observable.IChangeListener;

@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.application.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.nio.file.Path;
@@ -40,8 +40,8 @@ import org.bonitasoft.studio.common.repository.core.maven.RemoveDependencyOperat
 import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.e4.core.di.annotations.Execute;
 import org.eclipse.e4.ui.services.IServiceConstants;
@@ -106,7 +106,7 @@ public class UpdateGavHandler extends ImportExtensionHandler {
                             currentRepository,
                             mavenModel,
                             extensionTypeHandler))
-                    .open(activeShell, org.bonitasoft.studio.ui.i18n.Messages.edit);
+                    .open(activeShell, org.kireibpm.studio.ui.i18n.Messages.edit);
         }
     }
 

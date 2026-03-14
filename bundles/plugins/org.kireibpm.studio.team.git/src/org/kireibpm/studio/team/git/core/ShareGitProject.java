@@ -17,7 +17,7 @@ import org.bonitasoft.studio.common.repository.core.BonitaProject;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.team.git.ui.wizard.FirstCommitDialog;
 import org.kireibpm.studio.team.git.ui.wizard.FirstPushAbortedDialog;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

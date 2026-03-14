@@ -45,8 +45,8 @@ import org.bonitasoft.studio.common.repository.extension.update.preview.Previewa
 import org.bonitasoft.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.ui.dialog.ProblemsDialog;
-import org.bonitasoft.studio.ui.provider.TypedLabelProvider;
+import org.kireibpm.studio.ui.dialog.ProblemsDialog;
+import org.kireibpm.studio.ui.provider.TypedLabelProvider;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

@@ -46,11 +46,11 @@ import org.kireibpm.studio.importer.bos.validator.DependencyLookupConflictHandle
 import org.kireibpm.studio.importer.bos.wizard.MessagePanel.MessageControlSupplier;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.browser.OpenSystemBrowserListener;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.viewer.EditingSupportBuilder;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.viewer.EditingSupportBuilder;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.ValidationStatusProvider;
 import org.eclipse.core.databinding.observable.IObservable;

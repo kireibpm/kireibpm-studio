@@ -50,7 +50,7 @@ import org.bonitasoft.studio.engine.EnginePlugin;
 import org.bonitasoft.studio.engine.export.BarExporter;
 import org.bonitasoft.studio.engine.i18n.Messages;
 import org.bonitasoft.studio.engine.ui.dialog.ProcessEnablementProblemsDialog;
-import org.bonitasoft.studio.ui.util.StatusCollectors;
+import org.kireibpm.studio.ui.util.StatusCollectors;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.Assert;

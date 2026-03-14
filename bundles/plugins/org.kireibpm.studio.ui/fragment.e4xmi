@@ -7,6 +7,6 @@
     </elements>
   </fragments>
   <fragments xsi:type="fragment:StringModelFragment" xmi:id="_EhyxgLoDEeq0s7tuge-i9g" featurename="handlers" parentElementId="org.eclipse.e4.legacy.ide.application">
-    <elements xsi:type="commands:Handler" xmi:id="_QmX9sLoDEeq0s7tuge-i9g" elementId="org.kireibpm.studio.ui.notify.handler" contributionURI="bundleclass://org.kireibpm.studio.ui/org.bonitasoft.studio.ui.notification.OpenRestartNotificationHandler" command="_Fk3_ILoDEeq0s7tuge-i9g"/>
+    <elements xsi:type="commands:Handler" xmi:id="_QmX9sLoDEeq0s7tuge-i9g" elementId="org.kireibpm.studio.ui.notify.handler" contributionURI="bundleclass://org.kireibpm.studio.ui/org.kireibpm.studio.ui.notification.OpenRestartNotificationHandler" command="_Fk3_ILoDEeq0s7tuge-i9g"/>
   </fragments>
 </fragment:ModelFragments>

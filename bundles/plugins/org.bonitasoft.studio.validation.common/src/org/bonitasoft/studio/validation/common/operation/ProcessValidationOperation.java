@@ -20,7 +20,7 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.ui.util.ProcessValidationStatus;
+import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.bonitasoft.studio.validation.common.ValidationCommonPlugin;
 import org.bonitasoft.studio.validation.common.i18n.Messages;
 import org.eclipse.core.runtime.CoreException;

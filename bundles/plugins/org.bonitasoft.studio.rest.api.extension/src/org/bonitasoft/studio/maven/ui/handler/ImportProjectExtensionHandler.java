@@ -1,7 +1,7 @@
 
 package org.bonitasoft.studio.maven.ui.handler;
 
-import static org.bonitasoft.studio.ui.wizard.WizardPageBuilder.newPage;
+import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Objects;
@@ -24,10 +24,10 @@ import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
-import org.bonitasoft.studio.ui.dialog.ExceptionDialogHandler;
-import org.bonitasoft.studio.ui.viewer.LabelProviderBuilder;
-import org.bonitasoft.studio.ui.wizard.ControlSupplier;
-import org.bonitasoft.studio.ui.wizard.WizardBuilder;
+import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
+import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
+import org.kireibpm.studio.ui.wizard.ControlSupplier;
+import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.databinding.observable.list.WritableList;
@@ -87,7 +87,7 @@ public class ImportProjectExtensionHandler {
 							.withDescription(Messages.importProjectExtensionDesc)
 							.withControl(projectExtensionControl(project, mavenModel, selectedProjects)))
 					.onFinish(container -> performFinish(container, selectedProjects))
-					.open(activeShell, org.bonitasoft.studio.ui.i18n.Messages.importLabel);
+					.open(activeShell, org.kireibpm.studio.ui.i18n.Messages.importLabel);
 		} catch (CoreException e) {
 			BonitaStudioLog.error(e);
 			errorDialogHandler.openErrorDialog(activeShell, e);

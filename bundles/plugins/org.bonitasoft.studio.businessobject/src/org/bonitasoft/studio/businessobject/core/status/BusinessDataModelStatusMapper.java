@@ -21,7 +21,7 @@ import org.kireibpm.engine.api.result.Status;
 import org.kireibpm.engine.api.result.StatusContext;
 import org.kireibpm.engine.bdm.BDMQueryUtil;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.ui.dialog.EngineStatusMapper;
+import org.kireibpm.studio.ui.dialog.EngineStatusMapper;
 
 public class BusinessDataModelStatusMapper extends EngineStatusMapper {
 

@@ -15,7 +15,7 @@
 package org.kireibpm.studio.la.application.core;
 
 import static java.util.Objects.requireNonNull;
-import static org.bonitasoft.studio.ui.util.StatusCollectors.toMultiStatus;
+import static org.kireibpm.studio.ui.util.StatusCollectors.toMultiStatus;
 
 import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;

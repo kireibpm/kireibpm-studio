@@ -22,7 +22,7 @@ import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.ui.ColorConstants;
+import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jface.resource.JFaceResources;
 import org.eclipse.jface.resource.LocalResourceManager;

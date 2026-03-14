@@ -17,8 +17,8 @@ package org.bonitasoft.studio.contract.ui.property;
 import static com.google.common.base.Predicates.instanceOf;
 import static com.google.common.collect.Iterables.filter;
 import static com.google.common.collect.Lists.newArrayList;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.List;
 import java.util.Objects;
@@ -55,7 +55,7 @@ import org.bonitasoft.studio.designer.ui.contribution.CreateAndEditFormContribut
 import org.bonitasoft.studio.document.ui.DocumentProposalListener;
 import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
-import org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory;
+import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.conversion.IConverter;

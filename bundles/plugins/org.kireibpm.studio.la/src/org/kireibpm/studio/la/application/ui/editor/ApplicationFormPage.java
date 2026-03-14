@@ -21,7 +21,7 @@ import org.kireibpm.studio.la.application.ui.editor.contribution.DeployContribut
 import org.kireibpm.studio.la.application.ui.editor.contribution.ExportApplicationContributionItem;
 import org.kireibpm.studio.la.application.ui.editor.contribution.RenameContributionItem;
 import org.kireibpm.studio.la.application.ui.editor.customPage.ApplicationEditorProviders;
-import org.bonitasoft.studio.ui.editors.xmlEditors.AbstractFormPage;
+import org.kireibpm.studio.ui.editors.xmlEditors.AbstractFormPage;
 import org.eclipse.e4.core.contexts.IEclipseContext;
 import org.eclipse.jface.text.DocumentEvent;
 import org.eclipse.jface.text.IDocumentListener;

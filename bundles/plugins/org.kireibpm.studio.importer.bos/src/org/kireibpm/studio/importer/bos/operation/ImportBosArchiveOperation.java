@@ -77,7 +77,7 @@ import org.kireibpm.studio.importer.bos.model.ImportableUnit;
 import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;
 import org.kireibpm.studio.importer.bos.validator.BosImporterStatusProvider;
 import org.kireibpm.studio.importer.bos.validator.ValidationException;
-import org.bonitasoft.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
+import org.kireibpm.studio.ui.dialog.SkippableProgressMonitorJobsDialog;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IncrementalProjectBuilder;
 import org.eclipse.core.runtime.Assert;

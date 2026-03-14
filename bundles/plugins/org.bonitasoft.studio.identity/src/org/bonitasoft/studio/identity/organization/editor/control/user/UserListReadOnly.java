@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.control.user;
 
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.Objects;
 
@@ -24,8 +24,8 @@ import org.bonitasoft.studio.identity.organization.editor.formpage.AbstractOrgan
 import org.bonitasoft.studio.identity.organization.model.organization.User;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
-import org.bonitasoft.studio.ui.notification.BonitaNotificator;
-import org.bonitasoft.studio.ui.widget.DynamicButtonWidget;
+import org.kireibpm.studio.ui.notification.BonitaNotificator;
+import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.jface.layout.GridLayoutFactory;
