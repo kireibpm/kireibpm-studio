@@ -6,10 +6,10 @@
  *      BonitaSoft, 32 rue Gustave Eiffel a 38000 Grenoble
  *      or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.connector.wizard.sapjco3.pages.dialogs;
+package org.kireibpm.studio.connector.wizard.sapjco3.pages.dialogs;
 
-import org.bonitasoft.studio.connector.wizard.sapjco3.providers.TreeContentProvider;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
+import org.kireibpm.studio.connector.wizard.sapjco3.providers.TreeContentProvider;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.eclipse.swt.events.SelectionAdapter;
 import org.eclipse.swt.events.SelectionEvent;
 import org.eclipse.swt.widgets.Button;
@@ -19,9 +19,9 @@ import org.eclipse.swt.widgets.Shell;
  * @author Maxence Raoux
  * 
  */
-public class SapNewInputDialog extends AbstractInputOutputDialog {
+public class SapNewOutputDialog extends AbstractInputOutputDialog {
 
-	public SapNewInputDialog(Shell parentShell, SapTool sapTool) {
+	public SapNewOutputDialog(Shell parentShell, SapTool sapTool) {
 		super(parentShell, sapTool);
 	}
 
@@ -34,17 +34,17 @@ public class SapNewInputDialog extends AbstractInputOutputDialog {
 			@Override
 			public void widgetSelected(SelectionEvent e) {
 				super.widgetSelected(e);
-				treeElement = sapTool.getFunctionFieldsInputFiltered(sapTool.selectedFunction, single, table,structure);
-				checkboxTreeViewer.setContentProvider(new TreeContentProvider(treeElement));
+				treeElement = sapTool.getFunctionFieldsOutputFiltered(sapTool.selectedFunction, single, table,structure);
+				checkboxTreeViewer.setContentProvider(new TreeContentProvider(	treeElement));
 			}
 		});
 	}
 
 	@Override
-	public void initializeTreeElement() {
-		treeElement = sapTool.getFunctionFieldsInputFiltered(sapTool.selectedFunction, true,false, false);
+	protected void initializeTreeElement() {
+		treeElement = sapTool.getFunctionFieldsOutputFiltered(sapTool.selectedFunction,	true, false, false);
 		if (checkboxTreeViewer != null) {
-			checkboxTreeViewer.setContentProvider(new TreeContentProvider(	treeElement));
+			checkboxTreeViewer.setContentProvider(new TreeContentProvider(treeElement));
 		}
 	}
 }

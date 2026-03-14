@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.connector.wizard.sapjco3;
+package org.kireibpm.studio.connector.wizard.sapjco3;
 
 import org.eclipse.ui.plugin.AbstractUIPlugin;
 import org.osgi.framework.BundleContext;

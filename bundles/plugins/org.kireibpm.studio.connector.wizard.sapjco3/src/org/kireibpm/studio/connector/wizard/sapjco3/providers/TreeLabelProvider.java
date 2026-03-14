@@ -6,12 +6,12 @@
  *      BonitaSoft, 32 rue Gustave Eiffel a 38000 Grenoble
  *      or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.connector.wizard.sapjco3.providers;
+package org.kireibpm.studio.connector.wizard.sapjco3.providers;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
 import org.eclipse.jface.viewers.ILabelProvider;
 import org.eclipse.jface.viewers.ILabelProviderListener;
 import org.eclipse.swt.graphics.Image;

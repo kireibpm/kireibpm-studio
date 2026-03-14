@@ -6,16 +6,16 @@
  *      BonitaSoft, 32 rue Gustave Eiffel a 38000 Grenoble
  *      or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.connector.wizard.sapjco3.pages.dialogs;
+package org.kireibpm.studio.connector.wizard.sapjco3.pages.dialogs;
 
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.sapjco3.providers.TreeContentProvider;
-import org.bonitasoft.studio.connector.wizard.sapjco3.providers.TreeLabelProvider;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
+import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sapjco3.providers.TreeContentProvider;
+import org.kireibpm.studio.connector.wizard.sapjco3.providers.TreeLabelProvider;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;
 import org.eclipse.jface.viewers.CheckStateChangedEvent;

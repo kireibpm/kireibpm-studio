@@ -6,7 +6,7 @@
  * BonitaSoft, 32 rue Gustave Eiffel a 38000 Grenoble
  * or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.connector.wizard.sapjco3.pages;
+package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.io.File;
 import java.io.IOException;
@@ -21,8 +21,8 @@ import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
+import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.core.resources.ResourcesPlugin;
 import org.eclipse.core.runtime.IStatus;

@@ -6,17 +6,17 @@
  *      BonitaSoft, 32 rue Gustave Eiffel a 38000 Grenoble
  *      or BonitaSoft US, 51 Federal Street, Suite 305, San Francisco, CA 94107
  *******************************************************************************/
-package org.bonitasoft.studio.connector.wizard.sapjco3.pages;
+package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.util.List;
 
 import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Text;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.sapjco3.providers.AutoCompleteExpressionProvider;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapFunction;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
+import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sapjco3.providers.AutoCompleteExpressionProvider;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapFunction;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;

@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.connector.wizard.sapjco3.pages;
+package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.util.List;
 
@@ -7,8 +7,8 @@ import org.bonitasoft.bpm.connector.model.definition.Array;
 import org.bonitasoft.bpm.connector.model.definition.Select;
 import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurationSupport;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.sapjco3.i18n.Messages;
-import org.bonitasoft.studio.connector.wizard.sapjco3.tooling.SapTool;
+import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionNatureProvider;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;

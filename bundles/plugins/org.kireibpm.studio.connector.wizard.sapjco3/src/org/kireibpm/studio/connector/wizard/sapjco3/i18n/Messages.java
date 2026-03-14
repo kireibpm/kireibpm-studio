@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.connector.wizard.sapjco3.i18n;
+package org.kireibpm.studio.connector.wizard.sapjco3.i18n;
 
 import org.eclipse.osgi.util.NLS;
 

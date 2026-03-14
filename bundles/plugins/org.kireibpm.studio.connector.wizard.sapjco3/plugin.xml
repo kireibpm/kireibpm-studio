@@ -9,16 +9,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sapjco3.pages.SapConnectionPage">
+               page="org.kireibpm.studio.connector.wizard.sapjco3.pages.SapConnectionPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sapjco3.pages.SapFonctionPage">
+               page="org.kireibpm.studio.connector.wizard.sapjco3.pages.SapFonctionPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sapjco3.pages.SapInputPage">
+               page="org.kireibpm.studio.connector.wizard.sapjco3.pages.SapInputPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.connector.wizard.sapjco3.pages.SapOutputPage">
+               page="org.kireibpm.studio.connector.wizard.sapjco3.pages.SapOutputPage">
          </configurationPage>
       </connectorWizard>
    </extension>
