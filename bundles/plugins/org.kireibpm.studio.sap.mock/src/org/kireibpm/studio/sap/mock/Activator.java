@@ -1,4 +1,4 @@
-package org.bonitasoft.studio.sap.mock;
+package org.kireibpm.studio.sap.mock;
 
 import org.osgi.framework.BundleActivator;
 import org.osgi.framework.BundleContext;

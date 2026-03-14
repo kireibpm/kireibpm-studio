@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Sap mock
 Bundle-SymbolicName: org.kireibpm.studio.sap.mock
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.sap.mock.Activator
+Bundle-Activator: org.kireibpm.studio.sap.mock.Activator
 Require-Bundle: org.eclipse.core.runtime
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Automatic-Module-Name: org.kireibpm.studio.sap.mock
