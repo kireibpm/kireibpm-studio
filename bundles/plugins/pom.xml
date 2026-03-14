@@ -47,7 +47,7 @@
         <module>org.bonitasoft.studio.contract</module>
         <module>org.bonitasoft.studio.data</module>
         <module>org.bonitasoft.studio.datatools</module>
-        <module>org.bonitasoft.studio.decision.table</module>
+        <module>org.kireibpm.studio.decision.table</module>
         <module>org.bonitasoft.studio.dependencies</module>
         <module>org.bonitasoft.studio.designer</module>
         <module>org.bonitasoft.studio.designer.linux</module>
