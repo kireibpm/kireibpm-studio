@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.office.templating;
+package org.kireibpm.studio.connector.wizard.office.templating;
 
 import java.util.List;
 import java.util.Objects;
@@ -23,11 +23,11 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelR
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.studio.common.databinding.validator.TypedValidator;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.connector.wizard.office.i18n.Messages;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.expression.TableExpression;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
+import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;
 

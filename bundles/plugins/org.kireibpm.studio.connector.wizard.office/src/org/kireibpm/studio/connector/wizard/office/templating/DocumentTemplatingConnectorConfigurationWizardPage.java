@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.office.templating;
+package org.kireibpm.studio.connector.wizard.office.templating;
 
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -26,11 +26,6 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.ui.properties.Well;
 import org.bonitasoft.bpm.connector.model.definition.Array;
-import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurationSupport;
-import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
-import org.bonitasoft.studio.connector.wizard.office.FilteredGeneratedConnectorConfigurationWizardPage;
-import org.bonitasoft.studio.connector.wizard.office.i18n.Messages;
-import org.kireibpm.studio.connectors.ui.wizard.ConnectorAvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
 import org.bonitasoft.studio.expression.editor.viewer.IAddLineListener;
@@ -38,6 +33,11 @@ import org.bonitasoft.studio.expression.editor.viewer.IExpressionModeListener;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.TableExpression;
+import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurationSupport;
+import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
+import org.kireibpm.studio.connector.wizard.office.FilteredGeneratedConnectorConfigurationWizardPage;
+import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
+import org.kireibpm.studio.connectors.ui.wizard.ConnectorAvailableExpressionTypeFilter;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

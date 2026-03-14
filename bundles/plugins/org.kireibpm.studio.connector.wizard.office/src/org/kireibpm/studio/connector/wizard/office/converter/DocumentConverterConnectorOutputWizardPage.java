@@ -14,12 +14,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.office.converter;
+package org.kireibpm.studio.connector.wizard.office.converter;
 
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
-import org.bonitasoft.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage;
-import org.bonitasoft.studio.connector.wizard.office.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage;
+import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
 
 
 public class DocumentConverterConnectorOutputWizardPage extends AbstractOfficeConnectorOutputWizardPage {
@@ -33,7 +33,7 @@ public class DocumentConverterConnectorOutputWizardPage extends AbstractOfficeCo
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage#doSwitch(org.bonitasoft.bpm.connector.model.definition.
+    * @see org.kireibpm.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage#doSwitch(org.bonitasoft.bpm.connector.model.definition.
      * ConnectorDefinition, org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch)
      */
     @Override
@@ -43,7 +43,7 @@ public class DocumentConverterConnectorOutputWizardPage extends AbstractOfficeCo
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage#getExampleOutputFilenameText()
+    * @see org.kireibpm.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage#getExampleOutputFilenameText()
      */
     @Override
     protected String getExampleOutputFilenameText() {

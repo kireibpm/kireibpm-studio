@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.office;
+package org.kireibpm.studio.connector.wizard.office;
 
 import java.util.Objects;
 
@@ -22,12 +22,12 @@ import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.bpm.connector.model.definition.Widget;
+import org.bonitasoft.bpm.model.process.Connector;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
-import org.bonitasoft.studio.connector.wizard.office.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.wizard.ConnectorAvailableExpressionTypeFilter;
 import org.kireibpm.studio.connectors.ui.wizard.page.ConnectorOutputWizardPage;
-import org.bonitasoft.bpm.model.process.Connector;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.jface.layout.GridDataFactory;

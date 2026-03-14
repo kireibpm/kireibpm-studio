@@ -12,20 +12,20 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.connector.wizard.office.validation;
+package org.kireibpm.studio.connector.wizard.office.validation;
 
 import static org.bonitasoft.studio.common.predicate.ConnectorParameterPredicates.withInputName;
 
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.studio.common.databinding.validator.TypedValidator;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.connector.wizard.office.templating.TableExpressionWithoutLazyLoadedRefs;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.AbstractExpression;
 import org.bonitasoft.bpm.model.expression.TableExpression;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
+import org.kireibpm.studio.connector.wizard.office.templating.TableExpressionWithoutLazyLoadedRefs;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.validation.IValidationContext;
 
