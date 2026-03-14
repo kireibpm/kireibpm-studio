@@ -46,7 +46,7 @@
         <module>org.kireibpm.studio.connectors.model.edit</module>
         <module>org.bonitasoft.studio.contract</module>
         <module>org.bonitasoft.studio.data</module>
-        <module>org.bonitasoft.studio.datatools</module>
+        <module>org.kireibpm.studio.datatools</module>
         <module>org.kireibpm.studio.decision.table</module>
         <module>org.bonitasoft.studio.dependencies</module>
         <module>org.bonitasoft.studio.designer</module>
