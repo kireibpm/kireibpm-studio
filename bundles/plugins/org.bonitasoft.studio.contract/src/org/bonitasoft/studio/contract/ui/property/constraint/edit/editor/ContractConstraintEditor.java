@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.contract.ui.property.constraint.edit.editor;
 
-import org.bonitasoft.studio.groovy.ui.viewer.BonitaGroovyEditor;
+import org.kireibpm.studio.groovy.ui.viewer.BonitaGroovyEditor;
 import org.codehaus.groovy.eclipse.GroovyPlugin;
 import org.codehaus.groovy.eclipse.editor.GroovyColorManager;
 import org.eclipse.jdt.ui.actions.IJavaEditorActionDefinitionIds;

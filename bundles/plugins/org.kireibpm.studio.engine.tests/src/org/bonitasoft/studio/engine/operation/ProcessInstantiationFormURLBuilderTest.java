@@ -26,7 +26,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Optional;
 
 import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
+import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.process.Pool;

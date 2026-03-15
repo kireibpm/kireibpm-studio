@@ -9,7 +9,7 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.configuration.ui.handler.ConfigureHandler"
+            defaultHandler="org.kireibpm.studio.configuration.ui.handler.ConfigureHandler"
             id="org.bonitasoft.studio.configuration.configure"
             name="%Configure">
          <commandParameter
@@ -22,7 +22,7 @@
    <extension
          point="org.bonitasoft.studio.common.ui.coolbarContributionItem">
       <coolbarItem
-            class="org.bonitasoft.studio.configuration.coolbar.ConfigureCoolbarItem"
+            class="org.kireibpm.studio.configuration.coolbar.ConfigureCoolbarItem"
             priority="0"
             toolbarPosition="14">
       </coolbarItem>
@@ -30,13 +30,13 @@
    <extension
          point="org.eclipse.core.runtime.preferences">
       <initializer
-            class="org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceInitializer">
+            class="org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceInitializer">
       </initializer>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
-            class="org.bonitasoft.studio.configuration.action.ExportProcessDependenciesAction">
+            class="org.kireibpm.studio.configuration.action.ExportProcessDependenciesAction">
       </exportConfigurationAction>
    </extension>
    <extension
@@ -56,7 +56,7 @@
       <package
             genModel="model/environment.genmodel"
             uri="http://www.bonitasoft.org/ns/studio/environment"
-            class="org.bonitasoft.studio.configuration.environment.EnvironmentPackage">
+            class="org.kireibpm.studio.configuration.environment.EnvironmentPackage">
       </package>
    </extension>
     <extension
@@ -75,7 +75,7 @@
                visible="true">
          </separator>
          <dynamic
-               class="org.bonitasoft.studio.configuration.menu.OpenEnvironmentMenuContribution"
+               class="org.kireibpm.studio.configuration.menu.OpenEnvironmentMenuContribution"
                id="org.bonitasoft.studio.configuration.menu.open">
          </dynamic>
       </menuContribution>
@@ -95,7 +95,7 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.configuration.ui.handler.EnvironmentHandler"
+            defaultHandler="org.kireibpm.studio.configuration.ui.handler.EnvironmentHandler"
             name="%EnvironmentLabel"
             id="org.bonitasoft.studio.configuration.command.openEnvironment">
       </command>
@@ -103,20 +103,20 @@
    <extension
          point="org.bonitasoft.studio.repository.fileContribution">
       <fileContribution
-            class="org.bonitasoft.studio.configuration.repository.DefaultEnvironmentContribution">
+            class="org.kireibpm.studio.configuration.repository.DefaultEnvironmentContribution">
       </fileContribution>
    </extension>
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore">
+            class="org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore">
       </repositoryStore>
    </extension>
   
    <extension
          point="org.bonitasoft.studio.bosArchiveProvider">
       <bosArchiveProvider
-            providerClass="org.bonitasoft.studio.configuration.EnvironmentResourceProvider">
+            providerClass="org.kireibpm.studio.configuration.EnvironmentResourceProvider">
       </bosArchiveProvider>
    </extension>
 
@@ -130,13 +130,13 @@
    <extension
          point="org.bonitasoft.studio.configuration.environmentProvider">
       <environmentProvider
-            provider="org.bonitasoft.studio.configuration.EnvironmentProvider">
+            provider="org.kireibpm.studio.configuration.EnvironmentProvider">
       </environmentProvider>
    </extension>
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.configuration.ui.handler.CreateEnvironmentHandler"
+            class="org.kireibpm.studio.configuration.ui.handler.CreateEnvironmentHandler"
             commandId="org.kireibpm.studio.application.newWithWizard">
          <activeWhen>
             <with
@@ -158,7 +158,7 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.configuration.EnvironmentPropertyTester"
+            class="org.kireibpm.studio.configuration.EnvironmentPropertyTester"
             id="org.bonitasoft.studio.configuration.propertyTester"
             namespace="org.bonitasoft.studio.configuration"
             properties="isEnvironmentFolder"
@@ -170,7 +170,7 @@
       <content-type
             base-type="org.eclipse.core.runtime.xml"
             default-charset="UTF-8"
-            describer="org.bonitasoft.studio.configuration.environment.util.EnvironmentContentDescriber"
+            describer="org.kireibpm.studio.configuration.environment.util.EnvironmentContentDescriber"
             file-extensions="xml"
             id="org.bonitasoft.studio.configuration.environment.contentType"
             name="Environment"
@@ -180,7 +180,7 @@
    <extension
          point="org.eclipse.emf.ecore.content_parser">
       <parser
-            class="org.bonitasoft.studio.configuration.environment.util.EnvironmentResourceFactoryImpl"
+            class="org.kireibpm.studio.configuration.environment.util.EnvironmentResourceFactoryImpl"
             contentTypeIdentifier="Environment">
       </parser>
    </extension>

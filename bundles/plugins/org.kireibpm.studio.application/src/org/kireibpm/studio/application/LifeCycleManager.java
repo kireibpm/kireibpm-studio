@@ -18,7 +18,7 @@ import org.kireibpm.studio.application.operation.extension.participant.configura
 import org.bonitasoft.studio.common.platform.tools.ClearPersistedStateIndication;
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.ConfigurationCollector;
 import org.bonitasoft.studio.common.repository.core.migration.dependencies.Synchronizer;
-import org.bonitasoft.studio.configuration.ConfigurationSynchronizer;
+import org.kireibpm.studio.configuration.ConfigurationSynchronizer;
 import org.eclipse.e4.core.contexts.IEclipseContext;
 import org.eclipse.e4.core.di.InjectorFactory;
 import org.eclipse.e4.ui.workbench.IWorkbench;

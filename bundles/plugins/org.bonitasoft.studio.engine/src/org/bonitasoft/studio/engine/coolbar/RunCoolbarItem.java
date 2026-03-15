@@ -25,9 +25,9 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.configuration.ConfigurationPlugin;
-import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
-import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
+import org.kireibpm.studio.configuration.ConfigurationPlugin;
+import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
+import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.bonitasoft.studio.engine.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -57,7 +57,7 @@ import org.eclipse.ui.handlers.IHandlerService;
  */
 public class RunCoolbarItem extends ContributionItem implements IBonitaContributionItem {
 
-    private static final String CREATE_ENVIRONMENT_COMMAND_ID = "org.bonitasoft.studio.configuration.environment.create.command";
+    private static final String CREATE_ENVIRONMENT_COMMAND_ID = "org.kireibpm.studio.configuration.environment.create.command";
     private static final String RUN_COMMAND_ID = "org.bonitasoft.studio.engine.runCommand";
     private Label label;
     private ToolItem item;

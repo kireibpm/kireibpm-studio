@@ -28,7 +28,7 @@ import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
 import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.configuration.extension.IConfigurationExportAction;
+import org.kireibpm.studio.configuration.extension.IConfigurationExportAction;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;

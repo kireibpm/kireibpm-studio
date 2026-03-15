@@ -22,7 +22,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import org.bonitasoft.studio.contract.i18n.Messages;
-import org.bonitasoft.studio.groovy.ui.viewer.BonitaGroovyEditor;
+import org.kireibpm.studio.groovy.ui.viewer.BonitaGroovyEditor;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ProcessFactory;

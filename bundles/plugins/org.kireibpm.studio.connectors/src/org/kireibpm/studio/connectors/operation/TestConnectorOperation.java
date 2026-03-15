@@ -79,7 +79,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.configuration.ConfigurationSynchronizer;
+import org.kireibpm.studio.configuration.ConfigurationSynchronizer;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.configuration.ConnectorsConfigurationSynchronizer;
 import org.kireibpm.studio.connectors.i18n.Messages;

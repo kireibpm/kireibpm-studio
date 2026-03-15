@@ -37,7 +37,7 @@ import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.filestore.EMFFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.configuration.AbstractConnectorConfigurationSynchronizer;
+import org.kireibpm.studio.configuration.AbstractConnectorConfigurationSynchronizer;
 import org.kireibpm.studio.connector.model.implementation.AbstractConnectorImplRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;

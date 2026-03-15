@@ -37,7 +37,7 @@ import org.bonitasoft.studio.contract.core.mapping.operation.FieldToContractInpu
 import org.bonitasoft.studio.contract.core.mapping.operation.OperationCreationException;
 import org.bonitasoft.studio.contract.i18n.Messages;
 import org.bonitasoft.studio.contract.ui.wizard.GenerationOptions.EditMode;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
+import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.bonitasoft.bpm.model.expression.Operation;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;

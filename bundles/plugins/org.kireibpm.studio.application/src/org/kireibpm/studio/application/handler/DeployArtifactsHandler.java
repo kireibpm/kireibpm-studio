@@ -62,7 +62,7 @@ import org.bonitasoft.studio.common.repository.core.migration.report.MigrationRe
 import org.bonitasoft.studio.common.repository.model.DeployOptions;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
-import org.bonitasoft.studio.configuration.EnvironmentProviderFactory;
+import org.kireibpm.studio.configuration.EnvironmentProviderFactory;
 import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;

@@ -8,15 +8,15 @@
          point="org.bonitasoft.studio.groovy.ui.comboElementProvider">
       <comboElementsProvider
             priority="9"
-            providerClass="org.bonitasoft.studio.groovy.ui.widgets.GroovyComboProvider">
+            providerClass="org.kireibpm.studio.groovy.ui.widgets.GroovyComboProvider">
       </comboElementsProvider>
       <comboElementsProvider
             priority="0"
-            providerClass="org.bonitasoft.studio.groovy.ui.widgets.pojo.JavaObjectComboProvider">
+            providerClass="org.kireibpm.studio.groovy.ui.widgets.pojo.JavaObjectComboProvider">
       </comboElementsProvider>
       <comboElementsProvider
             priority="0"
-            providerClass="org.bonitasoft.studio.groovy.ui.widgets.multiple.MultipleDataComboProvider">
+            providerClass="org.kireibpm.studio.groovy.ui.widgets.multiple.MultipleDataComboProvider">
       </comboElementsProvider>
    </extension>
    <extension
@@ -29,32 +29,32 @@
    <extension
          point="org.kireibpm.studio.scripting.scriptLanguageProvider">
       <scriptLanguage
-            languageProviderClass="org.bonitasoft.studio.groovy.ui.providers.GroovyScriptLanguageProvider">
+            languageProviderClass="org.kireibpm.studio.groovy.ui.providers.GroovyScriptLanguageProvider">
       </scriptLanguage>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.synchronizer">
       <synchronier
-            class="org.bonitasoft.studio.groovy.ui.providers.ProcessGroovyScriptConfigurationSynchronizer">
+            class="org.kireibpm.studio.groovy.ui.providers.ProcessGroovyScriptConfigurationSynchronizer">
       </synchronier>
       <synchronier
-            class="org.bonitasoft.studio.groovy.ui.providers.ApplicationGroovyScriptConfigurationSynchronizer">
+            class="org.kireibpm.studio.groovy.ui.providers.ApplicationGroovyScriptConfigurationSynchronizer">
       </synchronier>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
-            class="org.bonitasoft.studio.groovy.ui.providers.ExportGroovyScriptAction">
+            class="org.kireibpm.studio.groovy.ui.providers.ExportGroovyScriptAction">
       </exportConfigurationAction>
    </extension>
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.groovy.ui.handler.NewGroovyScript"
+            class="org.kireibpm.studio.groovy.ui.handler.NewGroovyScript"
             commandId="org.bonitasoft.studio.groovy.ui.newScript">
       </handler>
       <handler
-            class="org.bonitasoft.studio.groovy.ui.handler.NewGroovyScript"
+            class="org.kireibpm.studio.groovy.ui.handler.NewGroovyScript"
             commandId="org.kireibpm.studio.application.newWithWizard">
          <activeWhen>
             <with

@@ -6,9 +6,9 @@
 //
 //import org.kireibpm.studio.decision.core.DecisionTableUtil;
 //import org.kireibpm.studio.decision.ui.DecisionTableWizard;
-//import org.bonitasoft.studio.groovy.ui.widgets.AbstractComboElementsProvider;
-//import org.bonitasoft.studio.groovy.ui.widgets.ComboElementsProvider;
-//import org.bonitasoft.studio.groovy.ui.widgets.TextOrData;
+//import org.kireibpm.studio.groovy.ui.widgets.AbstractComboElementsProvider;
+//import org.kireibpm.studio.groovy.ui.widgets.ComboElementsProvider;
+//import org.kireibpm.studio.groovy.ui.widgets.TextOrData;
 //import org.bonitasoft.bpm.model.process.Element;
 //import org.bonitasoft.bpm.model.process.ProcessPackage;
 //import org.bonitasoft.bpm.model.process.SequenceFlow;

@@ -42,9 +42,9 @@ import org.bonitasoft.studio.common.repository.ui.viewer.CheckboxRepositoryTreeV
 import org.bonitasoft.studio.common.repository.ui.viewer.FileStoreObservableFactory;
 import org.bonitasoft.studio.common.repository.ui.viewer.FileStoreTreeStructureAdvisor;
 import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.configuration.ConfigurationPlugin;
-import org.bonitasoft.studio.configuration.extension.IEnvironmentProvider;
-import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
+import org.kireibpm.studio.configuration.ConfigurationPlugin;
+import org.kireibpm.studio.configuration.extension.IEnvironmentProvider;
+import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
 import org.bonitasoft.studio.identity.organization.model.organization.User;
 import org.bonitasoft.studio.pics.Pics;

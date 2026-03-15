@@ -35,7 +35,7 @@ import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
 import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
 import org.bonitasoft.studio.groovy.ScriptVariable;
-import org.bonitasoft.studio.groovy.ui.job.ComputeScriptDependenciesJob;
+import org.kireibpm.studio.groovy.ui.job.ComputeScriptDependenciesJob;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.ContractInput;

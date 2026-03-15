@@ -19,9 +19,9 @@ import static org.mockito.Mockito.any;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.groovy.ui.viewer.BonitaGroovyEditor;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovyViewer;
+import org.kireibpm.studio.groovy.ui.viewer.BonitaGroovyEditor;
+import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
+import org.kireibpm.studio.groovy.ui.viewer.GroovyViewer;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ContractInput;

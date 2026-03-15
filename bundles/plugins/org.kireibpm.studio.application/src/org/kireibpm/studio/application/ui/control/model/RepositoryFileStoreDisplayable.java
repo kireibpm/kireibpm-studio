@@ -18,11 +18,11 @@ import org.bonitasoft.studio.common.repository.filestore.SourceFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.configuration.ConfigurationPlugin;
-import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
-import org.bonitasoft.studio.configuration.repository.DefaultConfigurationStyler;
-import org.bonitasoft.studio.configuration.repository.EnvironmentFileStore;
-import org.bonitasoft.studio.configuration.repository.LocalEnvironmentFileStore;
+import org.kireibpm.studio.configuration.ConfigurationPlugin;
+import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
+import org.kireibpm.studio.configuration.repository.DefaultConfigurationStyler;
+import org.kireibpm.studio.configuration.repository.EnvironmentFileStore;
+import org.kireibpm.studio.configuration.repository.LocalEnvironmentFileStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
@@ -208,7 +208,7 @@ public class RepositoryFileStoreDisplayable implements IDisplayable {
             boolean isDefault = Objects.equals(defaultConfiguration, getDisplayName());
             if (isDefault) {
                 styledString.append(
-                        String.format("  (%s)", org.bonitasoft.studio.configuration.i18n.Messages.activeConfiguration),
+                        String.format("  (%s)", org.kireibpm.studio.configuration.i18n.Messages.activeConfiguration),
                         defaultConfigurationStylerSupplier.get());
             }
             return styledString;

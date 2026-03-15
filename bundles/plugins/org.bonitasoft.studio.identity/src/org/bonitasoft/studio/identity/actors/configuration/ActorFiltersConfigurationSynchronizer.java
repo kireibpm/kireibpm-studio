@@ -27,7 +27,7 @@ import org.bonitasoft.studio.common.repository.extension.IConfigurationSynchroni
 import org.bonitasoft.studio.common.repository.filestore.EMFFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.configuration.AbstractConnectorConfigurationSynchronizer;
+import org.kireibpm.studio.configuration.AbstractConnectorConfigurationSynchronizer;
 import org.kireibpm.studio.connector.model.implementation.AbstractConnectorImplRepositoryStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
@@ -65,7 +65,7 @@ public class ActorFiltersConfigurationSynchronizer extends AbstractConnectorConf
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.configuration.AbstractConnectorConfigurationSynchronizer#getImplementationStore()
+     * @see org.kireibpm.studio.configuration.AbstractConnectorConfigurationSynchronizer#getImplementationStore()
      */
     @Override
     protected AbstractConnectorImplRepositoryStore<EMFFileStore> getImplementationStore() {

@@ -3,18 +3,18 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Ui for Groovy Plugin
 Bundle-SymbolicName: org.bonitasoft.studio.groovy.ui;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.groovy.ui.Activator
+Bundle-Activator: org.kireibpm.studio.groovy.ui.Activator
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.groovy.ui,
- org.bonitasoft.studio.groovy.ui.dialog,
- org.bonitasoft.studio.groovy.ui.handler,
- org.bonitasoft.studio.groovy.ui.job,
- org.bonitasoft.studio.groovy.ui.providers,
- org.bonitasoft.studio.groovy.ui.viewer,
- org.bonitasoft.studio.groovy.ui.widgets,
- org.bonitasoft.studio.groovy.ui.widgets.pojo,
- org.bonitasoft.studio.groovy.ui.wizard
+Export-Package: org.kireibpm.studio.groovy.ui,
+ org.kireibpm.studio.groovy.ui.dialog,
+ org.kireibpm.studio.groovy.ui.handler,
+ org.kireibpm.studio.groovy.ui.job,
+ org.kireibpm.studio.groovy.ui.providers,
+ org.kireibpm.studio.groovy.ui.viewer,
+ org.kireibpm.studio.groovy.ui.widgets,
+ org.kireibpm.studio.groovy.ui.widgets.pojo,
+ org.kireibpm.studio.groovy.ui.wizard
 Require-Bundle: org.eclipse.core.runtime,
  org.codehaus.groovy,
  org.codehaus.groovy.eclipse,

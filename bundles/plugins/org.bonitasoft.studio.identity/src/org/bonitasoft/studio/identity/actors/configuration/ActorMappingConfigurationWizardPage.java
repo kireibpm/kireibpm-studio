@@ -32,7 +32,7 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage;
+import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.actors.action.ExportActorMappingAction;
 import org.bonitasoft.studio.identity.actors.action.ImportActorMappingAction;

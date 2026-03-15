@@ -18,7 +18,7 @@ package org.bonitasoft.studio.contract.ui.property.constraint.edit.editor;
 
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.contract.i18n.Messages;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
+import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ContractInput;

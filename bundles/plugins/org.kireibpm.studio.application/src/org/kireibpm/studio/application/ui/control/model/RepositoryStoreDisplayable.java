@@ -17,7 +17,7 @@ package org.kireibpm.studio.application.ui.control.model;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
+import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
@@ -68,7 +68,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof DiagramRepositoryStore) {
             return org.kireibpm.studio.diagram.custom.i18n.Messages.diagrams;
         } else if (repositoryStore instanceof EnvironmentRepositoryStore) {
-            return org.bonitasoft.studio.configuration.i18n.Messages.environments;
+            return org.kireibpm.studio.configuration.i18n.Messages.environments;
         } else if (repositoryStore instanceof OrganizationRepositoryStore) {
             return org.bonitasoft.studio.identity.i18n.Messages.organizations;
         } else if (repositoryStore instanceof ProcessConfigurationRepositoryStore) {

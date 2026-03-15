@@ -23,9 +23,9 @@ import java.util.Objects;
 import org.kireibpm.engine.bpm.process.Problem;
 import org.kireibpm.engine.bpm.process.Problem.Level;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.configuration.ConfigurationPlugin;
-import org.bonitasoft.studio.configuration.preferences.ConfigurationPreferenceConstants;
-import org.bonitasoft.studio.configuration.ui.handler.ConfigureHandler;
+import org.kireibpm.studio.configuration.ConfigurationPlugin;
+import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
+import org.kireibpm.studio.configuration.ui.handler.ConfigureHandler;
 import org.bonitasoft.studio.engine.i18n.Messages;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.kireibpm.studio.ui.dialog.ProblemsDialog;
@@ -77,7 +77,7 @@ public class ProcessEnablementProblemsDialog extends ProblemsDialog<Problem> {
 
     protected IStatus openConfigureDialog() throws ExecutionException {
         ICommandService service = (ICommandService) PlatformUI.getWorkbench().getService(ICommandService.class);
-        Command cmd = service.getCommand("org.bonitasoft.studio.configuration.configure");
+        Command cmd = service.getCommand("org.kireibpm.studio.configuration.configure");
         Map<String, Object> parameters = new HashMap<>();
         String configuration = ConfigurationPlugin.getDefault().getPreferenceStore().getString(ConfigurationPreferenceConstants.DEFAULT_CONFIGURATION);
         parameters.put("configuration", configuration);

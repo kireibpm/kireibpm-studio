@@ -15,8 +15,8 @@
 package org.kireibpm.studio.parameters.wizard.page;
 
 import org.bonitasoft.studio.common.ui.jface.TableColumnSorter;
-import org.bonitasoft.studio.configuration.ConfigurationValidator;
-import org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage;
+import org.kireibpm.studio.configuration.ConfigurationValidator;
+import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.parameter.Parameter;
 import org.bonitasoft.bpm.model.process.AbstractProcess;

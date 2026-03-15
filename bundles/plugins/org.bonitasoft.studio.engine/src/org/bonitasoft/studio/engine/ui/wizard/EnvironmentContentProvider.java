@@ -15,8 +15,8 @@ import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.configuration.environment.Environment;
-import org.bonitasoft.studio.configuration.repository.EnvironmentRepositoryStore;
+import org.kireibpm.studio.configuration.environment.Environment;
+import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.eclipse.jface.viewers.IStructuredContentProvider;
 import org.eclipse.jface.viewers.Viewer;
 

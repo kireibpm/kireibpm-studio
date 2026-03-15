@@ -29,7 +29,7 @@ import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage;
+import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.kireibpm.studio.connector.model.implementation.IImplementationRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.i18n.Messages;
@@ -261,7 +261,7 @@ public class ConnectorConfigurationWizardPage extends WizardPage
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage#updatePage(org.bonitasoft.bpm.model.
+     * org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage#updatePage(org.bonitasoft.bpm.model.
      * process.AbstractProcess, org.bonitasoft.bpm.model.configuration.Configuration)
      */
     @Override
@@ -276,7 +276,7 @@ public class ConnectorConfigurationWizardPage extends WizardPage
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage#isConfigurationPageValid()
+     * @see org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage#isConfigurationPageValid()
      */
     @Override
     public String isConfigurationPageValid(final Configuration conf) {
@@ -303,7 +303,7 @@ public class ConnectorConfigurationWizardPage extends WizardPage
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage#getConfigurationImage()
+     * @see org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage#getConfigurationImage()
      */
     @Override
     public Image getConfigurationImage() {

@@ -27,9 +27,9 @@ import org.bonitasoft.studio.contract.core.mapping.expression.FieldToContractInp
 import org.bonitasoft.studio.contract.core.mapping.operation.FieldToContractInputMappingOperationBuilder;
 import org.bonitasoft.studio.contract.core.mapping.operation.OperationCreationException;
 import org.bonitasoft.studio.contract.i18n.Messages;
-import org.bonitasoft.studio.groovy.ui.dialog.GroovyHelpLinkFactory;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
-import org.bonitasoft.studio.groovy.ui.viewer.GroovyViewer;
+import org.kireibpm.studio.groovy.ui.dialog.GroovyHelpLinkFactory;
+import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
+import org.kireibpm.studio.groovy.ui.viewer.GroovyViewer;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;

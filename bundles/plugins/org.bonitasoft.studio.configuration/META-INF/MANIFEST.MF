@@ -4,7 +4,7 @@ Bundle-Name: Configuration Plugin
 Bundle-SymbolicName: org.bonitasoft.studio.configuration;singleton:=true
 Bundle-Localization: plugin
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.configuration.ConfigurationPlugin
+Bundle-Activator: org.kireibpm.studio.configuration.ConfigurationPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -34,15 +34,15 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.e4.core.di
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.configuration,
- org.bonitasoft.studio.configuration.environment,
- org.bonitasoft.studio.configuration.environment.impl,
- org.bonitasoft.studio.configuration.environment.util,
- org.bonitasoft.studio.configuration.extension,
- org.bonitasoft.studio.configuration.i18n,
- org.bonitasoft.studio.configuration.preferences,
- org.bonitasoft.studio.configuration.repository,
- org.bonitasoft.studio.configuration.ui.handler
+Export-Package: org.kireibpm.studio.configuration,
+ org.kireibpm.studio.configuration.environment,
+ org.kireibpm.studio.configuration.environment.impl,
+ org.kireibpm.studio.configuration.environment.util,
+ org.kireibpm.studio.configuration.extension,
+ org.kireibpm.studio.configuration.i18n,
+ org.kireibpm.studio.configuration.preferences,
+ org.kireibpm.studio.configuration.repository,
+ org.kireibpm.studio.configuration.ui.handler
 Import-Package: javax.annotation;version="1.3.5",
  jakarta.inject;version="2.0.1",
  org.kireibpm.engine.form

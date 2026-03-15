@@ -17,7 +17,7 @@ package org.kireibpm.studio.document.ui.wizardPage;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.Resource;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage;
+import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.kireibpm.studio.document.DocumentPlugin;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.editingSupport.AdditionalResourcesFileEditingSupport;

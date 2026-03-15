@@ -28,7 +28,7 @@ import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage;
+import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.kireibpm.studio.connector.model.implementation.IImplementationRepositoryStore;
 import org.kireibpm.studio.connectors.configuration.ConnectorConfigurationWizardPage;
 import org.bonitasoft.studio.identity.IdentityPlugin;
@@ -204,7 +204,7 @@ public class ActorFilterConfigurationWizardPage extends ConnectorConfigurationWi
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.configuration.extension.IProcessConfigurationWizardPage#getConfigurationImage()
+     * @see org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage#getConfigurationImage()
      */
     @Override
     public Image getConfigurationImage() {

@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.configuration.extension.IEnvironmentProvider"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.configuration.extension.IEnvironmentProvider"/>
                </appinfo>
             </annotation>
          </attribute>
