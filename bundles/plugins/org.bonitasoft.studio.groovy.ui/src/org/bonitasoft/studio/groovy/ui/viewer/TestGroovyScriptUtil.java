@@ -35,7 +35,7 @@ import org.kireibpm.engine.expression.ExpressionEvaluationException;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.dependencies.repository.DependencyFileStore;
+import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.bonitasoft.studio.groovy.GroovyDocumentUtil;
 import org.bonitasoft.studio.groovy.ScriptVariable;
 import org.bonitasoft.studio.groovy.ui.Messages;

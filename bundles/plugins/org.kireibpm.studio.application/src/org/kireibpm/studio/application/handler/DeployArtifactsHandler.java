@@ -75,7 +75,7 @@ import org.kireibpm.studio.ui.editors.DirtyEditorChecker;
 import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
-import org.bonitasoft.studio.validation.common.operation.RunProcessesValidationOperation;
+import org.kireibpm.studio.validation.common.operation.RunProcessesValidationOperation;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;

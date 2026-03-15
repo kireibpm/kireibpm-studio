@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension-point id="org.kireibpm.studio.scripting.scriptLanguageProvider" name="org.kireibpm.studio.scripting.scriptLanguageProvider" schema="schema/org.kireibpm.studio.scripting.scriptLanguageProvider.exsd"/>
+   <extension
+         point="org.bonitasoft.studio.expression.expressionProvider">
+      <expressionProvider
+            providerClass="org.kireibpm.studio.scripting.provider.ScriptExpressionProvider">
+      </expressionProvider>
+   </extension>
+
+</plugin>

@@ -30,7 +30,7 @@ import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.common.repository.provider.IBOSArchiveFileStoreProvider;
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.dependencies.repository.DependencyRepositoryStore;
+import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.eclipse.emf.common.util.URI;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.osgi.util.NLS;

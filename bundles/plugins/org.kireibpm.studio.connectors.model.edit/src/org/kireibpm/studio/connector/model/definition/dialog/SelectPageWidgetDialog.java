@@ -44,8 +44,8 @@ import org.kireibpm.studio.connector.model.definition.dialog.suport.CaptionEditi
 import org.kireibpm.studio.connector.model.definition.dialog.suport.RadioGroupItemEditingSupport;
 import org.kireibpm.studio.connector.model.definition.dialog.suport.SelectItemEditingSupport;
 import org.kireibpm.studio.connector.model.i18n.Messages;
-import org.bonitasoft.studio.scripting.extensions.IScriptLanguageProvider;
-import org.bonitasoft.studio.scripting.extensions.ScriptLanguageService;
+import org.kireibpm.studio.scripting.extensions.IScriptLanguageProvider;
+import org.kireibpm.studio.scripting.extensions.ScriptLanguageService;
 import org.eclipse.core.databinding.Binding;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;

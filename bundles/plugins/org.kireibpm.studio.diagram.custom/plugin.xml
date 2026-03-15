@@ -569,7 +569,7 @@
       allPopups="false"
       locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.import">
    <command
-         commandId="org.bonitasoft.studio.importer.other.command"
+         commandId="org.kireibpm.studio.importer.other.command"
          style="push">
       <visibleWhen
             checkEnabled="false">

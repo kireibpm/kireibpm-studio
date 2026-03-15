@@ -30,7 +30,7 @@ import org.bonitasoft.studio.common.databinding.validator.MultiValidatorFactory;
 import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
 import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
 import org.bonitasoft.studio.common.ui.jface.databinding.UpdateValueStrategyFactory;
-import org.bonitasoft.studio.dependencies.ui.dialog.ManageConnectorJarDialog;
+import org.kireibpm.studio.dependencies.ui.dialog.ManageConnectorJarDialog;
 import org.bonitasoft.studio.groovy.ScriptVariable;
 import org.bonitasoft.studio.groovy.ui.Messages;
 import org.bonitasoft.studio.groovy.ui.dialog.control.BooleanRadioGroup;

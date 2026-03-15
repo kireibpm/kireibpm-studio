@@ -33,7 +33,7 @@ import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
 import org.bonitasoft.studio.validation.ValidationPlugin;
-import org.bonitasoft.studio.validation.common.operation.ProcessValidationOperation;
+import org.kireibpm.studio.validation.common.operation.ProcessValidationOperation;
 import org.bonitasoft.studio.validation.i18n.Messages;
 import org.bonitasoft.studio.validation.ui.view.ValidationViewPart;
 import org.eclipse.core.commands.AbstractHandler;

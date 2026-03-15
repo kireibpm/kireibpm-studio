@@ -27,7 +27,7 @@
       </command>
    </extension>
    <extension
-         point="org.bonitasoft.studio.scripting.scriptLanguageProvider">
+         point="org.kireibpm.studio.scripting.scriptLanguageProvider">
       <scriptLanguage
             languageProviderClass="org.bonitasoft.studio.groovy.ui.providers.GroovyScriptLanguageProvider">
       </scriptLanguage>

@@ -24,7 +24,7 @@ import org.kireibpm.studio.application.ui.control.model.Artifact;
 import org.kireibpm.studio.application.ui.control.model.ProcessVersion;
 import org.bonitasoft.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.common.repository.model.IValidable;
-import org.bonitasoft.studio.validation.common.operation.ProcessValidationOperation;
+import org.kireibpm.studio.validation.common.operation.ProcessValidationOperation;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;

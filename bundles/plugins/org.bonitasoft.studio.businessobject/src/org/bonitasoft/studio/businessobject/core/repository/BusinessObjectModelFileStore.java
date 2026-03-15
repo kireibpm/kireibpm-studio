@@ -58,7 +58,7 @@ import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportabl
 import org.bonitasoft.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
 import org.bonitasoft.studio.common.ui.jface.MessageDialogWithPrompt;
-import org.bonitasoft.studio.dependencies.repository.DependencyRepositoryStore;
+import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IResource;

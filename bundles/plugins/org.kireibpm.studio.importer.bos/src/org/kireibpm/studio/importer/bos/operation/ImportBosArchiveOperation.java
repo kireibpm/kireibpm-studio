@@ -60,7 +60,7 @@ import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
-import org.bonitasoft.studio.dependencies.repository.DependencyFileStore;
+import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.bonitasoft.studio.designer.core.UIDWorkspaceSynchronizer;
 import org.bonitasoft.studio.designer.core.operation.MigrateUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;

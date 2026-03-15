@@ -39,7 +39,7 @@ import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.validation.common.operation.ProcessValidationOperation;
+import org.kireibpm.studio.validation.common.operation.ProcessValidationOperation;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

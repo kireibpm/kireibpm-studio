@@ -44,7 +44,7 @@ import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
-import org.bonitasoft.studio.dependencies.repository.DependencyRepositoryStore;
+import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.edit.command.AddCommand;
 import org.eclipse.emf.edit.domain.EditingDomain;

@@ -25,8 +25,8 @@ import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFile
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.connectors.ui.provider.DatabaseDriversContentProvider;
 import org.kireibpm.studio.connectors.ui.provider.DatabaseDriversLabelProvider;
-import org.bonitasoft.studio.dependencies.repository.DependencyFileStore;
-import org.bonitasoft.studio.dependencies.ui.dialog.SelectJarsDialog;
+import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
+import org.kireibpm.studio.dependencies.ui.dialog.SelectJarsDialog;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;

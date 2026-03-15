@@ -48,21 +48,21 @@
         <module>org.bonitasoft.studio.data</module>
         <module>org.kireibpm.studio.datatools</module>
         <module>org.kireibpm.studio.decision.table</module>
-        <module>org.bonitasoft.studio.dependencies</module>
+        <module>org.kireibpm.studio.dependencies</module>
         <module>org.bonitasoft.studio.designer</module>
         <module>org.bonitasoft.studio.designer.linux</module>
         <module>org.bonitasoft.studio.designer.macosx</module>
         <module>org.bonitasoft.studio.designer.war</module>
         <module>org.bonitasoft.studio.designer.win32</module>
         <module>org.kireibpm.studio.diagram.custom</module>
-        <module>org.bonitasoft.studio.document</module>
+        <module>org.kireibpm.studio.document</module>
         <module>org.bonitasoft.studio.engine</module>
         <module>org.kireibpm.studio.exporter</module>
         <module>org.bonitasoft.studio.expression.editor</module>
         <module>org.bonitasoft.studio.groovy</module>
         <module>org.bonitasoft.studio.groovy.ui</module>
         <module>org.bonitasoft.studio.identity</module>
-        <module>org.bonitasoft.studio.importer</module>
+        <module>org.kireibpm.studio.importer</module>
         <module>org.kireibpm.studio.importer.bos</module>
         <module>org.kireibpm.studio.intro</module>
         <module>org.kireibpm.studio.la</module>
@@ -76,12 +76,12 @@
         <module>org.bonitasoft.studio.rest.api.extension</module>
         <module>org.kireibpm.studio.sap.dependency</module>
         <module>org.kireibpm.studio.sap.mock</module>
-        <module>org.bonitasoft.studio.scripting</module>
+        <module>org.kireibpm.studio.scripting</module>
         <module>org.bonitasoft.studio.sqlbuilder.ex</module>
         <module>org.kireibpm.studio.team.git</module>
         <module>org.kireibpm.studio.ui</module>
         <module>org.bonitasoft.studio.validation</module>
-        <module>org.bonitasoft.studio.validation.common</module>
+        <module>org.kireibpm.studio.validation.common</module>
         <module>org.kireibpm.studio.xml</module>
         <module>org.bonitasoft.studio-product</module>
         
@@ -89,31 +89,31 @@
         <module>org.kireibpm.studio.application.tests</module>
         <module>org.bonitasoft.studio.businessobject.tests</module>
         <module>org.bonitasoft.studio.common.tests</module>
-        <module>org.bonitasoft.studio.common.ui.tests</module>
+        <module>org.kireibpm.studio.common.ui.tests</module>
         <module>org.bonitasoft.studio.common.diagram.tests</module>
         <module>org.bonitasoft.studio.common.repository.tests</module>
-        <module>org.bonitasoft.studio.configuration.tests</module>
+        <module>org.kireibpm.studio.configuration.tests</module>
         <module>org.kireibpm.studio.connector.wizard.office.tests</module>
         <module>org.kireibpm.studio.connectors.model.edit.tests</module>
         <module>org.kireibpm.studio.connectors.tests</module>
         <module>org.bonitasoft.studio.contract.tests</module>
-        <module>org.bonitasoft.studio.data.tests</module>
-        <module>org.bonitasoft.studio.dependencies.tests</module>
+        <module>org.kireibpm.studio.data.tests</module>
+        <module>org.kireibpm.studio.dependencies.tests</module>
         <module>org.bonitasoft.studio.designer.tests</module>
         <module>org.kireibpm.studio.diagram.custom.tests</module>
-        <module>org.bonitasoft.studio.document.tests</module>
-        <module>org.bonitasoft.studio.engine.tests</module>
-        <module>org.bonitasoft.studio.expression.editor.tests</module>
+        <module>org.kireibpm.studio.document.tests</module>
+        <module>org.kireibpm.studio.engine.tests</module>
+        <module>org.kireibpm.studio.expression.editor.tests</module>
         <module>org.bonitasoft.studio.groovy.tests</module>
-        <module>org.bonitasoft.studio.groovy.ui.tests</module>
-        <module>org.bonitasoft.studio.identity.tests</module>
-        <module>org.bonitasoft.studio.importer.tests</module>
+        <module>org.kireibpm.studio.groovy.ui.tests</module>
+        <module>org.kireibpm.studio.identity.tests</module>
+        <module>org.kireibpm.studio.importer.tests</module>
         <module>org.kireibpm.studio.importer.bos.tests</module>
         <module>org.kireibpm.studio.la.tests</module>
-        <module>org.bonitasoft.studio.refactoring.tests</module>
+        <module>org.kireibpm.studio.refactoring.tests</module>
         <module>org.kireibpm.studio.parameters.tests</module>
         <module>org.kireibpm.studio.preferences.tests</module>
-        <module>org.bonitasoft.studio.properties.tests</module>
+        <module>org.kireibpm.studio.properties.tests</module>
         <module>org.bonitasoft.studio.rest.api.extension.tests</module>
         <module>org.kireibpm.studio.ui.tests</module>
         <module>org.bonitasoft.studio.validation.tests</module>

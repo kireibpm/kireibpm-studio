@@ -18,10 +18,10 @@ import java.util.HashMap;
 
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.importer.handler.DefaultImportStatusDialogHandler;
-import org.bonitasoft.studio.importer.handler.ImportStatusDialog;
+import org.kireibpm.studio.importer.handler.DefaultImportStatusDialogHandler;
+import org.kireibpm.studio.importer.handler.ImportStatusDialog;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.validation.common.operation.RunProcessesValidationOperation;
+import org.kireibpm.studio.validation.common.operation.RunProcessesValidationOperation;
 import org.eclipse.core.commands.ParameterizedCommand;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.e4.core.commands.ECommandService;

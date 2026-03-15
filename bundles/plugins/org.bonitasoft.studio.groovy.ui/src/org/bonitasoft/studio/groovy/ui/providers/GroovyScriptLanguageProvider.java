@@ -18,7 +18,7 @@ import org.kireibpm.engine.expression.ExpressionInterpreter;
 import org.bonitasoft.studio.expression.editor.ExpressionEditorPlugin;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
 import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.scripting.extensions.IScriptLanguageProvider;
+import org.kireibpm.studio.scripting.extensions.IScriptLanguageProvider;
 import org.eclipse.swt.graphics.Image;
 
 public class GroovyScriptLanguageProvider implements IScriptLanguageProvider {

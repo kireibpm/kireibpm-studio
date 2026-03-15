@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.importer.bos.factory;
 
-import org.bonitasoft.studio.importer.ImporterFactory;
-import org.bonitasoft.studio.importer.processors.ToProcProcessor;
+import org.kireibpm.studio.importer.ImporterFactory;
+import org.kireibpm.studio.importer.processors.ToProcProcessor;
 
 /**
  * @author Romain Bioteau

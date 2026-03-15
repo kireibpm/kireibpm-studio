@@ -177,7 +177,7 @@ public class ImportBosArchivePage implements ControlSupplier, Supplier<ImportArc
         repositorySection.setLayout(GridLayoutFactory.fillDefaults().create());
         repositorySection.setLayoutData(GridDataFactory.fillDefaults().create());
         Label targetProjectLabel = new Label(repositorySection, SWT.NONE);
-        targetProjectLabel.setText(org.bonitasoft.studio.importer.i18n.Messages.targetRepository);
+        targetProjectLabel.setText(org.kireibpm.studio.importer.i18n.Messages.targetRepository);
         targetProjectLabel.setLayoutData(GridDataFactory.fillDefaults().grab(true, false).create());
         final Composite mainComposite = doCreateRadioButtons(repositorySection);
         doCreateStackLayout(mainComposite, ctx);
@@ -369,11 +369,11 @@ public class ImportBosArchivePage implements ControlSupplier, Supplier<ImportArc
         radioGroup.setLayoutData(GridDataFactory.fillDefaults().grab(true, true).create());
 
         final Button newRepositoryButton = new Button(radioGroup, SWT.RADIO);
-        newRepositoryButton.setText(org.bonitasoft.studio.importer.i18n.Messages.aNewRepository);
+        newRepositoryButton.setText(org.kireibpm.studio.importer.i18n.Messages.aNewRepository);
         newRepositoryButton.setLayoutData(GridDataFactory.fillDefaults().create());
 
         final Button currentRepositoryButton = new Button(radioGroup, SWT.RADIO);
-        currentRepositoryButton.setText(org.bonitasoft.studio.importer.i18n.Messages.currentRepository);
+        currentRepositoryButton.setText(org.kireibpm.studio.importer.i18n.Messages.currentRepository);
         currentRepositoryButton.setLayoutData(GridDataFactory.fillDefaults().create());
         currentRepositoryButton.setEnabled(repositoryAccessor.getCurrentRepository().isPresent());
 

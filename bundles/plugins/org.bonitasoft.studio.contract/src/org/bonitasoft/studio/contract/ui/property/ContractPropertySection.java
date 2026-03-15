@@ -52,7 +52,7 @@ import org.bonitasoft.studio.contract.ui.wizard.ContractInputGenerationWizard;
 import org.bonitasoft.studio.contract.ui.wizard.ContractInputGenerationWizardPagesFactory;
 import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
 import org.bonitasoft.studio.designer.ui.contribution.CreateAndEditFormContributionItem;
-import org.bonitasoft.studio.document.ui.DocumentProposalListener;
+import org.kireibpm.studio.document.ui.DocumentProposalListener;
 import org.bonitasoft.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;

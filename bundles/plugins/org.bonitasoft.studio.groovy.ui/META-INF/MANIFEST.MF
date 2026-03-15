@@ -43,7 +43,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.core.databinding,
  org.eclipse.core.databinding.observable,
  org.eclipse.jface.databinding,
- org.bonitasoft.studio.scripting,
+ org.kireibpm.studio.scripting,
  org.bonitasoft.studio.expression.editor,
  org.eclipse.emf.databinding,
  org.eclipse.emf.databinding.edit,
@@ -73,9 +73,9 @@ Require-Bundle: org.eclipse.core.runtime,
  org.codehaus.groovy.eclipse.quickfix,
  org.eclipse.gef,
  org.eclipse.core.databinding.property,
- org.bonitasoft.studio.dependencies,
+ org.kireibpm.studio.dependencies,
  org.kireibpm.engine.bonita-client
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Import-Package: org.bonitasoft.studio.dependencies.ui.dialog,
+Import-Package: org.kireibpm.studio.dependencies.ui.dialog,
  org.eclipse.ui.part
