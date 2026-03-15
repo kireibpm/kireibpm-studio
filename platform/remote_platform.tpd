@@ -49,6 +49,7 @@ location E2023-12 "https://download.eclipse.org/releases/2023-12" {
     org.eclipse.emf.edapt.runtime.feature.feature.group
     org.eclipse.wst.jsdt.feature.feature.group
     org.eclipse.wst.json_ui.feature.feature.group
+    com.sun.jna [5.13.0,5.14.0)
     com.sun.jna.platform
     org.eclipse.gmf.feature.group
     org.eclipse.m2e.logback.feature.feature.group
@@ -64,20 +65,6 @@ location Yaml "https://de-jcup.github.io/update-site-eclipse-yaml-editor/update-
 }
 location PlantUML "https://hallvard.github.io/plantuml/" {
 	net.sourceforge.plantuml.lib.feature.feature.group [1.2021.5,1.2022.0)
-}
-location Babel "https://download.eclipse.org/technology/babel/update-site/R0.20.0/2022-12/" {
-    org.eclipse.babel.nls_eclipse_es.feature.group
-    org.eclipse.babel.nls_eclipse_fr.feature.group
-    org.eclipse.babel.nls_eclipse_ja.feature.group
-    org.eclipse.babel.nls_eclipse_pt_BR.feature.group
-    org.eclipse.babel.nls_technology.egit_es.feature.group
-    org.eclipse.babel.nls_technology.egit_fr.feature.group
-    org.eclipse.babel.nls_technology.egit_ja.feature.group
-    org.eclipse.babel.nls_technology.egit_pt_BR.feature.group
-    org.eclipse.babel.nls_technology.jgit_es.feature.group
-    org.eclipse.babel.nls_technology.jgit_fr.feature.group
-    org.eclipse.babel.nls_technology.jgit_ja.feature.group
-    org.eclipse.babel.nls_technology.jgit_pt_BR.feature.group
 }
 location Groovy "https://groovy.jfrog.io/artifactory/plugins-release/e4.30" {
 	org.codehaus.groovy.compilerless.feature.feature.group

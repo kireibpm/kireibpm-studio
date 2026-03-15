@@ -40,6 +40,8 @@ import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.kireibpm.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.BusinessArchiveFactory;
+import org.kireibpm.engine.bpm.bar.InvalidBusinessArchiveFormatException;
 import org.bonitasoft.plugin.analyze.report.model.DependencyReport;
 import org.bonitasoft.plugin.analyze.report.model.Implementation;
 import org.bonitasoft.studio.common.FileUtil;
@@ -110,8 +112,10 @@ public class BarExporter {
             var result = BuildScheduler.callWithBuildRule(() -> {
                 return barBuilder.build(process, configuration);
             });
-            return result.getBusinessArchives().get(0);
-        } catch (IOException | CoreException | DependencyResolutionRequiredException e) {
+            result.writeBusinessArchivesTo(workdir);
+            return readBusinessArchive(workdir);
+        } catch (IOException | CoreException | DependencyResolutionRequiredException
+                | InvalidBusinessArchiveFormatException e) {
             throw new BuildBarException(e);
         } finally {
             try {
@@ -137,6 +141,19 @@ public class BarExporter {
         return ConnectorImplementationJar.of(implementation.getImplementationId(),
                 implementation.getImplementationVersion(), new File(implementation.getArtifact().getFile()),
                 implementation.getJarEntry());
+    }
+
+    private BusinessArchive readBusinessArchive(Path workdir)
+            throws IOException, InvalidBusinessArchiveFormatException, BuildBarException {
+        try (var files = Files.list(workdir)) {
+            var archiveFile = files
+                    .filter(Files::isRegularFile)
+                    .map(Path::toFile)
+                    .filter(file -> file.getName().endsWith(".bar"))
+                    .findFirst()
+                    .orElseThrow(() -> new BuildBarException("No business archive was generated"));
+            return BusinessArchiveFactory.readBusinessArchive(archiveFile);
+        }
     }
 
     private List<String> buildClasspath(MavenProject mavenProject) throws DependencyResolutionRequiredException {

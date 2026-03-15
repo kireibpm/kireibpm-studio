@@ -9,9 +9,9 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-SymbolicName: org.kireibpm.engine.bonita-common-artifacts-model
 Bundle-Vendor: KireiBPM
 Bundle-Version: 10.1.0
-Export-Package: org.kireibpm.engine.bpm,
- org.kireibpm.engine.bpm.internal,
- org.kireibpm.engine.xml.parser
+Export-Package: org.kireibpm.engine.bpm;version="1.0.0",
+ org.kireibpm.engine.bpm.internal;version="1.0.0",
+ org.kireibpm.engine.xml.parser;version="1.0.0"
 Import-Package: java.io;resolution:=optional,
  java.lang;resolution:=optional,
  java.lang.invoke;resolution:=optional,

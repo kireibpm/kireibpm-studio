@@ -18,7 +18,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
-import org.bonitasoft.web.designer.model.contract.DataReference;
+import org.kireibpm.web.designer.model.contract.DataReference;
 
 public class TreeNode {
 

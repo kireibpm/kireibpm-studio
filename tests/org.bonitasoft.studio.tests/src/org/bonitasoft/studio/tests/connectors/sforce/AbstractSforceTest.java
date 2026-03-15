@@ -77,7 +77,7 @@ public abstract class AbstractSforceTest implements SWTBotConstants {
     }
 
     protected void goToSalesForceWizard(final String salesforceConnector) {
-        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.bonitasoft.studio.connectors.testConnector", null));
+        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.connectors.testConnector", null));
         assertEquals(
                 "Menu : Development/Connectors/Test connector... doesn't exist",
                 "Test connector", bot.activeShell().getText());

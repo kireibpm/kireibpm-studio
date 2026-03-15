@@ -20,7 +20,7 @@ import static org.junit.Assert.assertTrue;
 
 import java.util.List;
 
-import org.bonitasoft.bonita2bar.process.expression.EngineExpressionUtil;
+import org.bonitasoft.studio.engine.expression.EngineExpressionUtil;
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.model.expression.Expression;
@@ -29,13 +29,13 @@ import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.engine.expression.InvalidExpressionException;
+import org.kireibpm.engine.expression.InvalidExpressionException;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
@@ -141,7 +141,7 @@ public class TestPatternExpressionViewer implements SWTBotConstants {
                         assertEquals("Invalid expression content", QUERY, exp.getContent());
                         assertEquals("Invalid expression return type", String.class.getName(), exp.getReturnType());
                         assertEquals("Invalid number of dependencies", 2, exp.getReferencedElements().size());
-                        final org.bonitasoft.engine.expression.Expression engineExp = EngineExpressionUtil
+                        final org.kireibpm.engine.expression.Expression engineExp = EngineExpressionUtil
                                 .createExpression(exp);
                         assertEquals("Invalid expression convertion from studio to engine",
                                 "SELECT ${" + DATA_NAME_1 + "} from MyTable WHERE ${" + DATA_NAME_2

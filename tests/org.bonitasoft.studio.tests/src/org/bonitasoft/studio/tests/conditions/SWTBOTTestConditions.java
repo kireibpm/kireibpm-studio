@@ -19,7 +19,7 @@ import static org.junit.Assert.assertTrue;
 
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;

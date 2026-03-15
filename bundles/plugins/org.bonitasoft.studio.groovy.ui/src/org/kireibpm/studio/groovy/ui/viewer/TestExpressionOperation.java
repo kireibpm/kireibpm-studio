@@ -22,7 +22,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.bonita2bar.process.expression.EngineExpressionUtil;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.configuration.Fragment;
@@ -48,6 +47,7 @@ import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.configuration.ConfigurationSynchronizer;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.bonitasoft.studio.engine.expression.EngineExpressionUtil;
 import org.bonitasoft.studio.engine.export.BarExporter;
 import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;

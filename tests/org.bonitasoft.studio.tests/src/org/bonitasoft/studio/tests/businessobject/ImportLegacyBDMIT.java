@@ -19,7 +19,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import java.io.File;
 import java.nio.file.Files;
 
-import org.bonitasoft.engine.bdm.model.BusinessObjectModel;
+import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
@@ -27,7 +27,7 @@ import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.importer.bos.operation.ImportBosArchiveOperation;
+import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.FileLocator;

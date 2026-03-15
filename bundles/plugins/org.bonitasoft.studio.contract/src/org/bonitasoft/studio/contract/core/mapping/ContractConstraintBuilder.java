@@ -38,9 +38,9 @@ import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
-import org.bonitasoft.web.designer.model.contract.DataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.DataReference;
 import org.eclipse.e4.core.di.annotations.Creatable;
 
 @Creatable

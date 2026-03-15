@@ -30,7 +30,6 @@ import java.util.Optional;
 import java.util.Set;
 
 import org.bonitasoft.bonita2bar.process.builder.GroovyConnectorConfigurationConverter;
-import org.bonitasoft.bonita2bar.process.expression.EngineExpressionUtil;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
@@ -88,6 +87,7 @@ import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepo
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.bonitasoft.studio.engine.expression.EngineExpressionUtil;
 import org.bonitasoft.studio.engine.export.BarExporter;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.IProgressMonitor;

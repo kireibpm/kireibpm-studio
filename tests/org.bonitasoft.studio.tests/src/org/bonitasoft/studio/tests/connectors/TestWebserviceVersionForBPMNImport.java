@@ -19,7 +19,7 @@ import static org.junit.Assert.assertNotNull;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.junit.Before;
 import org.junit.Rule;

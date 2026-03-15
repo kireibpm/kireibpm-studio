@@ -19,7 +19,7 @@ import static org.assertj.core.api.Assertions.entry;
 import static org.junit.Assert.assertNotSame;
 
 import org.apache.maven.project.MavenProject;
-import org.bonitasoft.engine.connector.AbstractConnector;
+import org.kireibpm.engine.connector.AbstractConnector;
 import org.bonitasoft.studio.common.ProductVersion;
 import org.bonitasoft.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.common.repository.BonitaProjectNature;

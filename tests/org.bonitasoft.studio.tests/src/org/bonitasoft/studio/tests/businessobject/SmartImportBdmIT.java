@@ -21,7 +21,7 @@ import java.io.FileInputStream;
 import java.io.InputStream;
 import java.net.URL;
 
-import org.bonitasoft.engine.bdm.model.BusinessObject;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.studio.common.ZipUtil;
@@ -77,7 +77,7 @@ public class SmartImportBdmIT {
         SWTBotTree importTree = bot.tree();
         bot.waitUntil(importBot.treeItemAvailable(importTree, String.format("%s (%s)", BUSINESS_PACKAGE, Messages.skipped)));
         bot.waitUntil(importBot.treeItemAvailable(importTree, String.format("%s (%s)", HUMAN_PACKAGE, Messages.skipped)));
-        assertThat(bot.button(org.bonitasoft.studio.ui.i18n.Messages.importLabel).isEnabled()).isFalse();
+        assertThat(bot.button(org.kireibpm.studio.ui.i18n.Messages.importLabel).isEnabled()).isFalse();
         bot.button(IDialogConstants.CANCEL_LABEL).click();
     }
 
@@ -90,7 +90,7 @@ public class SmartImportBdmIT {
         SWTBotTree importTree = bot.tree();
         bot.waitUntil(importBot.treeItemAvailable(importTree, BUSINESS_PACKAGE));
         bot.waitUntil(importBot.treeItemAvailable(importTree, String.format("%s (%s)", HUMAN_PACKAGE, Messages.skipped)));
-        assertThat(bot.button(org.bonitasoft.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
+        assertThat(bot.button(org.kireibpm.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
 
         SWTBotTreeItem treeItem = importTree.getTreeItem(BUSINESS_PACKAGE);
         treeItem.expand();
@@ -116,7 +116,7 @@ public class SmartImportBdmIT {
         SWTBotTree importTree = bot.tree();
         bot.waitUntil(importBot.treeItemAvailable(importTree, HUMAN_PACKAGE));
         bot.waitUntil(importBot.treeItemAvailable(importTree, String.format("%s (%s)", BUSINESS_PACKAGE, Messages.skipped)));
-        assertThat(bot.button(org.bonitasoft.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
+        assertThat(bot.button(org.kireibpm.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
 
         SWTBotTreeItem treeItem = importTree.getTreeItem(HUMAN_PACKAGE);
         treeItem.expand();
@@ -150,7 +150,7 @@ public class SmartImportBdmIT {
         SWTBotTree importTree = bot.tree();
         bot.waitUntil(importBot.treeItemAvailable(importTree, EMPLOYEE_PACKAGE));
         bot.waitUntil(importBot.treeItemAvailable(importTree, BUSINESS_PACKAGE));
-        assertThat(bot.button(org.bonitasoft.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
+        assertThat(bot.button(org.kireibpm.studio.ui.i18n.Messages.importLabel).isEnabled()).isTrue();
 
         SWTBotTreeItem businessTreeItem = importTree.getTreeItem(BUSINESS_PACKAGE);
         SWTBotTreeItem personTreeItem = importTree.getTreeItem(EMPLOYEE_PACKAGE);

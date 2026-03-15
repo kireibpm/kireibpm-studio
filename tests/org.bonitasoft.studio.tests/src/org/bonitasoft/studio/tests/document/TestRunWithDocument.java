@@ -16,9 +16,9 @@ package org.bonitasoft.studio.tests.document;
 
 import static org.junit.Assert.assertNotNull;
 
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.bpm.process.ProcessInstance;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.bpm.process.ProcessInstance;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.command.RunProcessCommand;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;

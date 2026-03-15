@@ -32,7 +32,7 @@ import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.designer.core.operation.CreateFormOperation;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.preferences.BonitaStudioPreferencesPlugin;
+import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.bonitasoft.studio.tests.util.ProjectUtil;
 import org.eclipse.core.resources.IFile;

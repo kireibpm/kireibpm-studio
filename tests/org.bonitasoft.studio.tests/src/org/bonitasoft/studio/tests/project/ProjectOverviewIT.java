@@ -20,12 +20,12 @@ import java.util.List;
 
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.la.LivingApplicationPlugin;
-import org.bonitasoft.studio.la.application.handler.NewApplicationHandler;
-import org.bonitasoft.studio.la.application.repository.ApplicationFileStore;
-import org.bonitasoft.studio.la.application.repository.ApplicationRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.la.LivingApplicationPlugin;
+import org.kireibpm.studio.la.application.handler.NewApplicationHandler;
+import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
+import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.bonitasoft.studio.tests.util.ProjectUtil;

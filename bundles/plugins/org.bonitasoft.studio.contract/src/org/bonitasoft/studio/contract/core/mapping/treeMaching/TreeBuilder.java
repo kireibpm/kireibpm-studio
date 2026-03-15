@@ -28,9 +28,9 @@ import org.bonitasoft.studio.contract.core.mapping.SimpleFieldToContractInputMap
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.LoadingType;
-import org.bonitasoft.web.designer.model.contract.BusinessDataReference.RelationType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.LoadingType;
+import org.kireibpm.web.designer.model.contract.BusinessDataReference.RelationType;
 
 public class TreeBuilder {
 

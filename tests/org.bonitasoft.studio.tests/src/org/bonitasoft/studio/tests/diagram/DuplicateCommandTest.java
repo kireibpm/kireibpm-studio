@@ -28,9 +28,9 @@ import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
+import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.jface.dialogs.IDialogConstants;
@@ -82,7 +82,7 @@ public class DuplicateCommandTest {
             alterDiagram(botEditor);
         }
 
-        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.bonitasoft.studio.diagram.custom.command.duplicate", null));
+        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.diagram.custom.command.duplicate", null));
         bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
         bot.shell(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle).activate();
         bot.text(0).setText(processName);

@@ -45,6 +45,7 @@
       <unit id="org.eclipse.emf.edapt.runtime.feature.feature.group" version="1.5.0.202201311430"/>
       <unit id="org.eclipse.wst.jsdt.feature.feature.group" version="2.4.500.v202307190318"/>
       <unit id="org.eclipse.wst.json_ui.feature.feature.group" version="1.1.11.v202308160419"/>
+      <unit id="com.sun.jna" version="5.13.0.v20230812-1000"/>
       <unit id="com.sun.jna.platform" version="5.13.0"/>
       <unit id="org.eclipse.gmf.feature.group" version="1.16.2.202311130907"/>
       <unit id="org.eclipse.m2e.logback.feature.feature.group" version="2.2.1.20231113-2319"/>
@@ -52,18 +53,6 @@
       <unit id="de.jcup.asciidoctoreditor.feature.group" version="3.1.1"/>
       <unit id="de.jcup.yamleditor.feature.group" version="1.9.0"/>
       <unit id="net.sourceforge.plantuml.lib.feature.feature.group" version="1.2021.5"/>
-      <unit id="org.eclipse.babel.nls_eclipse_es.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_eclipse_fr.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_eclipse_ja.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_eclipse_pt_BR.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.egit_es.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.egit_fr.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.egit_ja.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.egit_pt_BR.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.jgit_es.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.jgit_fr.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.jgit_ja.feature.group" version="4.26.0.v20230220105658"/>
-      <unit id="org.eclipse.babel.nls_technology.jgit_pt_BR.feature.group" version="4.26.0.v20230220105658"/>
       <unit id="org.codehaus.groovy.compilerless.feature.feature.group" version="5.2.0.v202312311738-e2312"/>
       <unit id="org.codehaus.groovy.m2eclipse.feature.feature.group" version="5.2.0.v202312311738-e2312"/>
       <unit id="org.codehaus.groovy30.feature.feature.group" version="5.2.0.v202312311738-e2312"/>

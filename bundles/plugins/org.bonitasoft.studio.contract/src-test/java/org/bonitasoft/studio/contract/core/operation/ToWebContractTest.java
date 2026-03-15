@@ -28,8 +28,8 @@ import java.time.OffsetDateTime;
 import java.util.Date;
 
 import org.bonitasoft.bpm.model.process.ContractInputType;
-import org.bonitasoft.web.designer.model.contract.Contract;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.Contract;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 import org.junit.Test;
 
 public class ToWebContractTest {

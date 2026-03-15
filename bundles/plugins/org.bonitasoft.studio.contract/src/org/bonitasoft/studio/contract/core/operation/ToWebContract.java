@@ -25,13 +25,13 @@ import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.studio.common.Strings;
 import org.bonitasoft.studio.contract.core.mapping.treeMaching.TreeResult;
-import org.bonitasoft.web.designer.model.contract.DataReference;
-import org.bonitasoft.web.designer.model.contract.EditMode;
-import org.bonitasoft.web.designer.model.contract.LeafContractInput;
-import org.bonitasoft.web.designer.model.contract.NodeContractInput;
+import org.kireibpm.web.designer.model.contract.DataReference;
+import org.kireibpm.web.designer.model.contract.EditMode;
+import org.kireibpm.web.designer.model.contract.LeafContractInput;
+import org.kireibpm.web.designer.model.contract.NodeContractInput;
 
 
-public class ToWebContract implements Function<Contract, org.bonitasoft.web.designer.model.contract.Contract> {
+public class ToWebContract implements Function<Contract, org.kireibpm.web.designer.model.contract.Contract> {
 
     private TreeResult treeResult;
 
@@ -44,15 +44,15 @@ public class ToWebContract implements Function<Contract, org.bonitasoft.web.desi
     }
 
     @Override
-    public org.bonitasoft.web.designer.model.contract.Contract apply(final Contract fromContract) {
-        final org.bonitasoft.web.designer.model.contract.Contract contract = new org.bonitasoft.web.designer.model.contract.Contract();
+    public org.kireibpm.web.designer.model.contract.Contract apply(final Contract fromContract) {
+        final org.kireibpm.web.designer.model.contract.Contract contract = new org.kireibpm.web.designer.model.contract.Contract();
         fromContract.getInputs().stream()
                 .map(toWebContractInput())
                 .forEach(contract.getInput()::add);
         return contract;
     }
 
-    private Function<ContractInput, org.bonitasoft.web.designer.model.contract.ContractInput> toWebContractInput() {
+    private Function<ContractInput, org.kireibpm.web.designer.model.contract.ContractInput> toWebContractInput() {
         return input -> {
             switch (input.getType()) {
                 case TEXT:
@@ -83,14 +83,14 @@ public class ToWebContract implements Function<Contract, org.bonitasoft.web.desi
         };
     }
 
-    private org.bonitasoft.web.designer.model.contract.ContractInput createLeafContractInput(final ContractInput input,
+    private org.kireibpm.web.designer.model.contract.ContractInput createLeafContractInput(final ContractInput input,
             final Class<?> type) {
         return copyInputProperties(input, new LeafContractInput(input.getName(), type));
     }
 
-    private org.bonitasoft.web.designer.model.contract.ContractInput createDocumentLeafContractInput(
+    private org.kireibpm.web.designer.model.contract.ContractInput createDocumentLeafContractInput(
             final ContractInput input) {
-        org.bonitasoft.web.designer.model.contract.ContractInput leafContractInput = createLeafContractInput(input,
+        org.kireibpm.web.designer.model.contract.ContractInput leafContractInput = createLeafContractInput(input,
                 File.class);
         leafContractInput.setMandatory(input.isCreateMode());
         if (!Strings.isNullOrEmpty(input.getDataReference())) {
@@ -100,8 +100,8 @@ public class ToWebContract implements Function<Contract, org.bonitasoft.web.desi
         return leafContractInput;
     }
 
-    private org.bonitasoft.web.designer.model.contract.ContractInput copyInputProperties(final ContractInput input,
-            final org.bonitasoft.web.designer.model.contract.ContractInput contractInput) {
+        private org.kireibpm.web.designer.model.contract.ContractInput copyInputProperties(final ContractInput input,
+            final org.kireibpm.web.designer.model.contract.ContractInput contractInput) {
         contractInput.setMultiple(input.isMultiple());
         contractInput.setMode(input.isCreateMode() ? EditMode.CREATE : EditMode.EDIT);
         contractInput.setDescription(input.getDescription());
@@ -113,9 +113,9 @@ public class ToWebContract implements Function<Contract, org.bonitasoft.web.desi
         return contractInput;
     }
 
-    private org.bonitasoft.web.designer.model.contract.ContractInput createNodeContractInput(
+        private org.kireibpm.web.designer.model.contract.ContractInput createNodeContractInput(
             final ContractInput input) {
-        final org.bonitasoft.web.designer.model.contract.ContractInput nodeInput = copyInputProperties(input,
+        final org.kireibpm.web.designer.model.contract.ContractInput nodeInput = copyInputProperties(input,
                 new NodeContractInput(input.getName()));
         input.getInputs().stream()
                 .map(toWebContractInput())

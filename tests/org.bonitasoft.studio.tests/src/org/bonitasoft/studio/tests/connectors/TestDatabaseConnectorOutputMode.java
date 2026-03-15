@@ -24,7 +24,7 @@ import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.jface.dialogs.IDialogConstants;
@@ -93,60 +93,60 @@ public class TestDatabaseConnectorOutputMode implements SWTBotConstants {
     }
 
     private void checkEnalbledChoices() {
-        assertFalse(bot.checkBox(org.bonitasoft.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.graphicalMode).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.scriptMode).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.singleValue).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
+        assertFalse(bot.checkBox(org.kireibpm.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.graphicalMode).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.scriptMode).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.singleValue).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
 
         bot.button(IDialogConstants.NEXT_LABEL).click();
-        assertEquals("tableResult", bot.textWithLabel(org.bonitasoft.studio.connectors.i18n.Messages.takeValueOf).getText());
+        assertEquals("tableResult", bot.textWithLabel(org.kireibpm.studio.connectors.i18n.Messages.takeValueOf).getText());
         bot.button(IDialogConstants.BACK_LABEL).click();
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.singleValue).click();
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.singleValue).click();
         bot.button(IDialogConstants.NEXT_LABEL).click();
-        assertEquals("col1", bot.textWithLabel(org.bonitasoft.studio.connectors.i18n.Messages.takeValueOf).getText());
+        assertEquals("col1", bot.textWithLabel(org.kireibpm.studio.connectors.i18n.Messages.takeValueOf).getText());
         bot.button(IDialogConstants.BACK_LABEL).click();
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.oneRowNCol).click();
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.oneRowNCol).click();
         bot.button(IDialogConstants.NEXT_LABEL).click();
-        assertEquals("col1", bot.textWithLabel(org.bonitasoft.studio.connectors.i18n.Messages.takeValueOf).getText());
+        assertEquals("col1", bot.textWithLabel(org.kireibpm.studio.connectors.i18n.Messages.takeValueOf).getText());
         bot.button(IDialogConstants.BACK_LABEL).click();
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowOneCol).click();
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowOneCol).click();
         bot.button(IDialogConstants.NEXT_LABEL).click();
-        assertEquals("col1", bot.textWithLabel(org.bonitasoft.studio.connectors.i18n.Messages.takeValueOf).getText());
+        assertEquals("col1", bot.textWithLabel(org.kireibpm.studio.connectors.i18n.Messages.takeValueOf).getText());
         bot.button(IDialogConstants.BACK_LABEL).click();
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.scriptMode).click();
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.scriptMode).click();
         bot.button(IDialogConstants.NEXT_LABEL).click();
         assertEquals("resultset", bot.textWithId(SWTBOT_ID_EXPRESSIONVIEWER_TEXT, 0).getText());
         bot.button(IDialogConstants.BACK_LABEL).click();
 
-        bot.checkBox(org.bonitasoft.studio.connectors.i18n.Messages.alwaysUseScriptingMode).click();
+        bot.checkBox(org.kireibpm.studio.connectors.i18n.Messages.alwaysUseScriptingMode).click();
         bot.button(IDialogConstants.BACK_LABEL).click();
         bot.styledText().setText(QUERY2);
         bot.button(IDialogConstants.NEXT_LABEL).click();
 
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.scriptMode).isSelected());
-        assertTrue(bot.checkBox(org.bonitasoft.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isChecked());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.scriptMode).isSelected());
+        assertTrue(bot.checkBox(org.kireibpm.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isChecked());
 
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.singleValue).isEnabled());
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.singleValue).isEnabled());
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.graphicalMode).click();
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.singleValue).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
-        assertFalse(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
-        assertTrue(bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
-        assertFalse(bot.checkBox(org.bonitasoft.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isEnabled());
-        assertFalse(bot.checkBox(org.bonitasoft.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isChecked());
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.graphicalMode).click();
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.singleValue).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.oneRowNCol).isEnabled());
+        assertFalse(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowOneCol).isEnabled());
+        assertTrue(bot.radio(org.kireibpm.studio.connectors.i18n.Messages.nRowsNcolumns).isSelected());
+        assertFalse(bot.checkBox(org.kireibpm.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isEnabled());
+        assertFalse(bot.checkBox(org.kireibpm.studio.connectors.i18n.Messages.alwaysUseScriptingMode).isChecked());
 
-        bot.radio(org.bonitasoft.studio.connectors.i18n.Messages.oneRowNCol).click();
+        bot.radio(org.kireibpm.studio.connectors.i18n.Messages.oneRowNCol).click();
         bot.button(IDialogConstants.NEXT_LABEL).click();
         assertTrue(bot.text("col1").isVisible());
         assertTrue(bot.text("col2").isVisible());

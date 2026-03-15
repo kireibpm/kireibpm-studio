@@ -29,7 +29,7 @@ import org.bonitasoft.studio.designer.core.repository.WebFragmentRepositoryStore
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.Before;
 import org.junit.Rule;

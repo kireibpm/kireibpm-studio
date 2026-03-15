@@ -23,8 +23,8 @@ import java.io.InputStream;
 import java.nio.file.Files;
 
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.document.core.repository.DocumentFileStore;
-import org.bonitasoft.studio.document.core.repository.DocumentRepositoryStore;
+import org.kireibpm.studio.document.core.repository.DocumentFileStore;
+import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
 import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;

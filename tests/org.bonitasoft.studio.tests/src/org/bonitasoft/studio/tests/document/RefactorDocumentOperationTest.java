@@ -31,9 +31,9 @@ import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.Task;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.diagram.custom.commands.NewDiagramCommandHandler;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.document.refactoring.RefactorDocumentOperation;
+import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.document.refactoring.RefactorDocumentOperation;
 import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.emf.common.util.EList;
@@ -106,7 +106,7 @@ public class RefactorDocumentOperationTest {
         assertEquals("docNameUpdated", parentProcess.getDocuments().get(0).getName());
         ExpressionAssert.assertThat(leftOperand).hasName(updatedDocument.getName());
         ExpressionAssert.assertThat(operation.getLeftOperand())
-                .hasReturnType(org.bonitasoft.engine.bpm.document.Document.class.getName());
+                .hasReturnType(org.kireibpm.engine.bpm.document.Document.class.getName());
 
         domain.getCommandStack().undo();
         assertThat(parentProcess.getDocuments()).hasSize(1);

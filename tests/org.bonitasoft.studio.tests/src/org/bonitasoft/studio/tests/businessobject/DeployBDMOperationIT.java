@@ -16,9 +16,9 @@ package org.bonitasoft.studio.tests.businessobject;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.engine.api.TenantAdministrationAPI;
-import org.bonitasoft.engine.session.APISession;
-import org.bonitasoft.engine.tenant.TenantResourceState;
+import org.kireibpm.engine.api.TenantAdministrationAPI;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.engine.tenant.TenantResourceState;
 import org.bonitasoft.studio.businessobject.core.operation.DeployBDMOperation;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;

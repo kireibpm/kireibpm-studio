@@ -22,23 +22,23 @@ import java.util.Optional;
 import java.util.stream.Collectors;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.bpm.process.ActivationState;
-import org.bonitasoft.engine.bpm.process.ProcessDeploymentInfo;
-import org.bonitasoft.engine.bpm.process.ProcessDeploymentInfoSearchDescriptor;
-import org.bonitasoft.engine.search.SearchOptionsBuilder;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.bpm.process.ActivationState;
+import org.kireibpm.engine.bpm.process.ProcessDeploymentInfo;
+import org.kireibpm.engine.bpm.process.ProcessDeploymentInfoSearchDescriptor;
+import org.kireibpm.engine.search.SearchOptionsBuilder;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.DiagramProjectExplorerBot;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
-import org.bonitasoft.studio.ui.util.StringIncrementer;
+import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.junit.SWTBotJunit4ClassRunner;
 import org.eclipse.swtbot.swt.finder.widgets.SWTBotMenu;
@@ -175,7 +175,7 @@ public class ProjectExplorerDiagramIT {
                 .map(MainProcess::getName)
                 .collect(Collectors.toList());
         return StringIncrementer.getNextIncrement(
-                org.bonitasoft.studio.diagram.custom.i18n.Messages.newFilePrefix,
+                org.kireibpm.studio.diagram.custom.i18n.Messages.newFilePrefix,
                 existingDiagrams);
     }
 

@@ -118,22 +118,6 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <includes
-         id="org.eclipse.babel.nls_eclipse_es"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_eclipse_fr"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_eclipse_ja"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_eclipse_pt_BR"
-         version="0.0.0"/>
-
-   <includes
          id="de.jcup.asciidoctoreditor"
          version="0.0.0"/>
 
@@ -163,38 +147,6 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
 
    <includes
          id="org.eclipse.nebula.widgets.richtext.feature"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.egit_es"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.egit_fr"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.egit_ja"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.egit_pt_BR"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.jgit_es"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.jgit_fr"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.jgit_ja"
-         version="0.0.0"/>
-
-   <includes
-         id="org.eclipse.babel.nls_technology.jgit_pt_BR"
          version="0.0.0"/>
 
    <includes
@@ -283,7 +235,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.document"
+         id="org.kireibpm.studio.document"
          version="0.0.0"/>
 
    <plugin
@@ -299,7 +251,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.importer"
+         id="org.kireibpm.studio.importer"
          version="0.0.0"/>
 
    <plugin
@@ -323,11 +275,11 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.exporter"
+         id="org.kireibpm.studio.exporter"
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.intro"
+         id="org.kireibpm.studio.intro"
          version="0.0.0"/>
 
    <plugin
@@ -351,7 +303,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.scripting"
+         id="org.kireibpm.studio.scripting"
          version="0.0.0"/>
 
    <plugin
@@ -359,7 +311,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.dependencies"
+         id="org.kireibpm.studio.dependencies"
          version="0.0.0"/>
 
    <plugin
@@ -415,7 +367,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.validation.common"
+         id="org.kireibpm.studio.validation.common"
          version="0.0.0"/>
 
    <plugin

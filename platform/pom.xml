@@ -283,6 +283,10 @@
                   <version>1.1.11.v202308160419</version>
                 </iu>
                 <iu>
+                  <id>com.sun.jna</id>
+                  <version>5.13.0.v20230812-1000</version>
+                </iu>
+                <iu>
                   <id>com.sun.jna.platform</id>
                   <version>5.13.0</version>
                 </iu>
@@ -309,54 +313,6 @@
                 <iu>
                   <id>net.sourceforge.plantuml.lib.feature.feature.group</id>
                   <version>1.2021.5</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_eclipse_es.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_eclipse_fr.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_eclipse_ja.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_eclipse_pt_BR.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.egit_es.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.egit_fr.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.egit_ja.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.egit_pt_BR.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.jgit_es.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.jgit_fr.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.jgit_ja.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
-                </iu>
-                <iu>
-                  <id>org.eclipse.babel.nls_technology.jgit_pt_BR.feature.group</id>
-                  <version>4.26.0.v20230220105658</version>
                 </iu>
                 <iu>
                   <id>org.codehaus.groovy.compilerless.feature.feature.group</id>

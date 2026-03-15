@@ -31,8 +31,8 @@ import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
 import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;
@@ -246,7 +246,7 @@ public class ProjectCompositionIT {
 
         var updateConnectorItem = bot.tree().getAllItems()[0];
         assertThat(updateConnectorItem.getText()).isEqualTo(
-                String.format(org.bonitasoft.studio.connector.model.i18n.Messages.definitionUpdateChangeDescription,
+                String.format(org.kireibpm.studio.connector.model.i18n.Messages.definitionUpdateChangeDescription,
                         "email",
                         "1.0.0",
                         "1.2.0",

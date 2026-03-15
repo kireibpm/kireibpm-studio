@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Objects;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
-import org.bonitasoft.web.designer.model.contract.DataReference;
+import org.kireibpm.web.designer.model.contract.DataReference;
 
 public class TreeResult {
 

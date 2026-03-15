@@ -9,6 +9,7 @@ Bundle-Localization: plugin
 Export-Package: org.bonitasoft.studio.engine,
  org.bonitasoft.studio.engine.command,
  org.bonitasoft.studio.engine.contribution,
+ org.bonitasoft.studio.engine.expression,
  org.bonitasoft.studio.engine.export,
  org.bonitasoft.studio.engine.http,
  org.bonitasoft.studio.engine.i18n;x-friends:="org.bonitasoft.studio.engine.test",

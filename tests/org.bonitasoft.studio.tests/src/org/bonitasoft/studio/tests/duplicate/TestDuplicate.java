@@ -22,7 +22,7 @@ import org.bonitasoft.studio.common.CommandExecutor;
 import org.bonitasoft.studio.common.Messages;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramRepositoryStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.eclipse.jface.dialogs.IDialogConstants;
@@ -43,7 +43,7 @@ public class TestDuplicate {
     public void testDuplicateWithSeveralPool() throws Exception {
         SWTBotTestUtil.createNewDiagram(bot);
         final int nbEditorBefore = bot.editors().size();
-        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.bonitasoft.studio.diagram.custom.command.duplicate", null));
+        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.diagram.custom.command.duplicate", null));
         bot.waitUntil(Conditions.shellIsActive(Messages.openNameAndVersionDialogTitle));
         bot.textWithLabel("Name").setText("DuplicatedTestDuplicateWithSeveralPool");
         bot.textWithLabel("Version").setText("2.0");
@@ -98,7 +98,7 @@ public class TestDuplicate {
                 .finish();
 
         final int nbEditorBefore = bot.editors().size();
-        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.bonitasoft.studio.diagram.custom.command.duplicate", null));
+        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.diagram.custom.command.duplicate", null));
         bot.waitUntil(Conditions.shellIsActive(Messages.openNameAndVersionDialogTitle));
         bot.textWithLabel("Version", 0).setText("2.0");
         bot.textWithLabel("Version", 1).setText("2.0");

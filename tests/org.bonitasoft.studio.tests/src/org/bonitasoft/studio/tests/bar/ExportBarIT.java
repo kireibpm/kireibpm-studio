@@ -16,7 +16,7 @@ package org.bonitasoft.studio.tests.bar;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
-import static org.bonitasoft.engine.bpm.bar.BusinessArchiveFactory.readBusinessArchive;
+import static org.kireibpm.engine.bpm.bar.BusinessArchiveFactory.readBusinessArchive;
 import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
 import static org.eclipse.core.runtime.FileLocator.toFileURL;
 
@@ -25,20 +25,20 @@ import java.lang.reflect.InvocationTargetException;
 import java.nio.file.Paths;
 
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.engine.bpm.bar.BusinessArchive;
-import org.bonitasoft.engine.bpm.bar.form.model.FormMappingModel;
-import org.bonitasoft.engine.form.FormMappingTarget;
-import org.bonitasoft.engine.form.FormMappingType;
-import org.bonitasoft.engine.session.APISession;
+import org.kireibpm.engine.bpm.bar.BusinessArchive;
+import org.kireibpm.engine.bpm.bar.form.model.FormMappingModel;
+import org.kireibpm.engine.form.FormMappingTarget;
+import org.kireibpm.engine.form.FormMappingType;
+import org.kireibpm.engine.session.APISession;
 import org.bonitasoft.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.ExportBarOperation;
-import org.bonitasoft.studio.importer.bos.operation.ImportBosArchiveOperation;
+import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.FileLocator;

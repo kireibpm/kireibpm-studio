@@ -35,8 +35,8 @@ Export-Package: org.kireibpm.engine,
  org.kireibpm.engine.bpm.userfilter.impl,
  org.kireibpm.engine.expression,
  org.kireibpm.engine.expression.impl,
- org.kireibpm.engine.operation,
- org.kireibpm.engine.operation.impl
+ org.kireibpm.engine.operation;version="1.0.0",
+ org.kireibpm.engine.operation.impl;version="1.0.0"
 Import-Package: com.fasterxml.jackson.annotation;resolution:=optional,
  java.io;resolution:=optional,
  java.lang;resolution:=optional,

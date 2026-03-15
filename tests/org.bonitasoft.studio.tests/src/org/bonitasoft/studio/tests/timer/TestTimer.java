@@ -339,11 +339,11 @@ public class TestTimer implements SWTBotConstants {
         Assert.assertEquals("Error: Wrong Timer Condition setted", "120000", bot.styledText().getText());
 
         // "Return type" , "java.lang.Long"
-        bot.comboBoxWithLabel(org.bonitasoft.studio.groovy.ui.Messages.returnType)
+        bot.comboBoxWithLabel(org.kireibpm.studio.groovy.ui.Messages.returnType)
                 .setSelection(Long.class.getName());
 
         Assert.assertEquals("Error: Wrong Timer Condition return type setted", Long.class.getName(),
-                bot.comboBoxWithLabel(org.bonitasoft.studio.groovy.ui.Messages.returnType).getText());
+                bot.comboBoxWithLabel(org.kireibpm.studio.groovy.ui.Messages.returnType).getText());
 
         // in the shell editor for 'Every hour'
         bot.button(IDialogConstants.OK_LABEL).click();

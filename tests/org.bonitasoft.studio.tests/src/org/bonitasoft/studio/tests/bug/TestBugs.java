@@ -16,8 +16,8 @@ package org.bonitasoft.studio.tests.bug;
 
 import static org.junit.Assert.assertFalse;
 
-import org.bonitasoft.studio.diagram.custom.commands.NewDiagramCommandHandler;
-import org.bonitasoft.studio.diagram.custom.repository.DiagramFileStore;
+import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
+import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramActionBarContributor;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.jface.action.IContributionItem;

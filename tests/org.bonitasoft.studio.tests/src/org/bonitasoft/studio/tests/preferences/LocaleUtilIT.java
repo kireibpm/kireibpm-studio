@@ -17,7 +17,7 @@ package org.bonitasoft.studio.tests.preferences;
 import java.util.Locale;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.studio.preferences.LocaleUtil;
+import org.kireibpm.studio.preferences.LocaleUtil;
 import org.junit.Test;
 
 public class LocaleUtilIT {

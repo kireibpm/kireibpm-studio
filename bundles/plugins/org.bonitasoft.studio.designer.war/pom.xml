@@ -31,7 +31,7 @@
                         <configuration>
                             <artifactItems>
                                 <artifactItem>
-                                    <groupId>org.bonitasoft.web</groupId>
+                                    <groupId>org.kireibpm.web</groupId>
                                     <artifactId>ui-designer-backend-webapp</artifactId>
                                     <version>${ui.designer.version}</version>
                                 </artifactItem>

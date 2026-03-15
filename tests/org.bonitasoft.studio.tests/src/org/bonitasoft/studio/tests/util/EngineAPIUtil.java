@@ -16,14 +16,14 @@ package org.bonitasoft.studio.tests.util;
 
 import java.util.List;
 
-import org.bonitasoft.engine.api.ProcessAPI;
-import org.bonitasoft.engine.bpm.flownode.HumanTaskInstance;
-import org.bonitasoft.engine.exception.SearchException;
-import org.bonitasoft.engine.search.SearchOptions;
-import org.bonitasoft.engine.search.SearchOptionsBuilder;
-import org.bonitasoft.engine.search.SearchResult;
-import org.bonitasoft.engine.session.APISession;
-import org.bonitasoft.engine.session.InvalidSessionException;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.bpm.flownode.HumanTaskInstance;
+import org.kireibpm.engine.exception.SearchException;
+import org.kireibpm.engine.search.SearchOptions;
+import org.kireibpm.engine.search.SearchOptionsBuilder;
+import org.kireibpm.engine.search.SearchResult;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.engine.session.InvalidSessionException;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 
 public class EngineAPIUtil {

@@ -12,8 +12,8 @@ Export-Package: org.eclipse.ui.internal.views.properties.tabbed;x-intern
  al:=true,org.eclipse.ui.internal.views.properties.tabbed.css;x-internal
  :=true,org.eclipse.ui.internal.views.properties.tabbed.l10n;x-internal:
  =true,org.eclipse.ui.internal.views.properties.tabbed.view;x-friends:="
- org.eclipse.ui.tests.views.properties.tabbed",org.eclipse.ui.views.prop
- erties.tabbed
+ org.eclipse.ui.tests.views.properties.tabbed,org.bonitasoft.studio.commo
+ n.ui",org.eclipse.ui.views.properties.tabbed
 Require-Bundle:  org.eclipse.ui.forms;visibility:=reexport,
  org.eclipse.ui.views;visibility:=reexport,
  org.eclipse.ui;visibility:=reexport,
