@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.swtbot.framework.diagram.general.data;
 
-import org.bonitasoft.studio.data.i18n.Messages;
+import org.kireibpm.studio.data.i18n.Messages;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 
 /**

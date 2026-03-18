@@ -28,7 +28,7 @@ import org.kireibpm.studio.common.databinding.validator.EAttributeValidatorFacto
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
+import org.kireibpm.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
 import org.kireibpm.studio.diagram.custom.refactoring.ProcessNamingTools;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;

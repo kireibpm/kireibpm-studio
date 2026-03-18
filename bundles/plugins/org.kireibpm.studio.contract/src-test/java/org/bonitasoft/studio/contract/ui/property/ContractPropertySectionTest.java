@@ -33,7 +33,7 @@ import org.kireibpm.studio.contract.core.mapping.ContractConstraintBuilder;
 import org.kireibpm.studio.contract.core.mapping.expression.FieldToContractInputMappingExpressionBuilder;
 import org.kireibpm.studio.contract.core.mapping.operation.FieldToContractInputMappingOperationBuilder;
 import org.kireibpm.studio.contract.i18n.Messages;
-import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
+import org.kireibpm.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
 import org.bonitasoft.studio.designer.ui.contribution.CreateAndEditFormContributionItem;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractInput;

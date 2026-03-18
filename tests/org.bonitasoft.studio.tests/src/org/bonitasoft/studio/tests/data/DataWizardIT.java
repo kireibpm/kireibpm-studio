@@ -33,7 +33,7 @@ import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.Task;
 import org.kireibpm.studio.common.DataTypeLabels;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.data.i18n.Messages;
+import org.kireibpm.studio.data.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;

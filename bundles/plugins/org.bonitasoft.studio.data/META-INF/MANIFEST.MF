@@ -4,7 +4,7 @@ Bundle-Name: BonitaSoft Datas
 Bundle-SymbolicName: org.bonitasoft.studio.data;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Localization: plugin
-Bundle-Activator: org.bonitasoft.studio.data.DataPlugin
+Bundle-Activator: org.kireibpm.studio.data.DataPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -45,15 +45,15 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.data.i18n;
+Export-Package: org.kireibpm.studio.data.i18n;
   x-friends:="org.bonitasoft.studio.diagram.test,
    org.bonitasoft.studio.tests,
    org.bonitasoft.studio.properties.test,
    org.bonitasoft.studio.test.swtbot.util,
    org.bonitasoft.studio.swtbot.framework",
- org.bonitasoft.studio.data.provider,
- org.bonitasoft.studio.data.ui.property.section,
- org.bonitasoft.studio.data.util
+ org.kireibpm.studio.data.provider,
+ org.kireibpm.studio.data.ui.property.section,
+ org.kireibpm.studio.data.util
 Import-Package: jakarta.inject;version="2.0.1",
  org.kireibpm.engine.bpm.bar,
  org.kireibpm.engine.bpm.document

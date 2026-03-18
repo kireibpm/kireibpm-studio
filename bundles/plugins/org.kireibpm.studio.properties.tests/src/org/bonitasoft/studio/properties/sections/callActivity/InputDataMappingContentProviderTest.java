@@ -28,7 +28,7 @@ import java.util.ArrayList;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.data.provider.DataExpressionProvider;
+import org.kireibpm.studio.data.provider.DataExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.builders.CallActivityBuilder;

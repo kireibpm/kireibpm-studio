@@ -4,7 +4,7 @@
    <extension
          point="org.bonitasoft.studio.expression.expressionProvider">
       <expressionProvider
-            providerClass="org.bonitasoft.studio.data.provider.DataExpressionProvider">
+            providerClass="org.kireibpm.studio.data.provider.DataExpressionProvider">
       </expressionProvider>
    </extension>
    <extension
@@ -27,14 +27,14 @@
    <extension
          point="org.bonitasoft.studio.expression.operatorEditor">
       <operatorEditor
-            class="org.bonitasoft.studio.data.provider.JavaSetterOperatorEditor">
+            class="org.kireibpm.studio.data.provider.JavaSetterOperatorEditor">
       </operatorEditor>
    </extension>
    <extension
          point="org.bonitasoft.studio.expression.proposalListener">
       <proposalListner
             name="%createDataLabel"
-            providerClass="org.bonitasoft.studio.data.ui.wizard.CreateVariableProposalListener"
+            providerClass="org.kireibpm.studio.data.ui.wizard.CreateVariableProposalListener"
             type="TYPE_VARIABLE">
       </proposalListner>
    </extension>
@@ -44,16 +44,16 @@
             contributorId="org.bonitasoft.studio.diagram">
            <propertySection
               afterSection="tab.poolData"
-              class="org.bonitasoft.studio.data.ui.property.section.DataSection"
+              class="org.kireibpm.studio.data.ui.property.section.DataSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.data.ui.property.section.LocalDataFilter"
+              filter="org.kireibpm.studio.data.ui.property.section.LocalDataFilter"
               id="DataSection"
               tab="tab.data"
               viewID="org.bonitasoft.studio.views.properties.process.data">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.data.ui.property.section.PoolDataSection"
-              filter="org.bonitasoft.studio.data.ui.property.section.HasDataFilter"
+              class="org.kireibpm.studio.data.ui.property.section.PoolDataSection"
+              filter="org.kireibpm.studio.data.ui.property.section.HasDataFilter"
               id="PoolDataSection"
               tab="tab.poolData"
               viewID="org.bonitasoft.studio.views.properties.process.data">

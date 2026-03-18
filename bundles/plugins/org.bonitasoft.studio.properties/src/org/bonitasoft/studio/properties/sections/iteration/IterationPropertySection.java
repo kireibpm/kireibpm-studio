@@ -42,7 +42,7 @@ import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.kireibpm.studio.common.ui.properties.Well;
-import org.bonitasoft.studio.data.ui.property.section.DataLabelProvider;
+import org.kireibpm.studio.data.ui.property.section.DataLabelProvider;
 import org.bonitasoft.studio.expression.editor.constant.ExpressionReturnTypeContentProvider;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.IProposalListener;

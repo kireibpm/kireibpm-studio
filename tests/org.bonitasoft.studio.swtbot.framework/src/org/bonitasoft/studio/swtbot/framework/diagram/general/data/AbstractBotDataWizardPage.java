@@ -9,7 +9,7 @@
 package org.bonitasoft.studio.swtbot.framework.diagram.general.data;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.data.i18n.Messages;
+import org.kireibpm.studio.data.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.AbstractBotWizardPage;
 import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;
 import org.eclipse.swt.widgets.Display;

@@ -435,31 +435,31 @@ public class SWTBotTestUtil implements SWTBotConstants {
      */
     public static void addNewData(final SWTBot bot, final String name, final String type, final boolean multiplicity,
             final String defaultValue) {
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.data.i18n.Messages.newVariable));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.data.i18n.Messages.newVariable));
         bot.activeShell().setFocus();
-        bot.textWithLabel(org.bonitasoft.studio.data.i18n.Messages.name + " *").setText(name);
-        bot.comboBoxWithLabel(org.bonitasoft.studio.data.i18n.Messages.datatypeLabel).setSelection(type);
+        bot.textWithLabel(org.kireibpm.studio.data.i18n.Messages.name + " *").setText(name);
+        bot.comboBoxWithLabel(org.kireibpm.studio.data.i18n.Messages.datatypeLabel).setSelection(type);
         if (multiplicity) {
-            bot.checkBox(org.bonitasoft.studio.data.i18n.Messages.isMultiple).select();
+            bot.checkBox(org.kireibpm.studio.data.i18n.Messages.isMultiple).select();
         }
         if (defaultValue != null) {
-            bot.textWithLabel(org.bonitasoft.studio.data.i18n.Messages.defaultValueLabel).setText(defaultValue);
+            bot.textWithLabel(org.kireibpm.studio.data.i18n.Messages.defaultValueLabel).setText(defaultValue);
         }
         bot.button(IDialogConstants.FINISH_LABEL).click();
     }
 
     public static void addNewCustomDataInitWithScript(final SWTGefBot bot,
             final String name, final String type, final String defaultValueAsScript) {
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.data.i18n.Messages.newVariable));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.data.i18n.Messages.newVariable));
         bot.textWithLabel(org.bonitasoft.studio.properties.i18n.Messages.name).setText(name);
         bot.comboBoxWithLabel(org.bonitasoft.studio.properties.i18n.Messages.datatypeLabel)
                 .setSelection(org.kireibpm.studio.common.Messages.JavaType);
-        bot.button(org.bonitasoft.studio.data.i18n.Messages.browseClasses).click();
+        bot.button(org.kireibpm.studio.data.i18n.Messages.browseClasses).click();
         bot.text().setText(type);
         bot.waitUntil(Conditions.tableHasRows(bot.table(), 2));
         bot.table().select(0);
         bot.button(IDialogConstants.OK_LABEL).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.data.i18n.Messages.newVariable));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.data.i18n.Messages.newVariable));
         clickOnPenToEditExpression(bot, 0);
         SWTBotTestUtil.setScriptExpression(bot, "result", defaultValueAsScript, type);
         bot.button(IDialogConstants.FINISH_LABEL).click();

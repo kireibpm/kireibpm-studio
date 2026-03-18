@@ -50,7 +50,7 @@ import org.kireibpm.studio.contract.ui.wizard.AddInputContractFromDataWizardDial
 import org.kireibpm.studio.contract.ui.wizard.ContractInputGenerationInfoDialogFactory;
 import org.kireibpm.studio.contract.ui.wizard.ContractInputGenerationWizard;
 import org.kireibpm.studio.contract.ui.wizard.ContractInputGenerationWizardPagesFactory;
-import org.bonitasoft.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
+import org.kireibpm.studio.data.ui.property.section.PoolAdaptableSelectionProvider;
 import org.bonitasoft.studio.designer.ui.contribution.CreateAndEditFormContributionItem;
 import org.kireibpm.studio.document.ui.DocumentProposalListener;
 import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
