@@ -34,7 +34,7 @@ import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.document.refactoring.RefactorDocumentOperation;
-import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
+import org.kireibpm.studio.refactoring.core.RefactoringOperationType;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EObject;

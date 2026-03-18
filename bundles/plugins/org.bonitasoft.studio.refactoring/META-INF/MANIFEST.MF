@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Refactoring lugin
 Bundle-SymbolicName: org.bonitasoft.studio.refactoring
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.refactoring.RefactoringPlugin
+Bundle-Activator: org.kireibpm.studio.refactoring.RefactoringPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -28,6 +28,6 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.refactoring.core,
- org.bonitasoft.studio.refactoring.core.emf,
- org.bonitasoft.studio.refactoring.core.script
+Export-Package: org.kireibpm.studio.refactoring.core,
+ org.kireibpm.studio.refactoring.core.emf,
+ org.kireibpm.studio.refactoring.core.script

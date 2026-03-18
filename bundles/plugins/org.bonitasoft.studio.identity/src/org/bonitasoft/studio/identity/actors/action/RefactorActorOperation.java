@@ -32,8 +32,8 @@ import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationReposit
 import org.kireibpm.studio.diagram.custom.repository.SaveConfigurationEMFCommand;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.i18n.Messages;
-import org.bonitasoft.studio.refactoring.core.AbstractRefactorOperation;
-import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
+import org.kireibpm.studio.refactoring.core.AbstractRefactorOperation;
+import org.kireibpm.studio.refactoring.core.RefactoringOperationType;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.ecore.EObject;

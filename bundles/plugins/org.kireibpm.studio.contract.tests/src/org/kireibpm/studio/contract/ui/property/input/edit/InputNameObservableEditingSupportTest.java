@@ -19,7 +19,7 @@ import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.ContractBuilder.aContract;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 
-import org.bonitasoft.studio.refactoring.core.emf.IRefactorOperationFactory;
+import org.kireibpm.studio.refactoring.core.emf.IRefactorOperationFactory;
 import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.runtime.IStatus;

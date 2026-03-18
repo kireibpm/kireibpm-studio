@@ -27,9 +27,9 @@ import java.util.ArrayList;
 
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFactory;
-import org.bonitasoft.studio.refactoring.core.script.IScriptRefactoringOperation;
-import org.bonitasoft.studio.refactoring.core.script.IScriptRefactoringOperationFactory;
-import org.bonitasoft.studio.refactoring.core.script.ReferenceDiff;
+import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperation;
+import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperationFactory;
+import org.kireibpm.studio.refactoring.core.script.ReferenceDiff;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.transaction.impl.TransactionalEditingDomainImpl;

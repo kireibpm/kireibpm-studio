@@ -15,7 +15,7 @@
 package org.kireibpm.studio.document.refactoring;
 
 import org.bonitasoft.bpm.model.process.Document;
-import org.bonitasoft.studio.refactoring.core.RefactorPair;
+import org.kireibpm.studio.refactoring.core.RefactorPair;
 
 public class DocumentRefactorPair extends RefactorPair<Document, Document> {
 

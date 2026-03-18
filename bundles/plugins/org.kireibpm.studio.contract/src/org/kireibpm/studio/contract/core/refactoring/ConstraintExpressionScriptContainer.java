@@ -19,11 +19,11 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.refactoring.core.RefactorPair;
-import org.bonitasoft.studio.refactoring.core.script.IScriptRefactoringOperation;
-import org.bonitasoft.studio.refactoring.core.script.IScriptRefactoringOperationFactory;
-import org.bonitasoft.studio.refactoring.core.script.ReferenceDiff;
-import org.bonitasoft.studio.refactoring.core.script.ScriptContainer;
+import org.kireibpm.studio.refactoring.core.RefactorPair;
+import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperation;
+import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperationFactory;
+import org.kireibpm.studio.refactoring.core.script.ReferenceDiff;
+import org.kireibpm.studio.refactoring.core.script.ScriptContainer;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.ecore.EObject;
@@ -43,7 +43,7 @@ public class ConstraintExpressionScriptContainer extends ScriptContainer<Contrac
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.refactoring.core.groovy.ScriptContainer#getName()
+     * @see org.kireibpm.studio.refactoring.core.groovy.ScriptContainer#getName()
      */
     @Override
     public String getName() {
@@ -52,7 +52,7 @@ public class ConstraintExpressionScriptContainer extends ScriptContainer<Contrac
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.refactoring.core.groovy.ScriptContainer#updateScript(java.util.List,
+     * @see org.kireibpm.studio.refactoring.core.groovy.ScriptContainer#updateScript(java.util.List,
      * org.eclipse.core.runtime.IProgressMonitor)
      */
     @Override
@@ -67,7 +67,7 @@ public class ConstraintExpressionScriptContainer extends ScriptContainer<Contrac
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.refactoring.core.groovy.ScriptContainer#updateDependencies(java.util.List)
+     * @see org.kireibpm.studio.refactoring.core.groovy.ScriptContainer#updateDependencies(java.util.List)
      */
     @Override
     public CompoundCommand updateDependencies(final TransactionalEditingDomain editingDomain,
@@ -92,7 +92,7 @@ public class ConstraintExpressionScriptContainer extends ScriptContainer<Contrac
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.refactoring.core.groovy.ScriptContainer#removeDependencies(java.util.List)
+     * @see org.kireibpm.studio.refactoring.core.groovy.ScriptContainer#removeDependencies(java.util.List)
      */
     @Override
     public CompoundCommand removeDependencies(final TransactionalEditingDomain editingDomain,

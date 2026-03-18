@@ -28,7 +28,7 @@ import org.bonitasoft.bpm.model.process.util.ProcessAdapterFactory;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.document.refactoring.RefactorDocumentOperation;
-import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
+import org.kireibpm.studio.refactoring.core.RefactoringOperationType;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.emf.edit.provider.ComposedAdapterFactory;

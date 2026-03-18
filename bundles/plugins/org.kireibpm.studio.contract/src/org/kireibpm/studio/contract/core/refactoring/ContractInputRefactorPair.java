@@ -15,7 +15,7 @@
 package org.kireibpm.studio.contract.core.refactoring;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
-import org.bonitasoft.studio.refactoring.core.RefactorPair;
+import org.kireibpm.studio.refactoring.core.RefactorPair;
 
 public class ContractInputRefactorPair extends RefactorPair<ContractInput, ContractInput> {
 

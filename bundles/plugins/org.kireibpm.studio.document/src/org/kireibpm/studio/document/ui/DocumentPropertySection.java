@@ -33,7 +33,7 @@ import org.kireibpm.studio.document.ui.wizard.DocumentWizard;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
+import org.kireibpm.studio.refactoring.core.RefactoringOperationType;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

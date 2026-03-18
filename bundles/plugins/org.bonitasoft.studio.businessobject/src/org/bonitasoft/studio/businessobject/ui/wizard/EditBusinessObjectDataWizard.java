@@ -30,8 +30,8 @@ import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.DataAware;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.refactoring.core.RefactorDataOperation;
-import org.bonitasoft.studio.refactoring.core.RefactoringOperationType;
+import org.kireibpm.studio.refactoring.core.RefactorDataOperation;
+import org.kireibpm.studio.refactoring.core.RefactoringOperationType;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;
 
 /**
