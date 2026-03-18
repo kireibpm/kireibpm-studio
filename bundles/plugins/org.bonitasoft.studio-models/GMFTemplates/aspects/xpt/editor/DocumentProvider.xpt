@@ -8,7 +8,7 @@
  */
 private org.eclipse.emf.transaction.TransactionalEditingDomain createEditingDomain(String id) {
 	// Bonitasoft: use a shared editing domain
-	org.eclipse.emf.transaction.TransactionalEditingDomain editingDomain = org.bonitasoft.studio.common.editingdomain.BonitaEditingDomainUtil.getSharedEditingDomain("«editingDomainID»"+(id != null? "."+id:""));
+	org.eclipse.emf.transaction.TransactionalEditingDomain editingDomain = org.kireibpm.studio.common.editingdomain.BonitaEditingDomainUtil.getSharedEditingDomain("«editingDomainID»"+(id != null? "."+id:""));
 	/*	
 	org.eclipse.emf.transaction.TransactionalEditingDomain editingDomain = org.eclipse.gmf.runtime.diagram.core.DiagramEditingDomainFactory.getInstance().createEditingDomain();
 	editingDomain.setID("«editingDomainID»");«EXPAND xpt::Common::nonNLS»

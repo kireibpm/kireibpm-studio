@@ -20,10 +20,10 @@ import static org.junit.Assert.assertTrue;
 
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;

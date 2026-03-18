@@ -27,7 +27,7 @@
 	 */
 	@Override
 	public org.eclipse.gef.DragTracker getDragTracker(org.eclipse.gef.Request request) {
-		return new org.bonitasoft.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed(this);
+		return new org.kireibpm.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed(this);
 	}
 	
 	/**
@@ -41,7 +41,7 @@
 				while(!(parent instanceof org.eclipse.gmf.runtime.diagram.ui.editparts.DiagramEditPart)){
 					parent = parent.getParent() ;
 				}
-	            return org.bonitasoft.studio.common.gmf.tools.GMFTools.getSnapHelper((org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart) parent);
+	            return org.kireibpm.studio.common.gmf.tools.GMFTools.getSnapHelper((org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart) parent);
 	        }
 		 
 		return super.getAdapter(key);

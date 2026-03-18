@@ -15,9 +15,9 @@ import static org.eclipse.swtbot.swt.finder.finders.UIThreadRunnable.syncExec;
 import java.io.File;
 import java.lang.reflect.Constructor;
 
-import org.bonitasoft.studio.common.Messages;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.Messages;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.diagram.importer.BotImportBOSDialog;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;

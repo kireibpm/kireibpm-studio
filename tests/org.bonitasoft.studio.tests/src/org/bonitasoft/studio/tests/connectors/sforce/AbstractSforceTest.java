@@ -12,10 +12,10 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;

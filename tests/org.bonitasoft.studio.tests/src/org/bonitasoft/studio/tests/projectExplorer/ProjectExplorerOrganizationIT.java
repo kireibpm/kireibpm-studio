@@ -21,9 +21,9 @@ import java.util.Optional;
 import java.util.function.Function;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;

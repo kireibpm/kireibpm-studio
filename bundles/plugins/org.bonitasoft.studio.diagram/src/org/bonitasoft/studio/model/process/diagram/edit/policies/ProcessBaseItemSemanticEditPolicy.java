@@ -20,7 +20,7 @@ package org.bonitasoft.studio.model.process.diagram.edit.policies;
 import java.util.Iterator;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.AbstractCatchMessageEvent;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.CatchLinkEvent;

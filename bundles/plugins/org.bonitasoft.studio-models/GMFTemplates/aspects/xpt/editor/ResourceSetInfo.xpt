@@ -96,7 +96,7 @@ public class ResourceSetInfo extends ElementInfo {
 	private ResourceSetModificationListener myResourceSetListener;
 	
 	«EXPAND xpt::Common::generatedMemberComment»
-	private org.bonitasoft.studio.common.editingdomain.BonitaResourceSetInfoDelegate sharedResourceSetInfoDelegate;
+	private org.kireibpm.studio.common.editingdomain.BonitaResourceSetInfoDelegate sharedResourceSetInfoDelegate;
 
 	«EXPAND xpt::Common::generatedMemberComment»
 	private SynchronizerDelegate synchronizerDelegate;
@@ -113,7 +113,7 @@ public ResourceSetInfo(org.eclipse.gmf.runtime.diagram.ui.resources.editor.docum
 	myEditorInput = editorInput;
 	
 	synchronizerDelegate = new SynchronizerDelegate();
-	sharedResourceSetInfoDelegate = org.bonitasoft.studio.common.editingdomain.BonitaResourceSetInfoDelegate.adapt(getEditingDomain());
+	sharedResourceSetInfoDelegate = org.kireibpm.studio.common.editingdomain.BonitaResourceSetInfoDelegate.adapt(getEditingDomain());
 	sharedResourceSetInfoDelegate.addWorkspaceSynchronizerDelegate(synchronizerDelegate);
 	// set the dirty flag depending of the dirty state of the resource set
 	fCanBeSaved = sharedResourceSetInfoDelegate.resourceSetIsDirty(); 
@@ -183,7 +183,7 @@ public void dispose() {
 		sharedResourceSetInfoDelegate
 					.removeWorkspaceSynchronizerDelegate(synchronizerDelegate);
 	getResourceSet().eAdapters().remove(myResourceSetListener);
-	org.bonitasoft.studio.common.editingdomain.EditingDomainResourcesDisposer.disposeEditorInput(getResourceSet(), myEditorInput);
+	org.kireibpm.studio.common.editingdomain.EditingDomainResourcesDisposer.disposeEditorInput(getResourceSet(), myEditorInput);
 }
 «ENDDEFINE»
 

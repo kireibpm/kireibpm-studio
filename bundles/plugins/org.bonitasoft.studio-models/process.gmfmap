@@ -20,7 +20,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -29,7 +29,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -38,7 +38,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -47,7 +47,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -56,7 +56,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -90,7 +90,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -99,7 +99,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -108,7 +108,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -117,7 +117,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -126,7 +126,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -160,7 +160,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -169,7 +169,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -178,7 +178,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -187,7 +187,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -196,7 +196,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -231,7 +231,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -250,7 +250,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -259,7 +259,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -268,7 +268,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -277,7 +277,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -286,7 +286,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//PageFlow/entryRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -295,7 +295,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//PageFlow/confirmationMessage"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -304,7 +304,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -313,7 +313,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -322,7 +322,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -331,7 +331,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -340,7 +340,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
         <initializers
@@ -358,7 +358,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//PageFlow/formMapping"/>
           <value
-              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
+              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.kireibpm.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
               language="java"/>
         </initializers>
         <initializers
@@ -367,7 +367,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Task/expectedDuration"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;&quot;,&quot;&quot;,org.bonitasoft.studio.common.ExpressionConstants.CONSTANT_TYPE,Long.class.getName(),true);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;&quot;,&quot;&quot;,org.kireibpm.studio.common.ExpressionConstants.CONSTANT_TYPE,Long.class.getName(),true);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -400,7 +400,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -435,7 +435,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -469,7 +469,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -503,7 +503,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -538,7 +538,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -574,7 +574,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -583,7 +583,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -592,7 +592,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -601,7 +601,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -610,7 +610,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -619,7 +619,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//CallActivity/calledActivityName"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -628,7 +628,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//CallActivity/calledActivityVersion"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -637,7 +637,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -646,7 +646,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -655,7 +655,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -664,7 +664,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -673,7 +673,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -706,7 +706,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -740,7 +740,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -774,7 +774,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -808,7 +808,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -843,7 +843,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -879,7 +879,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1075,7 +1075,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1084,7 +1084,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1093,7 +1093,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1102,7 +1102,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1111,7 +1111,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1120,7 +1120,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1129,7 +1129,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1138,7 +1138,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -1147,7 +1147,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1156,7 +1156,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1189,7 +1189,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -1225,7 +1225,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1234,7 +1234,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1243,7 +1243,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1252,7 +1252,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1261,7 +1261,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1270,7 +1270,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1279,7 +1279,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1288,7 +1288,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -1297,7 +1297,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1306,7 +1306,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1340,7 +1340,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1349,7 +1349,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1358,7 +1358,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1367,7 +1367,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1376,7 +1376,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1385,7 +1385,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1394,7 +1394,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1403,7 +1403,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -1412,7 +1412,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1421,7 +1421,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1454,7 +1454,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -1490,7 +1490,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1499,7 +1499,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1508,7 +1508,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1517,7 +1517,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1526,7 +1526,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1535,7 +1535,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1544,7 +1544,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1553,7 +1553,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -1562,7 +1562,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1571,7 +1571,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1604,7 +1604,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -1640,7 +1640,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1658,7 +1658,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1667,7 +1667,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1676,7 +1676,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1685,7 +1685,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1719,7 +1719,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1728,7 +1728,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1737,7 +1737,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1746,7 +1746,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1755,7 +1755,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1789,7 +1789,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1798,7 +1798,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1807,7 +1807,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1816,7 +1816,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1825,7 +1825,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1834,7 +1834,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1843,7 +1843,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/loopMaximum"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1852,7 +1852,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/cardinalityExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Integer.class.getName(),true);&#xD;&#xA;&#xD;&#xA;"
               language="java"/>
         </initializers>
         <initializers
@@ -1861,7 +1861,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/completionCondition"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
+              body="return org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;,Boolean.class.getName(),true);"
               language="java"/>
         </initializers>
         <initializers
@@ -1870,7 +1870,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//MultiInstantiable/iteratorExpression"/>
           <value
-              body="return org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.bonitasoft.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
+              body="return org.kireibpm.studio.common.emf.tools.ExpressionHelper.createExpression(&quot;multiInstanceIterator&quot;,&quot;multiInstanceIterator&quot;,org.kireibpm.studio.common.ExpressionConstants.MULTIINSTANCE_ITERATOR_TYPE,Object.class.getName(),false);"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -1903,7 +1903,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -1939,7 +1939,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -1956,7 +1956,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Pool/searchIndexes"/>
           <value
-              body="java.util.List&lt;org.bonitasoft.studio.model.process.SearchIndex> searchIndexs = new java.util.ArrayList&lt;org.bonitasoft.studio.model.process.SearchIndex>(5);&#xD;&#xA;&#x9;&#x9;for (int i = 0; i &lt; 5; i++) {&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.process.SearchIndex searchIndex = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;.createSearchIndex();&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.expression.Expression name =org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;&#x9;&#x9;&#x9;name.setContent(&quot;&quot;);&#xD;&#xA;&#x9;&#x9;&#x9;name.setType(org.bonitasoft.studio.common.ExpressionConstants.CONSTANT_TYPE);&#xD;&#xA;&#x9;&#x9;&#x9;name.setReturnType(String.class.getName());&#xD;&#xA;&#x9;&#x9;&#x9;name.setReturnTypeFixed(true);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndex.setName(name);&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.expression.Expression value = org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;&#x9;&#x9;&#x9;value.setContent(&quot;&quot;);&#xD;&#xA;&#x9;&#x9;&#x9;value.setReturnType(String.class.getName());&#xD;&#xA;&#x9;&#x9;&#x9;value.setReturnTypeFixed(true);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndex.setValue(value);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndexs.add(searchIndex);&#xD;&#xA;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;return searchIndexs;"
+              body="java.util.List&lt;org.bonitasoft.studio.model.process.SearchIndex> searchIndexs = new java.util.ArrayList&lt;org.bonitasoft.studio.model.process.SearchIndex>(5);&#xD;&#xA;&#x9;&#x9;for (int i = 0; i &lt; 5; i++) {&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.process.SearchIndex searchIndex = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;.createSearchIndex();&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.expression.Expression name =org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;&#x9;&#x9;&#x9;name.setContent(&quot;&quot;);&#xD;&#xA;&#x9;&#x9;&#x9;name.setType(org.kireibpm.studio.common.ExpressionConstants.CONSTANT_TYPE);&#xD;&#xA;&#x9;&#x9;&#x9;name.setReturnType(String.class.getName());&#xD;&#xA;&#x9;&#x9;&#x9;name.setReturnTypeFixed(true);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndex.setName(name);&#xD;&#xA;&#x9;&#x9;&#x9;org.bonitasoft.studio.model.expression.Expression value = org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;&#x9;&#x9;&#x9;value.setContent(&quot;&quot;);&#xD;&#xA;&#x9;&#x9;&#x9;value.setReturnType(String.class.getName());&#xD;&#xA;&#x9;&#x9;&#x9;value.setReturnTypeFixed(true);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndex.setValue(value);&#xD;&#xA;&#x9;&#x9;&#x9;searchIndexs.add(searchIndex);&#xD;&#xA;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;return searchIndexs;"
               language="java"/>
         </initializers>
         <initializers
@@ -1965,7 +1965,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//PageFlow/formMapping"/>
           <value
-              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
+              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.kireibpm.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
               language="java"/>
         </initializers>
         <initializers
@@ -1974,7 +1974,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//RecapFlow/overviewFormMapping"/>
           <value
-              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.bonitasoft.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
+              body="org.bonitasoft.studio.model.process.FormMapping mapping = org.bonitasoft.studio.model.process.ProcessFactory.eINSTANCE.createFormMapping();&#xD;&#xA;mapping.setTargetForm(org.kireibpm.studio.common.emf.tools.ExpressionHelper.createFormReferenceExpression(&quot;&quot;, &quot;&quot;));&#xD;&#xA;return mapping ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2021,7 +2021,7 @@
                   xsi:type="ecore:EAttribute"
                   href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
               <value
-                  body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+                  body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
                   language="java"/>
             </initializers>
           </domainInitializer>
@@ -2416,7 +2416,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2425,7 +2425,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2434,7 +2434,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2443,7 +2443,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2452,7 +2452,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2486,7 +2486,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2495,7 +2495,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2504,7 +2504,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2513,7 +2513,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2522,7 +2522,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2556,7 +2556,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2565,7 +2565,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2574,7 +2574,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2583,7 +2583,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2592,7 +2592,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2626,7 +2626,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2635,7 +2635,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2644,7 +2644,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2653,7 +2653,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2662,7 +2662,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2730,7 +2730,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2739,7 +2739,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2748,7 +2748,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2757,7 +2757,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2766,7 +2766,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2800,7 +2800,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2809,7 +2809,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2818,7 +2818,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2827,7 +2827,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2836,7 +2836,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2870,7 +2870,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2879,7 +2879,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2888,7 +2888,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2897,7 +2897,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2906,7 +2906,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -2940,7 +2940,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -2949,7 +2949,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2958,7 +2958,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2967,7 +2967,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -2976,7 +2976,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3009,7 +3009,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3018,7 +3018,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3027,7 +3027,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3036,7 +3036,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3045,7 +3045,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3079,7 +3079,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3088,7 +3088,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3097,7 +3097,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3106,7 +3106,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3115,7 +3115,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3149,7 +3149,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3158,7 +3158,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3167,7 +3167,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3176,7 +3176,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3185,7 +3185,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3219,7 +3219,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3228,7 +3228,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3237,7 +3237,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3246,7 +3246,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3255,7 +3255,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3302,7 +3302,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3311,7 +3311,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3320,7 +3320,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3329,7 +3329,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3338,7 +3338,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3373,7 +3373,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3382,7 +3382,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3391,7 +3391,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3400,7 +3400,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3409,7 +3409,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3444,7 +3444,7 @@
               xsi:type="ecore:EAttribute"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
           <value
-              body="return org.bonitasoft.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
+              body="return org.kireibpm.studio.common.NamingUtils.getInstance(self).generateName(self, self);"
               language="java"/>
         </initializers>
         <initializers
@@ -3453,7 +3453,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicDescription"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3462,7 +3462,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/dynamicLabel"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3471,7 +3471,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//FlowElement/stepSummary"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
         <initializers
@@ -3480,7 +3480,7 @@
               xsi:type="ecore:EReference"
               href="../org.bonitasoft.bpm.model/model/process.ecore#//ViewPageFlow/viewPageFlowRedirectionURL"/>
           <value
-              body="org.bonitasoft.studio.model.expression.Expression exp = org.bonitasoft.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
+              body="org.bonitasoft.studio.model.expression.Expression exp = org.kireibpm.studio.common.NamingUtils.generateConstantExpression(&quot;&quot;);&#xD;&#xA;exp.setReturnType(String.class.getName());&#xD;&#xA;exp.setReturnTypeFixed(true);&#xD;&#xA;return exp ;"
               language="java"/>
         </initializers>
       </domainInitializer>
@@ -3521,7 +3521,7 @@
             xsi:type="ecore:EReference"
             href="../org.bonitasoft.bpm.model/model/process.ecore#//SequenceFlow/condition"/>
         <value
-            body="org.bonitasoft.studio.model.expression.Expression expression = org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;expression.setName(&quot;&quot;);&#xD;&#xA;expression.setType(org.bonitasoft.studio.common.ExpressionConstants.CONDITION_TYPE);&#xD;&#xA;expression.setReturnType(java.lang.Boolean.class.getName()) ;&#xD;&#xA;expression.setReturnTypeFixed(true) ;&#xD;&#xA;return expression;"
+            body="org.bonitasoft.studio.model.expression.Expression expression = org.bonitasoft.studio.model.expression.ExpressionFactory.eINSTANCE.createExpression();&#xD;&#xA;expression.setName(&quot;&quot;);&#xD;&#xA;expression.setType(org.kireibpm.studio.common.ExpressionConstants.CONDITION_TYPE);&#xD;&#xA;expression.setReturnType(java.lang.Boolean.class.getName()) ;&#xD;&#xA;expression.setReturnTypeFixed(true) ;&#xD;&#xA;return expression;"
             language="java"/>
       </initializers>
     </domainInitializer>
@@ -3549,7 +3549,7 @@
         href="../org.bonitasoft.bpm.model/model/process.ecore#//Connection/target"/>
     <creationConstraints>
       <sourceEnd
-          body="if (source instanceof org.bonitasoft.studio.model.process.EndEvent || source instanceof org.bonitasoft.studio.model.process.EndTerminatedEvent || source instanceof org.bonitasoft.studio.model.process.EndErrorEvent  || source instanceof org.bonitasoft.studio.model.process.Pool || target instanceof org.bonitasoft.studio.model.process.Pool&#xD;&#xA;&#x9;|| source instanceof org.bonitasoft.studio.model.process.EndMessageEvent || source instanceof org.bonitasoft.studio.model.process.ThrowLinkEvent || source instanceof org.bonitasoft.studio.model.process.EndSignalEvent || source instanceof org.bonitasoft.studio.model.process.SubProcessEvent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;if (target instanceof org.bonitasoft.studio.model.process.StartEvent || target instanceof org.bonitasoft.studio.model.process.StartMessageEvent  || target instanceof org.bonitasoft.studio.model.process.StartErrorEvent || target instanceof org.bonitasoft.studio.model.process.StartTimerEvent   || target instanceof org.bonitasoft.studio.model.process.CatchLinkEvent  || target instanceof org.bonitasoft.studio.model.process.StartSignalEvent || target instanceof org.bonitasoft.studio.model.process.SubProcessEvent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.FlowElement&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&amp;&amp; target instanceof org.bonitasoft.studio.model.process.FlowElement) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;java.util.List&lt;org.bonitasoft.studio.model.process.Connection> outGoing = ((org.bonitasoft.studio.model.process.FlowElement) source)&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;.getOutgoing();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;for (org.bonitasoft.studio.model.process.Connection con : outGoing) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if (con.getTarget().equals(target)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.Gateway &amp;&amp; target instanceof org.bonitasoft.studio.model.process.Gateway) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return !source.equals(target);&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;// if target not set, then continue tool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (target == null) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return true;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentContainer(source) instanceof org.bonitasoft.studio.model.process.SubProcessEvent || org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentContainer(target) instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(!org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentContainer(source).equals(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentContainer(target))){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;// source and target must be contained in same process (pool)&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;org.eclipse.emf.ecore.EObject sourceParent = source;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;while (sourceParent != null &amp;&amp; sourceParent.eContainer() != null &amp;&amp; !(sourceParent.eContainer() instanceof org.bonitasoft.studio.model.process.MainProcess)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;sourceParent = sourceParent.eContainer();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;//sourceParent = pool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;org.eclipse.emf.ecore.EObject targetParent = target;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;while (targetParent != null &amp;&amp; targetParent.eContainer() != null &amp;&amp; !(targetParent.eContainer() instanceof org.bonitasoft.studio.model.process.MainProcess)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;targetParent = targetParent.eContainer();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (sourceParent != targetParent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.Event &amp;&amp; target instanceof org.bonitasoft.studio.model.process.Event) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return !source.equals(target);&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;"
+          body="if (source instanceof org.bonitasoft.studio.model.process.EndEvent || source instanceof org.bonitasoft.studio.model.process.EndTerminatedEvent || source instanceof org.bonitasoft.studio.model.process.EndErrorEvent  || source instanceof org.bonitasoft.studio.model.process.Pool || target instanceof org.bonitasoft.studio.model.process.Pool&#xD;&#xA;&#x9;|| source instanceof org.bonitasoft.studio.model.process.EndMessageEvent || source instanceof org.bonitasoft.studio.model.process.ThrowLinkEvent || source instanceof org.bonitasoft.studio.model.process.EndSignalEvent || source instanceof org.bonitasoft.studio.model.process.SubProcessEvent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;if (target instanceof org.bonitasoft.studio.model.process.StartEvent || target instanceof org.bonitasoft.studio.model.process.StartMessageEvent  || target instanceof org.bonitasoft.studio.model.process.StartErrorEvent || target instanceof org.bonitasoft.studio.model.process.StartTimerEvent   || target instanceof org.bonitasoft.studio.model.process.CatchLinkEvent  || target instanceof org.bonitasoft.studio.model.process.StartSignalEvent || target instanceof org.bonitasoft.studio.model.process.SubProcessEvent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.FlowElement&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&amp;&amp; target instanceof org.bonitasoft.studio.model.process.FlowElement) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;java.util.List&lt;org.bonitasoft.studio.model.process.Connection> outGoing = ((org.bonitasoft.studio.model.process.FlowElement) source)&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;.getOutgoing();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;for (org.bonitasoft.studio.model.process.Connection con : outGoing) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if (con.getTarget().equals(target)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.Gateway &amp;&amp; target instanceof org.bonitasoft.studio.model.process.Gateway) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return !source.equals(target);&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;// if target not set, then continue tool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (target == null) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return true;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentContainer(source) instanceof org.bonitasoft.studio.model.process.SubProcessEvent || org.kireibpm.studio.common.emf.tools.ModelHelper.getParentContainer(target) instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(!org.kireibpm.studio.common.emf.tools.ModelHelper.getParentContainer(source).equals(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentContainer(target))){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;// source and target must be contained in same process (pool)&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;org.eclipse.emf.ecore.EObject sourceParent = source;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;while (sourceParent != null &amp;&amp; sourceParent.eContainer() != null &amp;&amp; !(sourceParent.eContainer() instanceof org.bonitasoft.studio.model.process.MainProcess)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;sourceParent = sourceParent.eContainer();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;//sourceParent = pool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;org.eclipse.emf.ecore.EObject targetParent = target;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;while (targetParent != null &amp;&amp; targetParent.eContainer() != null &amp;&amp; !(targetParent.eContainer() instanceof org.bonitasoft.studio.model.process.MainProcess)) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;targetParent = targetParent.eContainer();&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (sourceParent != targetParent) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source instanceof org.bonitasoft.studio.model.process.Event &amp;&amp; target instanceof org.bonitasoft.studio.model.process.Event) {&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;return !source.equals(target);&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;"
           language="java"/>
     </creationConstraints>
   </links>
@@ -3564,7 +3564,7 @@
             xsi:type="ecore:EAttribute"
             href="../org.bonitasoft.bpm.model/model/process.ecore#//Element/name"/>
         <value
-            body="return org.bonitasoft.studio.common.NamingUtils.getEventDefaultId(self);"
+            body="return org.kireibpm.studio.common.NamingUtils.getEventDefaultId(self);"
             language="java"/>
       </initializers>
     </domainInitializer>
@@ -3590,7 +3590,7 @@
         href="../org.bonitasoft.bpm.model/model/process.ecore#//MessageFlow/target"/>
     <creationConstraints>
       <sourceEnd
-          body="&#x9;&#x9;&#x9;&#x9;if(source instanceof org.bonitasoft.studio.model.process.ThrowMessageEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(((org.bonitasoft.studio.model.process.ThrowMessageEvent) source).getEvents().isEmpty()){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source != null &amp;&amp; target != null) {&#xA; &#x9;&#x9;&#x9;&#x9;&#x9; if(target.getIncomingMessag() != null){&#xA;           &#x9;&#x9;&#x9;             return false;&#xA;            &#x9;&#x9;&#x9;        }&#xA;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if (org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(source) instanceof org.bonitasoft.studio.model.process.Pool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&amp;&amp; org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(target) instanceof org.bonitasoft.studio.model.process.Pool){&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(source).equals(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(target)))&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}else if(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(source) instanceof org.bonitasoft.studio.model.process.MainProcess &amp;&amp; &#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(target) instanceof org.bonitasoft.studio.model.process.MainProcess){&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(source.eContainer() instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(!target.eContainer().equals(source.eContainer())){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return true ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(target.eContainer() instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(!target.eContainer().equals(source.eContainer())){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return true ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;"
+          body="&#x9;&#x9;&#x9;&#x9;if(source instanceof org.bonitasoft.studio.model.process.ThrowMessageEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(((org.bonitasoft.studio.model.process.ThrowMessageEvent) source).getEvents().isEmpty()){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;if (source != null &amp;&amp; target != null) {&#xA; &#x9;&#x9;&#x9;&#x9;&#x9; if(target.getIncomingMessag() != null){&#xA;           &#x9;&#x9;&#x9;             return false;&#xA;            &#x9;&#x9;&#x9;        }&#xA;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if (org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(source) instanceof org.bonitasoft.studio.model.process.Pool&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&amp;&amp; org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(target) instanceof org.bonitasoft.studio.model.process.Pool){&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(source).equals(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(target)))&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}else if(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(source) instanceof org.bonitasoft.studio.model.process.MainProcess &amp;&amp; &#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(target) instanceof org.bonitasoft.studio.model.process.MainProcess){&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return false ;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(source.eContainer() instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(!target.eContainer().equals(source.eContainer())){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return true ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;if(target.eContainer() instanceof org.bonitasoft.studio.model.process.SubProcessEvent){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;if(!target.eContainer().equals(source.eContainer())){&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;return true ;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;}&#xA;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&#xD;&#xA;&#x9;&#x9;&#x9;&#x9;}&#xD;&#xA;"
           language="java"/>
     </creationConstraints>
   </links>

@@ -636,7 +636,7 @@ protected void doSaveDocument(org.eclipse.core.runtime.IProgressMonitor monitor,
 			try {
 				targetAlreadyExists = new java.io.File(org.eclipse.core.runtime.FileLocator.toFileURL(new java.net.URI(newResoruceURI.toString()).toURL()).getFile()).exists();
 			} catch (Exception ex) {
-				org.bonitasoft.studio.common.log.BonitaStudioLog.error(ex);
+				org.kireibpm.studio.common.log.BonitaStudioLog.error(ex);
 			}
 		} else {
 			fireElementStateChangeFailed(element);

@@ -14,9 +14,9 @@ import java.io.File;
 import java.util.Objects;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.i18n.Messages;

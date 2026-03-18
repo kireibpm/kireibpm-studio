@@ -17,10 +17,10 @@
  */
 package org.bonitasoft.studio.model.process.diagram.edit.parts;
 
-import org.bonitasoft.studio.common.diagram.ActivityCursorMouseMotionListener;
-import org.bonitasoft.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.diagram.ActivityCursorMouseMotionListener;
+import org.kireibpm.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.IntermediateErrorCatchEvent4ItemSemanticEditPolicy;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessVisualIDRegistry;
 import org.eclipse.draw2d.ColorConstants;

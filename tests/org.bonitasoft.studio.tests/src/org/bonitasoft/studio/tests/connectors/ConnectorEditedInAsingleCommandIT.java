@@ -15,8 +15,8 @@
 package org.bonitasoft.studio.tests.connectors;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
 import org.bonitasoft.studio.swtbot.framework.diagram.general.connectors.BotAddConnectorDialog;

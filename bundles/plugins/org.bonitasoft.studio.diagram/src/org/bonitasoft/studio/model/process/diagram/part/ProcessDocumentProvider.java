@@ -25,10 +25,10 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.editingdomain.BonitaEditingDomainUtil;
-import org.bonitasoft.studio.common.editingdomain.BonitaResourceSetInfoDelegate;
-import org.bonitasoft.studio.common.editingdomain.EditingDomainResourcesDisposer;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.editingdomain.BonitaEditingDomainUtil;
+import org.kireibpm.studio.common.editingdomain.BonitaResourceSetInfoDelegate;
+import org.kireibpm.studio.common.editingdomain.EditingDomainResourcesDisposer;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IResource;

@@ -313,7 +313,7 @@
       <actualFigure
           xsi:type="gmfgraph:CustomFigure"
           name="activitySVGFigure"
-          qualifiedClassName="org.bonitasoft.studio.common.figures.CustomSVGFigure">
+          qualifiedClassName="org.kireibpm.studio.common.figures.CustomSVGFigure">
         <layout
             xsi:type="gmfgraph:GridLayout">
           <margins
@@ -347,7 +347,7 @@
       <actualFigure
           xsi:type="gmfgraph:CustomFigure"
           name="SubProcessSVGFigure"
-          qualifiedClassName="org.bonitasoft.studio.common.figures.CustomSVGFigure">
+          qualifiedClassName="org.kireibpm.studio.common.figures.CustomSVGFigure">
         <layout
             xsi:type="gmfgraph:GridLayout"/>
         <minimumSize
@@ -599,7 +599,7 @@
             dy="50"/>
         <border
             xsi:type="gmfgraph:CustomBorder"
-            qualifiedClassName="org.bonitasoft.studio.common.gmfgraph.BorderForTextAnnotation"/>
+            qualifiedClassName="org.kireibpm.studio.common.gmfgraph.BorderForTextAnnotation"/>
         <children
             xsi:type="gmfgraph:Label"
             name="NoteMessage">
@@ -918,7 +918,7 @@
       <actualFigure
           xsi:type="gmfgraph:CustomFigure"
           name="callActivitySVGFigure"
-          qualifiedClassName="org.bonitasoft.studio.common.figures.CustomSVGFigure">
+          qualifiedClassName="org.kireibpm.studio.common.figures.CustomSVGFigure">
         <layout
             xsi:type="gmfgraph:GridLayout">
           <margins
@@ -952,7 +952,7 @@
       <actualFigure
           xsi:type="gmfgraph:CustomFigure"
           name="CollapsableEventSubprocessFigure"
-          qualifiedClassName="org.bonitasoft.studio.common.figures.CollapsableEventSubprocessFigure">
+          qualifiedClassName="org.kireibpm.studio.common.figures.CollapsableEventSubprocessFigure">
         <layout
             xsi:type="gmfgraph:GridLayout">
           <margins

@@ -22,7 +22,7 @@ import java.text.FieldPosition;
 import java.text.MessageFormat;
 import java.text.ParsePosition;
 
-import org.bonitasoft.studio.common.TimerEventLabelProvider;
+import org.kireibpm.studio.common.TimerEventLabelProvider;
 import org.bonitasoft.bpm.model.process.AbstractTimerEvent;
 import org.bonitasoft.bpm.model.process.StartTimerEvent;
 import org.bonitasoft.studio.model.process.diagram.part.Messages;

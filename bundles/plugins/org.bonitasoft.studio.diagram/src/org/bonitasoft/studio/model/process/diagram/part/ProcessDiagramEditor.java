@@ -22,13 +22,13 @@ import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 
-import org.bonitasoft.studio.common.diagram.palette.CustomMainPaletteViewer;
-import org.bonitasoft.studio.common.diagram.palette.CustomToolPaletteViewer;
-import org.bonitasoft.studio.common.gmf.CustomPaletteService;
-import org.bonitasoft.studio.common.gmf.tools.PaletteToolTransferDropTargetListenerWithSelection;
-import org.bonitasoft.studio.common.gmf.tools.tree.BonitaTreeViewer;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants;
+import org.kireibpm.studio.common.diagram.palette.CustomMainPaletteViewer;
+import org.kireibpm.studio.common.diagram.palette.CustomToolPaletteViewer;
+import org.kireibpm.studio.common.gmf.CustomPaletteService;
+import org.kireibpm.studio.common.gmf.tools.PaletteToolTransferDropTargetListenerWithSelection;
+import org.kireibpm.studio.common.gmf.tools.tree.BonitaTreeViewer;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorItem;
 import org.eclipse.core.commands.Command;
@@ -817,7 +817,7 @@ public class ProcessDiagramEditor extends DiagramDocumentEditor implements IGoto
                 menu.appendToGroup(GEFActionConstants.GROUP_REST, new Action() {
 
                     public String getText() {
-                        return org.bonitasoft.studio.common.Messages.switchPaletteAction;
+                        return org.kireibpm.studio.common.Messages.switchPaletteAction;
                     }
 
                     public void run() {

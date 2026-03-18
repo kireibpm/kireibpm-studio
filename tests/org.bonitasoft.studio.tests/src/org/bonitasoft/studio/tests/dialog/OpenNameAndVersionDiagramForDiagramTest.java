@@ -3,7 +3,7 @@ package org.bonitasoft.studio.tests.dialog;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.finder.SWTWorkbenchBot;
@@ -43,7 +43,7 @@ public class OpenNameAndVersionDiagramForDiagramTest  implements SWTBotConstants
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button("Edit...")));
         bot.button("Edit...").click();
 
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
 
         SWTBotText t = bot.textWithLabelInGroup("Name", "Pools");
         t.setText("Pool");

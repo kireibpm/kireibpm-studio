@@ -17,9 +17,9 @@ package org.bonitasoft.studio.tests.util;
 import java.lang.reflect.InvocationTargetException;
 
 import org.bonitasoft.studio.application.maven.handler.TestMavenRepositoriesConnectionHandler;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.eclipse.core.runtime.jobs.Job;
 import org.eclipse.ui.PlatformUI;
 import org.junit.rules.TestRule;

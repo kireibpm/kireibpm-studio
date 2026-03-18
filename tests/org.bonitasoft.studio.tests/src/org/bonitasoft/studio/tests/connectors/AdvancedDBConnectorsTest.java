@@ -11,10 +11,10 @@ package org.bonitasoft.studio.tests.connectors;
 import java.util.List;
 
 import org.assertj.core.api.Assertions;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.DatabaseHandler;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.DatabaseHandler;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.connectors.util.DriverConstants;

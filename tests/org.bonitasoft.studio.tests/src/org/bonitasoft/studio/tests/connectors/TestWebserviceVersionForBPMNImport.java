@@ -16,9 +16,9 @@ package org.bonitasoft.studio.tests.connectors;
 
 import static org.junit.Assert.assertNotNull;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.junit.Before;

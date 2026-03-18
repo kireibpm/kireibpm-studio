@@ -8,9 +8,9 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.operation.CreateFormOperation;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
@@ -164,7 +164,7 @@ public class ExportBosArchiveIT {
         bot.waitUntil(Conditions.shellIsActive(Messages.ExportButtonLabel));
 
         final SWTBotCombo destComboBot = bot
-                .comboBoxWithLabel(org.bonitasoft.studio.common.repository.Messages.destinationPath + " *");
+                .comboBoxWithLabel(org.kireibpm.studio.common.repository.Messages.destinationPath + " *");
         final String defaultPath = destComboBot.getText();
         assertTrue("Invalid default file name", defaultPath.endsWith(".bos"));
         final File destFile = new File(defaultPath);

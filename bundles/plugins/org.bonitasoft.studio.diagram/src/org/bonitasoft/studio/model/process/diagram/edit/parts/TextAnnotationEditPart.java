@@ -17,11 +17,11 @@
  */
 package org.bonitasoft.studio.model.process.diagram.edit.parts;
 
-import org.bonitasoft.studio.common.diagram.ActivityCursorMouseMotionListener;
-import org.bonitasoft.studio.common.diagram.ActivityNameCursorMouseMotionListener;
-import org.bonitasoft.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.common.gmfgraph.BorderForTextAnnotation;
+import org.kireibpm.studio.common.diagram.ActivityCursorMouseMotionListener;
+import org.kireibpm.studio.common.diagram.ActivityNameCursorMouseMotionListener;
+import org.kireibpm.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.gmfgraph.BorderForTextAnnotation;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.TextAnnotationItemSemanticEditPolicy;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessVisualIDRegistry;
 import org.eclipse.draw2d.Border;

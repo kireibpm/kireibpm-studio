@@ -22,7 +22,7 @@ import java.io.File;
 import java.io.InputStream;
 import java.nio.file.Files;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.document.core.repository.DocumentFileStore;
 import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
 import org.bonitasoft.studio.groovy.repository.GroovyFileStore;

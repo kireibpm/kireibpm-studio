@@ -58,7 +58,7 @@ public class «textNonResizableEditPolicyClassName» extends org.eclipse.gmf.run
 		if (getHostFigure() instanceof org.eclipse.gmf.runtime.draw2d.ui.figures.WrappingLabel) {
 			final org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart ep = (org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart) getHost();
 			if(ep.resolveSemanticElement() instanceof org.bonitasoft.studio.model.process.Activity){
-				final org.bonitasoft.studio.common.diagram.tools.CustomTextDirectEditManager manager = new org.bonitasoft.studio.common.diagram.tools.CustomTextDirectEditManager(ep, CustomTextDirectEditManager
+				final org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager manager = new org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager(ep, CustomTextDirectEditManager
 					.getTextCellEditorClass(ep), org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory
 					.getTextCellEditorLocator((org.eclipse.gmf.runtime.diagram.ui.editparts.ITextAwareEditPart) ep));
 				manager.show();

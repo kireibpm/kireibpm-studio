@@ -20,9 +20,9 @@ import java.io.File;
 import java.io.IOException;
 import java.nio.file.Paths;
 
-import org.bonitasoft.studio.common.FileUtil;
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.FileUtil;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.EnginePlugin;
 import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;

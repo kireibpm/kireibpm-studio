@@ -19,7 +19,7 @@ import static org.junit.Assert.assertFalse;
 
 import java.io.IOException;
 
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;

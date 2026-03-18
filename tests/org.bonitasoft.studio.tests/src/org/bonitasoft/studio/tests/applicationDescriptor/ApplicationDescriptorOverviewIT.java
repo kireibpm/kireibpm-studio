@@ -18,8 +18,8 @@ import static org.junit.Assert.assertTrue;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.core.BonitaPagesRegistry;

@@ -281,8 +281,8 @@ FIXME
 		/**@deprecated WARN : set t public only as a workaround in order to be able be used in a sublcass of PaletteToolEntry*/
 		public NodeToolEntry(String title, String description, «EXPAND CodeStyle::G('java.util.List', 'org.eclipse.gmf.runtime.emf.type.core.IElementType') FOR diagram» elementTypes) {
 
-			super(null,org.bonitasoft.studio.common.NamingUtils.getPaletteTitle(elementTypes), null);
-			super.setDescription(org.bonitasoft.studio.common.NamingUtils.getPaletteDescription(elementTypes)) ;
+			super(null,org.kireibpm.studio.common.NamingUtils.getPaletteTitle(elementTypes), null);
+			super.setDescription(org.kireibpm.studio.common.NamingUtils.getPaletteDescription(elementTypes)) ;
 			this.elementTypes = elementTypes;
 		}
 
@@ -292,7 +292,7 @@ FIXME
 		*/
 		public org.eclipse.gef.Tool createTool() {
 «REM»Use a custom tool for palette to have better feedback«ENDREM»
-			org.eclipse.gef.Tool tool = new org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool(org.bonitasoft.studio.common.diagram.tools.BonitaConnectionTypes.getTypesFor(elementTypes));
+			org.eclipse.gef.Tool tool = new org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool(org.kireibpm.studio.common.diagram.tools.BonitaConnectionTypes.getTypesFor(elementTypes));
 			tool.setProperties(getToolProperties());
 			return tool;
 		}
@@ -308,15 +308,15 @@ FIXME
 
 		«EXPAND xpt::Common::generatedMemberComment»
 		private LinkToolEntry(String title, String description, java.util.List relationshipTypes) {
-			super(org.bonitasoft.studio.common.NamingUtils.getPaletteTitle(relationshipTypes),
-			 org.bonitasoft.studio.common.NamingUtils.getPaletteDescription(relationshipTypes), null, null);
+			super(org.kireibpm.studio.common.NamingUtils.getPaletteTitle(relationshipTypes),
+			 org.kireibpm.studio.common.NamingUtils.getPaletteDescription(relationshipTypes), null, null);
 			this.relationshipTypes = relationshipTypes;
 		}
 
 		«EXPAND xpt::Common::generatedMemberComment»
 		public org.eclipse.gef.Tool createTool() {
 			«REM»Use a custom tool for palette to have better feedback«ENDREM»
-			org.eclipse.gef.Tool tool = new org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeConnectionTool(org.bonitasoft.studio.common.diagram.tools.BonitaConnectionTypes.getRelationTypes());
+			org.eclipse.gef.Tool tool = new org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeConnectionTool(org.kireibpm.studio.common.diagram.tools.BonitaConnectionTypes.getRelationTypes());
 			tool.setProperties(getToolProperties());
 			return tool;
 		}

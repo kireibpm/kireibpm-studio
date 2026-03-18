@@ -17,12 +17,12 @@
  */
 package org.bonitasoft.studio.model.process.diagram.edit.parts;
 
-import org.bonitasoft.studio.common.diagram.ActivityCursorMouseMotionListener;
-import org.bonitasoft.studio.common.diagram.ActivityNameCursorMouseMotionListener;
-import org.bonitasoft.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
-import org.bonitasoft.studio.common.figures.CustomSVGFigure;
-import org.bonitasoft.studio.common.gmf.ActivityBorderItemLocator;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.diagram.ActivityCursorMouseMotionListener;
+import org.kireibpm.studio.common.diagram.ActivityNameCursorMouseMotionListener;
+import org.kireibpm.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed;
+import org.kireibpm.studio.common.figures.CustomSVGFigure;
+import org.kireibpm.studio.common.gmf.ActivityBorderItemLocator;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.CallActivity2CanonicalEditPolicy;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.CallActivity2ItemSemanticEditPolicy;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessVisualIDRegistry;

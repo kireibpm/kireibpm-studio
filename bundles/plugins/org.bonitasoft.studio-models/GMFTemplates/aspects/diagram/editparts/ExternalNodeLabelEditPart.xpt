@@ -18,7 +18,7 @@
  
 «IMPORT 'http://www.eclipse.org/gmf/2009/GenModel'»
 
-«AROUND extendsList FOR gmfgen::GenExternalNodeLabel»extends org.bonitasoft.studio.common.gmf.CustomEventLabelEditPart«ENDAROUND»
+«AROUND extendsList FOR gmfgen::GenExternalNodeLabel»extends org.kireibpm.studio.common.gmf.CustomEventLabelEditPart«ENDAROUND»
 
 
 «AROUND additions FOR gmfgen::GenNode-»
@@ -29,6 +29,6 @@
 	 */
 	@Override
 	public org.eclipse.gef.DragTracker getDragTracker(org.eclipse.gef.Request request) {
-		return new org.bonitasoft.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed(this);
+		return new org.kireibpm.studio.common.diagram.tools.DragEditPartsTrackerExWithoutCopyWithModKeyPressed(this);
 	}
 «ENDAROUND»

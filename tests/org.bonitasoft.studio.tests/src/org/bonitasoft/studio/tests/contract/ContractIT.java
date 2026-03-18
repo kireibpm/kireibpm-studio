@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.tests.contract;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.common.predicate.ContractInputPredicates.withContractInputName;
+import static org.kireibpm.studio.common.predicate.ContractInputPredicates.withContractInputName;
 
 import java.util.List;
 import java.util.function.Predicate;
@@ -27,7 +27,7 @@ import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.bonitasoft.bpm.model.process.assertions.ContractConstraintAssert;
 import org.bonitasoft.bpm.model.process.assertions.ContractInputAssert;
-import org.bonitasoft.studio.common.repository.BuildScheduler;
+import org.kireibpm.studio.common.repository.BuildScheduler;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;
 import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;

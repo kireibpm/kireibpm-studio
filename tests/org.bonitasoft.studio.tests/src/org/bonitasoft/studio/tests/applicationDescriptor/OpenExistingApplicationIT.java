@@ -20,9 +20,9 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.handler.NewApplicationHandler;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;

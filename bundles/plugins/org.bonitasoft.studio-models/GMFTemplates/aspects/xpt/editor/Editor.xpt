@@ -27,7 +27,7 @@ public static final String CONTEXT_ID = "«contextID»"; «EXPAND xpt::Common::n
 	«REM»Used to hide/show pelette elements from external commands«ENDREM»
 private org.eclipse.gef.palette.PaletteRoot root;
 
-private org.bonitasoft.studio.common.diagram.palette.CustomToolPaletteViewer toolPaletteViewer;
+private org.kireibpm.studio.common.diagram.palette.CustomToolPaletteViewer toolPaletteViewer;
 
 	/**
 	 * @generated BonitaSoft
@@ -52,10 +52,10 @@ private org.bonitasoft.studio.common.diagram.palette.CustomToolPaletteViewer too
 		//#### COPY-PASTED from parent
 		org.eclipse.gef.palette.PaletteRoot paletteRoot;
 		if (existingPaletteRoot == null) {
-			paletteRoot = org.bonitasoft.studio.common.gmf.CustomPaletteService.getInstance().createPalette(this,
+			paletteRoot = org.kireibpm.studio.common.gmf.CustomPaletteService.getInstance().createPalette(this,
 				getDefaultPaletteContent());
 		} else {
-			org.bonitasoft.studio.common.gmf.CustomPaletteService.getInstance().updatePalette(existingPaletteRoot,
+			org.kireibpm.studio.common.gmf.CustomPaletteService.getInstance().updatePalette(existingPaletteRoot,
 				this, getDefaultPaletteContent());
 			paletteRoot = existingPaletteRoot;
 		}
@@ -156,8 +156,8 @@ protected void configureGraphicalViewer() {
 	
 	@Override
 	protected int getDefaultOutlineViewMode() {
-		getPreferenceStore().setDefault(org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE,org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.OVERVIEW_OUTLINE_TYPE) ;
-		return getPreferenceStore().getInt(org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE);
+		getPreferenceStore().setDefault(org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE,org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.OVERVIEW_OUTLINE_TYPE) ;
+		return getPreferenceStore().getInt(org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE);
 	}
 	
 «ENDAROUND»
@@ -196,7 +196,7 @@ protected void configureGraphicalViewer() {
  */
 protected org.eclipse.emf.transaction.TransactionalEditingDomain createEditingDomain() {
 	// BonitaSoft: use a shared editing domain between diagram contained in the same resource
-	return org.bonitasoft.studio.common.editingdomain.BonitaEditingDomainUtil.getSharedEditingDomain("«editorGen.diagram.editingDomainID»");
+	return org.kireibpm.studio.common.editingdomain.BonitaEditingDomainUtil.getSharedEditingDomain("«editorGen.diagram.editingDomainID»");
 }
 
 	// BonitaSoft: React to drop requests even if shortcuts are disabled
@@ -309,7 +309,7 @@ public void dispose() {
  	*/
 	@Override
 	protected void initializeGraphicalViewer() {
-		getDiagramGraphicalViewer().addDropTargetListener(new org.bonitasoft.studio.common.gmf.tools.PaletteToolTransferDropTargetListenerWithSelection(getGraphicalViewer()));
+		getDiagramGraphicalViewer().addDropTargetListener(new org.kireibpm.studio.common.gmf.tools.PaletteToolTransferDropTargetListenerWithSelection(getGraphicalViewer()));
 		super.initializeGraphicalViewer();
 		getDiagramGraphicalViewer().setProperty(org.eclipse.gmf.runtime.diagram.ui.internal.properties.WorkspaceViewerProperties.GRIDLINECOLOR, 0);
 		getDiagramGraphicalViewer().setProperty(org.eclipse.gmf.runtime.diagram.ui.internal.properties.WorkspaceViewerProperties.GRIDLINESTYLE,org.eclipse.swt.SWT.LINE_SOLID);
@@ -479,14 +479,14 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
                     org.eclipse.gmf.runtime.diagram.ui.internal.DiagramUIStatusCodes.IGNORED_EXCEPTION_WARNING,
                     "initializeOutlineViewer", e); //$NON-NLS-1$
             }
-            ((org.bonitasoft.studio.common.gmf.tools.tree.BonitaTreeViewer)getViewer()).setDiagramEditPart(getDiagramEditPart()) ;
+            ((org.kireibpm.studio.common.gmf.tools.tree.BonitaTreeViewer)getViewer()).setDiagramEditPart(getDiagramEditPart()) ;
         }
 
 
 		@Override
 		protected org.eclipse.gef.EditPartViewer getViewer() {
 			if(viewer == null){
-				viewer = new org.bonitasoft.studio.common.gmf.tools.tree.BonitaTreeViewer() ;
+				viewer = new org.kireibpm.studio.common.gmf.tools.tree.BonitaTreeViewer() ;
 			}
 			return viewer;
 		}
@@ -525,14 +525,14 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
         protected void showPage(int id) {
             if (id == ID_OUTLINE) {
                 pageBook.showPage(outline);
-                getPreferenceStore().setValue(org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE, org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.TREE_OUTLINE_TYPE) ;
+                getPreferenceStore().setValue(org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE, org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.TREE_OUTLINE_TYPE) ;
                 if (thumbnail != null)
                     thumbnail.setVisible(false);
             } else if (id == ID_OVERVIEW) {
                 if (!overviewInitialized)
                     initializeOverview();
                 pageBook.showPage(overview);
-                getPreferenceStore().setValue(org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE, org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants.OVERVIEW_OUTLINE_TYPE) ;
+                getPreferenceStore().setValue(org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.DEFAULT_OUTLINE_TYPE, org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants.OVERVIEW_OUTLINE_TYPE) ;
                 thumbnail.setVisible(true);
             }
         }
@@ -582,7 +582,7 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
 				super.buildContextMenu(menu);
 				menu.appendToGroup(org.eclipse.gef.ui.actions.GEFActionConstants.GROUP_REST, new org.eclipse.jface.action.Action() {
 					public String getText() {
-						return org.bonitasoft.studio.common.Messages.switchPaletteAction;
+						return org.kireibpm.studio.common.Messages.switchPaletteAction;
 					}
 
 					public void run() {
@@ -594,7 +594,7 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
 						try {
 							switchCommand.executeWithChecks(executionEvent);
 						} catch (java.lang.Exception e) {
-							org.bonitasoft.studio.common.log.BonitaStudioLog.error(e);
+							org.kireibpm.studio.common.log.BonitaStudioLog.error(e);
 						}
 
 					}
@@ -626,7 +626,7 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
 				};
 			}
 		
-			final org.bonitasoft.studio.common.diagram.palette.CustomMainPaletteViewer constructPaletteViewer = new org.bonitasoft.studio.common.diagram.palette.CustomMainPaletteViewer();
+			final org.kireibpm.studio.common.diagram.palette.CustomMainPaletteViewer constructPaletteViewer = new org.kireibpm.studio.common.diagram.palette.CustomMainPaletteViewer();
 			constructPaletteViewer.setPaletteViewerPreferences(processPref);
 			//add property change listener to refresh the items (the default one does not work anymore with an other key)
 			paletteChangeListener = new java.beans.PropertyChangeListener() {
@@ -665,7 +665,7 @@ TODO: get it fixed in GMF-Runtime«ENDREM»
 				toolPaletteViewer.getControl().dispose();
 			}
 		
-			toolPaletteViewer = new org.bonitasoft.studio.common.diagram.palette.CustomToolPaletteViewer();
+			toolPaletteViewer = new org.kireibpm.studio.common.diagram.palette.CustomToolPaletteViewer();
 			toolPaletteViewer.showOnlyPaletteEntry("standardGroup");
 			toolPaletteViewer.setPaletteRoot(root);
 			toolPaletteViewer.setMainPaletteViewer(constructPaletteViewer);

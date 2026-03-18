@@ -16,7 +16,7 @@ package org.bonitasoft.studio.tests;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.common.ProductVersion;
+import org.kireibpm.studio.common.ProductVersion;
 import org.eclipse.core.runtime.Platform;
 import org.junit.Test;
 import org.osgi.framework.Version;

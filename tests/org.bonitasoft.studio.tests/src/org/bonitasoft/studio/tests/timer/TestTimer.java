@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.tests.timer;
 
-import static org.bonitasoft.studio.common.Messages.daysLabel;
+import static org.kireibpm.studio.common.Messages.daysLabel;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 
@@ -22,7 +22,7 @@ import java.io.IOException;
 import java.text.ParseException;
 import java.util.Date;
 
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
@@ -273,9 +273,9 @@ public class TestTimer implements SWTBotConstants {
         bot.radio(Messages.durationLabel).click();
 
         // Add a Duration of 2 days, 2 hours and 2 minutes.
-        bot.spinnerWithLabel(org.bonitasoft.studio.common.Messages.daysLabel).setSelection(2);
-        bot.spinnerWithLabel(org.bonitasoft.studio.common.Messages.hoursLabel).setSelection(2);
-        bot.spinnerWithLabel(org.bonitasoft.studio.common.Messages.minutesLabel).setSelection(2);
+        bot.spinnerWithLabel(org.kireibpm.studio.common.Messages.daysLabel).setSelection(2);
+        bot.spinnerWithLabel(org.kireibpm.studio.common.Messages.hoursLabel).setSelection(2);
+        bot.spinnerWithLabel(org.kireibpm.studio.common.Messages.minutesLabel).setSelection(2);
 
         bot.button(Messages.generateDurationLabel).click();
         bot.button(IDialogConstants.FINISH_LABEL).click();

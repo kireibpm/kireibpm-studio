@@ -29,7 +29,7 @@ import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.Task;
 import org.kireibpm.engine.bpm.bar.BusinessArchive;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.configuration.ConfigurationSynchronizer;

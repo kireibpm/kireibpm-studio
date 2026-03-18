@@ -30,7 +30,7 @@
 		if (childEditPart instanceof «label.getEditPartQualifiedClassName()») {
 			((«label.getEditPartQualifiedClassName()») childEditPart).«EXPAND impl::diagram::editparts::TextAware::labelSetterName FOR childViewmap»(getPrimaryShape().«childViewmap.getterName»());
    			if (VISUAL_ID != 3007 && VISUAL_ID != 2007 && VISUAL_ID != 3015 && VISUAL_ID != 3058) {
-					getPrimaryShape().«childViewmap.getterName»().addMouseMotionListener(new org.bonitasoft.studio.common.diagram.ActivityNameCursorMouseMotionListener(this));
+					getPrimaryShape().«childViewmap.getterName»().addMouseMotionListener(new org.kireibpm.studio.common.diagram.ActivityNameCursorMouseMotionListener(this));
 			}
 			return true;
 		}
@@ -46,7 +46,7 @@
 «REM»For affixed children use a custom borderItemLocator«ENDREM»
 «FOREACH getSideAffixedChildren(self) AS child-»
 		if (childEditPart instanceof «child.getEditPartQualifiedClassName()») {
-			org.eclipse.gmf.runtime.diagram.ui.figures.BorderItemLocator locator = new org.bonitasoft.studio.common.gmf.ActivityBorderItemLocator(getMainFigure(), org.eclipse.draw2d.PositionConstants.«child.preferredSideName»);
+			org.eclipse.gmf.runtime.diagram.ui.figures.BorderItemLocator locator = new org.kireibpm.studio.common.gmf.ActivityBorderItemLocator(getMainFigure(), org.eclipse.draw2d.PositionConstants.«child.preferredSideName»);
 			getBorderedFigure().getBorderItemContainer().add(((«child.getEditPartQualifiedClassName()») childEditPart).getFigure(), locator);
 			return true;
 		}
@@ -73,7 +73,7 @@
 			
 			@Override
 			protected org.eclipse.draw2d.IFigure createDragSourceFeedbackFigure() {
-				org.eclipse.draw2d.IFigure r = org.bonitasoft.studio.common.diagram.tools.FiguresHelper.getSelectedFigure(resolveSemanticElement().eClass(), -1,-1, null, null) ;
+				org.eclipse.draw2d.IFigure r = org.kireibpm.studio.common.diagram.tools.FiguresHelper.getSelectedFigure(resolveSemanticElement().eClass(), -1,-1, null, null) ;
 				addFeedback(r);
 				return r;
 			}
@@ -109,7 +109,7 @@
 			}
 		«ENDIF-»
 		 if (VISUAL_ID != 3007 && VISUAL_ID != 2007) {
-			getPrimaryShape().addMouseMotionListener(new org.bonitasoft.studio.common.diagram.ActivityCursorMouseMotionListener());
+			getPrimaryShape().addMouseMotionListener(new org.kireibpm.studio.common.diagram.ActivityCursorMouseMotionListener());
 		 }
 		return nodeShape; // use nodeShape itself as contentPane
 	}

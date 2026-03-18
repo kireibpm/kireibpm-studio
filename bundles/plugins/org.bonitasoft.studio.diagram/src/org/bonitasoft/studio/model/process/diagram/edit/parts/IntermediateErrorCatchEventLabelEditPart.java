@@ -20,7 +20,7 @@ package org.bonitasoft.studio.model.process.diagram.edit.parts;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.gmf.CustomEventLabelEditPart;
+import org.kireibpm.studio.common.gmf.CustomEventLabelEditPart;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ThrowLinkEvent;
 import org.bonitasoft.studio.model.process.diagram.edit.policies.ProcessTextSelectionEditPolicy;

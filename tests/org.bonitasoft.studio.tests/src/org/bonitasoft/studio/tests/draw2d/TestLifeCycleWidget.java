@@ -17,8 +17,8 @@ package org.bonitasoft.studio.tests.draw2d;
 import static org.junit.Assert.assertEquals;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.studio.common.ui.widgets.EventCircle;
-import org.bonitasoft.studio.common.ui.widgets.LifeCycleWidget;
+import org.kireibpm.studio.common.ui.widgets.EventCircle;
+import org.kireibpm.studio.common.ui.widgets.LifeCycleWidget;
 import org.eclipse.jface.dialogs.Dialog;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swt.widgets.Composite;

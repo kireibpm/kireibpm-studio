@@ -24,10 +24,10 @@ import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
@@ -83,14 +83,14 @@ public class DuplicateCommandTest {
         }
 
         bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.diagram.custom.command.duplicate", null));
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
-        bot.shell(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle).activate();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.shell(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle).activate();
         bot.text(0).setText(processName);
-        bot.shell(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle).activate();
+        bot.shell(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle).activate();
         bot.text(1).setText(processVersion);
-        bot.shell(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle).activate();
+        bot.shell(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle).activate();
         bot.text(2).setText("Pool" + System.currentTimeMillis());
-        bot.shell(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle).activate();
+        bot.shell(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle).activate();
         assertTrue("OK button should be active", bot.button(IDialogConstants.OK_LABEL).isEnabled());
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(new ICondition() {

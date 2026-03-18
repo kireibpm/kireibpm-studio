@@ -64,8 +64,8 @@ protected org.eclipse.gef.commands.Command getDestroyElementCommand(org.eclipse.
 	
 		final org.eclipse.emf.ecore.EObject pool = req.getElementToDestroy();
 		if(pool instanceof org.bonitasoft.studio.model.process.Pool){
-			for(org.bonitasoft.studio.model.process.MessageFlow f : org.bonitasoft.studio.common.emf.tools.ModelHelper.getMainProcess(pool).getMessageConnections()){
-				if(pool.equals(org.bonitasoft.studio.common.emf.tools.ModelHelper.getParentProcess(f.getSource()))){
+			for(org.bonitasoft.studio.model.process.MessageFlow f : org.kireibpm.studio.common.emf.tools.ModelHelper.getMainProcess(pool).getMessageConnections()){
+				if(pool.equals(org.kireibpm.studio.common.emf.tools.ModelHelper.getParentProcess(f.getSource()))){
 					cmd.add(new org.eclipse.gmf.runtime.emf.type.core.commands.DestroyElementCommand(new org.eclipse.gmf.runtime.emf.type.core.requests.DestroyElementRequest(f, false)));
 				}
 			}

@@ -29,13 +29,13 @@ import java.util.Map;
 
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.diagram.custom.editPolicies.NextElementEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
 import org.bonitasoft.studio.engine.command.RunProcessCommand;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
@@ -453,7 +453,7 @@ public class SWTBotTestUtil implements SWTBotConstants {
         bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.data.i18n.Messages.newVariable));
         bot.textWithLabel(org.bonitasoft.studio.properties.i18n.Messages.name).setText(name);
         bot.comboBoxWithLabel(org.bonitasoft.studio.properties.i18n.Messages.datatypeLabel)
-                .setSelection(org.bonitasoft.studio.common.Messages.JavaType);
+                .setSelection(org.kireibpm.studio.common.Messages.JavaType);
         bot.button(org.bonitasoft.studio.data.i18n.Messages.browseClasses).click();
         bot.text().setText(type);
         bot.waitUntil(Conditions.tableHasRows(bot.table(), 2));
@@ -598,13 +598,13 @@ public class SWTBotTestUtil implements SWTBotConstants {
         bot.viewById(SWTBotConstants.VIEWS_PROPERTIES_PROCESS_GENERAL).setFocus();
 
         selectTabbedPropertyView(bot, "Diagram");
-        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.bonitasoft.studio.common.Messages.edit)));
-        bot.button(org.bonitasoft.studio.common.Messages.edit).click();
+        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.kireibpm.studio.common.Messages.edit)));
+        bot.button(org.kireibpm.studio.common.Messages.edit).click();
 
         // Open new Shell
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
 
-        bot.textWithLabel(org.bonitasoft.studio.common.Messages.name, 0).setText(newDiagramName);
+        bot.textWithLabel(org.kireibpm.studio.common.Messages.name, 0).setText(newDiagramName);
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(BonitaBPMConditions.noPopupActive(), 10000);
     }
@@ -629,9 +629,9 @@ public class SWTBotTestUtil implements SWTBotConstants {
         bot.button("Edit...").click();
 
         // Open new Shell
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
 
-        bot.textWithLabel(org.bonitasoft.studio.common.Messages.name, 0).setText(newName);
+        bot.textWithLabel(org.kireibpm.studio.common.Messages.name, 0).setText(newName);
         bot.button(IDialogConstants.OK_LABEL).click();
 
     }

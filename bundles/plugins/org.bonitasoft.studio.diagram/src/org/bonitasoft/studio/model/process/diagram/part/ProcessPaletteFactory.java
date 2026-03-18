@@ -22,10 +22,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.diagram.tools.BonitaConnectionTypes;
-import org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeConnectionTool;
-import org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.diagram.tools.BonitaConnectionTypes;
+import org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeConnectionTool;
+import org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.gef.Tool;
 import org.eclipse.gef.palette.PaletteContainer;

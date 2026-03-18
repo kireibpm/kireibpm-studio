@@ -28,10 +28,10 @@ import java.util.stream.Collectors;
 
 import org.apache.commons.io.input.NullInputStream;
 import org.bonitasoft.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.team.GitProject;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.team.GitProject;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IFolder;

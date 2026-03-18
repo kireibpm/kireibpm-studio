@@ -73,7 +73,7 @@ Require-Bundle: org.eclipse.core.runtime,
 «ENDFOREACH-»
  org.eclipse.gef;visibility:=reexport
 Bundle-ActivationPolicy: lazy
-Import-Package: org.bonitasoft.studio.common
+Import-Package: org.kireibpm.studio.common
 «EXPAND executionEnvironment-»
 «ENDDEFINE»
 

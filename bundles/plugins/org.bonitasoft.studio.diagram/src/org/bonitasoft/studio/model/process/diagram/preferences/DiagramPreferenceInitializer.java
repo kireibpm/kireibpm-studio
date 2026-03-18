@@ -17,7 +17,7 @@
  */
 package org.bonitasoft.studio.model.process.diagram.preferences;
 
-import org.bonitasoft.studio.common.preferences.CommonDiagramPreferencesConstants;
+import org.kireibpm.studio.common.preferences.CommonDiagramPreferencesConstants;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
 import org.eclipse.core.runtime.preferences.AbstractPreferenceInitializer;
 import org.eclipse.gef.rulers.RulerProvider;

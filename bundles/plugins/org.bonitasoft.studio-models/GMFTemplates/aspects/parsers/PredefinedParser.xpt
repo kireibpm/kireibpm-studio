@@ -22,7 +22,7 @@
 «IF viewMethod = gmfgen::LabelTextAccessMethod::MESSAGE_FORMAT-»
 		org.eclipse.emf.ecore.EObject element = (org.eclipse.emf.ecore.EObject) adapter.getAdapter(org.eclipse.emf.ecore.EObject.class);
 		if (element instanceof org.bonitasoft.studio.model.process.AbstractTimerEvent || element instanceof org.bonitasoft.studio.model.process.StartTimerEvent) {
-			return org.bonitasoft.studio.common.TimerEventLabelProvider.getText(element) ;
+			return org.kireibpm.studio.common.TimerEventLabelProvider.getText(element) ;
 		}
 		return getViewProcessor().format(getValues(element), new StringBuffer(), new java.text.FieldPosition(0)).toString();
 «ELSEIF viewMethod = gmfgen::LabelTextAccessMethod::PRINTF-»
