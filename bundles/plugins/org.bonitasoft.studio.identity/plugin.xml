@@ -5,7 +5,7 @@
          point="org.eclipse.emf.ecore.generated_package">
       <package
             uri="http://www.bonitasoft.org/organization"
-            class="org.bonitasoft.studio.identity.organization.model.organization.OrganizationPackage">
+            class="org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage">
       </package>
    </extension>
    <extension
@@ -14,7 +14,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.organization">
          <dynamic
-               class="org.bonitasoft.studio.identity.organization.menu.NewOrganizationContributionItem"
+               class="org.kireibpm.studio.identity.organization.menu.NewOrganizationContributionItem"
                id="org.bonitasoft.studio.identity.popup.menu.organization.new">
             <visibleWhen
                   checkEnabled="false">
@@ -43,7 +43,7 @@
    <extension
          point="org.eclipse.ui.commands">
       <command
-            defaultHandler="org.bonitasoft.studio.identity.organization.handler.ExportOrganizationHandler"
+            defaultHandler="org.kireibpm.studio.identity.organization.handler.ExportOrganizationHandler"
             name="%export_Label"
             id="org.bonitasoft.studio.actors.export">
          <commandParameter
@@ -79,25 +79,25 @@
       <propertySections
             contributorId="org.bonitasoft.studio.diagram">
          <propertySection
-               filter="org.bonitasoft.studio.identity.actors.ui.section.filter.AssignableActorsFilter"
+               filter="org.kireibpm.studio.identity.actors.ui.section.filter.AssignableActorsFilter"
                tab="tab.actors"
-               class="org.bonitasoft.studio.identity.actors.ui.section.AssignableActorsPropertySection"
+               class="org.kireibpm.studio.identity.actors.ui.section.AssignableActorsPropertySection"
                enablesFor="1"
                id="section.assignable.actors"
                viewID="org.bonitasoft.studio.views.properties.process.general">
          </propertySection>
          <propertySection
-               filter="org.bonitasoft.studio.identity.actors.ui.section.filter.ProcessActorsFilter"
+               filter="org.kireibpm.studio.identity.actors.ui.section.filter.ProcessActorsFilter"
                tab="tab.actors"
-               class="org.bonitasoft.studio.identity.actors.ui.section.ProcessActorsPropertySection"
+               class="org.kireibpm.studio.identity.actors.ui.section.ProcessActorsPropertySection"
                enablesFor="1"
                id="section.process.actors"
                viewID="org.bonitasoft.studio.views.properties.process.general">
          </propertySection>
          <propertySection
-               filter="org.bonitasoft.studio.identity.actors.ui.section.filter.LaneActorFilter"
+               filter="org.kireibpm.studio.identity.actors.ui.section.filter.LaneActorFilter"
                tab="tab.actors"
-               class="org.bonitasoft.studio.identity.actors.ui.section.LaneAssignableActorsPropertySection"
+               class="org.kireibpm.studio.identity.actors.ui.section.LaneAssignableActorsPropertySection"
                enablesFor="1"
                id="section.lane.actors"
                viewID="org.bonitasoft.studio.views.properties.process.general">
@@ -108,62 +108,62 @@
          point="org.bonitasoft.studio.configuration.wizardPage">
       <configurationWizardPage
             priority="0"
-            class="org.bonitasoft.studio.identity.actors.configuration.ActorMappingConfigurationWizardPage">
+            class="org.kireibpm.studio.identity.actors.configuration.ActorMappingConfigurationWizardPage">
       </configurationWizardPage>
       <configurationWizardPage
             priority="6"
-            class="org.bonitasoft.studio.identity.actors.configuration.ActorFilterConfigurationWizardPage">
+            class="org.kireibpm.studio.identity.actors.configuration.ActorFilterConfigurationWizardPage">
       </configurationWizardPage>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.importConfigurationAction">
       <importConfigurationAction
-            class="org.bonitasoft.studio.identity.actors.action.ImportActorMappingAction">
+            class="org.kireibpm.studio.identity.actors.action.ImportActorMappingAction">
       </importConfigurationAction>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
-            class="org.bonitasoft.studio.identity.actors.action.ExportActorMappingAction">
+            class="org.kireibpm.studio.identity.actors.action.ExportActorMappingAction">
       </exportConfigurationAction>
       <exportConfigurationAction
-            class="org.bonitasoft.studio.identity.actors.configuration.ExportActorFiltersAction">
+            class="org.kireibpm.studio.identity.actors.configuration.ExportActorFiltersAction">
       </exportConfigurationAction>
    </extension>
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore">
+            class="org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore">
+            class="org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.identity.actors.repository.ActorFilterImplRepositoryStore">
+            class="org.kireibpm.studio.identity.actors.repository.ActorFilterImplRepositoryStore">
       </repositoryStore>
       <repositoryStore
-            class="org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore">
+            class="org.kireibpm.studio.identity.actors.repository.ActorFilterConfRepositoryStore">
       </repositoryStore>
    </extension>
    <extension
          point="org.bonitasoft.studio.repository.fileContribution">
       <fileContribution
-            class="org.bonitasoft.studio.identity.organization.repository.DefaultOrganizationContribution">
+            class="org.kireibpm.studio.identity.organization.repository.DefaultOrganizationContribution">
       </fileContribution>
    </extension>
    <extension
          point="org.bonitasoft.studio.configuration.synchronizer">
       <synchronier
-            class="org.bonitasoft.studio.identity.actors.configuration.ActorFiltersConfigurationSynchronizer">
+            class="org.kireibpm.studio.identity.actors.configuration.ActorFiltersConfigurationSynchronizer">
       </synchronier>
       <synchronier
-            class="org.bonitasoft.studio.identity.actors.configuration.ActorMappingConfigurationSynchronizer">
+            class="org.kireibpm.studio.identity.actors.configuration.ActorMappingConfigurationSynchronizer">
       </synchronier>
    </extension>
    <extension
          point="org.bonitasoft.studio.bosArchiveProvider">
       <bosArchiveProvider
-            providerClass="org.bonitasoft.studio.identity.actors.repository.ActorFilterResourceProvider">
+            providerClass="org.kireibpm.studio.identity.actors.repository.ActorFilterResourceProvider">
       </bosArchiveProvider>
    </extension>
    <extension
@@ -175,7 +175,7 @@
    <extension
          point="org.bonitasoft.studio.engine.postEngineAction">
       <action
-            class="org.bonitasoft.studio.identity.organization.action.PublishActiveOrganizationAction">
+            class="org.kireibpm.studio.identity.organization.action.PublishActiveOrganizationAction">
       </action>
    </extension>
    <extension
@@ -186,7 +186,7 @@
             priority="5"
             useDefaultGeneratedPages="false">
          <configurationPage
-               page="org.bonitasoft.studio.identity.actors.ui.wizard.connector.CustomUserInfoConnectorConfigurationWizardPage">
+               page="org.kireibpm.studio.identity.actors.ui.wizard.connector.CustomUserInfoConnectorConfigurationWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
@@ -194,7 +194,7 @@
          point="org.eclipse.ui.handlers">
       <handler
             commandId="org.bonitasoft.studio.engine.installOrganization"
-            class="org.bonitasoft.studio.identity.organization.handler.InstallOrganizationHandler">
+            class="org.kireibpm.studio.identity.organization.handler.InstallOrganizationHandler">
          <activeWhen>
             <reference
                   definitionId="isABonitaProduct">
@@ -202,7 +202,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.identity.organization.handler.ImportOrganizationHandler"
+            class="org.kireibpm.studio.identity.organization.handler.ImportOrganizationHandler"
             commandId="org.kireibpm.studio.application.import">
          <activeWhen>
             <with
@@ -221,7 +221,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.identity.organization.handler.ExportOrganizationHandler"
+            class="org.kireibpm.studio.identity.organization.handler.ExportOrganizationHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
             <with
@@ -245,7 +245,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.identity.organization.handler.CreateOrganizationHandler"
+            class="org.kireibpm.studio.identity.organization.handler.CreateOrganizationHandler"
             commandId="org.kireibpm.studio.application.new">
          <activeWhen>
             <with
@@ -274,14 +274,14 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.identity.organization.propertyTester.OrganizationPropertyTester"
+            class="org.kireibpm.studio.identity.organization.propertyTester.OrganizationPropertyTester"
             id="org.bonitasoft.studio.actors.organizationTester"
             namespace="org.bonitasoft.studio.organization"
             properties="isOrganizationFolder,isOrganizationFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
       <propertyTester
-            class="org.bonitasoft.studio.identity.actors.propertyTester.ActorPropertyTester"
+            class="org.kireibpm.studio.identity.actors.propertyTester.ActorPropertyTester"
             id="org.bonitasoft.studio.actors.actorTester"
             namespace="org.bonitasoft.studio.actors"
             properties="isActorFilterDefFolder,isActorFilterDefFile,isActorFilterImplFolder,isActorFilterImplFile"
@@ -291,7 +291,7 @@
    <extension
          point="org.eclipse.ui.perspectives">
       <perspective
-            class="org.bonitasoft.studio.identity.organization.editor.OrganizationPerspectiveFactory"
+            class="org.kireibpm.studio.identity.organization.editor.OrganizationPerspectiveFactory"
             id="org.bonitasoft.studio.identity.organization.perspective"
             name="%organizationPerspective">
       </perspective>
@@ -299,7 +299,7 @@
    <extension
          point="org.eclipse.ui.editors">
       <editor
-            class="org.bonitasoft.studio.identity.organization.editor.OrganizationEditor"
+            class="org.kireibpm.studio.identity.organization.editor.OrganizationEditor"
             default="false"
             extensions="organization"
             id="org.bonitasoft.studio.identity.organization.editor"
@@ -314,13 +314,13 @@
       <content-type
             base-type="org.eclipse.core.runtime.xml"
             default-charset="UTF-8"
-            describer="org.bonitasoft.studio.identity.organization.editor.OrganizationContentDescriber"
+            describer="org.kireibpm.studio.identity.organization.editor.OrganizationContentDescriber"
             file-extensions="xml"
             id="org.bonitasoft.studio.identity.organization.contentType"
             name="Organization"
             priority="normal">
          <describer
-               class="org.bonitasoft.studio.identity.organization.editor.OrganizationContentDescriber">
+               class="org.kireibpm.studio.identity.organization.editor.OrganizationContentDescriber">
          </describer>
       </content-type>
    </extension>
@@ -337,21 +337,21 @@
    <extension
          point="org.kireibpm.studio.common.ui.dashboardContribution">
       <dashboardContribution
-            class="org.bonitasoft.studio.identity.organization.overview.OrganizationOverviewContribution">
+            class="org.kireibpm.studio.identity.organization.overview.OrganizationOverviewContribution">
       </dashboardContribution>
    </extension>
    <extension
          point="org.eclipse.emf.ecore.content_parser">
       <parser
-            class="org.bonitasoft.studio.identity.organization.model.organization.util.OrganizationResourceFactoryImpl"
+            class="org.kireibpm.studio.identity.organization.model.organization.util.OrganizationResourceFactoryImpl"
             contentTypeIdentifier="Organization">
       </parser>
    </extension>
    <extension
          point="org.eclipse.core.runtime.adapters">
      <factory
-           adaptableType="org.bonitasoft.studio.identity.organization.model.organization.Organization"
-           class="org.bonitasoft.studio.identity.organization.ui.internal.DisplayableAdapterFactory">
+           adaptableType="org.kireibpm.studio.identity.organization.model.organization.Organization"
+           class="org.kireibpm.studio.identity.organization.ui.internal.DisplayableAdapterFactory">
         <adapter
               type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>

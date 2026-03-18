@@ -5,7 +5,7 @@ Bundle-SymbolicName: org.bonitasoft.studio.identity;singleton:=true
 Automatic-Module-Name: org.bonitasoft.studio.actors
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
-Bundle-Activator: org.bonitasoft.studio.identity.IdentityPlugin
+Bundle-Activator: org.kireibpm.studio.identity.IdentityPlugin
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
 Require-Bundle: org.eclipse.core.runtime,
@@ -58,8 +58,8 @@ Import-Package: jakarta.inject;version="2.0.1",
  org.bonitasoft.studio.expression.editor.filter
 Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Export-Package: org.bonitasoft.studio.identity;uses:="org.osgi.framework,org.eclipse.ui.plugin",
- org.bonitasoft.studio.identity.actors.repository;
+Export-Package: org.kireibpm.studio.identity;uses:="org.osgi.framework,org.eclipse.ui.plugin",
+ org.kireibpm.studio.identity.actors.repository;
   uses:="org.bonitasoft.bpm.connector.model.implementation,
    org.eclipse.emf.edapt.spi.history,
    org.kireibpm.studio.common.repository.provider,
@@ -77,21 +77,21 @@ Export-Package: org.bonitasoft.studio.identity;uses:="org.osgi.framework,org.ecl
    org.eclipse.emf.edit.provider,
    org.eclipse.emf.ecore.resource,
    org.eclipse.emf.edapt.migration.execution",
- org.bonitasoft.studio.identity.actors.ui.wizard.page,
- org.bonitasoft.studio.identity.i18n,
- org.bonitasoft.studio.identity.organization.editor.control.group,
- org.bonitasoft.studio.identity.organization.editor.control.role,
- org.bonitasoft.studio.identity.organization.editor.control.user,
- org.bonitasoft.studio.identity.organization.editor.editingsupport,
- org.bonitasoft.studio.identity.organization.handler,
- org.bonitasoft.studio.identity.organization.model.organization,
- org.bonitasoft.studio.identity.organization.model.organization.impl,
- org.bonitasoft.studio.identity.organization.model.organization.util,
- org.bonitasoft.studio.identity.organization.model.organization.validation,
- org.bonitasoft.studio.identity.organization.operation,
- org.bonitasoft.studio.identity.organization.repository,
- org.bonitasoft.studio.identity.organization.styler,
- org.bonitasoft.studio.identity.organization.ui.control,
- org.bonitasoft.studio.identity.organization.ui.provider.content,
- org.bonitasoft.studio.identity.organization.ui.provider.label,
- org.bonitasoft.studio.identity.organization.validator
+ org.kireibpm.studio.identity.actors.ui.wizard.page,
+ org.kireibpm.studio.identity.i18n,
+ org.kireibpm.studio.identity.organization.editor.control.group,
+ org.kireibpm.studio.identity.organization.editor.control.role,
+ org.kireibpm.studio.identity.organization.editor.control.user,
+ org.kireibpm.studio.identity.organization.editor.editingsupport,
+ org.kireibpm.studio.identity.organization.handler,
+ org.kireibpm.studio.identity.organization.model.organization,
+ org.kireibpm.studio.identity.organization.model.organization.impl,
+ org.kireibpm.studio.identity.organization.model.organization.util,
+ org.kireibpm.studio.identity.organization.model.organization.validation,
+ org.kireibpm.studio.identity.organization.operation,
+ org.kireibpm.studio.identity.organization.repository,
+ org.kireibpm.studio.identity.organization.styler,
+ org.kireibpm.studio.identity.organization.ui.control,
+ org.kireibpm.studio.identity.organization.ui.provider.content,
+ org.kireibpm.studio.identity.organization.ui.provider.label,
+ org.kireibpm.studio.identity.organization.validator

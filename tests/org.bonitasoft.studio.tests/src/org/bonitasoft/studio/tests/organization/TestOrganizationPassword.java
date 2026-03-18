@@ -26,9 +26,9 @@ import java.nio.file.Files;
 
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.identity.organization.model.organization.PasswordType;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.model.organization.PasswordType;
+import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.organization.BotOrganizationEditor;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;

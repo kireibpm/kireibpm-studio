@@ -28,7 +28,7 @@ import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.repository.filestore.DefinitionConfigurationFileStore;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
 
 
 public class ProjectActorFilterConfigurationCollector implements ConnectorConfigurationCollector {

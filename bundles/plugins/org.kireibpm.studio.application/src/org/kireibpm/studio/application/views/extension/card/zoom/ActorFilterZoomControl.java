@@ -33,7 +33,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.provider.ConnectorDefinitionRegistry;
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.common.ui.views.BonitaPropertiesBrowserPage;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;
 import org.eclipse.gmf.runtime.diagram.ui.parts.DiagramEditor;
 import org.eclipse.swt.widgets.Composite;

@@ -9,7 +9,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.provider.ConnectorDefinitionRegistry;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.bonitasoft.studio.validation.i18n.Messages;
 import org.eclipse.core.runtime.IStatus;

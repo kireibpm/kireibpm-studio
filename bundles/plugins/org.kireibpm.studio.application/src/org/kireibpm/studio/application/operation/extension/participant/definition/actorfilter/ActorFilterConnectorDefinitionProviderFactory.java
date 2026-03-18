@@ -16,7 +16,7 @@ package org.kireibpm.studio.application.operation.extension.participant.definiti
 
 import org.kireibpm.studio.application.operation.extension.participant.definition.ConnectorDefinitionProvider;
 import org.kireibpm.studio.application.operation.extension.participant.definition.ConnectorDefinitionProviderFactory;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 
 public class ActorFilterConnectorDefinitionProviderFactory implements ConnectorDefinitionProviderFactory {
     

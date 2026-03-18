@@ -45,8 +45,8 @@ import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.extension.IEnvironmentProvider;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
-import org.bonitasoft.studio.identity.organization.model.organization.Organization;
-import org.bonitasoft.studio.identity.organization.model.organization.User;
+import org.kireibpm.studio.identity.organization.model.organization.Organization;
+import org.kireibpm.studio.identity.organization.model.organization.User;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.validator.MultiValidator;
@@ -595,8 +595,8 @@ public class SelectArtifactToDeployPage implements ControlSupplier {
                 .useNativeRender()
                 .labelAbove()
                 .widthHint(530)
-                .withLabel(org.bonitasoft.studio.identity.i18n.Messages.defaultUser)
-                .withTootltip(org.bonitasoft.studio.identity.i18n.Messages.defaultUserTooltip)
+                .withLabel(org.kireibpm.studio.identity.i18n.Messages.defaultUser)
+                .withTootltip(org.kireibpm.studio.identity.i18n.Messages.defaultUserTooltip)
                 .bindTo(usernameObservable)
                 .withProposalProvider(usernameProposalProvider)
                 .withValidator(defaultUserValidator().create())
@@ -648,14 +648,14 @@ public class SelectArtifactToDeployPage implements ControlSupplier {
             selectedOrganization = ((OrganizationArtifact) getDefaultOrganization()).getModel();
         }
         if (selectedOrganization != null) {
-            IStatus status = new EmptyInputValidator(org.bonitasoft.studio.identity.i18n.Messages.defaultUser)
+            IStatus status = new EmptyInputValidator(org.kireibpm.studio.identity.i18n.Messages.defaultUser)
                     .validate((String)user);
             if (!status.isOK()) {
                 return status;
             }
             if (Stream.of(usernames(selectedOrganization)).noneMatch(user::equals)) {
                 return ValidationStatus
-                        .error(Messages.bind(org.bonitasoft.studio.identity.i18n.Messages.UserDoesntExistError, user));
+                        .error(Messages.bind(org.kireibpm.studio.identity.i18n.Messages.UserDoesntExistError, user));
             }
         }
         return ValidationStatus.ok();

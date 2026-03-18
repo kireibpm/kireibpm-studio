@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.swtbot.framework.organization;
 
-import org.bonitasoft.studio.identity.i18n.Messages;
-import org.bonitasoft.studio.identity.organization.editor.control.group.GroupList;
+import org.kireibpm.studio.identity.i18n.Messages;
+import org.kireibpm.studio.identity.organization.editor.control.group.GroupList;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.eclipse.jface.dialogs.IDialogConstants;

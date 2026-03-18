@@ -68,7 +68,7 @@ import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.GetApiSessionOperation;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.kireibpm.studio.ui.editors.DirtyEditorChecker;

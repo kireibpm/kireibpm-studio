@@ -33,8 +33,8 @@ import org.bonitasoft.studio.designer.core.repository.NamedJSONFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
-import org.bonitasoft.studio.identity.organization.styler.ActiveOrganizationStyler;
+import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
+import org.kireibpm.studio.identity.organization.styler.ActiveOrganizationStyler;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.jface.resource.ImageDescriptor;
@@ -215,7 +215,7 @@ public class RepositoryFileStoreDisplayable implements IDisplayable {
         } else if (store instanceof OrganizationFileStore) {
             StyledString styledString = new StyledString(store.getName());
             if (((OrganizationFileStore) store).isActiveOrganization()) {
-                styledString.append(String.format("  (%s)", org.bonitasoft.studio.identity.i18n.Messages.active),
+                styledString.append(String.format("  (%s)", org.kireibpm.studio.identity.i18n.Messages.active),
                         activeOrganizationStylerSupplier.get());
             }
             return styledString;

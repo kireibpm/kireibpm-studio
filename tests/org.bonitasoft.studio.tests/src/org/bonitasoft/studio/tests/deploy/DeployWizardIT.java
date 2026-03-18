@@ -35,7 +35,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.UndeployProcessOperation;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.application.BotDeployDialog;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
@@ -146,7 +146,7 @@ public class DeployWizardIT {
         assertThat(botDeployDialog.isValidateSelected()).isFalse();
         assertThat(
                 botDeployDialog.artifactsTree().getSWTBotWidget()
-                        .getTreeItem(org.bonitasoft.studio.identity.i18n.Messages.organizations).getItems()[0].isChecked())
+                        .getTreeItem(org.kireibpm.studio.identity.i18n.Messages.organizations).getItems()[0].isChecked())
                                 .isFalse();
         assertThat(botDeployDialog.artifactsTree().getSWTBotWidget().getTreeItem("Processes").getNode("Pool")
                 .getNode("1.0  MonDiagramme-1.0.proc").isChecked()).isFalse();

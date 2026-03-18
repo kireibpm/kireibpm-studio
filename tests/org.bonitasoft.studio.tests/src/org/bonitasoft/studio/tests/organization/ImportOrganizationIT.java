@@ -26,11 +26,11 @@ import java.net.URL;
 import java.util.ArrayList;
 
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.identity.organization.model.organization.Membership;
-import org.bonitasoft.studio.identity.organization.model.organization.Organization;
-import org.bonitasoft.studio.identity.organization.model.organization.User;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
-import org.bonitasoft.studio.identity.organization.validator.OrganizationValidator;
+import org.kireibpm.studio.identity.organization.model.organization.Membership;
+import org.kireibpm.studio.identity.organization.model.organization.Organization;
+import org.kireibpm.studio.identity.organization.model.organization.User;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.validator.OrganizationValidator;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.runtime.FileLocator;
 import org.junit.Rule;

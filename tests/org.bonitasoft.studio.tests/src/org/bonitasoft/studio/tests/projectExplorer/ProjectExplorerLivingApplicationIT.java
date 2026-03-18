@@ -33,7 +33,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.core.ImportApplicationAction;
 import org.kireibpm.studio.la.application.handler.NewApplicationHandler;

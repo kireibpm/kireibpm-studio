@@ -65,7 +65,7 @@ import org.bonitasoft.studio.designer.core.UIDWorkspaceSynchronizer;
 import org.bonitasoft.studio.designer.core.operation.MigrateUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
 import org.kireibpm.studio.importer.bos.BosArchiveImporterPlugin;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.model.AbstractFolderModel;

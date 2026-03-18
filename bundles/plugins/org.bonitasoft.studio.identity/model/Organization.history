@@ -2085,7 +2085,7 @@
         </parameters>
       </operation>
     </changes>
-    <changes xsi:type="history:MigrationChange" migration="org.bonitasoft.studio.identity.organization.model.migration.PasswordMigration">
+    <changes xsi:type="history:MigrationChange" migration="org.kireibpm.studio.identity.organization.model.migration.PasswordMigration">
       <changes xsi:type="history:OperationChange">
         <changes xsi:type="history:Delete" target="Organization.ecore#//User" referenceName="eStructuralFeatures">
           <element xsi:type="ecore:EAttribute" name="password" eType="ecore:EDataType http://www.eclipse.org/emf/2003/XMLType#//String">
@@ -2486,7 +2486,7 @@
     <changes xsi:type="history:Set" element="Organization.ecore#/" featureName="nsURI"
         dataValue="http://documentation.bonitasoft.com/organization-xml-schema/1.1"
         oldDataValue="http://documentation.bonitasoft.com/organization-xml-schema/"/>
-    <changes xsi:type="history:MigrationChange" migration="org.bonitasoft.studio.identity.organization.model.migration.PasswordEncryptionMigration"/>
+    <changes xsi:type="history:MigrationChange" migration="org.kireibpm.studio.identity.organization.model.migration.PasswordEncryptionMigration"/>
   </releases>
   <releases/>
 </history:History>

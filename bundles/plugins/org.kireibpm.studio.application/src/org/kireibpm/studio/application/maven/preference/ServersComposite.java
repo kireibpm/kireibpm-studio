@@ -27,7 +27,7 @@ import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.maven.security.MavenPasswordManager;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.common.ui.widgets.CustomStackLayout;
-import org.bonitasoft.studio.identity.IdentityPlugin;
+import org.kireibpm.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;

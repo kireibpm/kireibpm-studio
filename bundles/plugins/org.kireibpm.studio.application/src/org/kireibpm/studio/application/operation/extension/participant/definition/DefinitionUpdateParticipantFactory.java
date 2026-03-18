@@ -37,8 +37,8 @@ import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigu
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 
 public class DefinitionUpdateParticipantFactory implements ExtensionUpdateParticipantFactory {
 

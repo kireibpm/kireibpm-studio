@@ -31,7 +31,7 @@ import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinitionFactory;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Output;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfigurationFactory;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;

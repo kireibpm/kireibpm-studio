@@ -30,12 +30,12 @@ import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
-import org.bonitasoft.studio.identity.IdentityPlugin;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterSourceRepositoryStore;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.IdentityPlugin;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterSourceRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.swt.graphics.Image;
@@ -54,15 +54,15 @@ public class RepositoryStoreDisplayable implements IDisplayable {
     @Override
     public String getDisplayName() {
         if (repositoryStore instanceof ActorFilterImplRepositoryStore) {
-            return org.bonitasoft.studio.identity.i18n.Messages.filterImplRepositoryName;
+            return org.kireibpm.studio.identity.i18n.Messages.filterImplRepositoryName;
         } else if (repositoryStore instanceof ConnectorImplRepositoryStore) {
             return org.kireibpm.studio.connectors.i18n.Messages.connectorImplRepositoryName;
         } else if (repositoryStore instanceof ActorFilterDefRepositoryStore) {
-            return org.bonitasoft.studio.identity.i18n.Messages.filterDefRepositoryName;
+            return org.kireibpm.studio.identity.i18n.Messages.filterDefRepositoryName;
         } else if (repositoryStore instanceof ConnectorDefRepositoryStore) {
             return org.kireibpm.studio.connectors.i18n.Messages.connectorDefRepositoryName;
         } else if (repositoryStore instanceof ActorFilterConfRepositoryStore) {
-            return org.bonitasoft.studio.identity.i18n.Messages.filterConfRepositoryName;
+            return org.kireibpm.studio.identity.i18n.Messages.filterConfRepositoryName;
         } else if (repositoryStore instanceof ConnectorConfRepositoryStore) {
             return org.kireibpm.studio.connectors.i18n.Messages.connectorConfRepositoryName;
         } else if (repositoryStore instanceof DiagramRepositoryStore) {
@@ -70,7 +70,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof EnvironmentRepositoryStore) {
             return org.kireibpm.studio.configuration.i18n.Messages.environments;
         } else if (repositoryStore instanceof OrganizationRepositoryStore) {
-            return org.bonitasoft.studio.identity.i18n.Messages.organizations;
+            return org.kireibpm.studio.identity.i18n.Messages.organizations;
         } else if (repositoryStore instanceof ProcessConfigurationRepositoryStore) {
             return org.kireibpm.studio.diagram.custom.i18n.Messages.configurations;
         } else if (repositoryStore instanceof WebFragmentRepositoryStore) {
@@ -86,7 +86,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof DependencyRepositoryStore) {
             return DependencyRepositoryStore.STORE_NAME;
         } else if (repositoryStore instanceof ActorFilterSourceRepositoryStore) {
-            return org.bonitasoft.studio.identity.i18n.Messages.filtersSourceRepositoryName;
+            return org.kireibpm.studio.identity.i18n.Messages.filtersSourceRepositoryName;
         } else if (repositoryStore instanceof GroovyRepositoryStore) {
             return org.bonitasoft.studio.groovy.Messages.groovyScriptRepository;
         }

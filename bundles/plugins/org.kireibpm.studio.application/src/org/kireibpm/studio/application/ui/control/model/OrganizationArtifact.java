@@ -17,7 +17,7 @@ package org.kireibpm.studio.application.ui.control.model;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.identity.organization.model.organization.Organization;
+import org.kireibpm.studio.identity.organization.model.organization.Organization;
 
 public class OrganizationArtifact extends TenantArtifact {
 

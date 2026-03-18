@@ -30,7 +30,7 @@ import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.configuration.repository.EnvironmentFileStore;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.NullProgressMonitor;

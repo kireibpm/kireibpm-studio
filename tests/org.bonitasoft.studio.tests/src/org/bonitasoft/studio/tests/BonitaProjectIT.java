@@ -27,7 +27,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.maven.BonitaProjectBuilder;
 import org.kireibpm.studio.common.repository.core.maven.model.AppProjectConfiguration;
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.resources.ICommand;
 import org.eclipse.core.resources.IMarker;

@@ -19,7 +19,7 @@ import java.util.Optional;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.kireibpm.studio.application.operation.extension.participant.definition.ConnectorDefinitionProvider;
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 
 
 public class ActorFilterConnectorDefinitionProvider implements ConnectorDefinitionProvider {

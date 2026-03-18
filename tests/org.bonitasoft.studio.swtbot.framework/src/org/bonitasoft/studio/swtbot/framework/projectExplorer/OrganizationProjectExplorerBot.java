@@ -18,7 +18,7 @@ import java.util.Objects;
 import java.util.Optional;
 
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
+import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.bonitasoft.studio.swtbot.framework.organization.BotOrganizationEditor;
 import org.kireibpm.studio.ui.i18n.Messages;
@@ -45,12 +45,12 @@ public class OrganizationProjectExplorerBot extends ProjectExplorerBot {
 
     public BotDialog exportOrganization() {
         clickOnContextualMenu(getOrganizationFolderTreeItem(), "Export...");
-        return new BotDialog(bot, org.bonitasoft.studio.identity.i18n.Messages.exportOrganizationTitle);
+        return new BotDialog(bot, org.kireibpm.studio.identity.i18n.Messages.exportOrganizationTitle);
     }
 
     public BotDialog exportOrganization(String organization) {
         clickOnContextualMenu(getOrganizationTreeItem(organization), "Export...");
-        return new BotDialog(bot, org.bonitasoft.studio.identity.i18n.Messages.exportOrganizationTitle);
+        return new BotDialog(bot, org.kireibpm.studio.identity.i18n.Messages.exportOrganizationTitle);
     }
 
     public BotOrganizationEditor openOrganization(String organization) {
@@ -72,10 +72,10 @@ public class OrganizationProjectExplorerBot extends ProjectExplorerBot {
     public void deployOrganization(String organization, String user) {
         SWTBotTreeItem organizationTreeItem = getOrganizationFolderTreeItem();
         clickOnContextualMenu(getTreeItem(organizationTreeItem, getDisplayName(organization)), "Deploy");
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.identity.i18n.Messages.deployOrganizationTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.identity.i18n.Messages.deployOrganizationTitle));
         bot.text().setText(user);
         bot.button("Deploy").click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.identity.i18n.Messages.deployInformationTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.identity.i18n.Messages.deployInformationTitle));
         SWTBotShell activeShell = bot.activeShell();
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));

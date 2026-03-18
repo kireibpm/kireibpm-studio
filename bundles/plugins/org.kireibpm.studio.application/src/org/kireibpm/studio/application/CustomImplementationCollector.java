@@ -34,8 +34,8 @@ import org.kireibpm.studio.common.repository.core.migration.dependencies.Depende
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
 import org.kireibpm.studio.connectors.repository.DependencyConnectorImplFileStore;
-import org.bonitasoft.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
-import org.bonitasoft.studio.identity.actors.repository.DependencyActorFilterImplFileStore;
+import org.kireibpm.studio.identity.actors.repository.ActorFilterImplRepositoryStore;
+import org.kireibpm.studio.identity.actors.repository.DependencyActorFilterImplFileStore;
 import org.eclipse.e4.core.di.annotations.Creatable;
 
 @Creatable
