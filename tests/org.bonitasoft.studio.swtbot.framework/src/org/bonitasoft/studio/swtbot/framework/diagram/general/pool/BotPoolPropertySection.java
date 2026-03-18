@@ -22,16 +22,16 @@ public class BotPoolPropertySection extends BotBase {
     }
 
     public BotPoolPropertySection setName(String name) {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton", 0).click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton", 0).click();
         bot.textWithLabel(Messages.name).setText(name);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         return this;
     }
 
     public BotPoolPropertySection setVersion(String version) {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton", 1).click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton", 1).click();
         bot.textWithLabel(Messages.version).setText(version);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         return this;
     }
 

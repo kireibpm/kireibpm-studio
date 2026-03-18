@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.swtbot.framework.projectExplorer;
 
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
-import org.bonitasoft.studio.ui.i18n.Messages;
+import org.kireibpm.studio.ui.i18n.Messages;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;

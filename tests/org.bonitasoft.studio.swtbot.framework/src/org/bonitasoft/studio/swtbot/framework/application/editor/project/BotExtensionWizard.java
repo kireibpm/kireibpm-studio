@@ -23,7 +23,7 @@ import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 public class BotExtensionWizard extends BotWizardDialog {
 
     public BotExtensionWizard(SWTGefBot bot, String dialogTitle) {
-        super(bot, dialogTitle, org.bonitasoft.studio.ui.i18n.Messages.importLabel);
+        super(bot, dialogTitle, org.kireibpm.studio.ui.i18n.Messages.importLabel);
     }
 
     public BotExtensionWizard setGroupId(String groupId) {

@@ -28,9 +28,9 @@ public class BotMavenServersConfigurationPage extends BotMavenConfigurationPage 
 
     public BotMavenServersConfigurationPage createMasterPasswordIfEmpty() {
         if (Strings.isNullOrEmpty(bot.textWithLabel(Messages.encryptionMasterPassword).getText())) {
-            bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton").click();
+            bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton").click();
             bot.textWithLabel(Messages.encryptionMasterPassword).setText("password");
-            bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+            bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         }
         return this;
     }

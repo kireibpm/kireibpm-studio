@@ -32,7 +32,7 @@ public class EnvironmentsProjectExplorerBot extends ProjectExplorerBot {
     public void newEnvironment(String environment) {
         clickOnContextualMenu(getEnvironmentFolderTreeItem(), "New...");
         bot.waitUntil(
-                Conditions.shellIsActive(org.bonitasoft.studio.configuration.i18n.Messages.createEnvironmentTitle));
+                Conditions.shellIsActive(org.kireibpm.studio.configuration.i18n.Messages.createEnvironmentTitle));
         SWTBotShell activeShell = bot.activeShell();
         activeShell.setFocus();
         bot.text().setText(environment);

@@ -237,9 +237,9 @@ public class BotOrganizationUserEditor extends BotBase {
 
     public BotOrganizationUserEditor setUsername(String userDisplayName, String username) {
         selectUser(userDisplayName);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton").click();
         bot.textWithLabel(Messages.userName).setText(username);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         return this;
     }
 

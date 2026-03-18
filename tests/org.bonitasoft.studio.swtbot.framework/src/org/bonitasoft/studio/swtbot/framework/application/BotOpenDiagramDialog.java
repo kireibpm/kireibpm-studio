@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.swtbot.framework.application;
 
 import static org.bonitasoft.studio.application.i18n.Messages.OpenProcessButtonLabel;
-import static org.bonitasoft.studio.diagram.custom.i18n.Messages.openProcessWizardPage_title;
+import static org.kireibpm.studio.diagram.custom.i18n.Messages.openProcessWizardPage_title;
 
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
@@ -51,9 +51,9 @@ public class BotOpenDiagramDialog extends BotDialog {
 
     public BotOpenDiagramDialog delete() {
     	SWTBotShell activeShell = bot.activeShell();
-        bot.button(org.bonitasoft.studio.diagram.custom.i18n.Messages.removeProcessLabel).click();
+        bot.button(org.kireibpm.studio.diagram.custom.i18n.Messages.removeProcessLabel).click();
         bot.waitUntil(
-                Conditions.shellIsActive(org.bonitasoft.studio.diagram.custom.i18n.Messages.confirmProcessDeleteTitle));
+                Conditions.shellIsActive(org.kireibpm.studio.diagram.custom.i18n.Messages.confirmProcessDeleteTitle));
         bot.button(IDialogConstants.YES_LABEL).click();
         bot.waitUntil(Conditions.shellIsActive(getDialogTitle()));
         activeShell.setFocus();

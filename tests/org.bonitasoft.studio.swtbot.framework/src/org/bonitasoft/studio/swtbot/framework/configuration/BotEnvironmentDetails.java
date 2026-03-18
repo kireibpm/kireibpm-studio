@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.configuration;
 
-import org.bonitasoft.studio.configuration.i18n.Messages;
+import org.kireibpm.studio.configuration.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;

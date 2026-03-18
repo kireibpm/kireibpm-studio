@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.swtbot.framework.diagram.general.connectors;
 
-import org.bonitasoft.studio.connectors.i18n.Messages;
+import org.kireibpm.studio.connectors.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
@@ -79,7 +79,7 @@ public class BotAddConnectorDialog extends BotWizardDialog {
      * @param pName
      */
     public void setName(final String pName) {
-        bot.textWithLabel(org.bonitasoft.studio.connector.model.i18n.Messages.dataNameLabel).setText(pName);
+        bot.textWithLabel(org.kireibpm.studio.connector.model.i18n.Messages.dataNameLabel).setText(pName);
     }
 
     /**
@@ -88,7 +88,7 @@ public class BotAddConnectorDialog extends BotWizardDialog {
      * @param pDescription
      */
     public void setDescription(final String pDescription) {
-        bot.textWithLabel(org.bonitasoft.studio.connector.model.i18n.Messages.dataDescriptionLabel).setText(pDescription);
+        bot.textWithLabel(org.kireibpm.studio.connector.model.i18n.Messages.dataDescriptionLabel).setText(pDescription);
     }
 
     /**

@@ -44,7 +44,7 @@ public class ImportBdmWizardBot extends BotWizardDialog {
     }
 
     public ImportBdmWizardBot setArchive(URL url) {
-        SWTBotText pathText = bot.textWithLabel(org.bonitasoft.studio.ui.i18n.Messages.importLabel);
+        SWTBotText pathText = bot.textWithLabel(org.kireibpm.studio.ui.i18n.Messages.importLabel);
         Display.getDefault().syncExec(() -> {
             try {
                 pathText.widget.setText(toAbsoluteFilePath(url));
@@ -74,7 +74,7 @@ public class ImportBdmWizardBot extends BotWizardDialog {
     }
 
     public void doImport() {
-        bot.button(org.bonitasoft.studio.ui.i18n.Messages.importLabel).click();
+        bot.button(org.kireibpm.studio.ui.i18n.Messages.importLabel).click();
         bot.waitUntil(Conditions.shellIsActive(Messages.bdmImportedTitle));
         bot.button(IDialogConstants.OK_LABEL).click();
     }

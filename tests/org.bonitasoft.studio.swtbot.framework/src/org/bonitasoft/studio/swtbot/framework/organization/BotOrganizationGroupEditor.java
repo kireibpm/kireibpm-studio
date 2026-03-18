@@ -87,9 +87,9 @@ public class BotOrganizationGroupEditor extends BotBase {
     }
 
     public BotOrganizationGroupEditor setName(String newName) {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton").click();
         bot.textWithLabel(Messages.name).setText(newName);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         return this;
     }
 

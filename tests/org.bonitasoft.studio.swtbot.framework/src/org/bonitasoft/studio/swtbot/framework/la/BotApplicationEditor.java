@@ -92,10 +92,10 @@ public class BotApplicationEditor extends BotBase {
 
     public void delete() {
         bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.delete").click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.ui.i18n.Messages.deleteConfirmation));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.deleteConfirmation));
         bot.button(IDialogConstants.YES_LABEL).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.ui.i18n.Messages.deleteDoneTitle));
-        bot.shell(org.bonitasoft.studio.ui.i18n.Messages.deleteDoneTitle).activate();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.deleteDoneTitle));
+        bot.shell(org.kireibpm.studio.ui.i18n.Messages.deleteDoneTitle).activate();
         bot.button(IDialogConstants.OK_LABEL).click();
     }
 
@@ -106,16 +106,16 @@ public class BotApplicationEditor extends BotBase {
 
     public BotApplicationEditor rename(String newName) {
         bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.rename").click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.ui.i18n.Messages.rename));
-        bot.textWithLabel(org.bonitasoft.studio.ui.i18n.Messages.renameFile).setText(newName);
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.rename));
+        bot.textWithLabel(org.kireibpm.studio.ui.i18n.Messages.renameFile).setText(newName);
         bot.button(IDialogConstants.OK_LABEL).click();
         return this;
     }
 
     public BotApplicationEditor setToken(String token) {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.editButton").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.editButton").click();
         bot.textWithLabel(Messages.applicationToken).setText(token);
-        bot.toolbarButtonWithId("org.bonitasoft.studio.ui.widget.textWidget.validateEdit").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.ui.widget.textWidget.validateEdit").click();
         return this;
     }
 

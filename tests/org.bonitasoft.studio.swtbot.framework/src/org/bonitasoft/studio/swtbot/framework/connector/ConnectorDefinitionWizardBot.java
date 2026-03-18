@@ -24,17 +24,17 @@ public class ConnectorDefinitionWizardBot extends BotWizardDialog {
     }
 
     public ConnectorDefinitionWizardBot withDefinitionId(String id) {
-        bot.textWithId("org.bonitasoft.studio.connector.model.definition.wizard.idText").setText(id);
+        bot.textWithId("org.kireibpm.studio.connector.model.definition.wizard.idText").setText(id);
         return this;
     }
 
     public ConnectorDefinitionWizardBot withDefinitionVersion(String version) {
-        bot.textWithId("org.bonitasoft.studio.connector.model.definition.wizard.versionText").setText(version);
+        bot.textWithId("org.kireibpm.studio.connector.model.definition.wizard.versionText").setText(version);
         return this;
     }
 
     public ConnectorDefinitionWizardBot withDefinitionDisplayName(String displayName) {
-        bot.textWithId("org.bonitasoft.studio.connector.model.definition.wizard.displayNameText").setText(displayName);
+        bot.textWithId("org.kireibpm.studio.connector.model.definition.wizard.displayNameText").setText(displayName);
         return this;
     }
 

@@ -28,8 +28,8 @@ public class OpenApplicationWizardBot extends SelectApplicationWizardEditorBot {
 
     public OpenApplicationWizardBot rename(String newName) {
         SWTBotShell activeShell = bot.activeShell();
-        bot.button(org.bonitasoft.studio.ui.i18n.Messages.rename).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.ui.i18n.Messages.rename));
+        bot.button(org.kireibpm.studio.ui.i18n.Messages.rename).click();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.rename));
         bot.text().setText(newName);
         bot.button(IDialogConstants.OK_LABEL).click();
         activeShell.setFocus();

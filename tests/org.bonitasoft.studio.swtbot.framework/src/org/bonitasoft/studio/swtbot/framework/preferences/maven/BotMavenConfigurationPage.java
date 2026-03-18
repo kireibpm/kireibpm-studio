@@ -17,7 +17,7 @@ package org.bonitasoft.studio.swtbot.framework.preferences.maven;
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.preferences.BotPreferencesDialog;
-import org.bonitasoft.studio.ui.widget.NativeTabFolderWidget;
+import org.kireibpm.studio.ui.widget.NativeTabFolderWidget;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;
@@ -67,7 +67,7 @@ public class BotMavenConfigurationPage extends BotBase {
     }
 
     public BotPreferencesDialog back() {
-        bot.button(org.bonitasoft.studio.preferences.i18n.Messages.BonitaPreferenceDialog_back).click();
+        bot.button(org.kireibpm.studio.preferences.i18n.Messages.BonitaPreferenceDialog_back).click();
         return new BotPreferencesDialog(bot);
     }
 

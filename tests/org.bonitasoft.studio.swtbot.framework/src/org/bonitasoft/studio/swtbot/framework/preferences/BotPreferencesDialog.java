@@ -16,7 +16,7 @@ package org.bonitasoft.studio.swtbot.framework.preferences;
 
 import static org.eclipse.swtbot.swt.finder.waits.Conditions.widgetIsEnabled;
 
-import org.bonitasoft.studio.preferences.dialog.BonitaPreferenceDialog;
+import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.bonitasoft.studio.swtbot.framework.preferences.maven.BotMavenConfigurationPage;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
