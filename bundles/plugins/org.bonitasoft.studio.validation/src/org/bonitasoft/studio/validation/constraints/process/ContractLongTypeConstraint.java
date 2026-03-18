@@ -31,7 +31,7 @@ public class ContractLongTypeConstraint extends AbstractLiveValidationMarkerCons
         checkArgument(eObj instanceof ContractInput);
         final ContractInputType contractInputType = ((ContractInput) eObj).getType();
         if (contractInputType == ContractInputType.LONG) {
-            return ctx.createFailureStatus(org.bonitasoft.studio.contract.i18n.Messages.longConversionWarning);
+            return ctx.createFailureStatus(org.kireibpm.studio.contract.i18n.Messages.longConversionWarning);
         }
         return ctx.createSuccessStatus();
     }

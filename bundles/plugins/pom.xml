@@ -44,7 +44,7 @@
         <module>org.kireibpm.studio.connector.wizard.uipath</module>
         <module>org.kireibpm.studio.connectors</module>
         <module>org.kireibpm.studio.connectors.model.edit</module>
-        <module>org.bonitasoft.studio.contract</module>
+        <module>org.kireibpm.studio.contract</module>
         <module>org.bonitasoft.studio.data</module>
         <module>org.kireibpm.studio.datatools</module>
         <module>org.kireibpm.studio.decision.table</module>
@@ -96,7 +96,7 @@
         <module>org.kireibpm.studio.connector.wizard.office.tests</module>
         <module>org.kireibpm.studio.connectors.model.edit.tests</module>
         <module>org.kireibpm.studio.connectors.tests</module>
-        <module>org.bonitasoft.studio.contract.tests</module>
+        <module>org.kireibpm.studio.contract.tests</module>
         <module>org.kireibpm.studio.data.tests</module>
         <module>org.kireibpm.studio.dependencies.tests</module>
         <module>org.bonitasoft.studio.designer.tests</module>

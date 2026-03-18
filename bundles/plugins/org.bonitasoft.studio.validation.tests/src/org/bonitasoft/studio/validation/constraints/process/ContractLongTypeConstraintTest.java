@@ -18,7 +18,7 @@ import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aCo
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.contract.i18n.Messages;
+import org.kireibpm.studio.contract.i18n.Messages;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.eclipse.emf.validation.IValidationContext;
 import org.junit.Test;

@@ -370,7 +370,7 @@ public class DataWizardIT {
         final BotExpressionEditorDialog editDefaultValueExpression = addData.editDefaultValueExpression();
         Assertions
                 .assertThat(editDefaultValueExpression
-                        .isTypeAvailable(org.bonitasoft.studio.contract.i18n.Messages.contractInputTypeLabel))
+                        .isTypeAvailable(org.kireibpm.studio.contract.i18n.Messages.contractInputTypeLabel))
                 .isFalse();
         editDefaultValueExpression.cancel();
         activeShell.setFocus();
