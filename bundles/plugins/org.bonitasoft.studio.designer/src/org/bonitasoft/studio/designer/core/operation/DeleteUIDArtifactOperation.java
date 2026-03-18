@@ -20,7 +20,7 @@ import java.net.URISyntaxException;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse.BodyHandlers;
 
-import org.bonitasoft.studio.common.net.HttpClientFactory;
+import org.kireibpm.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.designer.core.repository.WebResource;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.jface.operation.IRunnableWithProgress;

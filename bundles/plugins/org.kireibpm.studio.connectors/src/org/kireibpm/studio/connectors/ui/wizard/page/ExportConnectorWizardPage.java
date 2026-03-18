@@ -19,9 +19,9 @@ import java.io.File;
 
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.databinding.validator.EmptyInputValidator;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.databinding.validator.EmptyInputValidator;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.eclipse.core.databinding.UpdateValueStrategy;

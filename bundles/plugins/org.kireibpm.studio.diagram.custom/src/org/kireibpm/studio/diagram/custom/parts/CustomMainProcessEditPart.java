@@ -18,7 +18,7 @@
 
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.kireibpm.studio.diagram.custom.editPolicies.CompartmentChildCreationEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.CompartmentEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomMainProcessItemSemanticEditPolicy;

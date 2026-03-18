@@ -1088,7 +1088,7 @@
       </excludeSources>
    </extension>
    <extension
-         point="org.bonitasoft.studio.common.ui.poststartup">
+         point="org.kireibpm.studio.common.ui.poststartup">
       <contribution
             class="org.kireibpm.studio.application.contribution.CheckJavaVersionPostStartupContribution">
       </contribution>
@@ -1194,7 +1194,7 @@
       </viewerContribution>
    </extension>
    <extension
-         point="org.bonitasoft.studio.common.ui.coolbarContributionItem">
+         point="org.kireibpm.studio.common.ui.coolbarContributionItem">
       <coolbarItem
             class="org.kireibpm.studio.application.coolbar.NewCoolbarItem"
             priority="0"
@@ -1670,7 +1670,7 @@
       </keyword>
    </extension>
       <extension
-         point="org.bonitasoft.studio.common.ui.dashboardContribution">
+         point="org.kireibpm.studio.common.ui.dashboardContribution">
       <dashboardContribution
             class="org.kireibpm.studio.application.views.overview.DiagramOverviewContribution">
       </dashboardContribution>
@@ -1700,35 +1700,35 @@
                adaptableType="org.kireibpm.studio.application.ui.control.model.Artifact"
                class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
-                  type="org.bonitasoft.studio.common.ui.IDisplayable">
+                  type="org.kireibpm.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
-               adaptableType="org.bonitasoft.studio.common.repository.model.IRepositoryFileStore"
+               adaptableType="org.kireibpm.studio.common.repository.model.IRepositoryFileStore"
                class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
-                  type="org.bonitasoft.studio.common.ui.IDisplayable">
+                  type="org.kireibpm.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
-               adaptableType="org.bonitasoft.studio.common.repository.model.IRepositoryStore"
+               adaptableType="org.kireibpm.studio.common.repository.model.IRepositoryStore"
                class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
-                  type="org.bonitasoft.studio.common.ui.IDisplayable">
+                  type="org.kireibpm.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
-               adaptableType="org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableModel"
+               adaptableType="org.kireibpm.studio.common.repository.model.smartImport.SmartImportableModel"
                class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
-                  type="org.bonitasoft.studio.common.ui.IDisplayable">
+                  type="org.kireibpm.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
          <factory
-               adaptableType="org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit"
+               adaptableType="org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit"
                class="org.kireibpm.studio.application.ui.control.model.DisplayableAdapterFactory">
             <adapter
-                  type="org.bonitasoft.studio.common.ui.IDisplayable">
+                  type="org.kireibpm.studio.common.ui.IDisplayable">
             </adapter>
          </factory>
       </extension>

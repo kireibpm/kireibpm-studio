@@ -21,7 +21,7 @@ import static org.eclipse.swtbot.swt.finder.matchers.WidgetMatcherFactory.withId
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.bonitasoft.studio.swtbot.framework.bdm.BotBdmEditor;

@@ -32,7 +32,7 @@
            adaptableType="org.kireibpm.studio.importer.bos.model.AbstractImportModel"
            class="org.kireibpm.studio.importer.bos.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
   </extension>

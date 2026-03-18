@@ -32,9 +32,9 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.HttpClientFactory;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.HttpClientFactory;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.designer.i18n.Messages;
@@ -96,7 +96,7 @@ public abstract class CreateUIDArtifactOperation implements IRunnableWithProgres
         monitor.beginTask(getTaskName(), IProgressMonitor.UNKNOWN);
         if (!UIDesignerServerManager.getInstance().isStarted()) {
             monitor.subTask(NLS.bind(Messages.waitingForUIDesigner,
-                    org.bonitasoft.studio.common.Messages.uiDesignerModuleName));
+                    org.kireibpm.studio.common.Messages.uiDesignerModuleName));
             UIDesignerServerManager.getInstance().start(repositoryAccessor.getCurrentRepository().orElseThrow(),
                     new NullProgressMonitor());
             monitor.subTask("");

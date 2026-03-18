@@ -25,7 +25,7 @@ import static org.mockito.Mockito.verify;
 import java.net.URL;
 import java.net.URLEncoder;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;

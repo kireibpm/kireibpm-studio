@@ -21,10 +21,10 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.process.BoundaryEvent;
-import org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeCreationTool;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeCreationTool;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.diagram.custom.tools.ToolAndToolEntry;
 import org.eclipse.draw2d.Button;
 import org.eclipse.draw2d.IFigure;

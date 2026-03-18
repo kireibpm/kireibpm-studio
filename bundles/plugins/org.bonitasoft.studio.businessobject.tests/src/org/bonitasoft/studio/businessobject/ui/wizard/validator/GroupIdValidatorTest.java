@@ -30,7 +30,7 @@ public class GroupIdValidatorTest {
 
         StatusAssert.assertThat(status)
                 .isNotOK()
-                .hasMessage(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.groupId));
+                .hasMessage(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.groupId));
     }
 
     @Test
@@ -41,7 +41,7 @@ public class GroupIdValidatorTest {
 
         StatusAssert.assertThat(status)
                 .isNotOK()
-                .hasMessage(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.groupId));
+                .hasMessage(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.groupId));
     }
 
     @Test

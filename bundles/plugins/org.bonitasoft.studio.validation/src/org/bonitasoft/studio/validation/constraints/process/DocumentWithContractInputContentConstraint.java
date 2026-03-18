@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.validation.constraints.process;
 
 import static com.google.common.base.Preconditions.checkArgument;
-import static org.bonitasoft.studio.common.predicate.ContractInputPredicates.withMultipleInHierarchy;
+import static org.kireibpm.studio.common.predicate.ContractInputPredicates.withMultipleInHierarchy;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;

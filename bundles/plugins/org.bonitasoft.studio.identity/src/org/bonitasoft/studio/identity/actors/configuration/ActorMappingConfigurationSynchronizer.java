@@ -24,7 +24,7 @@ import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationPackage;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Actor;
-import org.bonitasoft.studio.common.repository.extension.IConfigurationSynchronizer;
+import org.kireibpm.studio.common.repository.extension.IConfigurationSynchronizer;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.ecore.EStructuralFeature;
 import org.eclipse.emf.edit.command.AddCommand;

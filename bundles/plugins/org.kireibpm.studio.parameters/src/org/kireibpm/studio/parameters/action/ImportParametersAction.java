@@ -19,7 +19,7 @@ import java.io.IOException;
 import java.util.Map.Entry;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.extension.IConfigurationImportAction;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.parameter.Parameter;

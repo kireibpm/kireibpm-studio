@@ -12,6 +12,6 @@ Require-Bundle: assertj-core,
  org.bonitasoft.studio.tests-utils,
  net.bytebuddy.byte-buddy,
  org.objenesis,
- org.bonitasoft.studio.common.ui,
+ org.kireibpm.studio.common.ui,
  org.kireibpm.studio.application,
  org.junit

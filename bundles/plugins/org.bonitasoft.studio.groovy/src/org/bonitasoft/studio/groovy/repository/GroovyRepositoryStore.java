@@ -19,10 +19,10 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.jar.JarEntry;
 
-import org.bonitasoft.studio.common.JarInputStreamIFileFriendly;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.store.SourceRepositoryStore;
+import org.kireibpm.studio.common.JarInputStreamIFileFriendly;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.store.SourceRepositoryStore;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.IPath;
@@ -44,7 +44,7 @@ public class GroovyRepositoryStore extends SourceRepositoryStore<GroovyFileStore
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public GroovyFileStore createRepositoryFileStore(String fileName) {
@@ -63,7 +63,7 @@ public class GroovyRepositoryStore extends SourceRepositoryStore<GroovyFileStore
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
      */
     @Override
     public String getName() {
@@ -72,7 +72,7 @@ public class GroovyRepositoryStore extends SourceRepositoryStore<GroovyFileStore
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
      */
     @Override
     public Set<String> getCompatibleExtensions() {

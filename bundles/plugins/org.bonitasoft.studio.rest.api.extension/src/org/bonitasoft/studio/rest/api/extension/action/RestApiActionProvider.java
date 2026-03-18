@@ -11,7 +11,7 @@ package org.bonitasoft.studio.rest.api.extension.action;
 import java.util.Optional;
 
 import org.kireibpm.studio.application.views.BonitaProjectExplorer;
-import org.bonitasoft.studio.common.RestAPIExtensionNature;
+import org.kireibpm.studio.common.RestAPIExtensionNature;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IResource;

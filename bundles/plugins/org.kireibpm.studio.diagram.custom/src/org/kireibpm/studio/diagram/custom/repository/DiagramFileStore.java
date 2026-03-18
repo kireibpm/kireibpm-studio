@@ -31,18 +31,18 @@ import java.util.concurrent.atomic.AtomicReference;
 import java.util.stream.Collectors;
 
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.common.editingdomain.BonitaResourceSetInfoDelegate;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.filestore.EMFFileStore;
-import org.bonitasoft.studio.common.repository.model.IBuildable;
-import org.bonitasoft.studio.common.repository.model.IDeployable;
-import org.bonitasoft.studio.common.repository.model.IRenamable;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.editingdomain.BonitaResourceSetInfoDelegate;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.filestore.EMFFileStore;
+import org.kireibpm.studio.common.repository.model.IBuildable;
+import org.kireibpm.studio.common.repository.model.IDeployable;
+import org.kireibpm.studio.common.repository.model.IRenamable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.MainProcess;
@@ -213,7 +213,7 @@ public class DiagramFileStore extends EMFFileStore<MainProcess> implements IDepl
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.EMFFileStore#doClose()
+     * @see org.kireibpm.studio.common.repository.filestore.EMFFileStore#doClose()
      */
     @Override
     protected void doClose() {

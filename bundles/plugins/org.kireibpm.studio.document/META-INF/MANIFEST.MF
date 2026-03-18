@@ -28,8 +28,8 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.gmf.runtime.diagram.ui.properties,
  org.bonitasoft.studio.pics,
  org.bonitasoft.bpm.model,
- org.bonitasoft.studio.common,
- org.bonitasoft.studio.common.repository,
+ org.kireibpm.studio.common,
+ org.kireibpm.studio.common.repository,
  org.bonitasoft.studio.refactoring,
  org.bonitasoft.bpm.model.edit,
  org.eclipse.jdt.groovy.core,
@@ -43,6 +43,6 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.engine.bonita-common
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Import-Package: jakarta.inject;version="2.0.1",
- org.bonitasoft.studio.common
+ org.kireibpm.studio.common
 Bundle-ActivationPolicy: lazy
 Bundle-Activator: org.kireibpm.studio.document.DocumentPlugin

@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.ui.page;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.ui.provider.FileStoreLabelProvider;
 import org.eclipse.jface.viewers.TableViewer;
 import org.eclipse.swt.widgets.Composite;

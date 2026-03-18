@@ -15,8 +15,8 @@
 package org.kireibpm.studio.application.ui.control.model;
 
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;

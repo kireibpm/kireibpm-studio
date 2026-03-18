@@ -17,8 +17,8 @@ package org.bonitasoft.studio.identity.actors.menu;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -57,7 +57,7 @@ public class FilterMenuContributionItem extends ContributionItem {
         createItem(connectorsMenu, EDIT_IMPL_COMMAND, Messages.editImplementationMenuLabel, 2)
                 .setImage(Pics.getImage(PicsConstants.filterImpl));
         new MenuItem(connectorsMenu, SWT.SEPARATOR, 3);
-        createItem(connectorsMenu, EXPORT_COMMAND, org.bonitasoft.studio.common.Messages.exportMenuLabel, 4);
+        createItem(connectorsMenu, EXPORT_COMMAND, org.kireibpm.studio.common.Messages.exportMenuLabel, 4);
 
         connectorsMenuItem.setMenu(connectorsMenu);
         

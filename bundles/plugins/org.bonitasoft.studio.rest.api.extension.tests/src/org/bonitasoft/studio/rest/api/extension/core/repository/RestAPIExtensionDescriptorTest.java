@@ -16,7 +16,7 @@ import static org.mockito.Mockito.verify;
 
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.runtime.Path;

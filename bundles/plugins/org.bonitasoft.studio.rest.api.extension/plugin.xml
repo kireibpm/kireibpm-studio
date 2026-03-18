@@ -418,14 +418,14 @@
            adaptableType="org.bonitasoft.studio.maven.ExtensionProjectFileStore"
            class="org.bonitasoft.studio.maven.ui.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
      <factory
            adaptableType="org.bonitasoft.studio.maven.ExtensionRepositoryStore"
            class="org.bonitasoft.studio.maven.ui.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
    </extension>

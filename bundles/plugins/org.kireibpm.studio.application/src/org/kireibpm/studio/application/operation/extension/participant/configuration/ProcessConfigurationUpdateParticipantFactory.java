@@ -19,13 +19,13 @@ import java.util.List;
 import jakarta.annotation.PostConstruct;
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.maven.ProjectDependenciesResolver;
-import org.bonitasoft.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationUpdater;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.maven.ProjectDependenciesResolver;
+import org.kireibpm.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationUpdater;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
 
 public class ProcessConfigurationUpdateParticipantFactory implements ExtensionUpdateParticipantFactory {
 

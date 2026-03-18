@@ -20,11 +20,11 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.xml.Messages;
 import org.kireibpm.studio.xml.XMLPlugin;
 import org.eclipse.core.runtime.CoreException;
@@ -61,7 +61,7 @@ public class XSDRepositoryStore extends AbstractEMFRepositoryStore<XSDFileStore>
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public XSDFileStore createRepositoryFileStore(final String fileName) {
@@ -70,7 +70,7 @@ public class XSDRepositoryStore extends AbstractEMFRepositoryStore<XSDFileStore>
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
      */
     @Override
     public String getName() {
@@ -79,7 +79,7 @@ public class XSDRepositoryStore extends AbstractEMFRepositoryStore<XSDFileStore>
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
      */
     @Override
     public Set<String> getCompatibleExtensions() {
@@ -121,7 +121,7 @@ public class XSDRepositoryStore extends AbstractEMFRepositoryStore<XSDFileStore>
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore#getChildren()
+     * @see org.kireibpm.studio.common.repository.store.AbstractRepositoryStore#getChildren()
      */
     @Override
     public List<XSDFileStore> getChildren() {

@@ -21,10 +21,10 @@ import java.util.Map;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementationFactory;
 import org.bonitasoft.bpm.connector.model.implementation.DocumentRoot;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.filestore.EMFFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.filestore.EMFFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.util.EcoreUtil;
@@ -48,7 +48,7 @@ public class ActorFilterImplFileStore extends EMFFileStore<ConnectorImplementati
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#doSave(java.lang.Object)
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#doSave(java.lang.Object)
      */
     @Override
     protected void doSave(Object content) {

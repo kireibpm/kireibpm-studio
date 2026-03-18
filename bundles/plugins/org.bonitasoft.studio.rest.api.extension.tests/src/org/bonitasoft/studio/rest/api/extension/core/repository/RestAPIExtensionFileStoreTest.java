@@ -12,7 +12,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.eclipse.core.resources.IProject;
 import org.junit.Rule;

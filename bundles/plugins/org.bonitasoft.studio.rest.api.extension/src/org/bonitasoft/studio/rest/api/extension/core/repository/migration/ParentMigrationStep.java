@@ -22,12 +22,12 @@ import org.apache.maven.model.Dependency;
 import org.apache.maven.model.Model;
 import org.apache.maven.model.Parent;
 import org.apache.maven.model.Plugin;
-import org.bonitasoft.studio.common.repository.core.maven.model.DefaultPluginVersions;
-import org.bonitasoft.studio.common.repository.core.maven.model.MavenPlugin;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectDefaultConfiguration;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.core.migration.MavenModelMigration;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.core.maven.model.DefaultPluginVersions;
+import org.kireibpm.studio.common.repository.core.maven.model.MavenPlugin;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectDefaultConfiguration;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.migration.MavenModelMigration;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
 
 public class ParentMigrationStep implements MavenModelMigration {
 

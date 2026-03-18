@@ -17,9 +17,9 @@ import java.time.Duration;
 
 import jakarta.annotation.PostConstruct;
 
-import org.bonitasoft.studio.common.event.BdmEvents;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.HttpClientFactory;
+import org.kireibpm.studio.common.event.BdmEvents;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;

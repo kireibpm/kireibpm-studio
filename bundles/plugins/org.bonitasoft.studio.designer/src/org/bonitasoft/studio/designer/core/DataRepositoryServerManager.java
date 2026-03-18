@@ -29,10 +29,10 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.PortSelector;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.PortSelector;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
 import org.bonitasoft.studio.designer.i18n.Messages;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;

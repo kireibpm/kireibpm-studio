@@ -18,7 +18,7 @@
 
 package org.bonitasoft.studio.groovy.library;
 
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.bonitasoft.studio.groovy.GroovyDocumentUtil;
 import org.bonitasoft.studio.groovy.Messages;
 

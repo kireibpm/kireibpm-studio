@@ -22,8 +22,8 @@ import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.PortSelector;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.PortSelector;
 import org.bonitasoft.studio.engine.EnginePlugin;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.runtime.CoreException;

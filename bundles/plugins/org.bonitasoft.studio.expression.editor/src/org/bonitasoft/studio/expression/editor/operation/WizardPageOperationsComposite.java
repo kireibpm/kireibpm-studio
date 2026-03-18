@@ -82,7 +82,7 @@ public class WizardPageOperationsComposite extends OperationsComposite {
 
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+	 * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
 	 */
 	@Override
 	public boolean isOverViewContext() {
@@ -90,7 +90,7 @@ public class WizardPageOperationsComposite extends OperationsComposite {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+	 * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
 	 */
 	@Override
 	public void setIsOverviewContext(final boolean isOverviewContext) {

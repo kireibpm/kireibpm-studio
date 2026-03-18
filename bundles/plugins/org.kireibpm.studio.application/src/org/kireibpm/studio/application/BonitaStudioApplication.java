@@ -44,21 +44,21 @@ import java.util.stream.Stream;
 
 import org.kireibpm.studio.application.contribution.IPreStartupContribution;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.FileUtil;
-import org.bonitasoft.studio.common.Pair;
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.ZipUtil;
-import org.bonitasoft.studio.common.editingdomain.BonitaOperationHistory;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.platform.tools.ClearPersistedStateIndication;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ImportBonitaProjectOperation;
-import org.bonitasoft.studio.common.repository.core.maven.repository.MavenRepositories;
-import org.bonitasoft.studio.common.repository.core.migration.BonitaProjectMigrator;
-import org.bonitasoft.studio.common.ui.jface.MessageDialogWithLink;
+import org.kireibpm.studio.common.FileUtil;
+import org.kireibpm.studio.common.Pair;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.ZipUtil;
+import org.kireibpm.studio.common.editingdomain.BonitaOperationHistory;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.platform.tools.ClearPersistedStateIndication;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ImportBonitaProjectOperation;
+import org.kireibpm.studio.common.repository.core.maven.repository.MavenRepositories;
+import org.kireibpm.studio.common.repository.core.migration.BonitaProjectMigrator;
+import org.kireibpm.studio.common.ui.jface.MessageDialogWithLink;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
 import org.bonitasoft.studio.engine.BOSWebServerManager;
 import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
@@ -280,7 +280,7 @@ public class BonitaStudioApplication extends IDEApplication implements IApplicat
                     Messages.incompatibleJavaVersionTitle, null, String.format(
                             Messages.incompatibleJavaVersionMessage,
                             javaVersion,
-                            org.bonitasoft.studio.common.Messages.bonitaStudioModuleName,
+                            org.kireibpm.studio.common.Messages.bonitaStudioModuleName,
                             REQUIRED_JAVA_VERSION),
                     MessageDialog.ERROR,
                     new String[] { IDialogConstants.OK_LABEL },

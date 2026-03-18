@@ -24,8 +24,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.ui.jface.BonitaStudioFontRegistry;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.PreferenceUtil;

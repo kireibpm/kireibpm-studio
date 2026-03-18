@@ -12,7 +12,7 @@ import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.model.SmartImportBdmModel;
-import org.bonitasoft.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.model.ImportAction;
 import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
 import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.junit.After;

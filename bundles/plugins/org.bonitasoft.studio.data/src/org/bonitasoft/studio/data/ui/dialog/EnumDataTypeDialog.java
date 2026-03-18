@@ -23,7 +23,7 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.data.i18n.Messages;
 import org.bonitasoft.studio.data.ui.dialog.editingsupport.DataTypeDescriptionEditingSupport;
 import org.bonitasoft.studio.data.ui.dialog.editingsupport.DataTypeNameEditingSupport;

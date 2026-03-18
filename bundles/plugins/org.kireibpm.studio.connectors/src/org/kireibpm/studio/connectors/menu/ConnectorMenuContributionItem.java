@@ -17,8 +17,8 @@ package org.kireibpm.studio.connectors.menu;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;

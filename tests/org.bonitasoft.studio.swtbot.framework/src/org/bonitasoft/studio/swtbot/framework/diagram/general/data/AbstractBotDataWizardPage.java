@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.swtbot.framework.diagram.general.data;
 
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.data.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.AbstractBotWizardPage;
 import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;
@@ -98,9 +98,9 @@ public class AbstractBotDataWizardPage extends AbstractBotWizardPage {
     }
 
     public AbstractBotDataWizardPage finishAndAdd() {
-        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.bonitasoft.studio.common.Messages.createAndNewButton)),
+        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.kireibpm.studio.common.Messages.createAndNewButton)),
                 5000);
-        bot.button(org.bonitasoft.studio.common.Messages.createAndNewButton).click();
+        bot.button(org.kireibpm.studio.common.Messages.createAndNewButton).click();
         bot.waitUntil(Conditions.shellIsActive(Messages.newVariable));
         bot.shell(Messages.newVariable).activate();
         return this;

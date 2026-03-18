@@ -20,9 +20,9 @@ import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 import java.util.Optional;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.ui.page.SelectionMultiPage;

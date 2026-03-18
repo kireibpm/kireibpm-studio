@@ -26,7 +26,7 @@ import org.bonitasoft.studio.businessobject.editor.model.BusinessDataModelPackag
 import org.bonitasoft.studio.businessobject.editor.model.Field;
 import org.bonitasoft.studio.businessobject.editor.model.Index;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.ui.ColorConstants;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;

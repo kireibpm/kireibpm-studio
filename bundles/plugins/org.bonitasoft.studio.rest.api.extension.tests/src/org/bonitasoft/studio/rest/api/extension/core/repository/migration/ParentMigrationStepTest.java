@@ -25,7 +25,7 @@ import java.util.Objects;
 import org.apache.maven.model.Model;
 import org.apache.maven.model.io.DefaultModelReader;
 import org.apache.maven.model.io.ModelReader;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.codehaus.plexus.util.xml.pull.XmlPullParserException;
 import org.junit.Before;
 import org.junit.Test;

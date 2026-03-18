@@ -18,8 +18,8 @@ import java.util.Set;
 
 import org.bonitasoft.bpm.model.parameter.Parameter;
 import org.bonitasoft.bpm.model.parameter.ParameterPackage;
-import org.bonitasoft.studio.common.databinding.validator.GroovyReferenceValidator;
-import org.bonitasoft.studio.common.databinding.validator.InputLengthValidator;
+import org.kireibpm.studio.common.databinding.validator.GroovyReferenceValidator;
+import org.kireibpm.studio.common.databinding.validator.InputLengthValidator;
 import org.kireibpm.studio.parameters.i18n.Messages;
 import org.kireibpm.studio.parameters.property.section.editingsupport.ParameterTypeEditingSupport;
 import org.kireibpm.studio.parameters.property.section.provider.ParameterTypeLabelProvider;

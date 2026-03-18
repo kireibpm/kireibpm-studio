@@ -5,7 +5,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import java.util.Arrays;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
-import org.bonitasoft.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ConflictStatus;
 import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
 import org.junit.Test;
 

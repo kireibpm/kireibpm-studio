@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.xml.repository;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 
 public class URIXSDFileStore extends XSDFileStore {
 

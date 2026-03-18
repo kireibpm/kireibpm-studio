@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ConflictStatus;
 
 public abstract class AbstractFolderModel extends AbstractImportModel {
 

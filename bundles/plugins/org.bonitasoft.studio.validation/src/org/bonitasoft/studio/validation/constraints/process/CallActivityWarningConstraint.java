@@ -20,7 +20,7 @@ import java.util.Objects;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.bonitasoft.studio.validation.i18n.Messages;

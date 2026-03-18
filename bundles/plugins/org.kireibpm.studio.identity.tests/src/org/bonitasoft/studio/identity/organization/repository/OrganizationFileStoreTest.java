@@ -24,7 +24,7 @@ import java.io.IOException;
 import java.util.Date;
 import java.util.Scanner;
 
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
 import org.bonitasoft.studio.identity.organization.model.organization.OrganizationFactory;
 import org.bonitasoft.studio.identity.organization.model.organization.User;

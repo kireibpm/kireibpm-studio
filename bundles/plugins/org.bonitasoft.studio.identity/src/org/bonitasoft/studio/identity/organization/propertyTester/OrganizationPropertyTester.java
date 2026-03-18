@@ -16,7 +16,7 @@ package org.bonitasoft.studio.identity.organization.propertyTester;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.eclipse.core.expressions.PropertyTester;

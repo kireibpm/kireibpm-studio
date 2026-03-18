@@ -19,7 +19,7 @@ import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.Query;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.validation.ValidationPlugin;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.bonitasoft.studio.validation.i18n.Messages;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.connectors.ui.property.section;
 
-import static org.bonitasoft.studio.common.Messages.bosProductName;
+import static org.kireibpm.studio.common.Messages.bosProductName;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.HashSet;
@@ -30,15 +30,15 @@ import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ProjectDependenciesStore;
-import org.bonitasoft.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.common.ui.widgets.GTKStyleHandler;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ProjectDependenciesStore;
+import org.kireibpm.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigrator;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
@@ -339,7 +339,7 @@ public abstract class ConnectorSection extends AbstractBonitaDescriptionSection
     private void openConnectorWizard() {
         try {
             PlatformUI.getWorkbench().getProgressService().busyCursorWhile(monitor -> {
-                monitor.beginTask(org.bonitasoft.studio.common.repository.Messages.analyzeProjectDependencies, IProgressMonitor.UNKNOWN);
+                monitor.beginTask(org.kireibpm.studio.common.repository.Messages.analyzeProjectDependencies, IProgressMonitor.UNKNOWN);
                 Job.getJobManager()
                         .join(ProjectDependenciesStore.ANALYZE_PPROJECT_DEPENDENCIES_FAMILY, new NullProgressMonitor());
             });

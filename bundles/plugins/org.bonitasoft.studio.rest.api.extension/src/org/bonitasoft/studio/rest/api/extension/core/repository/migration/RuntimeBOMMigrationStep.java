@@ -23,10 +23,10 @@ import java.util.function.Predicate;
 import org.apache.maven.model.Dependency;
 import org.apache.maven.model.DependencyManagement;
 import org.apache.maven.model.Model;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectDefaultConfiguration;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.core.migration.MavenModelMigration;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectDefaultConfiguration;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.migration.MavenModelMigration;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
 
 public class RuntimeBOMMigrationStep implements MavenModelMigration {
 

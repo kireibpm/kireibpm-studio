@@ -15,8 +15,8 @@
 package org.bonitasoft.studio.businessobject.menu;
 
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.jface.action.ContributionItem;
@@ -62,8 +62,8 @@ public class BdmMenuContributionItem extends ContributionItem {
 
         new MenuItem(bdmMenu, SWT.SEPARATOR, 6);
 
-        createItem(bdmMenu, IMPORT_COMMAND, org.bonitasoft.studio.common.Messages.importMenuLabel, 7);
-        createItem(bdmMenu, EXPORT_COMMAND, org.bonitasoft.studio.common.Messages.exportMenuLabel, 8);
+        createItem(bdmMenu, IMPORT_COMMAND, org.kireibpm.studio.common.Messages.importMenuLabel, 7);
+        createItem(bdmMenu, EXPORT_COMMAND, org.kireibpm.studio.common.Messages.exportMenuLabel, 8);
 
         bdmMenuItem.setMenu(bdmMenu);
         

@@ -80,7 +80,7 @@
             icon="icons/git.png">
       </image>
   icons/cloneGit.png </extension>
-   <extension point="org.bonitasoft.studio.common.ui.coolbarContributionItem">
+   <extension point="org.kireibpm.studio.common.ui.coolbarContributionItem">
       <coolbarItem
             class="org.kireibpm.studio.team.git.ui.GitCoolbarItem"
             priority="0"
@@ -96,7 +96,7 @@
                type="org.kireibpm.studio.team.git.validation.RepositoryValidator">
          </adapter>
          <adapter
-               type="org.bonitasoft.studio.common.core.IRunnableWithStatus">
+               type="org.kireibpm.studio.common.core.IRunnableWithStatus">
          </adapter>
       </factory>
    </extension>

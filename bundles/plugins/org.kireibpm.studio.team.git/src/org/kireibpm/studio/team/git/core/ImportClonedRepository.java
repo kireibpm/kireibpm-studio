@@ -10,10 +10,10 @@ package org.kireibpm.studio.team.git.core;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ImportBonitaProjectOperation;
-import org.bonitasoft.studio.common.repository.core.migration.BonitaProjectMigrator;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ImportBonitaProjectOperation;
+import org.kireibpm.studio.common.repository.core.migration.BonitaProjectMigrator;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.eclipse.core.resources.IProjectDescription;
 import org.eclipse.core.resources.IResource;

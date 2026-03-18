@@ -17,8 +17,8 @@ package org.kireibpm.studio.datatools;
 import java.util.Optional;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.connectors.util.DriverConstants;

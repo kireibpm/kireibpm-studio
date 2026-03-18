@@ -15,7 +15,7 @@
 
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.diagram.tools.CustomTextDirectEditManager;
+import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;

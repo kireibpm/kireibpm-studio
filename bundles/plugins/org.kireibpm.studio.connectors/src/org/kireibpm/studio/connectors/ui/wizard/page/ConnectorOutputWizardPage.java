@@ -14,8 +14,8 @@ import java.net.MalformedURLException;
 import java.net.URL;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.operation.OperationsComposite;
 import org.bonitasoft.studio.expression.editor.operation.WizardPageOperationsComposite;
@@ -116,7 +116,7 @@ public class ConnectorOutputWizardPage extends AbstractConnectorOutputWizardPage
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -125,7 +125,7 @@ public class ConnectorOutputWizardPage extends AbstractConnectorOutputWizardPage
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

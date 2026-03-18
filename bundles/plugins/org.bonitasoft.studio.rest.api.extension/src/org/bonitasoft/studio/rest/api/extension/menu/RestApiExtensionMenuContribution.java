@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.rest.api.extension.menu;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -52,9 +52,9 @@ public class RestApiExtensionMenuContribution extends ContributionItem {
 
         var restApiMenu = new Menu(restApiMenuItem);
 
-        createItem(restApiMenu, NEW_COMMAND, org.bonitasoft.studio.common.Messages.newWithWizardMenuLabel, 0);
-        createItem(restApiMenu, OPEN_COMMAND, org.bonitasoft.studio.common.Messages.openWithWizardMenuLabel, 1);
-        createItem(restApiMenu, DELETE_COMMAND, org.bonitasoft.studio.common.Messages.deleteWithWizardMenuLabel, 2);
+        createItem(restApiMenu, NEW_COMMAND, org.kireibpm.studio.common.Messages.newWithWizardMenuLabel, 0);
+        createItem(restApiMenu, OPEN_COMMAND, org.kireibpm.studio.common.Messages.openWithWizardMenuLabel, 1);
+        createItem(restApiMenu, DELETE_COMMAND, org.kireibpm.studio.common.Messages.deleteWithWizardMenuLabel, 2);
 
         new MenuItem(restApiMenu, SWT.SEPARATOR, 3);
 
@@ -63,7 +63,7 @@ public class RestApiExtensionMenuContribution extends ContributionItem {
         new MenuItem(restApiMenu, SWT.SEPARATOR, 5);
 
         createItem(restApiMenu, BUILD_COMMAND, Messages.buildMenuLabel, 6);
-        createItem(restApiMenu, DEPLOY_COMMAND, org.bonitasoft.studio.common.Messages.deployWithWizardMenuLabel, 7);
+        createItem(restApiMenu, DEPLOY_COMMAND, org.kireibpm.studio.common.Messages.deployWithWizardMenuLabel, 7);
 
         restApiMenuItem.setMenu(restApiMenu);
         

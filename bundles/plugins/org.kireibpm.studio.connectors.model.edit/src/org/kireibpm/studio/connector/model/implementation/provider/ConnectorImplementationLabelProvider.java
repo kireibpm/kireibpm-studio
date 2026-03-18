@@ -16,10 +16,10 @@ package org.kireibpm.studio.connector.model.implementation.provider;
 
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.eclipse.jface.viewers.LabelProvider;
 import org.eclipse.swt.graphics.Image;
 import org.osgi.framework.Bundle;

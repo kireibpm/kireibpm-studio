@@ -9,10 +9,10 @@ import java.io.File;
 import java.lang.reflect.InvocationTargetException;
 import java.net.MalformedURLException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.Messages;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.Messages;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.importer.ImporterRegistry;
 import org.kireibpm.studio.importer.processors.ToProcProcessor;
 import org.eclipse.core.commands.AbstractHandler;

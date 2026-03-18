@@ -22,8 +22,8 @@ import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.FlowElement;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.ui.properties.AbstractPropertySectionContribution;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.AbstractPropertySectionContribution;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.DefaultExpressionNameResolver;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
@@ -95,7 +95,7 @@ public class StepSummarySectionContribution extends AbstractPropertySectionContr
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
      */
     @Override
     public void dispose() {

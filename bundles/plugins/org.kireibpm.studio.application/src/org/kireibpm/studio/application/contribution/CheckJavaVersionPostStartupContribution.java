@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.extension.IPostStartupContribution;
+import org.kireibpm.studio.common.extension.IPostStartupContribution;
 import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.eclipse.jdt.launching.IVMInstall;
 import org.eclipse.jdt.launching.IVMInstallType;
@@ -35,7 +35,7 @@ public class CheckJavaVersionPostStartupContribution implements IPostStartupCont
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.extension.IPostStartupContribution#execute()
+     * @see org.kireibpm.studio.common.extension.IPostStartupContribution#execute()
      */
     @Override
     public void execute() {

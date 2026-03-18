@@ -21,9 +21,9 @@ import java.util.stream.Collectors;
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
 import org.kireibpm.studio.application.views.extension.card.zoom.Zoomable;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
@@ -41,7 +41,7 @@ import org.eclipse.swt.widgets.Label;
 public class ElementComposite extends Composite {
 
     private static final String CLASS_EXECUTABLE_EXTENSION = "class";
-    private static final String DASHBOARD_CONTRIBUTION_EXTENSION_POINT = "org.bonitasoft.studio.common.ui.dashboardContribution";
+    private static final String DASHBOARD_CONTRIBUTION_EXTENSION_POINT = "org.kireibpm.studio.common.ui.dashboardContribution";
 
     private ScrolledComposite scrolledComposite;
     private Composite cardComposite;

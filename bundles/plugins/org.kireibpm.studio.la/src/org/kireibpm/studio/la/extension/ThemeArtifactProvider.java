@@ -22,7 +22,7 @@ import jakarta.inject.Inject;
 import org.apache.maven.model.Dependency;
 import org.bonitasoft.plugin.analyze.report.model.Artifact;
 import org.bonitasoft.plugin.analyze.report.model.Theme;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.eclipse.e4.core.di.annotations.Creatable;
 
 @Creatable

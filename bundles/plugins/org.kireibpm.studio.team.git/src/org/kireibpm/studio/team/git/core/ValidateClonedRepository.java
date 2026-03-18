@@ -15,11 +15,11 @@ import java.lang.reflect.InvocationTargetException;
 import java.nio.file.Files;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.repository.BonitaProjectNature;
-import org.bonitasoft.studio.common.repository.FakeRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.repository.BonitaProjectNature;
+import org.kireibpm.studio.common.repository.FakeRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
 import org.kireibpm.studio.team.git.TeamGitPlugin;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;

@@ -18,7 +18,7 @@ import java.lang.reflect.InvocationTargetException;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.operation.CreateLayoutOperation;
 import org.bonitasoft.studio.designer.i18n.Messages;

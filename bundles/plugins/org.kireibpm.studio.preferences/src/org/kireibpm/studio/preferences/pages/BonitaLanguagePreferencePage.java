@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.preferences.pages;
 
-import static org.bonitasoft.studio.common.Messages.bonitaStudioModuleName;
+import static org.kireibpm.studio.common.Messages.bonitaStudioModuleName;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -26,8 +26,8 @@ import java.net.URL;
 import java.util.Locale;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.platform.tools.ClearPersistedStateIndication;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.platform.tools.ClearPersistedStateIndication;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;

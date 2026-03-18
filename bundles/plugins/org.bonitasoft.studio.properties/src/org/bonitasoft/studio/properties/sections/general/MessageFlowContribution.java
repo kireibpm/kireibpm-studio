@@ -17,12 +17,12 @@
  */
 package org.bonitasoft.studio.properties.sections.general;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.jface.EMFFeatureLabelProvider;
-import org.bonitasoft.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.jface.EMFFeatureLabelProvider;
+import org.kireibpm.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.bonitasoft.bpm.model.process.Message;
 import org.bonitasoft.bpm.model.process.MessageFlow;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
@@ -184,7 +184,7 @@ public class MessageFlowContribution implements IExtensibleGridPropertySectionCo
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
      */
     @Override
     public void dispose() {

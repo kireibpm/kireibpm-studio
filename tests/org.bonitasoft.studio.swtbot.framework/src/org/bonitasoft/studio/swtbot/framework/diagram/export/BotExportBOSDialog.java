@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.diagram.export;
 
-import org.bonitasoft.studio.common.repository.Messages;
+import org.kireibpm.studio.common.repository.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
@@ -24,7 +24,7 @@ import org.eclipse.swtbot.swt.finder.widgets.SWTBotShell;
 public class BotExportBOSDialog extends BotWizardDialog {
 
     public BotExportBOSDialog(final SWTGefBot bot) {
-        super(bot, org.bonitasoft.studio.exporter.Messages.ExportButtonLabel);
+        super(bot, org.kireibpm.studio.exporter.Messages.ExportButtonLabel);
     }
 
     public BotExportBOSDialog selectAll() {

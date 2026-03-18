@@ -12,11 +12,11 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.function.BooleanSupplier;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.pics.Pics;
 import org.kireibpm.studio.team.git.TeamGitPlugin;
 import org.kireibpm.studio.team.git.core.CloneGitProject;

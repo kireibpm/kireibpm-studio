@@ -17,8 +17,8 @@
 package org.kireibpm.studio.connectors.configuration;
 
 import org.bonitasoft.bpm.model.configuration.DefinitionMapping;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.eclipse.swt.graphics.Image;
 
 

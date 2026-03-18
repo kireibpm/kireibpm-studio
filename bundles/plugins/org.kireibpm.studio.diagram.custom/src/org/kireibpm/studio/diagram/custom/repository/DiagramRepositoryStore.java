@@ -39,15 +39,15 @@ import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFacto
 import org.bonitasoft.bpm.model.process.util.ProcessResourceImpl;
 import org.bonitasoft.bpm.model.process.util.migration.MigrationPolicy;
 import org.bonitasoft.bpm.model.util.ModelLoader;
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.editingdomain.BonitaEditingDomainUtil;
-import org.bonitasoft.studio.common.emf.tools.EMFResourceUtil;
-import org.bonitasoft.studio.common.gmf.tools.RemoveDanglingReferences;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.platform.tools.CopyInputStream;
-import org.bonitasoft.studio.common.repository.ImportArchiveData;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.editingdomain.BonitaEditingDomainUtil;
+import org.kireibpm.studio.common.emf.tools.EMFResourceUtil;
+import org.kireibpm.studio.common.gmf.tools.RemoveDanglingReferences;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.platform.tools.CopyInputStream;
+import org.kireibpm.studio.common.repository.ImportArchiveData;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
@@ -392,8 +392,8 @@ public class DiagramRepositoryStore extends AbstractEMFRepositoryStore<DiagramFi
 	public IStatus validate(String filename, InputStream inputStream) {
 		if (filename != null && filename.endsWith(".proc")) {
 			return new DiagramCompatibilityValidator(
-					String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-					String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility, filename))
+					String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+					String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility, filename))
 					.validate(inputStream);
 		}
 		return super.validate(filename, inputStream);

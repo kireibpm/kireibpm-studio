@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.NonInterruptingBoundaryTimerEvent2EditPart;
 import org.eclipse.draw2d.geometry.PointList;
 import org.eclipse.draw2d.geometry.Rectangle;

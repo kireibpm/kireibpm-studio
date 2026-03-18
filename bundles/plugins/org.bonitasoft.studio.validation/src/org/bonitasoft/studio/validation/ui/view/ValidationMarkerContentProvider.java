@@ -16,7 +16,7 @@ package org.bonitasoft.studio.validation.ui.view;
 
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;

@@ -1,6 +1,6 @@
 package org.kireibpm.studio.importer.bos.handler;
 
-import static org.bonitasoft.studio.common.Messages.bonitaStudioModuleName;
+import static org.kireibpm.studio.common.Messages.bonitaStudioModuleName;
 import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.io.File;
@@ -12,14 +12,14 @@ import java.util.Optional;
 import jakarta.inject.Inject;
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.MavenRepositoryRegistry;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup.Status;
-import org.bonitasoft.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.MavenRepositoryRegistry;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup.Status;
+import org.kireibpm.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;
@@ -187,7 +187,7 @@ public class ImportBosHandler {
 
     }
 
-    private org.bonitasoft.studio.common.repository.model.IRepository getTargetRepository(RepositoryAccessor repositoryAccessor) {
+    private org.kireibpm.studio.common.repository.model.IRepository getTargetRepository(RepositoryAccessor repositoryAccessor) {
         String targetRepository = switchRepositoryStrategy.getTargetRepository();
         var currentRepository = repositoryAccessor.getCurrentRepository().orElseThrow();
         if (Objects.equals(targetRepository, currentRepository.getProjectId())) {

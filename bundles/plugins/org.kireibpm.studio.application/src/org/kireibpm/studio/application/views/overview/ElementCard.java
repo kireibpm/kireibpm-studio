@@ -15,9 +15,9 @@
 package org.kireibpm.studio.application.views.overview;
 
 import org.kireibpm.studio.application.views.extension.card.zoom.Zoomable;
-import org.bonitasoft.studio.common.Messages;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.Messages;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

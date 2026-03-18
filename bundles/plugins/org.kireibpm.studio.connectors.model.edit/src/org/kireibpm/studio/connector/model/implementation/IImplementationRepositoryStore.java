@@ -17,7 +17,7 @@ package org.kireibpm.studio.connector.model.implementation;
 import java.util.List;
 
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 
 /**
  * @author Romain Bioteau

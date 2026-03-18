@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.bonitasoft.bpm.model.expression.Expression;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 
 public class ProcessScriptsCompilationResult {
 

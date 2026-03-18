@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.application.ui.control.model;
 
-import org.bonitasoft.studio.common.repository.model.IBuildable;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IBuildable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.runtime.IPath;
 import org.eclipse.core.runtime.IProgressMonitor;

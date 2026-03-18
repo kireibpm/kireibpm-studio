@@ -16,7 +16,7 @@ import java.util.Optional;
 import java.util.Properties;
 
 import org.apache.maven.project.MavenProject;
-import org.bonitasoft.studio.common.ProductVersion;
+import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.importer.bos.status.BonitaStatusCodeAggregator;
 import org.bonitasoft.studio.maven.builder.validator.DependencyToUpdate;
 import org.bonitasoft.studio.maven.builder.validator.Location;

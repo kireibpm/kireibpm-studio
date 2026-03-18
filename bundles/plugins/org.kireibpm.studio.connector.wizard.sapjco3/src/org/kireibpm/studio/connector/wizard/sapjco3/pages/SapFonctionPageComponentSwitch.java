@@ -10,7 +10,7 @@ package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Text;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;

@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.la.application.ui.provider;
 
-import org.bonitasoft.studio.common.ui.jface.ArrayTreeContentProvider;
+import org.kireibpm.studio.common.ui.jface.ArrayTreeContentProvider;
 import org.kireibpm.studio.la.application.ui.editor.NavigationPageNode;
 
 public class NavigationPageTreeContentProvider extends ArrayTreeContentProvider {

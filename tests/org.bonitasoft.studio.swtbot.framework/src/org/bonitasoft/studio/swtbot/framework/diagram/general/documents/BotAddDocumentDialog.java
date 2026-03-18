@@ -10,7 +10,7 @@ package org.bonitasoft.studio.swtbot.framework.diagram.general.documents;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.document.i18n.Messages;
+import org.kireibpm.studio.document.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.bonitasoft.studio.swtbot.framework.StudioAPIUtil;
@@ -223,7 +223,7 @@ public class BotAddDocumentDialog extends BotWizardDialog {
      * @return
      */
     public boolean isErrorMessageAlreadyExist(final String docName) {
-        return hasErrorMessage(NLS.bind(org.bonitasoft.studio.common.Messages.unicityErrorMessage, docName));
+        return hasErrorMessage(NLS.bind(org.kireibpm.studio.common.Messages.unicityErrorMessage, docName));
     }
 
     /**
@@ -235,7 +235,7 @@ public class BotAddDocumentDialog extends BotWizardDialog {
     }
 
     public boolean isFinishAndAddEnabled() {
-        return bot.button(org.bonitasoft.studio.common.Messages.createAndNewButton).isEnabled();
+        return bot.button(org.kireibpm.studio.common.Messages.createAndNewButton).isEnabled();
     }
 
     public BotFileStoreSelectDialog browseInternalFile() {
@@ -248,9 +248,9 @@ public class BotAddDocumentDialog extends BotWizardDialog {
      * Click on Finish && Add
      */
     public BotAddDocumentDialog finishAndAdd() {
-        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.bonitasoft.studio.common.Messages.createAndNewButton)),
+        bot.waitUntil(Conditions.widgetIsEnabled(bot.button(org.kireibpm.studio.common.Messages.createAndNewButton)),
                 5000);
-        bot.button(org.bonitasoft.studio.common.Messages.createAndNewButton).click();
+        bot.button(org.kireibpm.studio.common.Messages.createAndNewButton).click();
         return new BotAddDocumentDialog(bot);
     }
 

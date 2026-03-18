@@ -17,9 +17,9 @@ package org.bonitasoft.studio.properties.sections.catchmessage;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
@@ -162,7 +162,7 @@ public class CatchMessageEventCorrelationSection extends
                                 .createExpression();
                         correlationValueToAdd.setContent(data.getName());
                         correlationValueToAdd.setName(data.getName());
-                        correlationValueToAdd.setReturnType(org.bonitasoft.studio.common.DataUtil.getTechnicalTypeFor(data));
+                        correlationValueToAdd.setReturnType(org.kireibpm.studio.common.DataUtil.getTechnicalTypeFor(data));
                         correlationValueToAdd.setType(ExpressionConstants.VARIABLE_TYPE);
                         correlationValueToAdd.getReferencedElements().add(ExpressionHelper.createDependencyFromEObject(data));
                         keyValueCorrelationExpressionToAdd.getExpressions().add(correlationValueToAdd);

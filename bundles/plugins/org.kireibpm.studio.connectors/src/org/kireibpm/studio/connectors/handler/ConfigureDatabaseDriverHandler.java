@@ -18,7 +18,7 @@ import static org.kireibpm.studio.ui.wizard.WizardBuilder.newWizard;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.preferences.DriverAssociationPage;
 import org.kireibpm.studio.ui.wizard.WizardPageBuilder;

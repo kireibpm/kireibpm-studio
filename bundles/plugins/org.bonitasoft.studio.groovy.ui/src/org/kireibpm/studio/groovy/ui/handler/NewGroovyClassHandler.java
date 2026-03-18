@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.groovy.ui.handler;
 
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
 import org.kireibpm.studio.groovy.ui.wizard.NewGroovyClassWizard;
 import org.eclipse.e4.core.di.annotations.Execute;
 import org.eclipse.jface.viewers.StructuredSelection;

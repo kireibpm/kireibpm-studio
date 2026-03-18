@@ -3,10 +3,10 @@ package org.kireibpm.studio.importer.bos.model;
 import java.util.Objects;
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.model.ImportAction;
-import org.bonitasoft.studio.common.repository.ImportArchiveData;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.repository.ImportArchiveData;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 

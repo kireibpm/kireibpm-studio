@@ -21,7 +21,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 
 import org.kireibpm.engine.exception.ServerAPIException;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.Test;
 

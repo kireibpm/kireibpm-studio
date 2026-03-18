@@ -25,10 +25,10 @@ import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.kireibpm.engine.expression.InvalidExpressionException;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.connector.model.implementation.IImplementationRepositoryStore;
 import org.kireibpm.studio.connectors.configuration.SelectConnectorImplementationWizard;
 import org.kireibpm.studio.connectors.i18n.Messages;

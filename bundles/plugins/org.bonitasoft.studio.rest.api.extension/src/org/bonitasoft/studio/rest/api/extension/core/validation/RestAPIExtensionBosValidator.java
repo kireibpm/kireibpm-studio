@@ -17,8 +17,8 @@ package org.bonitasoft.studio.rest.api.extension.core.validation;
 import static com.google.common.base.Predicates.instanceOf;
 import static com.google.common.collect.Iterables.filter;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;
 import org.kireibpm.studio.importer.bos.validator.BosImporterStatusProvider;

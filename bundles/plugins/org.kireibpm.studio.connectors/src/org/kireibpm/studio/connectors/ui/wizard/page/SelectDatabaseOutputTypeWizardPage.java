@@ -16,7 +16,7 @@ package org.kireibpm.studio.connectors.ui.wizard.page;
 
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
-import org.bonitasoft.studio.common.ui.jface.BonitaStudioFontRegistry;
+import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
 import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.i18n.Messages;
@@ -493,7 +493,7 @@ public class SelectDatabaseOutputTypeWizardPage extends AbstractConnectorConfigu
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -502,7 +502,7 @@ public class SelectDatabaseOutputTypeWizardPage extends AbstractConnectorConfigu
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(boolean isOverviewContext) {

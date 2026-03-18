@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.properties.sections.iteration;
 
 import static com.google.common.collect.Iterables.tryFind;
-import static org.bonitasoft.studio.common.predicate.DataPredicates.withName;
+import static org.kireibpm.studio.common.predicate.DataPredicates.withName;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;

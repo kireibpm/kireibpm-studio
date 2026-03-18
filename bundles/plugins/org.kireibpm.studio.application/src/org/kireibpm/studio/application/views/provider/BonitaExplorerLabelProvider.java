@@ -17,12 +17,12 @@ package org.kireibpm.studio.application.views.provider;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.codehaus.groovy.eclipse.ui.GroovyNavigatorLabelProvider;

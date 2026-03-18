@@ -24,9 +24,9 @@ import java.io.IOException;
 import java.util.Collections;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.Adapters;

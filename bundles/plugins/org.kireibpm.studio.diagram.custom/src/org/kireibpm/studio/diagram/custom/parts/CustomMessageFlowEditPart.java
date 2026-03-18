@@ -18,8 +18,8 @@
 
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.CatchMessageEvent;

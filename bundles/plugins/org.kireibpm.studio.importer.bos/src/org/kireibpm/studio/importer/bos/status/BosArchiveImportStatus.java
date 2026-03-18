@@ -19,7 +19,7 @@ package org.kireibpm.studio.importer.bos.status;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
+import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.eclipse.core.runtime.IStatus;

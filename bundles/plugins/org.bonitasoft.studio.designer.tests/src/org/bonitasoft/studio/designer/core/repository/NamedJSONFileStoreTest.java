@@ -25,8 +25,8 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.nio.file.Paths;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.Adapters;
 import org.eclipse.core.runtime.FileLocator;

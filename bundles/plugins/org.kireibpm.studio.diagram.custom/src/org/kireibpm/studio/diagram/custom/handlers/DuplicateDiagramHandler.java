@@ -15,9 +15,9 @@
 package org.kireibpm.studio.diagram.custom.handlers;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.actions.DuplicateDiagramAction;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.eclipse.e4.core.di.annotations.Execute;

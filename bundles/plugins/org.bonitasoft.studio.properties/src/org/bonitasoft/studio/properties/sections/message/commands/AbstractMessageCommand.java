@@ -17,7 +17,7 @@ package org.bonitasoft.studio.properties.sections.message.commands;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.AbstractCatchMessageEvent;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Message;

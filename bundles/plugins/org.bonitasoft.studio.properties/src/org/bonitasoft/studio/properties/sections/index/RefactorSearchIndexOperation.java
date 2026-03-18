@@ -17,8 +17,8 @@ package org.bonitasoft.studio.properties.sections.index;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.Pool;

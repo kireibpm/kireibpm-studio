@@ -66,7 +66,7 @@ public final class InfoMessageConverter extends Converter {
     }
 
     private String getLegacyMessage(final EObject context, final EReference formMappingFeature) {
-        return org.bonitasoft.studio.common.Messages.deprecatedLegacyMode;
+        return org.kireibpm.studio.common.Messages.deprecatedLegacyMode;
     }
 
     private String getNoFormMessage(final EObject context, final EReference formMappingFeature) {

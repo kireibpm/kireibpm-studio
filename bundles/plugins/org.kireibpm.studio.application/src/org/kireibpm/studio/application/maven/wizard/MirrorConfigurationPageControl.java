@@ -16,7 +16,7 @@ package org.kireibpm.studio.application.maven.wizard;
 
 import org.apache.maven.settings.Mirror;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.databinding.validator.EmptyInputValidator;
+import org.kireibpm.studio.common.databinding.validator.EmptyInputValidator;
 import org.kireibpm.studio.ui.widget.TextWidget;
 import org.kireibpm.studio.ui.wizard.ControlSupplier;
 import org.eclipse.core.databinding.DataBindingContext;

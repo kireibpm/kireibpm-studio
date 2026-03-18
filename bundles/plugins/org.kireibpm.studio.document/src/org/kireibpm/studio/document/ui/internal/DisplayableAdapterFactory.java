@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.document.ui.internal;
 
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.document.core.repository.DocumentFileStore;
 import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
 import org.kireibpm.studio.document.i18n.Messages;

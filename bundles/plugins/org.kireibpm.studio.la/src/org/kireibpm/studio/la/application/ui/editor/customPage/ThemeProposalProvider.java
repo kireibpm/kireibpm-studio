@@ -16,8 +16,8 @@ package org.kireibpm.studio.la.application.ui.editor.customPage;
 
 import java.util.Collection;
 
-import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectDependenciesStore;
+import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectDependenciesStore;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.resources.IResourceDelta;
 import org.eclipse.e4.core.contexts.EclipseContextFactory;

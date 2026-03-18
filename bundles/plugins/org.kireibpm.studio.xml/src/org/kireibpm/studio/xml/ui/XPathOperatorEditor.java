@@ -19,9 +19,9 @@ package org.kireibpm.studio.xml.ui;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.BonitaConstants;
+import org.kireibpm.studio.common.BonitaConstants;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.expression.editor.provider.IOperatorEditor;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.Operator;

@@ -17,8 +17,8 @@ package org.bonitasoft.studio.refactoring.core.script;
 import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
 import org.bonitasoft.studio.refactoring.core.ProcessVariableRenamer;
 import org.codehaus.groovy.eclipse.codeassist.requestor.CompletionNodeFinder;

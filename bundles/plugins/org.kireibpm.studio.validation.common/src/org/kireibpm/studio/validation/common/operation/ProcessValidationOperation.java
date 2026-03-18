@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.ui.util.ProcessValidationStatus;
 import org.kireibpm.studio.validation.common.ValidationCommonPlugin;
 import org.kireibpm.studio.validation.common.i18n.Messages;

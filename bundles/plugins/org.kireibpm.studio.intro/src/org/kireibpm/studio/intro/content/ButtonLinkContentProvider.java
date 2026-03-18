@@ -25,8 +25,8 @@ import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import javax.xml.parsers.ParserConfigurationException;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.intro.Activator;
 import org.kireibpm.studio.intro.content.actions.ExecuteCommandAction;
 import org.eclipse.core.runtime.FileLocator;

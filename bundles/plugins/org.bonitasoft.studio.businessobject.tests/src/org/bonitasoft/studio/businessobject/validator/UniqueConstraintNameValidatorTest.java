@@ -75,7 +75,7 @@ public class UniqueConstraintNameValidatorTest {
         IStatus status = validator.validate(constraint);
         StatusAssert.assertThat(status).isError();
         assertThat(Arrays.asList(status.getChildren()).stream().map(IStatus::getMessage))
-                .contains(org.bonitasoft.studio.common.Messages.bind(org.bonitasoft.studio.common.Messages.fieldIsTooLong,
+                .contains(org.kireibpm.studio.common.Messages.bind(org.kireibpm.studio.common.Messages.fieldIsTooLong,
                         nameToLong, UniqueConstraintNameValidator.MAX_COLUMN_NAME_LENGTH));
     }
 

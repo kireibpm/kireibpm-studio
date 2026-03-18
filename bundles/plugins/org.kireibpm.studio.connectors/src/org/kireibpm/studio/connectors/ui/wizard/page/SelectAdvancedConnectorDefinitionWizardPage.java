@@ -22,7 +22,7 @@ import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfigurationPackage;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.implementation.wizard.AbstractDefinitionSelectionImpementationWizardPage;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.provider.UniqueConnectorDefinitionContentProvider;

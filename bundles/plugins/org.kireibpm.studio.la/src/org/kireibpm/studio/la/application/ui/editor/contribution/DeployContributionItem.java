@@ -18,10 +18,10 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 
 import org.kireibpm.studio.application.handler.DeployArtifactsHandler;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.model.DependencyResolver;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.model.DependencyResolver;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;

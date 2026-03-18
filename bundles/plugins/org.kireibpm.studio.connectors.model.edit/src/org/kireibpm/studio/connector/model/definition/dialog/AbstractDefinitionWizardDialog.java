@@ -16,12 +16,12 @@ package org.kireibpm.studio.connector.model.definition.dialog;
 
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.IConnectorDefinitionContainer;
 import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
 import org.kireibpm.studio.connector.model.definition.wizard.SelectConnectorConfigurationWizard;

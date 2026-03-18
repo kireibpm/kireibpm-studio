@@ -22,7 +22,7 @@ import javax.xml.bind.JAXBException;
 import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
 import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.control.AddApplicationDescriptorPage;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;

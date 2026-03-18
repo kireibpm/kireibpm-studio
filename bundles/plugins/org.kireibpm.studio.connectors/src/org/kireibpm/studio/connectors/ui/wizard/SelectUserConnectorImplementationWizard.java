@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.connectors.ui.wizard;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.connector.model.implementation.provider.ConnectorImplementationContentProvider;
 import org.kireibpm.studio.connector.model.implementation.provider.ConnectorImplementationLabelProvider;
 import org.kireibpm.studio.connector.model.implementation.wizard.AbstractSelectImplementationWizard;

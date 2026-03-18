@@ -17,11 +17,11 @@ package org.bonitasoft.studio.swtbot.framework.projectExplorer;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.bonitasoft.studio.swtbot.framework.organization.BotOrganizationEditor;
-import org.bonitasoft.studio.ui.i18n.Messages;
+import org.kireibpm.studio.ui.i18n.Messages;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;

@@ -9,9 +9,9 @@
 package org.bonitasoft.studio.rest.api.extension.ui.wizard;
 
 import static com.google.common.collect.Sets.newHashSet;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
-import org.bonitasoft.studio.common.NamingUtils;
+import org.kireibpm.studio.common.NamingUtils;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.maven.model.RestAPIExtensionArchetypeConfiguration;
 import org.bonitasoft.studio.maven.ui.WidgetFactory;
@@ -60,7 +60,7 @@ public class NewRestAPIProjectURLParametersPage extends WizardPage {
 
         final DataBindingContext context = new DataBindingContext();
 
-        final Label description = widgetFactory.newLabel(mainComposite, Messages.bind(Messages.urlParametersDesciption,org.bonitasoft.studio.common.Messages.bonitaName), SWT.WRAP);
+        final Label description = widgetFactory.newLabel(mainComposite, Messages.bind(Messages.urlParametersDesciption,org.kireibpm.studio.common.Messages.bonitaName), SWT.WRAP);
         description.setLayoutData(GridDataFactory.fillDefaults().grab(true, false).indent(15, 5).hint(WIDTH_HINT, SWT.DEFAULT).span(2, 1).create());
 
         final Composite buttonComposite = new Composite(mainComposite, SWT.NONE);

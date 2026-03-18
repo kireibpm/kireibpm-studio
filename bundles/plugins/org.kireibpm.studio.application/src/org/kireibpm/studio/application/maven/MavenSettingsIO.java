@@ -25,7 +25,7 @@ import org.apache.maven.settings.Settings;
 import org.apache.maven.settings.io.jdom.SettingsJDOMWriter;
 import org.kireibpm.studio.application.ApplicationPlugin;
 import org.kireibpm.studio.application.validator.MavenSettingsValidator;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.codehaus.plexus.util.WriterFactory;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.MultiStatus;

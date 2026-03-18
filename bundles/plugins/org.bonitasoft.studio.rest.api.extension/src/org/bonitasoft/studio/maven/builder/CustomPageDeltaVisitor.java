@@ -10,7 +10,7 @@ package org.bonitasoft.studio.maven.builder;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.RestAPIExtensionNature;
+import org.kireibpm.studio.common.RestAPIExtensionNature;
 import org.bonitasoft.studio.maven.builder.validator.AbstractCustomPageValidator;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IFolder;

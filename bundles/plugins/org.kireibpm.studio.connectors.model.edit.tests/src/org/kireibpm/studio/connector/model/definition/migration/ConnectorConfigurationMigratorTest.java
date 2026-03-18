@@ -36,7 +36,7 @@ import org.bonitasoft.bpm.model.expression.Operation;
 import org.bonitasoft.bpm.model.expression.assertions.ExpressionAssert;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.junit.Before;

@@ -16,10 +16,10 @@ import java.util.List;
 import java.util.Optional;
 import java.util.zip.ZipException;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.importer.bos.handler.SwitchRepositoryStrategy;
 import org.kireibpm.studio.importer.bos.model.BosArchive;
 import org.kireibpm.studio.importer.bos.model.DefaultBosArchiveEntryHandler;

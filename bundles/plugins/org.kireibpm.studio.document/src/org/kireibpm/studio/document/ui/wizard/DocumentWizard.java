@@ -18,10 +18,10 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.document.DocumentPlugin;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.refactoring.RefactorDocumentOperation;

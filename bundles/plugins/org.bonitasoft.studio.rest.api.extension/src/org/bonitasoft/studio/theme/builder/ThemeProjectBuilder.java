@@ -11,7 +11,7 @@ package org.bonitasoft.studio.theme.builder;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.builder.CustomPageProjectBuilder;
 import org.bonitasoft.studio.maven.builder.validator.AbstractCustomPageValidator;

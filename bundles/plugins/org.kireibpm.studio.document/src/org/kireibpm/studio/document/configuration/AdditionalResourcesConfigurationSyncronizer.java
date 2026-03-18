@@ -16,8 +16,8 @@ package org.kireibpm.studio.document.configuration;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.extension.IConfigurationSynchronizer;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.extension.IConfigurationSynchronizer;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.configuration.ConfigurationPackage;

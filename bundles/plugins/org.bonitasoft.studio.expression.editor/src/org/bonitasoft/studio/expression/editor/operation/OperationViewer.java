@@ -14,13 +14,13 @@
  */
 package org.bonitasoft.studio.expression.editor.operation;
 
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionValidator;
@@ -499,7 +499,7 @@ public class OperationViewer extends Composite implements IBonitaVariableContext
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -508,7 +508,7 @@ public class OperationViewer extends Composite implements IBonitaVariableContext
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

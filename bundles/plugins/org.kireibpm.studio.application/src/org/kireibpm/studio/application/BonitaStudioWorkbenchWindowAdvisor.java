@@ -15,9 +15,9 @@
 package org.kireibpm.studio.application;
 
 import org.kireibpm.studio.application.views.CustomObjectActionContributorManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.common.ui.perspectives.AutomaticSwitchPerspectivePartListener;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.perspectives.AutomaticSwitchPerspectivePartListener;
 import org.eclipse.e4.ui.model.application.ui.basic.MWindow;
 import org.eclipse.e4.ui.workbench.modeling.EPartService;
 import org.eclipse.swt.dnd.FileTransfer;

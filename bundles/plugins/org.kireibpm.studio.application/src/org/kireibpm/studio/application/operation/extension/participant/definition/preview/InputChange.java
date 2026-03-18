@@ -16,7 +16,7 @@ package org.kireibpm.studio.application.operation.extension.participant.definiti
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
+import org.kireibpm.studio.common.repository.extension.update.preview.ChangePreview;
 import org.kireibpm.studio.connector.model.definition.migration.model.DefinitionInputChange;
 import org.kireibpm.studio.connector.model.definition.migration.model.NewInputChange;
 import org.kireibpm.studio.connector.model.definition.migration.model.RemovedInputChange;

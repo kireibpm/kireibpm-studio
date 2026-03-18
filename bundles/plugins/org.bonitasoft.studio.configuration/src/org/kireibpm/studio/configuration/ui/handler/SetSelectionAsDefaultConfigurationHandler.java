@@ -8,10 +8,10 @@
  *******************************************************************************/
 package org.kireibpm.studio.configuration.ui.handler;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.kireibpm.studio.configuration.repository.EnvironmentFileStore;

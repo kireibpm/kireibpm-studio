@@ -18,8 +18,8 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.ui.widgets.MagicComposite;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.ui.widgets.MagicComposite;
 import org.bonitasoft.studio.expression.editor.autocompletion.IExpressionProposalLabelProvider;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionColumnLabelProvider;
@@ -1205,7 +1205,7 @@ public class ExpressionCollectionViewer implements IBonitaVariableContext {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -1214,7 +1214,7 @@ public class ExpressionCollectionViewer implements IBonitaVariableContext {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

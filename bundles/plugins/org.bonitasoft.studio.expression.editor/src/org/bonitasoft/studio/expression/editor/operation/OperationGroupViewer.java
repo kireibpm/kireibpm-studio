@@ -19,8 +19,8 @@ import java.util.List;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.ui.properties.BusyFormHandler;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.ui.properties.BusyFormHandler;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;

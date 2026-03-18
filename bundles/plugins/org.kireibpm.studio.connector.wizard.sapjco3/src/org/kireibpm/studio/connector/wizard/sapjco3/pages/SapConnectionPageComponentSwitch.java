@@ -2,7 +2,7 @@ package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Array;
 import org.bonitasoft.bpm.connector.model.definition.Select;
 import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurationSupport;

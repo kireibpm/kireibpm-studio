@@ -15,7 +15,7 @@
 
 package org.kireibpm.studio.application.views;
 
-import org.bonitasoft.studio.common.gmf.tools.tree.BonitaTreeViewer;
+import org.kireibpm.studio.common.gmf.tools.tree.BonitaTreeViewer;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.transaction.util.TransactionUtil;

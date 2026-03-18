@@ -19,7 +19,7 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 import org.kireibpm.engine.api.PageAPI;
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.i18n.Messages;

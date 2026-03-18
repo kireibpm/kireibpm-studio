@@ -10,7 +10,7 @@ import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.process.ActorFilter;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.configuration.CustomConnectorDefinitionInput;

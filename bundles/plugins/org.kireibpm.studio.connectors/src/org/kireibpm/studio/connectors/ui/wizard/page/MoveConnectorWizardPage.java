@@ -15,7 +15,7 @@
 
 package org.kireibpm.studio.connectors.ui.wizard.page;
 
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.multiValidator;
 
 import java.util.Objects;
 
@@ -24,8 +24,8 @@ import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.ConnectableElement;
 import org.bonitasoft.bpm.model.process.Element;
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.studio.common.databinding.validator.MultiValidator;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.databinding.validator.MultiValidator;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;

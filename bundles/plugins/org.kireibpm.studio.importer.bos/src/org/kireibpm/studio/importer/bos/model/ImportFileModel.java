@@ -1,6 +1,6 @@
 package org.kireibpm.studio.importer.bos.model;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ConflictStatus;
 
 public class ImportFileModel extends AbstractFileModel {
 

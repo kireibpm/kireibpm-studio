@@ -14,12 +14,12 @@
  */
 package org.bonitasoft.studio.engine.operation;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.preferences.OrganizationPreferenceConstants;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.preferences.OrganizationPreferenceConstants;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;

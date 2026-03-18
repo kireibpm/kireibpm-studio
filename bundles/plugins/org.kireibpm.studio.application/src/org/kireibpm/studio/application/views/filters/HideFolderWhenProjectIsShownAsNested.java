@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.application.views.filters;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.eclipse.jface.viewers.Viewer;
 
 public class HideFolderWhenProjectIsShownAsNested

@@ -17,9 +17,9 @@
  */
 package org.bonitasoft.studio.properties.sections.appearance;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.MessageFlow;
 import org.bonitasoft.bpm.model.process.SequenceFlow;
@@ -250,7 +250,7 @@ public class AutomaticOrManualTransitionContribution implements IExtensibleGridP
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
      */
     @Override
     public void dispose() {

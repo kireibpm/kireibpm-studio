@@ -25,12 +25,12 @@ import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.databinding.validator.EmptyInputValidator;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.common.ui.jface.ValidationDialog;
+import org.kireibpm.studio.common.databinding.validator.EmptyInputValidator;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.jface.ValidationDialog;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.bonitasoft.studio.engine.i18n.Messages;

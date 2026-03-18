@@ -18,9 +18,9 @@
 package org.kireibpm.studio.connectors.ui.wizard.page;
 
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

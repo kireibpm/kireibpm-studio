@@ -17,11 +17,11 @@ package org.bonitasoft.studio.data.ui.wizard;
 import java.util.Collections;
 import java.util.Date;
 
-import org.bonitasoft.studio.common.DataTypeLabels;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.CustomWizardDialog;
+import org.kireibpm.studio.common.DataTypeLabels;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
 import org.bonitasoft.studio.data.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.IDataProposalListener;
 import org.bonitasoft.bpm.model.process.AbstractProcess;

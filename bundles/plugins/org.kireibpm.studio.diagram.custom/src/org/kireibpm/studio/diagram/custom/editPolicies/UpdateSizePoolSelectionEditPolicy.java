@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.kireibpm.studio.diagram.custom.commands.UpdatePoolSizeCommand;
 import org.kireibpm.studio.diagram.custom.parts.CustomMainProcessEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;

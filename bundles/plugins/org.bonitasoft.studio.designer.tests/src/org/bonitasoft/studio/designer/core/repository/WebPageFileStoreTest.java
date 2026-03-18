@@ -21,9 +21,9 @@ import static org.mockito.Mockito.verify;
 
 import java.net.URL;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.junit.Before;

@@ -20,8 +20,8 @@ import java.io.IOException;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 

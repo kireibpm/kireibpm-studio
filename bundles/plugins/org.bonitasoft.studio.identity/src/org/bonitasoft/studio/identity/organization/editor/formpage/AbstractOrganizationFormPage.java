@@ -18,8 +18,8 @@ import java.io.IOException;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.editor.OrganizationEditor;
 import org.bonitasoft.studio.identity.organization.editor.contribution.DeployContributionItem;

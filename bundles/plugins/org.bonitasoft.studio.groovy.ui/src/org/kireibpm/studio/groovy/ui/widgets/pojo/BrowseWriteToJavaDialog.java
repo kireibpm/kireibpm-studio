@@ -17,9 +17,9 @@
  */
 package org.kireibpm.studio.groovy.ui.widgets.pojo;
 
-import org.bonitasoft.studio.common.BonitaConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.BonitaConstants;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.groovy.GroovyUtil;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.eclipse.jdt.core.IJavaElement;

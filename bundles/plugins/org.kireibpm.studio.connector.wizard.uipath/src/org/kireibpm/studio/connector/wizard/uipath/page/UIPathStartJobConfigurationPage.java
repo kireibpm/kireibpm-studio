@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Objects;
 
 import org.bonitasoft.bpm.connector.model.definition.Text;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionNatureProvider;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;

@@ -11,7 +11,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.ui.ide,
  org.eclipse.jdt.core,
  org.bonitasoft.studio.properties,
- org.bonitasoft.studio.common,
+ org.kireibpm.studio.common,
  org.bonitasoft.studio.pics,
  org.bonitasoft.bpm.model,
  org.eclipse.ui.forms,
@@ -25,7 +25,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.datatools.modelbase.sql,
  org.eclipse.datatools.sqltools.parsers.sql.lexer,
  org.kireibpm.studio.connectors,
- org.bonitasoft.studio.common.repository,
+ org.kireibpm.studio.common.repository,
  org.bonitasoft.studio.engine,
  org.kireibpm.studio.datatools,
  org.bonitasoft.bpm.connector.model,
@@ -40,7 +40,7 @@ Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.datatools.sqltools.sqlbuilder,
  org.eclipse.datatools.connectivity,
  org.eclipse.datatools.modelbase.sql.query,
- org.bonitasoft.studio.common.ui
+ org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.bonitasoft.studio.sqlbuilder.ex,org.bonitasoft.stu

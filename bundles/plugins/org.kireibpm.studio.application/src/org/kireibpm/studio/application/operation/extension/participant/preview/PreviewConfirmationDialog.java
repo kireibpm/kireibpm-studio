@@ -15,9 +15,9 @@
 package org.kireibpm.studio.application.operation.extension.participant.preview;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewResult;
+import org.kireibpm.studio.common.repository.extension.update.preview.ChangePreview;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewMessageProvider;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewResult;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.UIPlugin;

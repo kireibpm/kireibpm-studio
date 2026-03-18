@@ -17,7 +17,7 @@ package org.bonitasoft.studio.refactoring.core;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.Messages;
+import org.kireibpm.studio.common.Messages;
 import org.bonitasoft.studio.refactoring.core.script.ScriptContainer;
 import org.bonitasoft.studio.refactoring.ui.BonitaCompareEditorInput;
 import org.eclipse.compare.CompareConfiguration;

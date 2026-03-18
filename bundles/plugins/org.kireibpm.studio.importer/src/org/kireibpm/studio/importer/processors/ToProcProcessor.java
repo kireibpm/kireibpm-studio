@@ -19,7 +19,7 @@ import java.net.URL;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.importer.handler.DefaultImportStatusDialogHandler;
 import org.kireibpm.studio.importer.handler.ImportStatusDialogHandler;
 import org.kireibpm.studio.ui.dialog.SkippableProgressMonitorJobsDialog;

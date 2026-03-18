@@ -17,8 +17,8 @@ package org.bonitasoft.studio.swtbot.framework;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.finder.waits.Conditions;
 import org.eclipse.swtbot.swt.finder.SWTBot;
@@ -32,7 +32,7 @@ import org.junit.Assert;
  */
 public class SWTBotConnectorTestUtil {
 
-    private static final String TEST_COMMAND = "org.bonitasoft.studio.connectors.testConnector";
+    private static final String TEST_COMMAND = "org.kireibpm.studio.connectors.testConnector";
 
     private static SWTBotTreeItem categoryItem;
     private static List<String> nodes;

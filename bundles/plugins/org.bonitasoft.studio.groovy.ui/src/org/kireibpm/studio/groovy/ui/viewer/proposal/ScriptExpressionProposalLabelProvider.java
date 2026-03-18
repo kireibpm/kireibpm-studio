@@ -8,7 +8,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 import org.bonitasoft.studio.businessobject.editor.editor.ui.styler.AttributeTypeStyler;
-import org.bonitasoft.studio.common.NamingUtils;
+import org.kireibpm.studio.common.NamingUtils;
 import org.kireibpm.studio.groovy.ui.viewer.proposal.model.Category;
 import org.kireibpm.studio.groovy.ui.viewer.proposal.model.ScriptProposal;
 import org.kireibpm.studio.ui.ColorConstants;

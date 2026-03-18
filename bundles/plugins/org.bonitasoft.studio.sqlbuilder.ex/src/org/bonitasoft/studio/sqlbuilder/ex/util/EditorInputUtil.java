@@ -20,7 +20,7 @@ package org.bonitasoft.studio.sqlbuilder.ex.util;
 import java.io.IOException;
 import java.io.InputStream;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.datatools.sqltools.editor.core.connection.ISQLEditorConnectionInfo;

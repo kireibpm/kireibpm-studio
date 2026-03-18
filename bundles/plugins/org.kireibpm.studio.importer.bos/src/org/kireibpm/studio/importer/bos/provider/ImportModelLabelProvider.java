@@ -8,9 +8,9 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.importer.bos.BosArchiveImporterPlugin;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.model.AbstractFileModel;

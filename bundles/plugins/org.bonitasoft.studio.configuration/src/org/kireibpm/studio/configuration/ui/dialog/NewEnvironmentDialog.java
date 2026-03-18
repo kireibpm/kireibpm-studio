@@ -2,8 +2,8 @@ package org.kireibpm.studio.configuration.ui.dialog;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.i18n.Messages;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.kireibpm.studio.ui.widget.ComboWidget;

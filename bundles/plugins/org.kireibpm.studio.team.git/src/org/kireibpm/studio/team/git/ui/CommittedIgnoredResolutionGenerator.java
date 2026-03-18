@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.team.git.ui;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.kireibpm.studio.team.git.validation.RepositoryValidator;
 import org.eclipse.core.resources.IMarker;

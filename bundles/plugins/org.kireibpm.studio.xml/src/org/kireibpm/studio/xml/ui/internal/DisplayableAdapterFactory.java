@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.xml.ui.internal;
 
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.xml.Messages;

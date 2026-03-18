@@ -21,8 +21,8 @@ package org.kireibpm.studio.diagram.custom.editPolicies;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.Pair;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
+import org.kireibpm.studio.common.Pair;
+import org.kireibpm.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
 import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
 import org.bonitasoft.bpm.model.process.BoundaryTimerEvent;
 import org.bonitasoft.bpm.model.process.NonInterruptingBoundaryTimerEvent;

@@ -8,15 +8,15 @@
  *******************************************************************************/
 package org.bonitasoft.studio.rest.api.extension.ui.wizard;
 
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.forbiddenCharactersValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.forbiddenCharactersValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.multiValidator;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.Set;
 
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.maven.model.RestAPIExtensionArchetypeConfiguration;

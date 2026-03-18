@@ -18,9 +18,9 @@ import java.util.List;
 
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
 import org.eclipse.e4.core.di.annotations.Creatable;
 
 @Creatable

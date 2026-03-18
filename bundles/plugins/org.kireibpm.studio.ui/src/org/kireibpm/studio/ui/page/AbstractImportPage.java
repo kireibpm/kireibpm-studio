@@ -19,7 +19,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.ui.UIPlugin;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.kireibpm.studio.ui.databinding.UpdateValueStrategyFactory;

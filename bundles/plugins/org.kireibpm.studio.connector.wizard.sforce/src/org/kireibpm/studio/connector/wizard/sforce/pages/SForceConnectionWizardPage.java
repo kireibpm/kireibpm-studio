@@ -18,8 +18,8 @@ package org.kireibpm.studio.connector.wizard.sforce.pages;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.bpm.connector.model.definition.Component;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;

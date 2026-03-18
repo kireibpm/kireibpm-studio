@@ -13,7 +13,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.Map;
 
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.junit.Test;
 

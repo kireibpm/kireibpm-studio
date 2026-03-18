@@ -19,10 +19,10 @@ import java.util.List;
 import java.util.Optional;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.eclipse.core.resources.IResource;

@@ -20,8 +20,8 @@ package org.kireibpm.studio.diagram.custom.editPolicies;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.kireibpm.studio.diagram.custom.commands.UpdatePoolSizeCommand;
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomMainProcessEditPart;

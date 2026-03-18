@@ -20,11 +20,11 @@ import java.lang.reflect.InvocationTargetException;
 import java.net.URL;
 import java.text.MessageFormat;
 
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.team.GitProject;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.ui.jface.databinding.StatusToMarkerSeverity;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.team.GitProject;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.ui.jface.databinding.StatusToMarkerSeverity;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.eclipse.core.resources.IMarker;
 import org.eclipse.core.resources.IResource;
@@ -184,7 +184,7 @@ public class RepositoryValidator implements IRunnableWithStatus {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.core.IRunnableWithStatus#getStatus()
+     * @see org.kireibpm.studio.common.core.IRunnableWithStatus#getStatus()
      */
     @Override
     public IStatus getStatus() {

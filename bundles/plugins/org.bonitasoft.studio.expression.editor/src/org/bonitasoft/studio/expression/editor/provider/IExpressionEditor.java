@@ -18,7 +18,7 @@ package org.bonitasoft.studio.expression.editor.provider;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.IBonitaVariableContext;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.core.databinding.observable.IObservable;

@@ -22,7 +22,7 @@ import static org.mockito.Mockito.spy;
 import java.net.URL;
 import java.net.URLEncoder;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.junit.Before;

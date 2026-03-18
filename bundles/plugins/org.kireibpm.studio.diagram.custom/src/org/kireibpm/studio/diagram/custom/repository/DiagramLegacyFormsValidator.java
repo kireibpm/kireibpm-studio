@@ -20,7 +20,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 import java.util.Scanner;
 
-import org.bonitasoft.studio.common.emf.tools.EMFResourceUtil;
+import org.kireibpm.studio.common.emf.tools.EMFResourceUtil;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.eclipse.core.databinding.validation.IValidator;

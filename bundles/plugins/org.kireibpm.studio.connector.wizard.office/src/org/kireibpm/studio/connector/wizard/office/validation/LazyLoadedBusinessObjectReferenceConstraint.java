@@ -14,11 +14,11 @@
  */
 package org.kireibpm.studio.connector.wizard.office.validation;
 
-import static org.bonitasoft.studio.common.predicate.ConnectorParameterPredicates.withInputName;
+import static org.kireibpm.studio.common.predicate.ConnectorParameterPredicates.withInputName;
 
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.common.databinding.validator.TypedValidator;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.databinding.validator.TypedValidator;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.AbstractExpression;

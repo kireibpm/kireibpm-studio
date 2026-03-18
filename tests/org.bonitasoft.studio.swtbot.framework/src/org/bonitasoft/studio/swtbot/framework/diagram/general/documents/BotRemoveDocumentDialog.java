@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.swtbot.framework.diagram.general.documents;
 
-import org.bonitasoft.studio.common.Messages;
+import org.kireibpm.studio.common.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 

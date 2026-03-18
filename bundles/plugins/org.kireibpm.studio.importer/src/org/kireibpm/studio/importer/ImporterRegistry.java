@@ -17,8 +17,8 @@ package org.kireibpm.studio.importer;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.importer.processors.ToProcProcessor;
 import org.eclipse.core.runtime.IConfigurationElement;
 

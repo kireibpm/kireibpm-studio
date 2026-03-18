@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.ui.control.model.dependency;
 
-import org.bonitasoft.studio.common.repository.Messages;
+import org.kireibpm.studio.common.repository.Messages;
 
 public enum ArtifactType {
 

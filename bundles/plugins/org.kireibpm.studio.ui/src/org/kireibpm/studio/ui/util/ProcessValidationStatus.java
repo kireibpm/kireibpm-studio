@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.ui.util;
 
-import org.bonitasoft.studio.common.repository.Messages;
+import org.kireibpm.studio.common.repository.Messages;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.eclipse.core.runtime.IStatus;

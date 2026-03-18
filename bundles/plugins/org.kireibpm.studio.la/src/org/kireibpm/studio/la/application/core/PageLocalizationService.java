@@ -15,7 +15,7 @@ import java.util.Map;
 import java.util.Objects;
 
 import org.apache.http.HttpException;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.bonitasoft.studio.engine.http.HttpRequest;
 

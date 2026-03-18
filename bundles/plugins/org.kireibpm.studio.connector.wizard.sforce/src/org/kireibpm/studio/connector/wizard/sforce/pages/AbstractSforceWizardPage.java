@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.connector.wizard.sforce.pages;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.connector.model.definition.wizard.GeneratedConnectorWizardPage;
 import org.kireibpm.studio.connector.wizard.sforce.tooling.SalesforceTool;
 

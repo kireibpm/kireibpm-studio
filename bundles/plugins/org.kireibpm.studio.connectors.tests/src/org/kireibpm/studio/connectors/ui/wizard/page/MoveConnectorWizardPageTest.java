@@ -20,7 +20,7 @@ import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.common.databinding.validator.MultiValidator;
+import org.kireibpm.studio.common.databinding.validator.MultiValidator;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.Task;

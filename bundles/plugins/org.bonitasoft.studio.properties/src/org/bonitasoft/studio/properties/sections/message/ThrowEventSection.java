@@ -17,10 +17,10 @@
  */
 package org.bonitasoft.studio.properties.sections.message;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.jface.EMFListFeatureTreeContentProvider;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.bpm.model.process.ConnectableElement;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Message;

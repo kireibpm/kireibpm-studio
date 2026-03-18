@@ -17,8 +17,8 @@ package org.kireibpm.studio.team.git.ui;
 import java.io.IOException;
 import java.net.URL;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.team.GitProject;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.team.GitProject;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.kireibpm.studio.team.git.validation.RepositoryValidator;
 import org.eclipse.core.resources.IMarker;

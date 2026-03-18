@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.document.ui;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.dialog.AdditionalResourceWizardDialog;
 import org.kireibpm.studio.document.ui.styler.AdditionalResourceStyler;

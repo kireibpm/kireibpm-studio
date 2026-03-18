@@ -18,7 +18,7 @@ import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateVal
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
+import org.kireibpm.studio.common.ui.jface.databinding.DialogSupport;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionLabelProvider;
 import org.bonitasoft.bpm.model.expression.Expression;

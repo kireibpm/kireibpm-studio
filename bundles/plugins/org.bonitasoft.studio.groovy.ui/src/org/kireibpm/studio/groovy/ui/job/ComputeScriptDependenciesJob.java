@@ -25,7 +25,7 @@ import java.util.Set;
 
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;

@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.studio.data.ui.property.section;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.JavaObjectData;
 import org.eclipse.core.databinding.observable.map.IObservableMap;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.diagram.custom.editPolicies.command;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.runtime.IAdaptable;

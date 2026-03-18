@@ -17,9 +17,9 @@
 package org.kireibpm.studio.connector.model.definition.wizard;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
@@ -203,7 +203,7 @@ public abstract class AbstractConnectorConfigurationWizardPage extends WizardPag
 
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+	 * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
 	 */
 	@Override
 	public boolean isOverViewContext() {
@@ -211,7 +211,7 @@ public abstract class AbstractConnectorConfigurationWizardPage extends WizardPag
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+	 * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
 	 */
 	@Override
 	public void setIsOverviewContext(final boolean isOverviewContext) {

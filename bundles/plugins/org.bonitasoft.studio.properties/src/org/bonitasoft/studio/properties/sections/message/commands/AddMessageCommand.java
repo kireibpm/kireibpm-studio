@@ -15,7 +15,7 @@
 
 package org.bonitasoft.studio.properties.sections.message.commands;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.AbstractCatchMessageEvent;
 import org.bonitasoft.bpm.model.process.Message;

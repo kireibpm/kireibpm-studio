@@ -17,9 +17,9 @@ package org.kireibpm.studio.application.actions;
 import java.io.File;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.BOSWebServerManager;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
@@ -90,7 +90,7 @@ public class OpenEngineLogCommand extends AbstractHandler implements IHandler {
     protected void showWarningMessage(final File localFile) {
         MessageDialog.openWarning(Display.getDefault().getActiveShell(), Messages.failedToOpenLogTitle,
                 NLS.bind(Messages.failedToOpenLogMessage, localFile.getAbsolutePath(),
-                        org.bonitasoft.studio.common.Messages.bonitaStudioModuleName));
+                        org.kireibpm.studio.common.Messages.bonitaStudioModuleName));
     }
     
     @Override

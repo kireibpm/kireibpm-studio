@@ -20,8 +20,8 @@ package org.kireibpm.studio.diagram.custom.figures;
 import java.beans.PropertyChangeEvent;
 import java.beans.PropertyChangeListener;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.figures.DecoratorSVGFigure;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.figures.DecoratorSVGFigure;
 import org.eclipse.draw2d.Cursors;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.Locator;

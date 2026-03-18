@@ -18,7 +18,7 @@ package org.bonitasoft.studio.refactoring.core.emf;
 
 import java.lang.reflect.Field;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.databinding.observable.IObserving;
 import org.eclipse.core.databinding.observable.masterdetail.IObservableFactory;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

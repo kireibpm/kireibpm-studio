@@ -16,7 +16,7 @@ package org.bonitasoft.studio.designer.core.repository;
 
 import static java.util.function.Predicate.not;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.eclipse.core.resources.IFolder;
 
 /**

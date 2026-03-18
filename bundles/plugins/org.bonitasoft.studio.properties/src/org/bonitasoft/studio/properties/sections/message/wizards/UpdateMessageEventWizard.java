@@ -15,7 +15,7 @@
 
 package org.bonitasoft.studio.properties.sections.message.wizards;
 
-import org.bonitasoft.studio.common.emf.tools.EMFModelUpdater;
+import org.kireibpm.studio.common.emf.tools.EMFModelUpdater;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Message;
 import org.bonitasoft.bpm.model.process.ProcessFactory;

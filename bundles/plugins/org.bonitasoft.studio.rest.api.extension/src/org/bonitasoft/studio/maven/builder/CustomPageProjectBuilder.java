@@ -12,8 +12,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.RestAPIExtensionNature;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.RestAPIExtensionNature;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.maven.builder.validator.AbstractCustomPageValidator;
 import org.bonitasoft.studio.maven.builder.validator.PagePropertyFileValidator;
 import org.eclipse.core.resources.IProject;

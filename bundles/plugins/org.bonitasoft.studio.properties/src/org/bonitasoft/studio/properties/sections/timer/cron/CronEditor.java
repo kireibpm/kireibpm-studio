@@ -20,8 +20,8 @@ import java.text.Format;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.UpdateValueStrategy;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.la.extension;
 
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewMessageProvider;
 import org.kireibpm.studio.la.i18n.Messages;
 
 public class ApplicationPreviewMessageProvider implements PreviewMessageProvider {

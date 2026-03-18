@@ -26,7 +26,7 @@ import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.junit.Test;
 
 public class ApplicationRepositoryStoreTest {

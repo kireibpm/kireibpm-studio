@@ -27,7 +27,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.kireibpm.studio.importer.bos.BosArchiveImporterPlugin;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.wizard.URLTempPath;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.views.filters;
 
-import org.bonitasoft.studio.common.repository.BonitaProjectNature;
+import org.kireibpm.studio.common.repository.BonitaProjectNature;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.jdt.core.IJavaProject;

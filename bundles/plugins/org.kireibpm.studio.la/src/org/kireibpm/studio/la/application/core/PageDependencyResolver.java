@@ -13,7 +13,7 @@ import java.util.stream.Stream;
 
 import org.bonitasoft.bonita2bar.form.FormBuilder;
 import org.kireibpm.engine.api.PageAPI;
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.bar.RestFormBuilder;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;

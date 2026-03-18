@@ -17,9 +17,9 @@ package org.bonitasoft.studio.expression.editor.provider;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.expression.editor.ExpressionEditorPlugin;
 import org.bonitasoft.studio.expression.editor.filter.ExpressionReturnTypeFilter;
 import org.bonitasoft.bpm.model.expression.Expression;
@@ -114,7 +114,7 @@ public abstract class SelectionAwareExpressionEditor implements IExpressionEdito
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -123,7 +123,7 @@ public abstract class SelectionAwareExpressionEditor implements IExpressionEdito
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

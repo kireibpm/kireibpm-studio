@@ -18,9 +18,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.bonitasoft.bpm.model.process.AbstractCatchMessageEvent;

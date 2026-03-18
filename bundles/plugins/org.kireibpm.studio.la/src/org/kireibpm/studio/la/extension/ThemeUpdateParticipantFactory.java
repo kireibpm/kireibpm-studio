@@ -19,10 +19,10 @@ import java.util.List;
 import jakarta.annotation.PostConstruct;
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
 
 public class ThemeUpdateParticipantFactory implements ExtensionUpdateParticipantFactory {
 

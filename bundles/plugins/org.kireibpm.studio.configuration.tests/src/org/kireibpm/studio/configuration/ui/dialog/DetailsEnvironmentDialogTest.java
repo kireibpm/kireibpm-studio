@@ -20,8 +20,8 @@ import static org.mockito.Mockito.when;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.environment.EnvironmentFactory;
 import org.kireibpm.studio.configuration.repository.EnvironmentFileStore;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;

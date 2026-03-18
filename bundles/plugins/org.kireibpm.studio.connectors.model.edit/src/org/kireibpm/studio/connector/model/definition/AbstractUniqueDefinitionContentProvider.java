@@ -22,7 +22,7 @@ import java.util.Set;
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.UnloadableConnectorDefinition;
-import org.bonitasoft.studio.common.repository.Messages;
+import org.kireibpm.studio.common.repository.Messages;
 
 /**
  * @author Romain Bioteau

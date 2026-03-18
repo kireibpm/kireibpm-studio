@@ -18,8 +18,8 @@
 
 package org.kireibpm.studio.diagram.custom.decorator;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.figures.DecoratorSVGFigure;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.figures.DecoratorSVGFigure;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ScriptTask;
 import org.eclipse.emf.ecore.EObject;

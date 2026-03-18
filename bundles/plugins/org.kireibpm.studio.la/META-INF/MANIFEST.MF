@@ -6,9 +6,9 @@ Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.la.LivingApplicationPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Require-Bundle: org.bonitasoft.studio.common.repository,
+Require-Bundle: org.kireibpm.studio.common.repository,
  org.eclipse.ui,
- org.bonitasoft.studio.common,
+ org.kireibpm.studio.common,
  org.eclipse.e4.core.di,
  org.kireibpm.studio.ui,
  org.eclipse.core.databinding,

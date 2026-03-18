@@ -2,8 +2,8 @@ package org.kireibpm.studio.importer.bos.provider;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.model.ImportAction;
-import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit;
+import org.kireibpm.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit;
 import org.kireibpm.studio.importer.bos.model.AbstractFolderModel;
 import org.kireibpm.studio.importer.bos.model.AbstractImportModel;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;

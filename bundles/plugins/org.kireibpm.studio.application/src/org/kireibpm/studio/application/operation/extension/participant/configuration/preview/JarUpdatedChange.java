@@ -23,8 +23,8 @@ import org.apache.maven.artifact.Artifact;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.operation.extension.participant.configuration.DatabaseConnectorConfigurationChange;
-import org.bonitasoft.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationChange;
-import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
+import org.kireibpm.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationChange;
+import org.kireibpm.studio.common.repository.extension.update.preview.ChangePreview;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 
 public class JarUpdatedChange

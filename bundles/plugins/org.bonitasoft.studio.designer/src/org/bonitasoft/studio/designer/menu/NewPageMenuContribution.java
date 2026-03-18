@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.designer.menu;
 
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.bonitasoft.studio.designer.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;

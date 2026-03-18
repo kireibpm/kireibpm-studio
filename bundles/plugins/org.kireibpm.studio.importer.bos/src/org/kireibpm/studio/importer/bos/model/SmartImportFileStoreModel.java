@@ -23,12 +23,12 @@ import java.util.List;
 import java.util.Objects;
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.model.ImportAction;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportable;
-import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableModel;
-import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.smartImport.ISmartImportable;
+import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableModel;
+import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.swt.widgets.Display;

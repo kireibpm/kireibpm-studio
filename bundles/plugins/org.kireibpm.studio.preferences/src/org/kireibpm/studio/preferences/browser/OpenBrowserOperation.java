@@ -17,8 +17,8 @@ package org.kireibpm.studio.preferences.browser;
 import java.net.URL;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.preferences.dialog.BonitaPreferenceDialog;
 import org.kireibpm.studio.preferences.i18n.Messages;
 import org.eclipse.jface.dialogs.MessageDialog;

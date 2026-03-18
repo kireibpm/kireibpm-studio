@@ -16,8 +16,8 @@
  */
 package org.kireibpm.studio.groovy.ui.dialog;
 
-import org.bonitasoft.studio.common.Pair;
-import org.bonitasoft.studio.common.ui.jface.BonitaStudioFontRegistry;
+import org.kireibpm.studio.common.Pair;
+import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.eclipse.jdt.core.IMember;
 import org.eclipse.jdt.core.IType;

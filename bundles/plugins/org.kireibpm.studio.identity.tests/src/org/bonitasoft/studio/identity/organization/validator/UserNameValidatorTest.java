@@ -54,11 +54,11 @@ public class UserNameValidatorTest {
     public void should_throw_error_when_user_name_is_empty() {
         IStatus status = validator.validate(null);
         StatusAssert.assertThat(status).isError();
-        assertThat(getErrorMessage(status)).isEqualTo(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.userName));
+        assertThat(getErrorMessage(status)).isEqualTo(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.userName));
 
         status = validator.validate("");
         StatusAssert.assertThat(status).isError();
-        assertThat(getErrorMessage(status)).isEqualTo(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.userName));
+        assertThat(getErrorMessage(status)).isEqualTo(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.userName));
     }
 
     @Test
@@ -70,7 +70,7 @@ public class UserNameValidatorTest {
                 + ".........................................................................");
         StatusAssert.assertThat(status).isError();
         assertThat(getErrorMessage(status))
-                .isEqualTo(Messages.bind(org.bonitasoft.studio.common.Messages.fieldIsTooLong, Messages.userName, UserNameValidator.USERNAME_MAX_LENGTH));
+                .isEqualTo(Messages.bind(org.kireibpm.studio.common.Messages.fieldIsTooLong, Messages.userName, UserNameValidator.USERNAME_MAX_LENGTH));
     }
 
     @Test

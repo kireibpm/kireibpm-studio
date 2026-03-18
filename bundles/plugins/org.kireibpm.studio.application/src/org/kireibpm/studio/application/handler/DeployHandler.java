@@ -17,12 +17,12 @@ package org.kireibpm.studio.application.handler;
 import java.util.Optional;
 
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
-import org.bonitasoft.studio.common.repository.model.IDeployable;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.repository.model.IDeployable;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.ui.dialog.SaveBeforeDeployDialog;
 import org.kireibpm.studio.ui.dialog.SaveBeforeDeployDialog.DeployStrategy;
 import org.eclipse.core.commands.AbstractHandler;

@@ -20,8 +20,8 @@ package org.bonitasoft.studio.data.ui.wizard;
 
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.DataAware;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.jface.DataAwareElementViewerFilter;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.jface.DataAwareElementViewerFilter;
 import org.bonitasoft.studio.data.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.eclipse.core.databinding.DataBindingContext;

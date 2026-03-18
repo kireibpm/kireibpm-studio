@@ -18,7 +18,7 @@
 
 package org.kireibpm.studio.importer;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.Activity2EditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivity2EditPart;

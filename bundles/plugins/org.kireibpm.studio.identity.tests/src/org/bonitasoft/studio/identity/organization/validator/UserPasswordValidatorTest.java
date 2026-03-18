@@ -30,12 +30,12 @@ public class UserPasswordValidatorTest {
         IStatus status = validator.validate(null);
         StatusAssert.assertThat(status).isError();
         assertThat(getErrorMessage(status))
-                .isEqualTo(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.password));
+                .isEqualTo(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.password));
 
         status = validator.validate("");
         StatusAssert.assertThat(status).isError();
         assertThat(getErrorMessage(status))
-                .isEqualTo(Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.password));
+                .isEqualTo(Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.password));
     }
 
     private String getErrorMessage(IStatus status) {

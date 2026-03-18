@@ -6,7 +6,7 @@ import java.util.Arrays;
 import java.util.Objects;
 
 import org.bonitasoft.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.common.Messages;
+import org.kireibpm.studio.common.Messages;
 import org.bonitasoft.studio.identity.actors.validator.ValidatorConstants;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
 import org.bonitasoft.studio.identity.organization.model.organization.OrganizationFactory;

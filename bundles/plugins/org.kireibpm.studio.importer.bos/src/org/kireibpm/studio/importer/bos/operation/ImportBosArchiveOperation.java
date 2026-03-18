@@ -35,30 +35,30 @@ import java.util.zip.ZipFile;
 import org.apache.maven.artifact.Artifact;
 import org.apache.maven.model.Dependency;
 import org.apache.maven.model.Model;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.BuildScheduler;
-import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.InputStreamSupplier;
-import org.bonitasoft.studio.common.repository.core.ProjectDependenciesStore;
-import org.bonitasoft.studio.common.repository.core.maven.DefinitionUsageOperation;
-import org.bonitasoft.studio.common.repository.core.maven.DependencyUsageOperation;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectDependenciesStore;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.repository.core.maven.MavenRepositoryRegistry;
-import org.bonitasoft.studio.common.repository.core.maven.ProjectDependenciesLookupOperation;
-import org.bonitasoft.studio.common.repository.core.maven.migration.ProjectDependenciesMigrationOperation;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.ConflictVersion;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup;
-import org.bonitasoft.studio.common.repository.core.maven.model.AppProjectConfiguration;
-import org.bonitasoft.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreChangeEvent;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreChangeEvent.EventType;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.BuildScheduler;
+import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.InputStreamSupplier;
+import org.kireibpm.studio.common.repository.core.ProjectDependenciesStore;
+import org.kireibpm.studio.common.repository.core.maven.DefinitionUsageOperation;
+import org.kireibpm.studio.common.repository.core.maven.DependencyUsageOperation;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectDependenciesStore;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.repository.core.maven.MavenRepositoryRegistry;
+import org.kireibpm.studio.common.repository.core.maven.ProjectDependenciesLookupOperation;
+import org.kireibpm.studio.common.repository.core.maven.migration.ProjectDependenciesMigrationOperation;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.ConflictVersion;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup;
+import org.kireibpm.studio.common.repository.core.maven.model.AppProjectConfiguration;
+import org.kireibpm.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
+import org.kireibpm.studio.common.repository.filestore.FileStoreChangeEvent;
+import org.kireibpm.studio.common.repository.filestore.FileStoreChangeEvent.EventType;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.store.LocalDependenciesStore;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.bonitasoft.studio.designer.core.UIDWorkspaceSynchronizer;
@@ -97,7 +97,7 @@ import org.eclipse.swt.widgets.Display;
 public class ImportBosArchiveOperation implements IRunnableWithProgress {
 
     private File archive;
-    private org.bonitasoft.studio.common.repository.model.IRepository currentRepository;
+    private org.kireibpm.studio.common.repository.model.IRepository currentRepository;
     private final boolean launchValidationafterImport;
 
     private boolean validate = true;
@@ -532,7 +532,7 @@ public class ImportBosArchiveOperation implements IRunnableWithProgress {
     }
 
     private Supplier<? extends ImportArchiveModel> parseArchive(final File archive,
-            org.bonitasoft.studio.common.repository.model.IRepository repository,
+            org.kireibpm.studio.common.repository.model.IRepository repository,
             final IProgressMonitor monitor) {
         return () -> {
             final ParseBosArchiveOperation parseBosArchiveOperation = newParseBosOperation(archive, repository);
@@ -546,7 +546,7 @@ public class ImportBosArchiveOperation implements IRunnableWithProgress {
     }
 
     protected ParseBosArchiveOperation newParseBosOperation(final File archive,
-            org.bonitasoft.studio.common.repository.model.IRepository repository) {
+            org.kireibpm.studio.common.repository.model.IRepository repository) {
         return new ParseBosArchiveOperation(archive, repository);
     }
 
@@ -589,13 +589,13 @@ public class ImportBosArchiveOperation implements IRunnableWithProgress {
         return validators;
     }
 
-    public void setCurrentRepository(org.bonitasoft.studio.common.repository.model.IRepository currentRepository) {
+    public void setCurrentRepository(org.kireibpm.studio.common.repository.model.IRepository currentRepository) {
         this.currentRepository = currentRepository;
     }
 
     @Deprecated
     public void setCurrentRepository(
-            Optional<org.bonitasoft.studio.common.repository.model.IRepository> currentRepository) {
+            Optional<org.kireibpm.studio.common.repository.model.IRepository> currentRepository) {
         this.currentRepository = currentRepository.orElseThrow();
     }
 

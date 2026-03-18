@@ -17,7 +17,7 @@
  */
 package org.kireibpm.studio.diagram.custom.decorator;
 
-import org.bonitasoft.studio.common.figures.DecoratorSVGFigure;
+import org.kireibpm.studio.common.figures.DecoratorSVGFigure;
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.eclipse.emf.ecore.EObject;

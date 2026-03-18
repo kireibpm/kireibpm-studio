@@ -23,7 +23,7 @@ import static org.mockito.Mockito.when;
 
 import java.io.File;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.junit.Before;

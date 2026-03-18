@@ -1,7 +1,7 @@
 package org.kireibpm.studio.application.views.process;
 
 import org.kireibpm.studio.application.views.BonitaPropertiesView;
-import org.bonitasoft.studio.common.ui.views.BonitaPropertiesBrowserPage;
+import org.kireibpm.studio.common.ui.views.BonitaPropertiesBrowserPage;
 import org.kireibpm.studio.diagram.custom.part.BonitaDataPropertiesBrowserPage;
 import org.eclipse.ui.views.properties.tabbed.ITabbedPropertySheetPageContributor;
 

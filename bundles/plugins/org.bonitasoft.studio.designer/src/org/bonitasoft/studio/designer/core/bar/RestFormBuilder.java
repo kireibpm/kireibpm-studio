@@ -23,7 +23,7 @@ import java.net.http.HttpResponse.BodyHandlers;
 import jakarta.inject.Inject;
 
 import org.bonitasoft.bonita2bar.form.FormBuilder;
-import org.bonitasoft.studio.common.net.HttpClientFactory;
+import org.kireibpm.studio.common.net.HttpClientFactory;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.exception.PageIncompatibleException;
 import org.eclipse.e4.core.di.annotations.Creatable;

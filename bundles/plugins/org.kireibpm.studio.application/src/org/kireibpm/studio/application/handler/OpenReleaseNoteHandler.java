@@ -17,8 +17,8 @@ package org.kireibpm.studio.application.handler;
 import java.net.MalformedURLException;
 import java.net.URL;
 
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.e4.core.di.annotations.Execute;
 

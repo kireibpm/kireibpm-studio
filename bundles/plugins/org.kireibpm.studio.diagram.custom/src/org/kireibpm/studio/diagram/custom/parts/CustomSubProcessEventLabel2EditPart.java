@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.diagram.tools.CustomTextDirectEditManager;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEventLabel2EditPart;
 import org.eclipse.draw2d.PositionConstants;

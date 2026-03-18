@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.data.ui.property.section;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.jface.selection.EObjectAdaptableSelectionProvider;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.jface.selection.EObjectAdaptableSelectionProvider;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.e4.core.di.annotations.Creatable;

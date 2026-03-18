@@ -21,8 +21,8 @@ import java.util.Properties;
 
 import org.kireibpm.engine.api.ApiAccessType;
 import org.kireibpm.engine.util.APITypeManager;
-import org.bonitasoft.studio.common.Activator;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.Activator;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 
 /**
  * @author Romain Bioteau

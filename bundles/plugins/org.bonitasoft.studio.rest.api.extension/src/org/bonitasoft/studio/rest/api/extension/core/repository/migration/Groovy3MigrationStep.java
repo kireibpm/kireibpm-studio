@@ -27,9 +27,9 @@ import org.apache.maven.model.Exclusion;
 import org.apache.maven.model.Model;
 import org.apache.maven.model.Plugin;
 import org.apache.maven.model.PluginManagement;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.core.migration.MavenModelMigration;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.migration.MavenModelMigration;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
 import org.codehaus.plexus.util.xml.Xpp3Dom;
 
 public class Groovy3MigrationStep implements MavenModelMigration {

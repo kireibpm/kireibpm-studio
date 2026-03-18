@@ -16,7 +16,7 @@ package org.kireibpm.studio.configuration;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
 import org.eclipse.core.expressions.PropertyTester;
 import org.eclipse.core.resources.IFolder;

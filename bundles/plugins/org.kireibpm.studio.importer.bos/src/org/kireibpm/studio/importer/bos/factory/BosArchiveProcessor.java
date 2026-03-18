@@ -18,9 +18,9 @@ import java.io.File;
 import java.net.URL;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.kireibpm.studio.importer.bos.status.BosImportStatusDialogHandler;

@@ -15,8 +15,8 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.function.Function;
 
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.databinding.validator.InputLengthValidator;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.databinding.validator.InputLengthValidator;
 import org.kireibpm.studio.la.application.ui.control.model.AddApplicationMode;
 import org.kireibpm.studio.la.application.ui.editor.NavigationPageNode;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageDescriptor;

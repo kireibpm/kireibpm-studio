@@ -16,9 +16,9 @@ import java.util.stream.Collectors;
 import jakarta.inject.Named;
 
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;

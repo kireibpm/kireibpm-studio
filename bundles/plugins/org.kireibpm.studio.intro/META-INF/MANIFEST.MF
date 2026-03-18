@@ -10,16 +10,16 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.ui.intro,
  org.kireibpm.studio.application,
- org.bonitasoft.studio.common,
+ org.kireibpm.studio.common,
  org.eclipse.ui.forms,
  org.eclipse.core.resources,
- org.bonitasoft.studio.common.repository,
+ org.kireibpm.studio.common.repository,
  org.kireibpm.studio.diagram.custom,
  org.kireibpm.studio.importer,
  org.bonitasoft.studio.engine,
  org.kireibpm.studio.preferences,
  org.eclipse.e4.ui.workbench,
- org.bonitasoft.studio.common.ui
+ org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.kireibpm.studio.intro,

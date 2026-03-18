@@ -25,7 +25,7 @@ import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.junit.Test;
 
 /**

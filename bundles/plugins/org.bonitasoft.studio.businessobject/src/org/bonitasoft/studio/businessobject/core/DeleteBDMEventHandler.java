@@ -11,9 +11,9 @@ package org.bonitasoft.studio.businessobject.core;
 import jakarta.annotation.PostConstruct;
 
 import org.apache.maven.model.Dependency;
-import org.bonitasoft.studio.common.event.BdmEvents;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.maven.RemoveDependencyOperation;
+import org.kireibpm.studio.common.event.BdmEvents;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.maven.RemoveDependencyOperation;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.e4.core.services.events.IEventBroker;

@@ -20,8 +20,8 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.Pair;
-import org.bonitasoft.studio.common.ui.jface.BonitaStudioFontRegistry;
+import org.kireibpm.studio.common.Pair;
+import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.eclipse.jdt.core.IMember;
 import org.eclipse.jdt.core.IType;

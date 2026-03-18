@@ -13,7 +13,7 @@ import java.io.InputStream;
 import java.util.List;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.rest.api.extension.RestAPIExtensionActivator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

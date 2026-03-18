@@ -15,11 +15,11 @@
 
 package org.bonitasoft.studio.properties.sections.timer;
 
-import org.bonitasoft.studio.common.DateUtil;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
-import org.bonitasoft.studio.common.ui.widgets.GTKStyleHandler;
+import org.kireibpm.studio.common.DateUtil;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.AbstractTimerEvent;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;

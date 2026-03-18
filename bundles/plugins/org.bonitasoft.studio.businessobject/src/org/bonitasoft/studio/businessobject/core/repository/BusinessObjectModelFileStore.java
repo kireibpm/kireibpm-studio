@@ -44,20 +44,20 @@ import org.bonitasoft.studio.businessobject.editor.editor.BusinessDataModelEdito
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.businessobject.model.SmartImportBdmModel;
 import org.bonitasoft.studio.businessobject.ui.wizard.validator.SmartImportBdmValidator;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.event.BdmEvents;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.filestore.EditorFinder;
-import org.bonitasoft.studio.common.repository.model.DeployOptions;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportable;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.common.ui.jface.MessageDialogWithPrompt;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.event.BdmEvents;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.filestore.EditorFinder;
+import org.kireibpm.studio.common.repository.model.DeployOptions;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.model.smartImport.ISmartImportable;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IFile;
@@ -308,7 +308,7 @@ public class BusinessObjectModelFileStore extends AbstractBDMFileStore<BusinessO
             }
         }
         return ValidationStatus.error(
-                String.format(org.bonitasoft.studio.common.repository.Messages.failedToRetrieveResourceToExport,
+                String.format(org.kireibpm.studio.common.repository.Messages.failedToRetrieveResourceToExport,
                         getName()));
     }
 

@@ -17,7 +17,7 @@ package org.kireibpm.studio.validation.common.operation;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;

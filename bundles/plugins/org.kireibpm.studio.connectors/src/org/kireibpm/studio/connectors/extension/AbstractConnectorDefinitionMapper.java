@@ -27,7 +27,7 @@ import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.bpm.connector.model.definition.TextArea;
 import org.bonitasoft.bpm.connector.model.definition.WidgetComponent;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 
 /**

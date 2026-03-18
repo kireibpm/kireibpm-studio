@@ -17,7 +17,7 @@ package org.kireibpm.studio.document.ui.wizard;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.emf.tools.EMFModelUpdater;
+import org.kireibpm.studio.common.emf.tools.EMFModelUpdater;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.wizardPage.AdditionalResourceWizardPage;
 import org.bonitasoft.bpm.model.process.AdditionalResource;

@@ -20,12 +20,12 @@ import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.model.validator.ModelNamespaceValidator;
-import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidator;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.model.validator.ModelNamespaceValidator;
+import org.kireibpm.studio.common.model.validator.XMLModelCompatibilityValidator;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.eclipse.core.runtime.CoreException;
@@ -122,8 +122,8 @@ public class ActorFilterDefRepositoryStore extends AbstractDefinitionRepositoryS
         if (filename != null && filename.endsWith("." + DEF_EXT)) {
             return new XMLModelCompatibilityValidator(
                     new ModelNamespaceValidator(ModelVersion.CURRENT_CONNECTOR_DEFINITION_NAMESPACE,
-                            String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-                            String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility,
+                            String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+                            String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility,
                                     filename))).validate(inputStream);
         }
         return super.validate(filename, inputStream);

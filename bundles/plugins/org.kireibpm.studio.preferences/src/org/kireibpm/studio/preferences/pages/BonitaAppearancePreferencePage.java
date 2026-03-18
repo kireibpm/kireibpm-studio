@@ -14,11 +14,11 @@
  */
 package org.kireibpm.studio.preferences.pages;
 
-import static org.bonitasoft.studio.common.Messages.bonitaStudioModuleName;
+import static org.kireibpm.studio.common.Messages.bonitaStudioModuleName;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaCoolBarPreferenceConstant;

@@ -21,11 +21,11 @@ import java.util.stream.Collectors;
 
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
@@ -127,7 +127,7 @@ public abstract class AbstractOverviewZoomControl<T extends AbstractFileStore> e
 
     private void createAddButton(Composite toolbarComposite) {
         new DynamicButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.common.Messages.create)
+                .withLabel(org.kireibpm.studio.common.Messages.create)
                 .withImage(Pics.getImage(PicsConstants.add_simple))
                 .withHotImage(Pics.getImage(PicsConstants.add_simple_hot))
                 .withLayoutData(GridDataFactory.fillDefaults().align(SWT.END, SWT.CENTER).create())
@@ -319,7 +319,7 @@ public abstract class AbstractOverviewZoomControl<T extends AbstractFileStore> e
         createFileStoreTitleLabel(fileStore, titleComposite);
 
         new DynamicButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.common.Messages.open)
+                .withLabel(org.kireibpm.studio.common.Messages.open)
                 .withImage(Pics.getImage(PicsConstants.open32))
                 .withHotImage(Pics.getImage(PicsConstants.open32Hot))
                 .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)

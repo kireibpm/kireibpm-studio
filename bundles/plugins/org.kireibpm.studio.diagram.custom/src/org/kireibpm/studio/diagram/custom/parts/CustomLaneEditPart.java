@@ -17,7 +17,7 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomLaneItemSemanticEditPolicy;

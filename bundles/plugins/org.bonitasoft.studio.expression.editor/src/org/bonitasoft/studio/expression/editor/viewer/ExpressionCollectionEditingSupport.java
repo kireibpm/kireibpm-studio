@@ -17,7 +17,7 @@ package org.bonitasoft.studio.expression.editor.viewer;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.expression.editor.autocompletion.IExpressionProposalLabelProvider;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;

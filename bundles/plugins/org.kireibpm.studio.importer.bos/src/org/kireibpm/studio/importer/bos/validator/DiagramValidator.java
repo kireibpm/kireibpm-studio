@@ -17,9 +17,9 @@ package org.kireibpm.studio.importer.bos.validator;
 import java.lang.reflect.InvocationTargetException;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;

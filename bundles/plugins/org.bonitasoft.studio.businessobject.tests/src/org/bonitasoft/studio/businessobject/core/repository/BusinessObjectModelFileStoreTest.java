@@ -30,7 +30,7 @@ import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.kireibpm.engine.bdm.model.field.FieldType;
 import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.eclipse.core.resources.IFile;

@@ -18,10 +18,10 @@ import jakarta.inject.Inject;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.maven.model.AppProjectConfiguration;
-import org.bonitasoft.studio.common.repository.model.IJavaContainer;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.maven.model.AppProjectConfiguration;
+import org.kireibpm.studio.common.repository.model.IJavaContainer;
 import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IProject;

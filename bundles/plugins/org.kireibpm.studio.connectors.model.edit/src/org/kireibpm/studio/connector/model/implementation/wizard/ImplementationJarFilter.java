@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.connector.model.implementation.wizard;
 
-import org.bonitasoft.studio.common.NamingUtils;
+import org.kireibpm.studio.common.NamingUtils;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
 import org.eclipse.jface.viewers.Viewer;
 import org.eclipse.jface.viewers.ViewerFilter;

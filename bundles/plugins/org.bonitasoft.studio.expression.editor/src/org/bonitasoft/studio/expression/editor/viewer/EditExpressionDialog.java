@@ -22,9 +22,9 @@ import java.util.Set;
 import java.util.stream.Stream;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.EMFModelUpdater;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
+import org.kireibpm.studio.common.emf.tools.EMFModelUpdater;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.jface.databinding.DialogSupport;
 import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionEditionAdapter;

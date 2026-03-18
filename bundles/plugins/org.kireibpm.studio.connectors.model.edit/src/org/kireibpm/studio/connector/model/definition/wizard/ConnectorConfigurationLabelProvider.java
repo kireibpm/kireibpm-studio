@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.connector.model.definition.wizard;
 
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.Expression;

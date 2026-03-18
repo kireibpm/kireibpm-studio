@@ -23,7 +23,7 @@ import java.util.List;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
 import org.kireibpm.studio.connectors.ui.wizard.page.AbstractConnectorOutputWizardPage;
 import org.eclipse.core.runtime.CoreException;

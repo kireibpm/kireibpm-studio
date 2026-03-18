@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.validation.constraints.process;
 
 import static com.google.common.base.Preconditions.checkArgument;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
 
 import org.bonitasoft.bpm.model.process.MultiInstanceType;
 import org.bonitasoft.bpm.model.process.MultiInstantiable;

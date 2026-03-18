@@ -16,7 +16,7 @@ package org.kireibpm.studio.connectors.propertyTester;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.repository.ConnectorDefFileStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorImplFileStore;

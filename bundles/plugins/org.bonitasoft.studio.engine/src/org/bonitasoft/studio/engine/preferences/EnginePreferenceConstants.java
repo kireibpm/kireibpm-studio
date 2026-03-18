@@ -18,7 +18,7 @@
 
 package org.bonitasoft.studio.engine.preferences;
 
-import org.bonitasoft.studio.common.BonitaConstants;
+import org.kireibpm.studio.common.BonitaConstants;
 
 
 public class EnginePreferenceConstants {

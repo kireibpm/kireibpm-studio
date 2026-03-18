@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.theme.handler;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;

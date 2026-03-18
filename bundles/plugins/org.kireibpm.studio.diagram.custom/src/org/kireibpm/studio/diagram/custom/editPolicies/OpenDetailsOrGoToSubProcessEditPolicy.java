@@ -17,7 +17,7 @@
  */
 package org.kireibpm.studio.diagram.custom.editPolicies;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.diagram.custom.actions.OpenLatestSubprocessCommand;
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.eclipse.core.commands.ExecutionEvent;

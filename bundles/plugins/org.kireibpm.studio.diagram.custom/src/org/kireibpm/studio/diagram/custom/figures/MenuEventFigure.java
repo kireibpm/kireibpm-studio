@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.palette.ProcessPaletteLabelProvider;
+import org.kireibpm.studio.common.palette.ProcessPaletteLabelProvider;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.bonitasoft.studio.pics.Pics;
 import org.eclipse.draw2d.Figure;

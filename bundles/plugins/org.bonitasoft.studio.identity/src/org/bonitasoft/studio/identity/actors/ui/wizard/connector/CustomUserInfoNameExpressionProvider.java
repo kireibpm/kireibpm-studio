@@ -17,8 +17,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.expression.Expression;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.studio.identity.organization.model.organization.CustomUserInfoDefinition;
 import org.bonitasoft.studio.identity.organization.model.organization.CustomUserInfoDefinitions;

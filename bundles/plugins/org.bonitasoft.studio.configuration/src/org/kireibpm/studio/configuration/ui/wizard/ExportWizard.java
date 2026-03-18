@@ -20,7 +20,7 @@ import java.lang.reflect.InvocationTargetException;
 
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.i18n.Messages;
 import org.kireibpm.studio.configuration.ui.wizard.page.ExportConfigurationWizardPage;
 import org.bonitasoft.studio.pics.Pics;

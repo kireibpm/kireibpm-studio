@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.bpm.model.process.CatchLinkEvent;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ThrowLinkEvent;

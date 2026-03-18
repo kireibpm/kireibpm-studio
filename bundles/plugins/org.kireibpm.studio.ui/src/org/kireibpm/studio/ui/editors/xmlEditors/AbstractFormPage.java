@@ -17,9 +17,9 @@ package org.kireibpm.studio.ui.editors.xmlEditors;
 import java.util.Optional;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.BonitaStudioFontRegistry;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.kireibpm.studio.ui.ColorConstants;

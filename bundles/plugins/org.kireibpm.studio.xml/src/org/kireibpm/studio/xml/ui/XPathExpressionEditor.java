@@ -28,10 +28,10 @@ import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.BonitaConstants;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.DataStyledTreeLabelProvider;
-import org.bonitasoft.studio.common.ui.jface.TableColumnSorter;
+import org.kireibpm.studio.common.BonitaConstants;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.DataStyledTreeLabelProvider;
+import org.kireibpm.studio.common.ui.jface.TableColumnSorter;
 import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
@@ -541,7 +541,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -550,7 +550,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

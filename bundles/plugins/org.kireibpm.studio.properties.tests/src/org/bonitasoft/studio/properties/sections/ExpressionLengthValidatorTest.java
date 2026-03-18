@@ -16,7 +16,7 @@ package org.bonitasoft.studio.properties.sections;
 
 import org.assertj.core.api.Assertions;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.studio.properties.sections.userxp.ExpressionLengthValidator;
 import org.junit.Test;

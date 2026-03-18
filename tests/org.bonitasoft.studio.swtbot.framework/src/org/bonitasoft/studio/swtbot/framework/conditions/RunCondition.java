@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.conditions;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Status;
 import org.eclipse.swtbot.swt.finder.SWTBot;

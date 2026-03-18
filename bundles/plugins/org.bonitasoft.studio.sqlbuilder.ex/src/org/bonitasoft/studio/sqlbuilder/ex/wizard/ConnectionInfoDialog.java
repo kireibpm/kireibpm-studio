@@ -20,7 +20,7 @@ package org.bonitasoft.studio.sqlbuilder.ex.wizard;
 import java.io.File;
 import java.io.IOException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.sqlbuilder.ex.Messages;
 import org.bonitasoft.studio.sqlbuilder.ex.SQLBuilderExPlugin;
 import org.eclipse.core.databinding.DataBindingContext;

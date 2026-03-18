@@ -141,14 +141,14 @@
             adaptableType="org.kireibpm.studio.document.core.repository.DocumentFileStore"
             class="org.kireibpm.studio.document.ui.internal.DisplayableAdapterFactory">
          <adapter
-               type="org.bonitasoft.studio.common.ui.IDisplayable">
+               type="org.kireibpm.studio.common.ui.IDisplayable">
          </adapter>
       </factory>
       <factory
             adaptableType="org.kireibpm.studio.document.core.repository.DocumentRepositoryStore"
             class="org.kireibpm.studio.document.ui.internal.DisplayableAdapterFactory">
          <adapter
-               type="org.bonitasoft.studio.common.ui.IDisplayable">
+               type="org.kireibpm.studio.common.ui.IDisplayable">
          </adapter>
       </factory>
    </extension>

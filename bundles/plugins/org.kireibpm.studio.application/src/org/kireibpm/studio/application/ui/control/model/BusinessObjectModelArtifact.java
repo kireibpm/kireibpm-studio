@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.ui.control.model;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 
 public class BusinessObjectModelArtifact extends TenantArtifact {
 

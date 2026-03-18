@@ -25,9 +25,9 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.gmf.tools.EMFtoGEFCommandWrapper;
+import org.kireibpm.studio.common.diagram.tools.BonitaUnspecifiedTypeProcessCreationTool;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.gmf.tools.EMFtoGEFCommandWrapper;
 import org.kireibpm.studio.diagram.custom.figures.IEventSelectionListener;
 import org.kireibpm.studio.diagram.custom.figures.MenuEventFigure;
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;

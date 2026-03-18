@@ -180,7 +180,7 @@
       </editor>
    </extension>
    <extension
-         point="org.bonitasoft.studio.common.ui.dashboardContribution">
+         point="org.kireibpm.studio.common.ui.dashboardContribution">
       <dashboardContribution
             class="org.kireibpm.studio.la.application.ui.overview.ApplicationOverviewContribution">
       </dashboardContribution>
@@ -191,14 +191,14 @@
            adaptableType="org.kireibpm.studio.la.application.repository.ApplicationFileStore"
            class="org.kireibpm.studio.la.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
      <factory
            adaptableType="org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore"
            class="org.kireibpm.studio.la.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
    </extension>

@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.diagram.custom.wizard;
 
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 import static org.eclipse.jface.layout.GridDataFactory.swtDefaults;
 
 import org.kireibpm.studio.diagram.custom.i18n.Messages;

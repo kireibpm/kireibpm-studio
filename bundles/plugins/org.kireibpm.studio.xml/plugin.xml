@@ -52,14 +52,14 @@
            adaptableType="org.kireibpm.studio.xml.repository.XSDFileStore"
            class="org.kireibpm.studio.xml.ui.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
      <factory
            adaptableType="org.kireibpm.studio.xml.repository.XSDRepositoryStore"
            class="org.kireibpm.studio.xml.ui.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
    </extension>

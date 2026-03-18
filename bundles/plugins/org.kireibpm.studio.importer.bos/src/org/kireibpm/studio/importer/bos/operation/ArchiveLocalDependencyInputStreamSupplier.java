@@ -20,9 +20,9 @@ import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.core.InputStreamSupplier;
-import org.bonitasoft.studio.common.repository.core.LocalDependencyInputStreamSupplier;
-import org.bonitasoft.studio.common.repository.core.maven.model.GAV;
+import org.kireibpm.studio.common.repository.core.InputStreamSupplier;
+import org.kireibpm.studio.common.repository.core.LocalDependencyInputStreamSupplier;
+import org.kireibpm.studio.common.repository.core.maven.model.GAV;
 import org.kireibpm.studio.importer.bos.model.ArchiveInputStreamSupplier;
 import org.kireibpm.studio.importer.bos.model.BosArchive;
 

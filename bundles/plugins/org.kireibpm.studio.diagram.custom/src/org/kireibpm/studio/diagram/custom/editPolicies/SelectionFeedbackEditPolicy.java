@@ -19,8 +19,8 @@ import java.util.List;
 import java.util.Map;
 
 import org.bonitasoft.bpm.model.process.BoundaryEvent;
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.figures.CustomSVGFigure;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.figures.CustomSVGFigure;
 import org.eclipse.draw2d.FigureListener;
 import org.eclipse.draw2d.Graphics;
 import org.eclipse.draw2d.IFigure;

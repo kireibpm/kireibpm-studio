@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.businessobject.menu;
 
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.jface.action.ContributionItem;

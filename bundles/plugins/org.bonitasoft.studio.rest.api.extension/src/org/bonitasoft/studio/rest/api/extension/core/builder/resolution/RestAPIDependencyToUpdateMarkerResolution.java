@@ -10,7 +10,7 @@ package org.bonitasoft.studio.rest.api.extension.core.builder.resolution;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.maven.builder.validator.PomFileValidator;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.eclipse.core.resources.IFile;

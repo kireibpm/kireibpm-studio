@@ -17,8 +17,8 @@
  */
 package org.kireibpm.studio.diagram.custom.decorator;
 
-import org.bonitasoft.studio.common.figures.CustomSVGFigure;
-import org.bonitasoft.studio.common.figures.DecoratorSVGFigure;
+import org.kireibpm.studio.common.figures.CustomSVGFigure;
+import org.kireibpm.studio.common.figures.DecoratorSVGFigure;
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.emf.common.notify.Notification;

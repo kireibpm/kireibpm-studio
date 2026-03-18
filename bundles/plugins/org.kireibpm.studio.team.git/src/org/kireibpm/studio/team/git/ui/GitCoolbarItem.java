@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.team.git.ui;
 
-import org.bonitasoft.studio.common.extension.IBonitaContributionItem;
+import org.kireibpm.studio.common.extension.IBonitaContributionItem;
 import org.bonitasoft.studio.pics.Pics;
 import org.kireibpm.studio.team.git.TeamGitPlugin;
 import org.kireibpm.studio.team.git.i18n.Messages;

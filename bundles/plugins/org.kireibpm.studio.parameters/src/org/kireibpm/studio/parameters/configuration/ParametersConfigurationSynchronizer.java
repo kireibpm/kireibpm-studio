@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.parameters.configuration;
 
-import org.bonitasoft.studio.common.repository.extension.IConfigurationSynchronizer;
+import org.kireibpm.studio.common.repository.extension.IConfigurationSynchronizer;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationPackage;
 import org.bonitasoft.bpm.model.parameter.Parameter;

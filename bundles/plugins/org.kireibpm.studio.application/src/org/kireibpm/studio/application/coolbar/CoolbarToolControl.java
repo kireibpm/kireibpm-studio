@@ -20,10 +20,10 @@ import java.util.Comparator;
 import java.util.List;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.extension.IBonitaContributionItem;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.extension.IBonitaContributionItem;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.preferences.BonitaCoolBarPreferenceConstant;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.runtime.CoreException;
@@ -191,7 +191,7 @@ public class CoolbarToolControl
 
         final IConfigurationElement[] elements = BonitaStudioExtensionRegistryManager.getInstance()
                 .getConfigurationElements(
-                        "org.bonitasoft.studio.common.ui.coolbarContributionItem");
+                        "org.kireibpm.studio.common.ui.coolbarContributionItem");
         if (elements.length >= MAX_CONTRIBUTION_SIZE) {
             throw new RuntimeException("Too many coolbar contributions defined");
         }

@@ -16,7 +16,7 @@ package org.kireibpm.studio.connectors.ui.wizard;
 
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connector.model.definition.dialog.AbstractDefinitionWizardDialog;
 import org.kireibpm.studio.connector.model.definition.dialog.ITestConfigurationListener;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;

@@ -23,8 +23,8 @@ import javax.xml.bind.UnmarshalException;
 
 import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;

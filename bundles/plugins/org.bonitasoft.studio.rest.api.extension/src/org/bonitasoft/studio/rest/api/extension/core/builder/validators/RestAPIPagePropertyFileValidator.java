@@ -13,7 +13,7 @@ import java.io.InputStream;
 import java.util.Collections;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.builder.validator.PagePropertyFileValidator;
 import org.bonitasoft.studio.maven.i18n.Messages;

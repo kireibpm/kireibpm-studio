@@ -16,7 +16,7 @@ package org.bonitasoft.studio.designer.ui.property.section.control;
 
 import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
+import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.bonitasoft.studio.designer.i18n.Messages;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.databinding.DataBindingContext;

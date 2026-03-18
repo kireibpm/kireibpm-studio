@@ -16,8 +16,8 @@ package org.kireibpm.studio.importer.bos.internal;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.importer.bos.model.AbstractFileModel;
 import org.kireibpm.studio.importer.bos.model.AbstractImportModel;
 import org.kireibpm.studio.importer.bos.model.ImportFileModel;

@@ -11,8 +11,8 @@ package org.kireibpm.studio.configuration;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.configuration.environment.Environment;
 import org.kireibpm.studio.configuration.extension.IEnvironmentProvider;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;

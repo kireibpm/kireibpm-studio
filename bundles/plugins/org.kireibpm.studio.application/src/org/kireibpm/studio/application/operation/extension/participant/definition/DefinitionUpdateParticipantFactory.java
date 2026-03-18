@@ -28,11 +28,11 @@ import org.kireibpm.studio.application.operation.extension.participant.definitio
 import org.kireibpm.studio.application.operation.extension.participant.definition.delegate.ArtifactDefinitionProviderDelegate;
 import org.kireibpm.studio.application.operation.extension.participant.definition.delegate.ConnectorConfigurationCollectorDelegate;
 import org.kireibpm.studio.application.operation.extension.participant.definition.delegate.ConnectorDefinitionProviderFactoryDelegate;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
-import org.bonitasoft.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipant;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactory;
+import org.kireibpm.studio.common.repository.extension.update.participant.ExtensionUpdateParticipantFactoryRegistry;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;

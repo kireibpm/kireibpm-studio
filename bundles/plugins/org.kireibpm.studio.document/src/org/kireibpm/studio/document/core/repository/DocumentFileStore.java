@@ -16,9 +16,9 @@ package org.kireibpm.studio.document.core.repository;
 
 import java.io.InputStream;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.ui.IWorkbenchPart;
@@ -47,7 +47,7 @@ public class DocumentFileStore extends AbstractFileStore<InputStream> {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryFileStore#rename(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryFileStore#rename(java.lang.String)
      */
     @Override
     public void renameLegacy(String newName) {
@@ -75,7 +75,7 @@ public class DocumentFileStore extends AbstractFileStore<InputStream> {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#getResource()
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#getResource()
      */
     @Override
     public IFile getResource() {

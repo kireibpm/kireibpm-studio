@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.team.git.validation;
 
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.eclipse.core.runtime.IAdapterFactory;
 import org.eclipse.egit.core.GitProvider;
 

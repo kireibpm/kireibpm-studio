@@ -1,5 +1,5 @@
 package org.bonitasoft.studio.properties.filters;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.AbstractCatchMessageEvent;
 import org.bonitasoft.bpm.model.process.StartMessageEvent;
 import org.eclipse.emf.ecore.EObject;

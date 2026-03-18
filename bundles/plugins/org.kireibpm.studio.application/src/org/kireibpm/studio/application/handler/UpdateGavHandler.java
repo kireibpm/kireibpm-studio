@@ -32,14 +32,14 @@ import org.kireibpm.studio.application.ui.control.ExtensionTypeHandler;
 import org.kireibpm.studio.application.ui.control.ImportExtensionPage;
 import org.kireibpm.studio.application.ui.control.UpdateGavPage;
 import org.kireibpm.studio.application.ui.control.model.dependency.ArtifactType;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.repository.core.maven.MavenRepositoryRegistry;
-import org.bonitasoft.studio.common.repository.core.maven.RemoveDependencyOperation;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.repository.core.maven.MavenRepositoryRegistry;
+import org.kireibpm.studio.common.repository.core.maven.RemoveDependencyOperation;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.store.LocalDependenciesStore;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.runtime.CoreException;
@@ -113,7 +113,7 @@ public class UpdateGavHandler extends ImportExtensionHandler {
     private Optional<Boolean> performFinish(IWizardContainer container,
             UpdateGavPage updateGavPage,
             Dependency existingDependency,
-            org.bonitasoft.studio.common.repository.model.IRepository currentRepository,
+            org.kireibpm.studio.common.repository.model.IRepository currentRepository,
             Model mavenModel,
             ExtensionTypeHandler extensionTypeHandler) {
 

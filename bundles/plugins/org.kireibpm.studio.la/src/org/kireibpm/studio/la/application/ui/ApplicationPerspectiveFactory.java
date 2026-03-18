@@ -15,8 +15,8 @@
 package org.kireibpm.studio.la.application.ui;
 
 import org.kireibpm.studio.application.views.BonitaProjectExplorer;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.perspectives.AbstractPerspectiveFactory;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.perspectives.AbstractPerspectiveFactory;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationEditor;
 import org.eclipse.ui.IEditorPart;
 import org.eclipse.ui.IFolderLayout;

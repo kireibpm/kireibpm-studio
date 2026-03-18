@@ -33,17 +33,17 @@ import java.util.stream.Collectors;
 
 import org.apache.maven.artifact.versioning.ComparableVersion;
 import org.apache.maven.model.Model;
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.databinding.validator.EmptyInputValidator;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.FakeRepository;
-import org.bonitasoft.studio.common.repository.ProjectIdValidator;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.ui.validator.MavenIdValidator;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.common.ui.widgets.CustomStackLayout;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.databinding.validator.EmptyInputValidator;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.FakeRepository;
+import org.kireibpm.studio.common.repository.ProjectIdValidator;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.ui.validator.MavenIdValidator;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.widgets.CustomStackLayout;
 import org.kireibpm.studio.importer.bos.handler.SwitchRepositoryStrategy;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.model.BosArchive;
@@ -252,12 +252,12 @@ public class ImportBosArchivePage implements ControlSupplier, Supplier<ImportArc
                 .labelAbove()
                 .alignTop()
                 .fill()
-                .withLabel(org.bonitasoft.studio.common.Messages.name)
+                .withLabel(org.kireibpm.studio.common.Messages.name)
                 .withId(SWTBotConstants.SWTBOT_ID_NEW_PROJECT_NAME_TEXT)
                 .bindTo(projectNameObservable)
                 .withTargetToModelStrategy(updateValueStrategy()
                         .withValidator(conditionalValidator(
-                                new EmptyInputValidator(org.bonitasoft.studio.common.Messages.name), whenNewProject())))
+                                new EmptyInputValidator(org.kireibpm.studio.common.Messages.name), whenNewProject())))
                 .inContext(ctx)
                 .useNativeRender()
                 .createIn(newRepositoryComposite);
@@ -322,12 +322,12 @@ public class ImportBosArchivePage implements ControlSupplier, Supplier<ImportArc
                 .labelAbove()
                 .alignTop()
                 .fill()
-                .withLabel(org.bonitasoft.studio.common.Messages.version)
+                .withLabel(org.kireibpm.studio.common.Messages.version)
                 .withId(SWTBotConstants.SWTBOT_ID_NEW_PROJECT_VERSION_TEXT)
                 .bindTo(PojoProperties.value("version", String.class).observeDetail(projectMetadataObservable))
                 .withTargetToModelStrategy(updateValueStrategy()
                         .withValidator(conditionalValidator(
-                                new EmptyInputValidator(org.bonitasoft.studio.common.Messages.version),
+                                new EmptyInputValidator(org.kireibpm.studio.common.Messages.version),
                                 whenNewProject())))
                 .inContext(ctx)
                 .useNativeRender()

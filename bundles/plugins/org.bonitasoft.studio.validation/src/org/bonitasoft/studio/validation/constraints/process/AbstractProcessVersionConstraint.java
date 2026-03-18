@@ -15,16 +15,16 @@
 package org.bonitasoft.studio.validation.constraints.process;
 
 import static com.google.common.base.Preconditions.checkArgument;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.fileNameValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.forbiddenCharactersValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.utf8InputValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.fileNameValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.forbiddenCharactersValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.multiValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.utf8InputValidator;
 
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.databinding.validator.MultiValidatorFactory;
+import org.kireibpm.studio.common.databinding.validator.MultiValidatorFactory;
 import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.bonitasoft.studio.validation.i18n.Messages;
 import org.eclipse.core.databinding.validation.IValidator;

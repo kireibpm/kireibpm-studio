@@ -24,8 +24,8 @@ import java.util.jar.JarFile;
 
 import org.bonitasoft.bpm.connector.model.implementation.util.ConnectorImplementationXMLProcessor;
 import org.bonitasoft.plugin.analyze.report.model.ActorFilterImplementation;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.xmi.XMLResource;
 

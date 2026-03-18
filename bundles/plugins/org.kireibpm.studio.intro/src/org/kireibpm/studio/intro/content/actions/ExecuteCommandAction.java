@@ -23,7 +23,7 @@ import java.util.Map;
 import java.util.Properties;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.eclipse.ui.intro.IIntroSite;
 import org.eclipse.ui.intro.config.IIntroAction;
 

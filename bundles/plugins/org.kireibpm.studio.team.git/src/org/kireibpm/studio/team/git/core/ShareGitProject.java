@@ -11,10 +11,10 @@ package org.kireibpm.studio.team.git.core;
 import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.team.git.ui.wizard.FirstCommitDialog;
 import org.kireibpm.studio.team.git.ui.wizard.FirstPushAbortedDialog;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.document.ui.wizardPage;
 
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.Iterator;
 
@@ -23,8 +23,8 @@ import org.bonitasoft.bpm.model.process.DocumentType;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.control.DocumentDescriptionComposite;
 import org.kireibpm.studio.document.ui.control.DocumentNameComposite;

@@ -10,10 +10,10 @@ package org.bonitasoft.studio.rest.api.extension.ui.wizard;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.MavenProjectConfiguration;
 import org.bonitasoft.studio.maven.i18n.Messages;

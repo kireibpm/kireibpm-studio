@@ -27,7 +27,7 @@ import org.kireibpm.engine.exception.BonitaHomeNotSetException;
 import org.kireibpm.engine.exception.ServerAPIException;
 import org.kireibpm.engine.exception.UnknownAPITypeException;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.operation.GetApiSessionOperation;
 import org.kireibpm.studio.la.application.core.DeleteApplicationRunnable;

@@ -44,21 +44,21 @@ import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.emf.tools.EMFModelUpdater;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.provider.ConnectorDefinitionRegistry;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
-import org.bonitasoft.studio.common.ui.jface.ExtensibleWizard;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.emf.tools.EMFModelUpdater;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.provider.ConnectorDefinitionRegistry;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.ui.jface.ExtensibleWizard;
 import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.kireibpm.studio.connector.model.definition.IConnectorDefinitionContainer;
@@ -809,7 +809,7 @@ public class ConnectorWizard extends ExtensibleWizard implements
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -819,7 +819,7 @@ public class ConnectorWizard extends ExtensibleWizard implements
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext
+     * org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext
      * (boolean)
      */
     @Override

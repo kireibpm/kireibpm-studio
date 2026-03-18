@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.coolbar;
 
-import org.bonitasoft.studio.common.extension.IBonitaContributionItem;
+import org.kireibpm.studio.common.extension.IBonitaContributionItem;
 import org.eclipse.jface.action.ContributionItem;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.widgets.Label;

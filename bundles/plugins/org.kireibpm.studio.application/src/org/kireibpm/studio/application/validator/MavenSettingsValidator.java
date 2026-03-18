@@ -23,7 +23,7 @@ import org.apache.maven.settings.Repository;
 import org.apache.maven.settings.Settings;
 import org.kireibpm.studio.application.ApplicationPlugin;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.Strings;
+import org.kireibpm.studio.common.Strings;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

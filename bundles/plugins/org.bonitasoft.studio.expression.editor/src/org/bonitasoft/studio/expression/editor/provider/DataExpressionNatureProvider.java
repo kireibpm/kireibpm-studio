@@ -21,7 +21,7 @@ import java.util.List;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.Data;
@@ -72,7 +72,7 @@ public class DataExpressionNatureProvider implements IExpressionNatureProvider {
         exp.setType(ExpressionConstants.VARIABLE_TYPE) ;
         exp.setContent(d.getName()) ;
         exp.setName(d.getName()) ;
-        exp.setReturnType(org.bonitasoft.studio.common.DataUtil.getTechnicalTypeFor(d)) ;
+        exp.setReturnType(org.kireibpm.studio.common.DataUtil.getTechnicalTypeFor(d)) ;
         exp.getReferencedElements().add(ExpressionHelper.createDependencyFromEObject(d)) ;
         return exp;
     }

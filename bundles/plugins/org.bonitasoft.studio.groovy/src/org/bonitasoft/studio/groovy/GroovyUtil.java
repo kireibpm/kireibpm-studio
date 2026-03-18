@@ -45,9 +45,9 @@ import org.bonitasoft.bpm.model.process.SourceElement;
 import org.bonitasoft.bpm.model.process.StartTimerEvent;
 import org.bonitasoft.bpm.model.process.Task;
 import org.kireibpm.engine.expression.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jdt.core.IField;
@@ -332,7 +332,7 @@ public class GroovyUtil {
 
     public static ScriptVariable createScriptVariable(final Data d) {
         return new ScriptVariable(d.getName(),
-                org.bonitasoft.studio.common.DataUtil.getTechnicalTypeFor(d),
+                org.kireibpm.studio.common.DataUtil.getTechnicalTypeFor(d),
                 null, d.getDocumentation());
     }
 

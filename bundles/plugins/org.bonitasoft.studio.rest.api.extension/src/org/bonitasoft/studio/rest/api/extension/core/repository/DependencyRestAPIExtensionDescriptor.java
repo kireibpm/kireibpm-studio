@@ -13,8 +13,8 @@ import java.io.IOException;
 import java.util.Properties;
 
 import org.bonitasoft.plugin.analyze.report.model.RestAPIExtension;
-import org.bonitasoft.studio.common.extension.properties.ExtensionPagePropertiesReader;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.extension.properties.ExtensionPagePropertiesReader;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 
 public class DependencyRestAPIExtensionDescriptor extends RestAPIExtensionDescriptor {
 

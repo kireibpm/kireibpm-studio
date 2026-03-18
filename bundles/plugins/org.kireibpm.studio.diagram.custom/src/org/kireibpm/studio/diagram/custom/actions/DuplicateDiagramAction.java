@@ -17,10 +17,10 @@ package org.kireibpm.studio.diagram.custom.actions;
 import java.lang.reflect.InvocationTargetException;
 import java.util.List;
 
-import org.bonitasoft.studio.common.diagram.Identifier;
-import org.bonitasoft.studio.common.diagram.dialog.OpenNameAndVersionForDiagramDialog;
-import org.bonitasoft.studio.common.diagram.dialog.ProcessesNameVersion;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.diagram.Identifier;
+import org.kireibpm.studio.common.diagram.dialog.OpenNameAndVersionForDiagramDialog;
+import org.kireibpm.studio.common.diagram.dialog.ProcessesNameVersion;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.diagram.custom.operation.DuplicateDiagramOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;

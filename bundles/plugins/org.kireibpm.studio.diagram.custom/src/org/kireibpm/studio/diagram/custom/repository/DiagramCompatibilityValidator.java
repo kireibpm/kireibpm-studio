@@ -19,10 +19,10 @@ import java.nio.channels.Channels;
 import java.nio.charset.StandardCharsets;
 import java.util.Scanner;
 
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.emf.tools.EMFResourceUtil;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.model.validator.ModelVersionValidator;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.emf.tools.EMFResourceUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.model.validator.ModelVersionValidator;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

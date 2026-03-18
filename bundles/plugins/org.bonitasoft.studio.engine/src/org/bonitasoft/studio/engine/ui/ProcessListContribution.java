@@ -21,10 +21,10 @@
 //import java.util.HashMap;
 //import java.util.Map;
 //
-//import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-//import org.bonitasoft.studio.common.log.BonitaStudioLog;
-//import org.bonitasoft.studio.common.repository.RepositoryManager;
-//import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+//import org.kireibpm.studio.common.emf.tools.ModelHelper;
+//import org.kireibpm.studio.common.log.BonitaStudioLog;
+//import org.kireibpm.studio.common.repository.RepositoryManager;
+//import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 //import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 //import org.bonitasoft.studio.engine.command.RunProcessCommand;
 //import org.bonitasoft.studio.engine.i18n.Messages;

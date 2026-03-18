@@ -17,7 +17,7 @@ package org.kireibpm.studio.diagram.custom.providers;
 
 import java.io.IOException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.diagram.custom.parts.CustomProcessDiagramEditor;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.eclipse.emf.common.ui.URIEditorInput;

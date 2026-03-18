@@ -29,12 +29,12 @@ import java.util.stream.Stream;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.migration.step.RemoveLegacyFolderStep;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.smartImport.ISmartImportable;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.migration.step.RemoveLegacyFolderStep;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.smartImport.ISmartImportable;
 import org.kireibpm.studio.diagram.custom.repository.DiagramLegacyFormsValidator;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.eclipse.core.databinding.validation.ValidationStatus;

@@ -35,22 +35,22 @@ import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.bonitasoft.studio.businessobject.BusinessObjectPlugin;
 import org.bonitasoft.studio.businessobject.core.operation.DeployBDMOperation;
 import org.bonitasoft.studio.businessobject.core.operation.GenerateBDMOperation;
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.model.validator.ModelNamespaceValidator;
-import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidator;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.BuildScheduler;
-import org.bonitasoft.studio.common.repository.IBonitaProjectListener;
-import org.bonitasoft.studio.common.repository.ImportArchiveData;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.core.maven.plugin.CreateBdmModulePlugin;
-import org.bonitasoft.studio.common.repository.core.maven.plugin.ImportMavenModuleOperation;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
-import org.bonitasoft.studio.common.repository.store.FileStoreCollector;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.model.validator.ModelNamespaceValidator;
+import org.kireibpm.studio.common.model.validator.XMLModelCompatibilityValidator;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.BuildScheduler;
+import org.kireibpm.studio.common.repository.IBonitaProjectListener;
+import org.kireibpm.studio.common.repository.ImportArchiveData;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.core.maven.plugin.CreateBdmModulePlugin;
+import org.kireibpm.studio.common.repository.core.maven.plugin.ImportMavenModuleOperation;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.repository.store.FileStoreCollector;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.resources.ResourcesPlugin;
@@ -378,8 +378,8 @@ public class BusinessObjectModelRepositoryStore<F extends AbstractBDMFileStore<?
     public IStatus validate(String filename, InputStream inputStream) {
         XMLModelCompatibilityValidator validator = new XMLModelCompatibilityValidator(
                 new ModelNamespaceValidator(ModelVersion.CURRENT_BDM_NAMESPACE,
-                        String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-                        String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility,
+                        String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+                        String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility,
                                 filename)));
         if (Objects.equals(filename, BusinessObjectModelFileStore.BOM_FILENAME)) {
             return validator.validate(inputStream);

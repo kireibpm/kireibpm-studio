@@ -8,9 +8,9 @@
  *******************************************************************************/
 package org.kireibpm.studio.configuration.repository;
 
-import org.bonitasoft.studio.common.repository.model.IFileStoreContribution;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IFileStoreContribution;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.configuration.environment.Environment;
 import org.kireibpm.studio.configuration.environment.EnvironmentFactory;
 import org.kireibpm.studio.configuration.i18n.Messages;
@@ -25,7 +25,7 @@ public class DefaultEnvironmentContribution implements IFileStoreContribution {
 	private static final String PROD_ENVIRONMENT_ID = "Production";
 	
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.repository.model.IFileStoreContribution#appliesTo(org.bonitasoft.studio.common.repository.model.IRepositoryFileStore)
+	 * @see org.kireibpm.studio.common.repository.model.IFileStoreContribution#appliesTo(org.kireibpm.studio.common.repository.model.IRepositoryFileStore)
 	 */
 	@Override
 	public boolean appliesTo(IRepositoryStore<?> repository) {
@@ -33,7 +33,7 @@ public class DefaultEnvironmentContribution implements IFileStoreContribution {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.common.repository.model.IFileStoreContribution#execute()
+	 * @see org.kireibpm.studio.common.repository.model.IFileStoreContribution#execute()
 	 */
 	@Override
 	public void execute(IRepositoryStore<?> repository) {

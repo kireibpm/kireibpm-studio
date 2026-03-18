@@ -17,9 +17,9 @@ package org.bonitasoft.studio.designer.ui.property.section;
 import jakarta.inject.Inject;
 
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.studio.designer.i18n.Messages;
 import org.bonitasoft.studio.designer.ui.property.section.control.CreateOrEditFormProposalListener;
 import org.bonitasoft.studio.designer.ui.property.section.control.FormMappingRadioGroup;

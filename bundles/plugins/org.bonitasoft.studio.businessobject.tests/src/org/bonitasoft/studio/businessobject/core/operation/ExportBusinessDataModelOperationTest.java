@@ -25,7 +25,7 @@ import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.kireibpm.engine.bdm.model.field.FieldType;
 import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.common.repository.filestore.PackageFileStore;
+import org.kireibpm.studio.common.repository.filestore.PackageFileStore;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.After;
 import org.junit.Before;

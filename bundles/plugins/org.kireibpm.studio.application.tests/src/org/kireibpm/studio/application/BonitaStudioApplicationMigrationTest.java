@@ -40,7 +40,7 @@ import java.util.Map;
 import java.util.Properties;
 
 import org.kireibpm.studio.application.BonitaStudioApplication.VersionsComparison;
-import org.bonitasoft.studio.common.ZipUtil;
+import org.kireibpm.studio.common.ZipUtil;
 import org.eclipse.core.runtime.AssertionFailedException;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.core.runtime.Platform;
@@ -95,7 +95,7 @@ class BonitaStudioApplicationMigrationTest {
          * - tomcat/server/lib
          * - tomcat/setup/lib
          * - .metadata/plugins/org.eclipse.jdt.core
-         * - .metadata/.plugins/org.bonitasoft.studio.common.repository
+         * - .metadata/.plugins/org.kireibpm.studio.common.repository
          * and these files have been replaced by 0-bytes files:
          * - .metadata/plugins/org.bonitasoft.studio.designer/ui-designer-backend-webapp.jar
          * - .metadata/plugins/org.bonitasoft.studio.designer/bonita-data-repository-win.exe

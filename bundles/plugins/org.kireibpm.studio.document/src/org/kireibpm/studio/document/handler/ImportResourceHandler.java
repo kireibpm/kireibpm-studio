@@ -20,7 +20,7 @@ import java.io.IOException;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.eclipse.e4.core.di.annotations.Execute;

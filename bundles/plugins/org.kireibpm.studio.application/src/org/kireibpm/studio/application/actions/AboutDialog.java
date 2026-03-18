@@ -14,14 +14,14 @@
  */
 package org.kireibpm.studio.application.actions;
 
-import static org.bonitasoft.studio.common.Messages.bonitaBPMCommunity;
-import static org.bonitasoft.studio.common.Messages.corporateName;
+import static org.kireibpm.studio.common.Messages.bonitaBPMCommunity;
+import static org.kireibpm.studio.common.Messages.corporateName;
 
 import java.util.ArrayList;
 import java.util.LinkedList;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.ProductVersion;
+import org.kireibpm.studio.common.ProductVersion;
 import org.eclipse.core.runtime.IBundleGroup;
 import org.eclipse.core.runtime.IBundleGroupProvider;
 import org.eclipse.core.runtime.IProduct;

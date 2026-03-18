@@ -31,13 +31,13 @@ import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.util.ConnectorConfigurationAdapterFactory;
 import org.bonitasoft.bpm.model.process.util.migration.MigrationHelper;
 import org.bonitasoft.bpm.model.process.util.migration.MigrationPolicy;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.platform.tools.CopyInputStream;
-import org.bonitasoft.studio.common.repository.CommonRepositoryPlugin;
-import org.bonitasoft.studio.common.repository.filestore.DefinitionConfigurationFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.platform.tools.CopyInputStream;
+import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
+import org.kireibpm.studio.common.repository.filestore.DefinitionConfigurationFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.resource.Resource;
 import org.eclipse.emf.ecore.xmi.XMIResource;
@@ -62,7 +62,7 @@ public class ConnectorConfRepositoryStore extends AbstractEMFRepositoryStore<Def
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public DefinitionConfigurationFileStore createRepositoryFileStore(final String fileName) {
@@ -71,7 +71,7 @@ public class ConnectorConfRepositoryStore extends AbstractEMFRepositoryStore<Def
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
      */
     @Override
     public String getName() {
@@ -80,7 +80,7 @@ public class ConnectorConfRepositoryStore extends AbstractEMFRepositoryStore<Def
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
      */
     @Override
     public Set<String> getCompatibleExtensions() {

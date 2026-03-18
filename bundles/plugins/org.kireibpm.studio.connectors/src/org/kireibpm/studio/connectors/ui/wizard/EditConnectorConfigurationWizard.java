@@ -18,9 +18,9 @@ package org.kireibpm.studio.connectors.ui.wizard;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.filestore.DefinitionConfigurationFileStore;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.filestore.DefinitionConfigurationFileStore;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.connectors.ui.wizard.page.SelectConnectorConfigurationWizardPage;

@@ -25,10 +25,10 @@ import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.process.ActorFilter;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.kireibpm.studio.application.operation.extension.participant.definition.ConnectorConfigurationCollector;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.filestore.DefinitionConfigurationFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.filestore.DefinitionConfigurationFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.connectors.repository.ConnectorConfRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 

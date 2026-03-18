@@ -19,7 +19,7 @@ package org.kireibpm.studio.connectors.ui.property.section;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
 import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;

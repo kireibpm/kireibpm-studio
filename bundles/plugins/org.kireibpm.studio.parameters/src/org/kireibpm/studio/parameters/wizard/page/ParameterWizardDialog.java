@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.parameters.wizard.page;
 
-import org.bonitasoft.studio.common.ui.jface.dialog.FinishAndAddCustomWizardDialog;
+import org.kireibpm.studio.common.ui.jface.dialog.FinishAndAddCustomWizardDialog;
 import org.kireibpm.studio.parameters.i18n.Messages;
 import org.kireibpm.studio.parameters.property.section.ParameterPropertySection;
 import org.eclipse.jface.wizard.IWizard;

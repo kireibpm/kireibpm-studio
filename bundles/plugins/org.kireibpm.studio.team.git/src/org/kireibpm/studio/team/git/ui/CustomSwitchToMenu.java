@@ -10,7 +10,7 @@ package org.kireibpm.studio.team.git.ui;
 
 import java.lang.reflect.Field;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.egit.ui.internal.actions.SwitchToMenu;
 import org.eclipse.ui.handlers.IHandlerService;
 import org.eclipse.ui.services.IServiceLocator;

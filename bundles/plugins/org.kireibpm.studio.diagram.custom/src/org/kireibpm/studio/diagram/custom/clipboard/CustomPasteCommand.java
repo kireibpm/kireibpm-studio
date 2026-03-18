@@ -27,10 +27,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneCompartmentEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomSubProcessEvent2EditPart;

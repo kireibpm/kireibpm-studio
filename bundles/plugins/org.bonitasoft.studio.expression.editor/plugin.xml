@@ -29,7 +29,7 @@
             name="BonitaGroovyProposalFilter"
             proposalFilter="org.bonitasoft.studio.expression.editor.pattern.contentAssist.GenericProposalFilter">
          <appliesTo
-               projectNature="org.bonitasoft.studio.common.repository.bonitaNature">
+               projectNature="org.kireibpm.studio.common.repository.bonitaNature">
          </appliesTo>
       </proposalFilter>
    </extension>

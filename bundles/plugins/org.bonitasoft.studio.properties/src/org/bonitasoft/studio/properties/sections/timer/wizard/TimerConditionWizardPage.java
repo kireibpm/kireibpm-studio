@@ -17,11 +17,11 @@ package org.bonitasoft.studio.properties.sections.timer.wizard;
 
 import java.util.Date;
 
-import org.bonitasoft.studio.common.DateUtil;
+import org.kireibpm.studio.common.DateUtil;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.DateWidgetUtil;
-import org.bonitasoft.studio.common.ui.widgets.DurationComposite;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.DateWidgetUtil;
+import org.kireibpm.studio.common.ui.widgets.DurationComposite;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionValidator;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;

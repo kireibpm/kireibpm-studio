@@ -22,7 +22,7 @@ import java.net.URL;
 import java.nio.file.Path;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.jface.resource.ImageDescriptor;

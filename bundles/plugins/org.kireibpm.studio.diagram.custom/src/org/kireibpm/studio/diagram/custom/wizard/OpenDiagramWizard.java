@@ -20,8 +20,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.eclipse.core.runtime.IProgressMonitor;

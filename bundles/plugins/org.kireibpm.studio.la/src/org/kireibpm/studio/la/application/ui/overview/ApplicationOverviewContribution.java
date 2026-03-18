@@ -16,9 +16,9 @@ package org.kireibpm.studio.la.application.ui.overview;
 
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
 import org.kireibpm.studio.application.views.extension.card.zoom.Zoomable;
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.la.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -69,7 +69,7 @@ public class ApplicationOverviewContribution implements OverviewContribution, Zo
         toolbarComposite.setData(BonitaThemeConstants.CSS_CLASS_PROPERTY_NAME, BonitaThemeConstants.CARD_BACKGROUND);
 
         new DynamicButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.common.Messages.create)
+                .withLabel(org.kireibpm.studio.common.Messages.create)
                 .withImage(Pics.getImage(PicsConstants.add_simple))
                 .withHotImage(Pics.getImage(PicsConstants.add_simple_hot))
                 .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)

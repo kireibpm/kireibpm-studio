@@ -17,9 +17,9 @@
  */
 package org.bonitasoft.studio.properties.sections.general.link;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
 import org.bonitasoft.bpm.model.process.LinkEvent;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
@@ -172,7 +172,7 @@ public class LinkTypeSelectionSectionContribution implements IExtensibleGridProp
     /*
      * (non-Javadoc)
      * 
-     * @see org.bonitasoft.studio.common.ui.properties.
+     * @see org.kireibpm.studio.common.ui.properties.
      * IExtensibleGridPropertySectionContribution#dispose()
      */
     public void dispose() {

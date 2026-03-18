@@ -11,11 +11,11 @@ package org.bonitasoft.studio.swtbot.framework.draw;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.diagram.custom.editPolicies.NextElementEditPolicy;
-import org.bonitasoft.studio.diagram.custom.editPolicies.UpdateSizeLaneSelectionEditPolicy;
-import org.bonitasoft.studio.diagram.custom.parts.CustomLaneEditPart;
-import org.bonitasoft.studio.diagram.custom.parts.CustomPoolNameEditPart;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
+import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizeLaneSelectionEditPolicy;
+import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
+import org.kireibpm.studio.diagram.custom.parts.CustomPoolNameEditPart;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.bonitasoft.bpm.model.process.impl.LaneImpl;

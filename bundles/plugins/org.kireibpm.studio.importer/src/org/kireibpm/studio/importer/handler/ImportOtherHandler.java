@@ -19,11 +19,11 @@ import static com.google.common.base.Strings.isNullOrEmpty;
 import java.io.File;
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
-import org.bonitasoft.studio.common.ui.jface.CustomWizardDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.importer.ImporterPlugin;

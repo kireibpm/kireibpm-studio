@@ -8,8 +8,8 @@
  *******************************************************************************/
 package org.kireibpm.studio.document.ui.validator;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.bonitasoft.bpm.model.configuration.Resource;
 import org.eclipse.core.databinding.validation.IValidator;

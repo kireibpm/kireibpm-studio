@@ -11,7 +11,7 @@ package org.bonitasoft.studio.maven.model;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.bonitasoft.studio.maven.i18n.Messages;
 
 public class ThemeArchetypeConfiguration extends CustomPageArchetypeConfiguration {

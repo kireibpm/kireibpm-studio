@@ -21,7 +21,7 @@ import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.intro.Activator;
 import org.kireibpm.studio.intro.content.actions.OpenInExternalBrowserIntroAction;
 import org.w3c.dom.DOMException;

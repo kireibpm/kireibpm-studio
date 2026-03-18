@@ -24,9 +24,9 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.editor.comparator.UserComparator;
 import org.bonitasoft.studio.identity.organization.editor.formpage.AbstractOrganizationFormPage;

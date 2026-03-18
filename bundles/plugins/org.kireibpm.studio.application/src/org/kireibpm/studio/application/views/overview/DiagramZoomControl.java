@@ -19,8 +19,8 @@ import java.util.stream.Collectors;
 
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

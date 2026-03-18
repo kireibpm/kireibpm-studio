@@ -16,7 +16,7 @@ package org.kireibpm.studio.groovy.ui.dialog;
 
 import java.net.URL;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.widgets.Composite;

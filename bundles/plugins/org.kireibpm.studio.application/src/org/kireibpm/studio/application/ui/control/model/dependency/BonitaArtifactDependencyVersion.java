@@ -15,7 +15,7 @@
 package org.kireibpm.studio.application.ui.control.model.dependency;
 
 import org.apache.maven.artifact.versioning.ComparableVersion;
-import org.bonitasoft.studio.common.ProductVersion;
+import org.kireibpm.studio.common.ProductVersion;
 import org.osgi.framework.Version;
 
 public class BonitaArtifactDependencyVersion implements Comparable<BonitaArtifactDependencyVersion> {

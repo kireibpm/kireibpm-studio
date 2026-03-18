@@ -16,7 +16,7 @@ import org.bonitasoft.studio.businessobject.editor.model.Field;
 import org.bonitasoft.studio.businessobject.editor.model.Index;
 import org.bonitasoft.studio.businessobject.editor.model.Query;
 import org.bonitasoft.studio.businessobject.editor.model.UniqueConstraint;
-import org.bonitasoft.studio.common.NamingUtils;
+import org.kireibpm.studio.common.NamingUtils;
 
 public class BusinessObjectBuilder {
 

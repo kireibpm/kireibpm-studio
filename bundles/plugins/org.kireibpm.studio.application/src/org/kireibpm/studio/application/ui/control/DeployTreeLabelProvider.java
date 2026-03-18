@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.ui.control;
 
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.eclipse.core.runtime.Adapters;
 import org.eclipse.jface.viewers.ILabelProvider;
 import org.eclipse.jface.viewers.StyledCellLabelProvider;

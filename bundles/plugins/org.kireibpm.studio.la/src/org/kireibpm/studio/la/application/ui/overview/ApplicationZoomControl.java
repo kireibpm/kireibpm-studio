@@ -20,9 +20,9 @@ import java.util.stream.Collectors;
 
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
 import org.kireibpm.studio.application.views.overview.AbstractOverviewZoomControl;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.extension.OverviewContribution;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.i18n.Messages;

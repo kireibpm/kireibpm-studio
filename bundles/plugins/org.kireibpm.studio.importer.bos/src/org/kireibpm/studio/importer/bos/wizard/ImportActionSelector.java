@@ -16,7 +16,7 @@ package org.kireibpm.studio.importer.bos.wizard;
 
 import static java.util.Objects.requireNonNull;
 
-import org.bonitasoft.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.model.ImportAction;
 import org.kireibpm.studio.importer.bos.model.AbstractFileModel;
 import org.kireibpm.studio.importer.bos.model.AbstractFolderModel;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;

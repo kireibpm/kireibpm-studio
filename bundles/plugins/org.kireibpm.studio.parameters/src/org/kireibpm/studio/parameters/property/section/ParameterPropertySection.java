@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.parameters.property.section;
 
-import static org.bonitasoft.studio.common.Messages.removalConfirmationDialogTitle;
+import static org.kireibpm.studio.common.Messages.removalConfirmationDialogTitle;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Collections;
@@ -22,13 +22,13 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.dialog.OutlineDialog;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.common.ui.widgets.GTKStyleHandler;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.dialog.OutlineDialog;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.bonitasoft.bpm.model.parameter.Parameter;
 import org.bonitasoft.bpm.model.parameter.ParameterFactory;
 import org.bonitasoft.bpm.model.parameter.ParameterPackage;

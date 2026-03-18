@@ -17,9 +17,9 @@ package org.kireibpm.studio.application.operation.extension.participant.preview;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewResult;
+import org.kireibpm.studio.common.repository.extension.update.preview.ChangePreview;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewMessageProvider;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewResult;
 import org.eclipse.swt.widgets.Shell;
 
 public class PreviewResultImpl implements PreviewResult {

@@ -18,8 +18,8 @@
 package org.kireibpm.studio.connectors.ui.provider;
 
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.eclipse.jface.viewers.LabelProvider;

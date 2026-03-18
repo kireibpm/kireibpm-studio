@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
+import org.kireibpm.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart;

@@ -33,7 +33,7 @@ import org.kireibpm.engine.business.application.ApplicationState;
 import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IResource;

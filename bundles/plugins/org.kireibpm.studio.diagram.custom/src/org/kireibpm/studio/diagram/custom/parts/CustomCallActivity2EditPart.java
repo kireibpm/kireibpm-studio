@@ -15,8 +15,8 @@
 
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.common.figures.CustomSVGFigure;
+import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
+import org.kireibpm.studio.common.figures.CustomSVGFigure;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivity2EditPart;
 import org.eclipse.emf.ecore.EStructuralFeature;
 import org.eclipse.gmf.runtime.diagram.ui.preferences.IPreferenceConstants;

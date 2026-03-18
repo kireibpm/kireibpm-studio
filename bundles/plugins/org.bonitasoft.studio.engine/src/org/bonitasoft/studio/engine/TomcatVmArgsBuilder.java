@@ -17,9 +17,9 @@ package org.bonitasoft.studio.engine;
 import java.io.File;
 import java.net.InetAddress;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.DatabaseHandler;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.DatabaseHandler;
 import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;

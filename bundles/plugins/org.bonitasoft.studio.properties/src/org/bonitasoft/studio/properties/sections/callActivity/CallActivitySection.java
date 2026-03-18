@@ -18,7 +18,7 @@ import jakarta.inject.Inject;
 
 import org.bonitasoft.bpm.model.process.CallActivity;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.properties.i18n.Messages;
@@ -80,7 +80,7 @@ public class CallActivitySection extends AbstractBonitaDescriptionSection {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection#createContent(org.eclipse.swt.widgets.Composite)
+     * @see org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection#createContent(org.eclipse.swt.widgets.Composite)
      */
     @Override
     protected void createContent(Composite composite) {

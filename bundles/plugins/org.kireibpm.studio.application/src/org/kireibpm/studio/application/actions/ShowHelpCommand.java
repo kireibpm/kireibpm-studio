@@ -17,9 +17,9 @@ package org.kireibpm.studio.application.actions;
 import java.net.URL;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;

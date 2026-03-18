@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.configuration.environment.util.EnvironmentAdapterFactory;
 import org.eclipse.emf.edit.provider.ComposedAdapterFactory;
 
@@ -38,7 +38,7 @@ public class EnvironmentRepositoryStore extends AbstractEMFRepositoryStore<Envir
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public EnvironmentFileStore createRepositoryFileStore(String fileName) {
@@ -47,7 +47,7 @@ public class EnvironmentRepositoryStore extends AbstractEMFRepositoryStore<Envir
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
      */
     @Override
     public String getName() {
@@ -56,7 +56,7 @@ public class EnvironmentRepositoryStore extends AbstractEMFRepositoryStore<Envir
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getCompatibleExtensions()
      */
     @Override
     public Set<String> getCompatibleExtensions() {

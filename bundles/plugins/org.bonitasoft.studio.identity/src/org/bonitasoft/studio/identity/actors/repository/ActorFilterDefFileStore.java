@@ -16,8 +16,8 @@ package org.bonitasoft.studio.identity.actors.repository;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.model.IRenamable;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRenamable;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.eclipse.ui.IWorkbenchPart;

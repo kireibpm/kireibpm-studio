@@ -14,18 +14,18 @@
  */
 package org.kireibpm.studio.document.ui;
 
-import static org.bonitasoft.studio.common.Messages.removalConfirmationDialogTitle;
+import static org.kireibpm.studio.common.Messages.removalConfirmationDialogTitle;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Iterator;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.dialog.OutlineDialog;
-import org.bonitasoft.studio.common.ui.jface.CustomWizardDialog;
-import org.bonitasoft.studio.common.ui.jface.ElementForIdLabelProvider;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.common.ui.widgets.GTKStyleHandler;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.dialog.OutlineDialog;
+import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
+import org.kireibpm.studio.common.ui.jface.ElementForIdLabelProvider;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.refactoring.RefactorDocumentOperation;
 import org.kireibpm.studio.document.ui.dialog.DocumentWizardDialog;
@@ -120,7 +120,7 @@ public class DocumentPropertySection extends AbstractBonitaDescriptionSection
     }
 
     private void createEditButton(final Composite buttonComposite) {
-        editButton = getWidgetFactory().createButton(buttonComposite, org.bonitasoft.studio.common.Messages.edit, SWT.FLAT);
+        editButton = getWidgetFactory().createButton(buttonComposite, org.kireibpm.studio.common.Messages.edit, SWT.FLAT);
         editButton.setLayoutData(GridDataFactory.fillDefaults().grab(true, false).hint(85, SWT.DEFAULT).create());
         editButton.setEnabled(false);
         editButton.addSelectionListener(new SelectionAdapter() {

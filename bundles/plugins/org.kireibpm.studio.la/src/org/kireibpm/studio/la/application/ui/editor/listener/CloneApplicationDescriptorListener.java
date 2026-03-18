@@ -19,7 +19,7 @@ import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeBuilder;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.application.ui.validator.ApplicationTokenUnicityValidator;

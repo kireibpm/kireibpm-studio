@@ -21,7 +21,7 @@ package org.bonitasoft.studio.data.commands;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.ConnectableElement;
 import org.bonitasoft.bpm.model.process.Container;

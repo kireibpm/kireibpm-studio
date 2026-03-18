@@ -11,7 +11,7 @@ package org.kireibpm.studio.ui.viewer;
 import java.util.Optional;
 import java.util.function.Function;
 
-import org.bonitasoft.studio.common.ui.jface.AbstractCheckboxLabelProvider;
+import org.kireibpm.studio.common.ui.jface.AbstractCheckboxLabelProvider;
 import org.eclipse.jface.viewers.ColumnViewer;
 
 public class CheckboxLabelProviderBuilder<T> {

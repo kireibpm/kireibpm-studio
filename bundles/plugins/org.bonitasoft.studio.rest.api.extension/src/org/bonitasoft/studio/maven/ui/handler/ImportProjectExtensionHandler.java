@@ -14,14 +14,14 @@ import jakarta.inject.Named;
 import org.apache.maven.model.Dependency;
 import org.apache.maven.model.Model;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.repository.core.maven.MavenRepositoryRegistry;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.repository.core.maven.MavenRepositoryRegistry;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
@@ -72,7 +72,7 @@ public class ImportProjectExtensionHandler {
 	@CanExecute
 	public boolean canExecute() {
 		return repositoryAccessor.getCurrentRepository()
-				.filter(org.bonitasoft.studio.common.repository.model.IRepository::isLoaded).isPresent();
+				.filter(org.kireibpm.studio.common.repository.model.IRepository::isLoaded).isPresent();
 	}
 
 	@Execute

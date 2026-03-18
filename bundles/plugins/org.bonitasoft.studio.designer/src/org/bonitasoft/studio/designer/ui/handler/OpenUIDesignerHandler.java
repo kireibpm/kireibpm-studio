@@ -19,11 +19,11 @@ import java.lang.reflect.InvocationTargetException;
 import java.net.MalformedURLException;
 import java.net.URL;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
@@ -75,7 +75,7 @@ public class OpenUIDesignerHandler extends AbstractHandler {
                 public void run(final IProgressMonitor monitor) throws InvocationTargetException, InterruptedException {
                     monitor.beginTask(
                             Messages.bind(Messages.waitingForUIDesigner,
-                                    org.bonitasoft.studio.common.Messages.uiDesignerModuleName),
+                                    org.kireibpm.studio.common.Messages.uiDesignerModuleName),
                             IProgressMonitor.UNKNOWN);
                     UIDesignerServerManager.getInstance().start(RepositoryManager.getInstance().getCurrentRepository().orElseThrow(),
                             AbstractRepository.NULL_PROGRESS_MONITOR);

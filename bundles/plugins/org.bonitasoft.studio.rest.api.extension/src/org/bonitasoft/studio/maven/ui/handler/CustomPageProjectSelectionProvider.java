@@ -11,10 +11,10 @@ package org.bonitasoft.studio.maven.ui.handler;
 import jakarta.annotation.PostConstruct;
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.RestAPIExtensionNature;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.RestAPIExtensionNature;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.CoreException;

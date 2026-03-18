@@ -18,9 +18,9 @@ import java.io.InputStream;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.model.validator.ModelNamespaceValidator;
-import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidator;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.model.validator.ModelNamespaceValidator;
+import org.kireibpm.studio.common.model.validator.XMLModelCompatibilityValidator;
 import org.kireibpm.studio.connector.model.implementation.AbstractConnectorImplRepositoryStore;
 import org.eclipse.core.runtime.IStatus;
 
@@ -63,8 +63,8 @@ public class ActorFilterImplRepositoryStore extends AbstractConnectorImplReposit
         if (filename != null && filename.endsWith("." + IMPL_EXT)) {
             return new XMLModelCompatibilityValidator(
                     new ModelNamespaceValidator(ModelVersion.CURRENT_CONNECTOR_IMPLEMENTATION_NAMESPACE,
-                            String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-                            String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility,
+                            String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+                            String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility,
                                     filename))).validate(inputStream);
         }
         return super.validate(filename, inputStream);

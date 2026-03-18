@@ -18,7 +18,7 @@ import java.util.Objects;
 
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.businessobject.model.SmartImportBdmModel;
-import org.bonitasoft.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ConflictStatus;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

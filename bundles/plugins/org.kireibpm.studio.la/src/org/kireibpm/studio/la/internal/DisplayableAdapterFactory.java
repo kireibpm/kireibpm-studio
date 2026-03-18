@@ -15,7 +15,7 @@
 package org.kireibpm.studio.la.internal;
 
 import org.kireibpm.studio.application.ui.control.model.RepositoryFileStoreDisplayable;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationRepositoryStore;
 import org.kireibpm.studio.la.i18n.Messages;

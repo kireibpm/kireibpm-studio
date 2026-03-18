@@ -17,9 +17,9 @@ package org.kireibpm.studio.ui.page;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.ui.dialog.RenameXMLFileDialog;
 import org.kireibpm.studio.ui.provider.FileStoreLabelProvider;
 import org.kireibpm.studio.ui.validator.ExtensionSupported;

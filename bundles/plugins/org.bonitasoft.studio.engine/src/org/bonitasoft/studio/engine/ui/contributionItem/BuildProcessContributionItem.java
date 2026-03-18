@@ -18,11 +18,11 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.common.ui.jface.ValidationDialog;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.jface.ValidationDialog;
 import org.kireibpm.studio.diagram.custom.contributionItem.ListProcessContributionItem;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.engine.i18n.Messages;

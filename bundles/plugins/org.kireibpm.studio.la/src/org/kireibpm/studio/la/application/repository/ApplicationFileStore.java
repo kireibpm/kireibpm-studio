@@ -29,15 +29,15 @@ import javax.xml.bind.JAXBException;
 import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.model.IBuildable;
-import org.bonitasoft.studio.common.repository.model.IDeployable;
-import org.bonitasoft.studio.common.repository.model.IRenamable;
-import org.bonitasoft.studio.common.repository.model.IValidable;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.model.IBuildable;
+import org.kireibpm.studio.common.repository.model.IDeployable;
+import org.kireibpm.studio.common.repository.model.IRenamable;
+import org.kireibpm.studio.common.repository.model.IValidable;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.handler.DeployApplicationHandler;
 import org.kireibpm.studio.la.validator.ApplicationHomepageValidator;
@@ -94,7 +94,7 @@ public class ApplicationFileStore extends AbstractFileStore<ApplicationNodeConta
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#doSave(java.lang.Object)
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#doSave(java.lang.Object)
      */
     @Override
     protected void doSave(Object content) {
@@ -121,7 +121,7 @@ public class ApplicationFileStore extends AbstractFileStore<ApplicationNodeConta
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#getResource()
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#getResource()
      */
     @Override
     public IFile getResource() {
@@ -130,7 +130,7 @@ public class ApplicationFileStore extends AbstractFileStore<ApplicationNodeConta
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#doClose()
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#doClose()
      */
     @Override
     protected void doClose() {
@@ -154,7 +154,7 @@ public class ApplicationFileStore extends AbstractFileStore<ApplicationNodeConta
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.filestore.AbstractFileStore#doOpen()
+     * @see org.kireibpm.studio.common.repository.filestore.AbstractFileStore#doOpen()
      */
     @Override
     protected IWorkbenchPart doOpen() {

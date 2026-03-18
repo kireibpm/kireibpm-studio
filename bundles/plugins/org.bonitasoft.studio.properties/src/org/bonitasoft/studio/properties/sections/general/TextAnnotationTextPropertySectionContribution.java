@@ -19,10 +19,10 @@ package org.bonitasoft.studio.properties.sections.general;
 
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.TextAnnotation;
-import org.bonitasoft.studio.common.Messages;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
-import org.bonitasoft.studio.common.ui.widgets.GTKStyleHandler;
+import org.kireibpm.studio.common.Messages;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.databinding.edit.EMFEditObservables;
 import org.eclipse.emf.ecore.EObject;

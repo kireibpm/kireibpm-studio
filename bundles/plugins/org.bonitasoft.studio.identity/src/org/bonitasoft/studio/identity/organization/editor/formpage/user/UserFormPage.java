@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.identity.organization.editor.formpage.user;
 
-import org.bonitasoft.studio.common.Strings;
+import org.kireibpm.studio.common.Strings;
 import org.bonitasoft.studio.identity.organization.editor.OrganizationEditor;
 import org.bonitasoft.studio.identity.organization.editor.formpage.AbstractOrganizationFormPage;
 import org.bonitasoft.studio.identity.organization.model.organization.Group;

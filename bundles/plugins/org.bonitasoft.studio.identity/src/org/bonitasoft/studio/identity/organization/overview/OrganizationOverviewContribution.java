@@ -16,12 +16,12 @@ package org.bonitasoft.studio.identity.organization.overview;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationFileStore;
 import org.bonitasoft.studio.identity.organization.repository.OrganizationRepositoryStore;
@@ -84,7 +84,7 @@ public class OrganizationOverviewContribution implements OverviewContribution {
     private void createToolbarButtons(Composite parent) {
         if (Strings.hasText(activeOrganizationProvider.getActiveOrganizationFileName())) {
             new DynamicButtonWidget.Builder()
-                    .withLabel(org.bonitasoft.studio.common.Messages.open)
+                    .withLabel(org.kireibpm.studio.common.Messages.open)
                     .withImage(Pics.getImage(PicsConstants.open))
                     .withHotImage(Pics.getImage(PicsConstants.openHot))
                     .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)
@@ -104,7 +104,7 @@ public class OrganizationOverviewContribution implements OverviewContribution {
                     .createIn(parent);
         } else {
             new DynamicButtonWidget.Builder()
-                    .withLabel(org.bonitasoft.studio.common.Messages.create)
+                    .withLabel(org.kireibpm.studio.common.Messages.create)
                     .withImage(Pics.getImage(PicsConstants.add_simple))
                     .withHotImage(Pics.getImage(PicsConstants.add_simple_hot))
                     .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)

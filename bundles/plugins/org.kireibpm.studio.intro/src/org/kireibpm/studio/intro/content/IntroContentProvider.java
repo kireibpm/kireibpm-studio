@@ -25,9 +25,9 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.function.Predicate;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.intro.content.actions.ExecuteCommandContentProvider;
 import org.kireibpm.studio.intro.i18n.Messages;
 import org.eclipse.swt.widgets.Composite;

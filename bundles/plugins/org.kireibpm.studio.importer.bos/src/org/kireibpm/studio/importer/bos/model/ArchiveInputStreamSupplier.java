@@ -26,8 +26,8 @@ import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.core.InputStreamSupplier;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.core.InputStreamSupplier;
 
 public class ArchiveInputStreamSupplier implements InputStreamSupplier {
 

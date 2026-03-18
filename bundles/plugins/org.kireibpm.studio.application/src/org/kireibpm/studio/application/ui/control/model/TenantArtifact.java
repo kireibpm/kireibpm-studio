@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.application.ui.control.model;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ITenantResource;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ITenantResource;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 
 public class TenantArtifact extends FileStoreArtifact implements ITenantResource, Comparable<TenantArtifact> {
 

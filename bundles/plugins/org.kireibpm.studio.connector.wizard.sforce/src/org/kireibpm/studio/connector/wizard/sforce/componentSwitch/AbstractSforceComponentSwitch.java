@@ -20,7 +20,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.wizard.sforce.tooling.SalesforceTool;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;

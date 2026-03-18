@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.swtbot.framework.conditions;
 
-import org.bonitasoft.studio.common.diagram.editor.EditorUtil;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.diagram.editor.EditorUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.swtbot.swt.finder.finders.UIThreadRunnable;

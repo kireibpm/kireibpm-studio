@@ -20,7 +20,7 @@ import java.util.stream.Collectors;
 import org.apache.maven.model.Dependency;
 import org.bonitasoft.plugin.analyze.report.model.Definition;
 import org.kireibpm.studio.application.operation.extension.participant.definition.ArtifactDefinitionProvider;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepository;
 
 public class ConnectorArtifactDefinitionProvider implements ArtifactDefinitionProvider {
 

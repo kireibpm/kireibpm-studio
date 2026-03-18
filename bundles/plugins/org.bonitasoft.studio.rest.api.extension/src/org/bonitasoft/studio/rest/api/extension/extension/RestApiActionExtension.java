@@ -19,9 +19,9 @@ import java.util.Collections;
 import jakarta.annotation.PostConstruct;
 
 import org.kireibpm.studio.application.views.extension.card.ExtensionCard;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.extension.ExtensionAction;
-import org.bonitasoft.studio.common.repository.extension.ExtensionActionRegistry;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.extension.ExtensionAction;
+import org.kireibpm.studio.common.repository.extension.ExtensionActionRegistry;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

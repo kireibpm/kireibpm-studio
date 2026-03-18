@@ -19,7 +19,7 @@ package org.kireibpm.studio.connector.model.definition.dialog;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.provider.ExtendedCategory;
+import org.kireibpm.studio.common.repository.provider.ExtendedCategory;
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.eclipse.jface.viewers.ITreeContentProvider;

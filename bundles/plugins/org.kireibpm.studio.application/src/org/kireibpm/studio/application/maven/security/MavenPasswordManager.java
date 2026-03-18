@@ -21,7 +21,7 @@ import java.util.Optional;
 
 import org.apache.maven.cli.configuration.SettingsXmlConfigurationProcessor;
 import org.kireibpm.studio.application.ApplicationPlugin;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.m2e.core.MavenPlugin;
 import org.jdom2.Document;

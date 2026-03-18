@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.designer.ui.overview;
 
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.extension.OverviewContribution;
 import org.bonitasoft.studio.designer.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -65,7 +65,7 @@ public class PageAndFormOverviewContribution implements OverviewContribution {
         toolbarComposite.setData(BonitaThemeConstants.CSS_CLASS_PROPERTY_NAME, BonitaThemeConstants.CARD_BACKGROUND);
 
         new DynamicButtonWidget.Builder()
-                .withLabel(org.bonitasoft.studio.common.Messages.openUid)
+                .withLabel(org.kireibpm.studio.common.Messages.openUid)
                 .withImage(Pics.getImage(PicsConstants.open))
                 .withHotImage(Pics.getImage(PicsConstants.openHot))
                 .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)

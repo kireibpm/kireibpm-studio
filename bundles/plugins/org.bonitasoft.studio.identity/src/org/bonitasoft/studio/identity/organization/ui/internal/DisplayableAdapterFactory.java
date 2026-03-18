@@ -16,7 +16,7 @@ package org.bonitasoft.studio.identity.organization.ui.internal;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -44,7 +44,7 @@ public class DisplayableAdapterFactory implements IAdapterFactory {
 
                 /*
                  * (non-Javadoc)
-                 * @see org.bonitasoft.studio.common.ui.IDisplayable#getDisplayName()
+                 * @see org.kireibpm.studio.common.ui.IDisplayable#getDisplayName()
                  */
                 @Override
                 public String getDisplayName() {

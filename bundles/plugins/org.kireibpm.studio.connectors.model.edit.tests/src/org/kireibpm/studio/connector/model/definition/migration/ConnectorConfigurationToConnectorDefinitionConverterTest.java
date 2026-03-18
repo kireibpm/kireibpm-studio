@@ -6,7 +6,7 @@ import static org.bonitasoft.bpm.model.expression.builders.OperationBuilder.anOp
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinitionFactory;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfigurationFactory;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;

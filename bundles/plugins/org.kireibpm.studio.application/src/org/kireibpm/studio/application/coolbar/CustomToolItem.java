@@ -15,7 +15,7 @@
 package org.kireibpm.studio.application.coolbar;
 
 import org.kireibpm.studio.application.coolbar.CoolbarToolControl.CoolbarSize;
-import org.bonitasoft.studio.common.extension.IBonitaContributionItem;
+import org.kireibpm.studio.common.extension.IBonitaContributionItem;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;
 import org.eclipse.swt.SWT;

@@ -16,9 +16,9 @@ package org.bonitasoft.studio.designer.ui.contribution;
 
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.ui.jface.MessageDialogWithPrompt;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
 import org.bonitasoft.studio.designer.core.command.UpdateFormMappingCommand;
 import org.bonitasoft.studio.designer.core.expression.CreateNewFormProposalListener;

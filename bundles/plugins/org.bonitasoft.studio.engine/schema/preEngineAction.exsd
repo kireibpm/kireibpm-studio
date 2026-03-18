@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.common.extension.IEngineAction"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.common.extension.IEngineAction"/>
                </appinfo>
             </annotation>
          </attribute>

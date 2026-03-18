@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.importer.ui.wizard;
 
-import static org.bonitasoft.studio.common.Messages.bonitaStudioModuleName;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.pathValidator;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.Messages.bonitaStudioModuleName;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.pathValidator;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.io.File;
 import java.util.List;

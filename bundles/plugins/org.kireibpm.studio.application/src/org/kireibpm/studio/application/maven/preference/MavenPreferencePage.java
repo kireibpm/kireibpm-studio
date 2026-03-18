@@ -26,7 +26,7 @@ import org.apache.maven.settings.io.SettingsParseException;
 import org.kireibpm.studio.application.ApplicationPlugin;
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.maven.MavenSettingsIO;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.kireibpm.studio.ui.widget.NativeTabFolderWidget;
 import org.kireibpm.studio.ui.widget.NativeTabItemWidget;

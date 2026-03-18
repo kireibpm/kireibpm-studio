@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.groovy.ui.handler;
 
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
 import org.kireibpm.studio.groovy.ui.wizard.NewGroovyClassWizard;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;

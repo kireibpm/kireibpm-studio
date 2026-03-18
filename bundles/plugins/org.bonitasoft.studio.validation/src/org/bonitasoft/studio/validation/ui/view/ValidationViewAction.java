@@ -16,9 +16,9 @@ package org.bonitasoft.studio.validation.ui.view;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
 import org.kireibpm.studio.validation.common.operation.BatchValidationOperation;

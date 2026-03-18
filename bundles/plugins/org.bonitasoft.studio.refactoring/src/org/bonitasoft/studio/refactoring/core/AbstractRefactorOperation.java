@@ -19,9 +19,9 @@ import static com.google.common.collect.Iterables.filter;
 import static com.google.common.collect.Iterables.transform;
 import static com.google.common.collect.Lists.newArrayList;
 import static com.google.common.collect.Sets.newHashSet;
-import static org.bonitasoft.studio.common.predicate.ExpressionPredicates.containingReferencedElement;
-import static org.bonitasoft.studio.common.predicate.ExpressionPredicates.withExpressionType;
-import static org.bonitasoft.studio.common.predicate.ExpressionPredicates.withReferencedElement;
+import static org.kireibpm.studio.common.predicate.ExpressionPredicates.containingReferencedElement;
+import static org.kireibpm.studio.common.predicate.ExpressionPredicates.withExpressionType;
+import static org.kireibpm.studio.common.predicate.ExpressionPredicates.withReferencedElement;
 import static org.bonitasoft.studio.refactoring.core.script.ReferenceDiff.newReferenceDiff;
 
 import java.lang.reflect.InvocationTargetException;
@@ -33,7 +33,7 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.studio.refactoring.core.script.ConditionExpressionScriptContrainer;
 import org.bonitasoft.studio.refactoring.core.script.GroovyExpressionScriptContrainer;

@@ -22,7 +22,7 @@ import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.Rule;

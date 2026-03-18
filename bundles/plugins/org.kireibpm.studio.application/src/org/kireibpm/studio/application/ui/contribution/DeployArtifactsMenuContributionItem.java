@@ -15,7 +15,7 @@
 package org.kireibpm.studio.application.ui.contribution;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.jface.action.ContributionItem;

@@ -4,8 +4,8 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 import org.bonitasoft.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;

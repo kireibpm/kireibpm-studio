@@ -17,8 +17,8 @@ package org.kireibpm.studio.intro.content;
 import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.intro.content.actions.OpenInExternalBrowserIntroAction;
 import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.w3c.dom.DOMException;

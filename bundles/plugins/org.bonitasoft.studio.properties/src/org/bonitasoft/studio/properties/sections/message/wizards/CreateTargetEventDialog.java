@@ -15,8 +15,8 @@
 
 package org.bonitasoft.studio.properties.sections.message.wizards;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.jface.EMFFeatureLabelProvider;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.jface.EMFFeatureLabelProvider;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
@@ -170,8 +170,8 @@ public class CreateTargetEventDialog extends Dialog {
      */
     @Override
     protected boolean canHandleShellCloseEvent() {
-        final Boolean close = MessageDialog.openQuestion(getShell(), org.bonitasoft.studio.common.Messages.handleShellCloseEventTitle,
-                org.bonitasoft.studio.common.Messages.handleShellCloseEventMessage);
+        final Boolean close = MessageDialog.openQuestion(getShell(), org.kireibpm.studio.common.Messages.handleShellCloseEventTitle,
+                org.kireibpm.studio.common.Messages.handleShellCloseEventMessage);
         if (close) {
             return super.canHandleShellCloseEvent();
         } else {

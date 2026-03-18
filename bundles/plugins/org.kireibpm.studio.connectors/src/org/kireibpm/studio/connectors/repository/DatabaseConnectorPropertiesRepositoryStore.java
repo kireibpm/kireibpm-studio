@@ -27,8 +27,8 @@ import java.util.Optional;
 import java.util.Properties;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.repository.core.maven.migration.BonitaJarDependencyReplacement;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.repository.core.maven.migration.BonitaJarDependencyReplacement;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.connectors.util.DriverConstants;
 import org.eclipse.emf.edapt.migration.MigrationException;
 

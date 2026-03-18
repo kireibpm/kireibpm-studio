@@ -17,16 +17,16 @@
  */
 package org.kireibpm.studio.connector.model.definition.wizard;
 
-import static org.bonitasoft.studio.common.ui.jface.SWTBotConstants.SELECTION_CONNECTOR_CONFIGURATION_TREE_ID;
-import static org.bonitasoft.studio.common.ui.jface.SWTBotConstants.SWTBOT_WIDGET_ID_KEY;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.SWTBotConstants.SELECTION_CONNECTOR_CONFIGURATION_TREE_ID;
+import static org.kireibpm.studio.common.ui.jface.SWTBotConstants.SWTBOT_WIDGET_ID_KEY;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.connector.model.i18n.Messages;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

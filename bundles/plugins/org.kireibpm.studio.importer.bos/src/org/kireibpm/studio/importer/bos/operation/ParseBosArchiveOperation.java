@@ -5,8 +5,8 @@ import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.importer.bos.model.BosArchive;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;
 import org.eclipse.core.runtime.Assert;

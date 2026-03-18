@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.la.application.handler;
 
-import org.bonitasoft.studio.common.ui.jface.MessageDialogWithPrompt;
+import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.ui.editors.core.AbstractExportAction;

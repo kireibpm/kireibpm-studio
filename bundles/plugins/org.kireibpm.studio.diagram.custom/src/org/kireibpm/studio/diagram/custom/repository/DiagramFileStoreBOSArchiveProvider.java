@@ -19,9 +19,9 @@ import java.util.Set;
 
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.provider.IBOSArchiveFileStoreProvider;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.provider.IBOSArchiveFileStoreProvider;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.eclipse.emf.common.util.URI;
@@ -36,7 +36,7 @@ public class DiagramFileStoreBOSArchiveProvider implements IBOSArchiveFileStoreP
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.provider.IBOSArchiveFileStoreProvider#getFileStoreForConfiguration(org.bonitasoft.bpm.model.process.
+     * @see org.kireibpm.studio.common.repository.provider.IBOSArchiveFileStoreProvider#getFileStoreForConfiguration(org.bonitasoft.bpm.model.process.
      * AbstractProcess, org.bonitasoft.bpm.model.configuration.Configuration)
      */
     @Override

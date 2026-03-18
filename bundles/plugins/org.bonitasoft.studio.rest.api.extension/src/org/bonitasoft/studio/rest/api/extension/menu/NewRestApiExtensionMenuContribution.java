@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.rest.api.extension.menu;
 
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;

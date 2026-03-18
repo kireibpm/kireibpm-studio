@@ -16,7 +16,7 @@ package org.bonitasoft.studio.identity.actors.propertyTester;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefFileStore;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.bonitasoft.studio.identity.actors.repository.ActorFilterImplFileStore;

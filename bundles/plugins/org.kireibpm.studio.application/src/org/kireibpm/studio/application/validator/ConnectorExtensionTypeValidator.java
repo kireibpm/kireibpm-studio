@@ -19,7 +19,7 @@ import java.io.IOException;
 import java.util.jar.JarFile;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

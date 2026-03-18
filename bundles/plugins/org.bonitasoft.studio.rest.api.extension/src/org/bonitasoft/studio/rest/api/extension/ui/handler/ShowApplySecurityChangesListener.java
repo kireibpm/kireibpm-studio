@@ -21,9 +21,9 @@ import org.kireibpm.engine.exception.UpdateException;
 import org.kireibpm.engine.platform.PlatformLoginException;
 import org.kireibpm.engine.platform.PlatformLogoutException;
 import org.kireibpm.engine.session.SessionNotFoundException;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
-import org.bonitasoft.studio.common.ui.jface.MessageDialogWithPrompt;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.eclipse.jface.dialogs.MessageDialog;
@@ -64,7 +64,7 @@ public class ShowApplySecurityChangesListener implements IPropertyListener {
                 MessageDialogWithPrompt.open(MessageDialog.INFORMATION,
                         Display.getDefault().getActiveShell(),
                         Messages.applySecurityChangesTitle,
-                        NLS.bind(Messages.applySecurityChangesMsg, org.bonitasoft.studio.common.Messages.bosProductName),
+                        NLS.bind(Messages.applySecurityChangesMsg, org.kireibpm.studio.common.Messages.bosProductName),
                         Messages.doNotShowThisDialogAgain,
                         false,
                         preferenceStore,

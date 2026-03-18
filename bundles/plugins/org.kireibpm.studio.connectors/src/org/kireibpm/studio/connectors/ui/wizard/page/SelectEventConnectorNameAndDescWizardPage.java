@@ -18,8 +18,8 @@ import java.util.Set;
 
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
-import org.bonitasoft.studio.common.ui.widgets.LifeCycleWidget;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.ui.widgets.LifeCycleWidget;
 import org.kireibpm.studio.connector.model.definition.wizard.SelectNameAndDescWizardPage;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;

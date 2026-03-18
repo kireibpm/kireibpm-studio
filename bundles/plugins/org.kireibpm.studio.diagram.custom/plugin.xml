@@ -664,7 +664,7 @@
       </handler>
       <handler
             commandId="org.eclipse.ui.edit.copy"
-            class="org.bonitasoft.studio.common.handlers.CopyHandler">
+            class="org.kireibpm.studio.common.handlers.CopyHandler">
          <activeWhen>
             <reference
                   definitionId="org.kireibpm.studio.diagram.custom.definition.copySelection">
@@ -692,7 +692,7 @@
       </handler>
       <handler
             commandId="org.kireibpm.studio.diagram.custom.saveasimage"
-            class="org.bonitasoft.studio.common.handlers.SaveAsImageHandler">
+            class="org.kireibpm.studio.common.handlers.SaveAsImageHandler">
       </handler>
       <handler
             commandId="org.eclipse.gef.zoom_in"

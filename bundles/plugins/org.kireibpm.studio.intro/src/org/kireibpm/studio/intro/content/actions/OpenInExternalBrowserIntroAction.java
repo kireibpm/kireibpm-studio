@@ -23,7 +23,7 @@ import java.net.URL;
 import java.net.URLDecoder;
 import java.util.Properties;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.ui.intro.IIntroSite;
 import org.eclipse.ui.intro.config.IIntroAction;

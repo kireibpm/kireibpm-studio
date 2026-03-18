@@ -30,7 +30,7 @@ import org.bonitasoft.bpm.model.expression.Operator;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.junit.Test;
 import org.junit.runner.RunWith;

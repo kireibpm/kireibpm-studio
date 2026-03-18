@@ -19,8 +19,8 @@ package org.kireibpm.studio.application.actions;
 
 import org.kireibpm.studio.application.actions.coolbar.NormalCoolBarHandler;
 import org.kireibpm.studio.application.actions.coolbar.SmallCoolBarHandler;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.BonitaSashForm;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.BonitaSashForm;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

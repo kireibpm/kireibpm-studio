@@ -27,9 +27,9 @@ import java.util.TreeSet;
 import jakarta.annotation.PostConstruct;
 import jakarta.inject.Singleton;
 
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.extension.ExtensionContextInjectionFactory;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.extension.ExtensionContextInjectionFactory;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.expression.editor.provider.ExpressionComparator;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;

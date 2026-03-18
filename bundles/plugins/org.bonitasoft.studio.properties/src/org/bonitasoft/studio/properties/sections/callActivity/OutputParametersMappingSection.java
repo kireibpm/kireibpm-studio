@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.properties.sections.callActivity;
 
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.List;
 import java.util.Objects;
@@ -27,13 +27,13 @@ import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.OutputMapping;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.ui.jface.EMFFeatureLabelProvider;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.common.ui.widgets.MagicComposite;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.ui.jface.EMFFeatureLabelProvider;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.widgets.MagicComposite;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.conversion.IConverter;
@@ -113,7 +113,7 @@ public class OutputParametersMappingSection extends AbstractBonitaDescriptionSec
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection#createContent(org.eclipse.swt.widgets.Composite)
+     * @see org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection#createContent(org.eclipse.swt.widgets.Composite)
      */
     @Override
     protected void createContent(Composite parent) {
@@ -318,7 +318,7 @@ public class OutputParametersMappingSection extends AbstractBonitaDescriptionSec
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection#getSectionDescription()
+     * @see org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection#getSectionDescription()
      */
     @Override
     public String getSectionDescription() {

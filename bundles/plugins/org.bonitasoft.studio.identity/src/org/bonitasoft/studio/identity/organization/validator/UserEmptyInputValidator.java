@@ -16,7 +16,7 @@
  */
 package org.bonitasoft.studio.identity.organization.validator;
 
-import org.bonitasoft.studio.common.Messages;
+import org.kireibpm.studio.common.Messages;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

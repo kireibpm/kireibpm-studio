@@ -17,8 +17,8 @@ package org.bonitasoft.studio.groovy.provider;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.IBonitaProjectListener;
-import org.bonitasoft.studio.common.repository.core.IBonitaProjectListenerProvider;
+import org.kireibpm.studio.common.repository.IBonitaProjectListener;
+import org.kireibpm.studio.common.repository.core.IBonitaProjectListenerProvider;
 import org.bonitasoft.studio.groovy.GroovyFunctionListener;
 
 

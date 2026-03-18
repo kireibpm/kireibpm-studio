@@ -15,7 +15,7 @@
 
 package org.kireibpm.studio.diagram.custom.editPolicies;
 
-import org.bonitasoft.studio.common.gmf.ChangeBoundsRequestUtil;
+import org.kireibpm.studio.common.gmf.ChangeBoundsRequestUtil;
 import org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Activity;

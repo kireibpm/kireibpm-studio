@@ -33,7 +33,7 @@ import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.DocumentType;
 import org.bonitasoft.bpm.model.process.builders.StringDataTypeBuilder;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.junit.Test;
 
 public class ExpressionEditionAdapterTest {

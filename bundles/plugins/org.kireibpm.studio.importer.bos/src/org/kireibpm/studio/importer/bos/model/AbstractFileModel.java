@@ -4,8 +4,8 @@ import static java.util.Objects.requireNonNull;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ImportAction;
 
 public abstract class AbstractFileModel extends AbstractImportModel {
 

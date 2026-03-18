@@ -11,7 +11,7 @@ import java.net.http.HttpResponse;
 import java.net.http.HttpResponse.BodyHandlers;
 import java.time.Duration;
 
-import org.bonitasoft.studio.common.net.HttpClientFactory;
+import org.kireibpm.studio.common.net.HttpClientFactory;
 import org.eclipse.jdt.launching.SocketUtil;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;

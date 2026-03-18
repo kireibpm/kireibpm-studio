@@ -11,8 +11,8 @@ package org.bonitasoft.studio.maven;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.codehaus.jdt.groovy.model.GroovyNature;
 import org.eclipse.core.expressions.PropertyTester;
 import org.eclipse.core.resources.IFolder;

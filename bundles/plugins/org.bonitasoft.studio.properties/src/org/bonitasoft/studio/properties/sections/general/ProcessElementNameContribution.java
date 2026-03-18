@@ -26,18 +26,18 @@ import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Message;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.databinding.validator.EAttributeValidatorFactory;
-import org.bonitasoft.studio.common.diagram.Identifier;
-import org.bonitasoft.studio.common.diagram.dialog.OpenNameAndVersionDialog;
-import org.bonitasoft.studio.common.diagram.dialog.OpenNameAndVersionForDiagramDialog;
-import org.bonitasoft.studio.common.diagram.dialog.ProcessesNameVersion;
-import org.bonitasoft.studio.common.emf.tools.EMFModelUpdater;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.properties.AbstractNamePropertySectionContribution;
+import org.kireibpm.studio.common.databinding.validator.EAttributeValidatorFactory;
+import org.kireibpm.studio.common.diagram.Identifier;
+import org.kireibpm.studio.common.diagram.dialog.OpenNameAndVersionDialog;
+import org.kireibpm.studio.common.diagram.dialog.OpenNameAndVersionForDiagramDialog;
+import org.kireibpm.studio.common.diagram.dialog.ProcessesNameVersion;
+import org.kireibpm.studio.common.emf.tools.EMFModelUpdater;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.properties.AbstractNamePropertySectionContribution;
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart;
 import org.kireibpm.studio.diagram.custom.refactoring.ProcessNamingTools;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
@@ -197,7 +197,7 @@ public class ProcessElementNameContribution extends AbstractNamePropertySectionC
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
      */
     @Override
     public void dispose() {

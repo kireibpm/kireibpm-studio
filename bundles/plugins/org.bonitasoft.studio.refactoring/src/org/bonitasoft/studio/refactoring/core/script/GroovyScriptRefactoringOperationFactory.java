@@ -16,8 +16,8 @@ package org.bonitasoft.studio.refactoring.core.script;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
 
 public class GroovyScriptRefactoringOperationFactory implements IScriptRefactoringOperationFactory {

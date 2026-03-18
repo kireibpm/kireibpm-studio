@@ -22,8 +22,8 @@ import java.util.Objects;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.FileUtil;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.FileUtil;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.team.git.core.ImportClonedRepository;
 import org.kireibpm.studio.team.git.core.RetrieveHEADRefOperation;
 import org.kireibpm.studio.team.git.core.ValidateClonedRepository;

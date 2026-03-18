@@ -20,7 +20,7 @@ import java.util.function.Consumer;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.common.repository.model.IDefinitionRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IDefinitionRepositoryStore;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.ui.ColorConstants;
 import org.eclipse.emf.ecore.EObject;

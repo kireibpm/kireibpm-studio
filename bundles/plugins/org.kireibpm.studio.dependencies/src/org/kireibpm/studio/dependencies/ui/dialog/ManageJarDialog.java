@@ -14,10 +14,10 @@
  */
 package org.kireibpm.studio.dependencies.ui.dialog;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.provider.FileStoreLabelProvider;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.provider.FileStoreLabelProvider;
 import org.kireibpm.studio.dependencies.i18n.Messages;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;

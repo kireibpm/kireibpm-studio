@@ -17,9 +17,9 @@ package org.kireibpm.studio.diagram.custom.contributionItem;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.filestore.FileStoreFinder;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.eclipse.jface.action.ContributionItem;

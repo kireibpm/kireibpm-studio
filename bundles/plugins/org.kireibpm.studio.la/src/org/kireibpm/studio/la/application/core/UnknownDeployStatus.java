@@ -16,7 +16,7 @@ package org.kireibpm.studio.la.application.core;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
@@ -41,7 +41,7 @@ public class UnknownDeployStatus implements IRunnableWithStatus {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.core.IRunnableWithStatus#getStatus()
+     * @see org.kireibpm.studio.common.core.IRunnableWithStatus#getStatus()
      */
     @Override
     public IStatus getStatus() {

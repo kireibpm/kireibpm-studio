@@ -24,8 +24,8 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorPart;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.bonitasoft.studio.swtbot.framework.application.editor.project.BotEditProjectMetadataWizard;
 import org.bonitasoft.studio.swtbot.framework.application.editor.project.BotExtensionCard;
@@ -101,7 +101,7 @@ public class BotProjectOverviewEditor {
         }, 5000, 200);
         menu.get().click();
         return new BotExtensionWizard(bot, String.format(Messages.importExtensionTitle,
-                org.bonitasoft.studio.common.repository.Messages.connector));
+                org.kireibpm.studio.common.repository.Messages.connector));
     }
 
     public BotExtensionCard findExtensionCardByArtifactId(String artifactId) {
@@ -112,7 +112,7 @@ public class BotProjectOverviewEditor {
     public BotProcessDiagramPerspective createDiagram() {
         int nbEditorBefore = bot.editors().size();
         bot.toolbarButtonWithId(SWTBotConstants
-                .createArtifactButtonId(org.bonitasoft.studio.diagram.custom.i18n.Messages.dashboardDiagramName))
+                .createArtifactButtonId(org.kireibpm.studio.diagram.custom.i18n.Messages.dashboardDiagramName))
                 .click();
         waitForEditor(nbEditorBefore, 30000, 100);
         return new BotProcessDiagramPerspective(bot);
@@ -121,7 +121,7 @@ public class BotProjectOverviewEditor {
     public BotProcessDiagramPerspective openDiagram(String diagramFileName) {
         bot.toolbarButtonWithId(
                 SWTBotConstants
-                        .extensionCardId(org.bonitasoft.studio.diagram.custom.i18n.Messages.dashboardDiagramName))
+                        .extensionCardId(org.kireibpm.studio.diagram.custom.i18n.Messages.dashboardDiagramName))
                 .click();
         waitForToolbarButton(SWTBotConstants.openArtifactButtonId(diagramFileName));
         int nbEditorBefore = bot.editors().size();

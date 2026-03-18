@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.document.ui.dialog;
 
-import org.bonitasoft.studio.common.ui.jface.dialog.FinishAndAddCustomWizardDialog;
+import org.kireibpm.studio.common.ui.jface.dialog.FinishAndAddCustomWizardDialog;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.wizard.AdditionalResourceWizard;
 import org.eclipse.swt.widgets.Shell;

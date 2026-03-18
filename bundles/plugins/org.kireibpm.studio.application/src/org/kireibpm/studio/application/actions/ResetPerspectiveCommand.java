@@ -19,8 +19,8 @@ package org.kireibpm.studio.application.actions;
 
 import org.kireibpm.studio.application.actions.coolbar.NormalCoolBarHandler;
 import org.kireibpm.studio.application.actions.coolbar.SmallCoolBarHandler;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.preferences.BonitaCoolBarPreferenceConstant;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.commands.AbstractHandler;

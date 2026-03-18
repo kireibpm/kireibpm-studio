@@ -12,8 +12,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.importer.bos.model.AbstractFileModel;
 import org.kireibpm.studio.importer.bos.model.ImportFileStoreModel;
 import org.kireibpm.studio.importer.bos.model.ImportStoreModel;

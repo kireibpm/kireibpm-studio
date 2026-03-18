@@ -19,8 +19,8 @@ package org.kireibpm.studio.connector.model.definition.wizard;
 import java.util.ArrayList;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Array;
 import org.bonitasoft.bpm.connector.model.definition.Checkbox;
 import org.bonitasoft.bpm.connector.model.definition.Component;
@@ -292,7 +292,7 @@ public class PageComponentSwitch extends ConnectorDefinitionSwitch<Component> im
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -300,7 +300,7 @@ public class PageComponentSwitch extends ConnectorDefinitionSwitch<Component> im
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

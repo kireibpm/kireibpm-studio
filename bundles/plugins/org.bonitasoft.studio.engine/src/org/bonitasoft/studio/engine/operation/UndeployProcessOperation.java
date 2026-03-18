@@ -36,7 +36,7 @@ import org.kireibpm.engine.bpm.process.ProcessDeploymentInfoCriterion;
 import org.kireibpm.engine.exception.DeletionException;
 import org.kireibpm.engine.exception.ProcessInstanceHierarchicalDeletionException;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.BOSWebServerManager;
 import org.bonitasoft.studio.engine.EnginePlugin;

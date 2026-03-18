@@ -17,8 +17,8 @@ package org.kireibpm.studio.application.ui.control;
 import java.util.Arrays;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.ui.widget.ComboWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

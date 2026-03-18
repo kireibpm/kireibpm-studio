@@ -21,9 +21,9 @@ import java.util.List;
 import org.bonitasoft.bpm.model.process.CatchLinkEvent;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ThrowLinkEvent;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
+import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.bonitasoft.studio.properties.i18n.Messages;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
@@ -79,7 +79,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#dispose()
      */
     @Override
     public void dispose() {
@@ -90,7 +90,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#getLabel()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#getLabel()
      */
     @Override
     public String getLabel() {
@@ -99,7 +99,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#isRelevantFor(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#isRelevantFor(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public boolean isRelevantFor(final EObject eObject) {
@@ -108,7 +108,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#refresh()
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#refresh()
      */
     @Override
     public void refresh() {
@@ -117,7 +117,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setEObject(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setEObject(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public void setEObject(final EObject object) {
@@ -127,7 +127,7 @@ public class ThrowLinkEventSectionContribution implements
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setEditingDomain(org.eclipse.emf.transaction.TransactionalEditingDomain
+     * org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setEditingDomain(org.eclipse.emf.transaction.TransactionalEditingDomain
      * )
      */
     @Override
@@ -137,7 +137,7 @@ public class ThrowLinkEventSectionContribution implements
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setSelection(org.eclipse.jface.viewers.ISelection)
+     * @see org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution#setSelection(org.eclipse.jface.viewers.ISelection)
      */
     @Override
     public void setSelection(final ISelection selection) {

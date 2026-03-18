@@ -20,7 +20,7 @@ package org.kireibpm.studio.importer.bpmn;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
+import org.kireibpm.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.Activity2EditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityEditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivity2EditPart;

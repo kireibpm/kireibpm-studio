@@ -16,7 +16,7 @@ package org.kireibpm.studio.document.handler;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.document.ui.dialog.ManageResourceDialog;
 import org.eclipse.e4.core.di.annotations.CanExecute;
 import org.eclipse.e4.core.di.annotations.Execute;

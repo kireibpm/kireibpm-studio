@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.ui.dialog;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.ui.i18n.Messages;
 import org.kireibpm.studio.ui.validator.InputValidatorWrapper;
 import org.kireibpm.studio.ui.validator.TypedValidator;

@@ -21,8 +21,8 @@ import java.util.Objects;
 
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.databinding.validator.TypedValidator;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.databinding.validator.TypedValidator;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.expression.TableExpression;
@@ -47,7 +47,7 @@ public class TableExpressionWithoutLazyLoadedRefs extends TypedValidator<TableEx
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.databinding.validator.TypedValidator#doValidate(java.lang.Object)
+     * @see org.kireibpm.studio.common.databinding.validator.TypedValidator#doValidate(java.lang.Object)
      */
     @Override
     protected IStatus doValidate(TableExpression table) {

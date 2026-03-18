@@ -24,10 +24,10 @@ import java.util.Optional;
 import java.util.Properties;
 
 import org.apache.maven.project.MavenProject;
-import org.bonitasoft.studio.common.extension.properties.ExtensionPagePropertiesReader;
-import org.bonitasoft.studio.common.extension.properties.PagePropertyConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.extension.properties.ExtensionPagePropertiesReader;
+import org.kireibpm.studio.common.extension.properties.PagePropertyConstants;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IResource;

@@ -22,7 +22,7 @@ import java.util.Objects;
 
 import org.kireibpm.engine.bpm.process.Problem;
 import org.kireibpm.engine.bpm.process.Problem.Level;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
 import org.kireibpm.studio.configuration.ui.handler.ConfigureHandler;

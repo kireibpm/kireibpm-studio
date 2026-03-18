@@ -14,10 +14,10 @@
  */
 package org.bonitasoft.studio.properties.sections.iteration;
 
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.mandatoryValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.multiValidator;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.Iterator;
@@ -33,15 +33,15 @@ import org.bonitasoft.bpm.model.process.MultiInstanceType;
 import org.bonitasoft.bpm.model.process.MultiInstantiable;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.DataUtil;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.common.ui.jface.databinding.CustomEMFEditObservables;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
-import org.bonitasoft.studio.common.ui.properties.Well;
+import org.kireibpm.studio.common.DataUtil;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.ui.properties.Well;
 import org.bonitasoft.studio.data.ui.property.section.DataLabelProvider;
 import org.bonitasoft.studio.expression.editor.constant.ExpressionReturnTypeContentProvider;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
@@ -675,7 +675,7 @@ public class IterationPropertySection extends AbstractBonitaDescriptionSection {
                                             .map(Data::getName)
                                             .anyMatch(name::equals)) {
                                         return ValidationStatus.error(NLS
-                                                .bind(org.bonitasoft.studio.common.Messages.unicityErrorMessage, name));
+                                                .bind(org.kireibpm.studio.common.Messages.unicityErrorMessage, name));
                                     }
                                     return ValidationStatus.ok();
                                 })

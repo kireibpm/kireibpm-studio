@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.connector.model.definition.migration.model;
 
-import org.bonitasoft.studio.common.Strings;
+import org.kireibpm.studio.common.Strings;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.kireibpm.studio.connector.model.definition.migration.DefaultValueExpressionFactory;

@@ -18,8 +18,8 @@ import java.util.Optional;
 import java.util.function.Supplier;
 
 import org.bonitasoft.plugin.analyze.report.model.CustomPage;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.maven.ExtensionProjectDescriptor;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;

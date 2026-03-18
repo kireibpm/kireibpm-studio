@@ -20,8 +20,8 @@ package org.kireibpm.studio.dependencies.ui.dialog;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.jface.databinding.DialogSupport;
 import org.kireibpm.studio.dependencies.i18n.Messages;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.eclipse.core.databinding.UpdateValueStrategy;

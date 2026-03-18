@@ -17,10 +17,10 @@ package org.bonitasoft.studio.identity.organization.repository;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.repository.model.IFileStoreContribution;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.preferences.OrganizationPreferenceConstants;
+import org.kireibpm.studio.common.repository.model.IFileStoreContribution;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.preferences.OrganizationPreferenceConstants;
 import org.bonitasoft.studio.identity.organization.model.organization.ContactData;
 import org.bonitasoft.studio.identity.organization.model.organization.Group;
 import org.bonitasoft.studio.identity.organization.model.organization.Groups;
@@ -45,8 +45,8 @@ public class DefaultOrganizationContribution implements IFileStoreContribution {
 	/*
 	 * (non-Javadoc)
 	 * 
-	 * @see org.bonitasoft.studio.common.repository.model.IFileStoreContribution#
-	 * appliesTo(org.bonitasoft.studio.common.repository.model.IRepositoryStore)
+	 * @see org.kireibpm.studio.common.repository.model.IFileStoreContribution#
+	 * appliesTo(org.kireibpm.studio.common.repository.model.IRepositoryStore)
 	 */
 	@Override
 	public boolean appliesTo(final IRepositoryStore<? extends IRepositoryFileStore> repository) {
@@ -57,8 +57,8 @@ public class DefaultOrganizationContribution implements IFileStoreContribution {
 	 * (non-Javadoc)
 	 * 
 	 * @see
-	 * org.bonitasoft.studio.common.repository.model.IFileStoreContribution#execute(
-	 * org.bonitasoft.studio.common.repository.model.IRepositoryStore)
+	 * org.kireibpm.studio.common.repository.model.IFileStoreContribution#execute(
+	 * org.kireibpm.studio.common.repository.model.IRepositoryStore)
 	 */
 	@Override
 	public void execute(final IRepositoryStore<? extends IRepositoryFileStore> repository) {

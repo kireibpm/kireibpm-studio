@@ -16,7 +16,7 @@ package org.kireibpm.studio.importer.bos.model;
 
 import java.util.zip.ZipFile;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.eclipse.core.runtime.IProgressMonitor;
 
 public interface ImportableUnit {

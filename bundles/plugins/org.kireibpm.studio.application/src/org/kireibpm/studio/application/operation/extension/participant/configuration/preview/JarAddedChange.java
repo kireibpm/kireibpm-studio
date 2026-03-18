@@ -25,8 +25,8 @@ import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;
 import org.bonitasoft.bpm.model.configuration.Fragment;
 import org.bonitasoft.bpm.model.util.FragmentTypes;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationChange;
-import org.bonitasoft.studio.common.repository.extension.update.preview.ChangePreview;
+import org.kireibpm.studio.common.repository.core.migration.dependencies.configuration.ProcessConfigurationChange;
+import org.kireibpm.studio.common.repository.extension.update.preview.ChangePreview;
 
 
 public class JarAddedChange implements ChangePreview, ProcessConfigurationChange {

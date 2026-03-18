@@ -18,7 +18,7 @@
 package org.kireibpm.studio.application.views.process;
 
 import org.kireibpm.studio.application.views.BonitaPropertiesView;
-import org.bonitasoft.studio.common.ui.views.BonitaPropertiesBrowserPage;
+import org.kireibpm.studio.common.ui.views.BonitaPropertiesBrowserPage;
 import org.kireibpm.studio.diagram.custom.part.BonitaGeneralProcessPropertiesBrowserPage;
 import org.eclipse.ui.IWorkbenchPart;
 import org.eclipse.ui.views.properties.PropertySheetPage;

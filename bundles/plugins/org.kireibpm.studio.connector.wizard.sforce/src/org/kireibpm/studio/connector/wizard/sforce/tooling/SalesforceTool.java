@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 
 import com.sforce.soap.partner.Connector;
 import com.sforce.soap.partner.DescribeGlobalResult;

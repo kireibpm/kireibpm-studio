@@ -11,8 +11,8 @@ package org.kireibpm.studio.la.validator;
 import java.io.File;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.ui.validator.TypedValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;

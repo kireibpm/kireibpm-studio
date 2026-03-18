@@ -14,9 +14,9 @@
  */
 package org.bonitasoft.studio.identity.actors.repository;
 
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.filestore.PackageFileStore;
-import org.bonitasoft.studio.common.repository.store.SourceRepositoryStore;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.filestore.PackageFileStore;
+import org.kireibpm.studio.common.repository.store.SourceRepositoryStore;
 
 /**
  * @author Romain Bioteau
@@ -27,7 +27,7 @@ public class ActorFilterSourceRepositoryStore extends SourceRepositoryStore<Abst
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public AbstractFileStore createRepositoryFileStore(final String packageName) {
@@ -36,7 +36,7 @@ public class ActorFilterSourceRepositoryStore extends SourceRepositoryStore<Abst
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+     * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
      */
     @Override
     public String getName() {

@@ -14,9 +14,9 @@ import static org.kireibpm.studio.ui.databinding.UpdateStrategyFactory.updateVal
 import java.util.Objects;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.common.model.ImportAction;
-import org.bonitasoft.studio.common.repository.model.smartImport.SmartImportableUnit;
+import org.kireibpm.studio.common.model.ConflictStatus;
+import org.kireibpm.studio.common.model.ImportAction;
+import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.model.AbstractFileModel;
 import org.kireibpm.studio.importer.bos.model.AbstractFolderModel;

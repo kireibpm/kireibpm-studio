@@ -18,7 +18,7 @@ package org.bonitasoft.studio.identity.actors.ui.section;
 
 import jakarta.inject.Inject;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
 import org.eclipse.swt.widgets.Composite;

@@ -17,10 +17,10 @@ package org.bonitasoft.studio.rest.api.extension.extension;
 import jakarta.annotation.PostConstruct;
 
 import org.apache.maven.model.Dependency;
-import org.bonitasoft.studio.common.event.BdmEvents;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.maven.RemoveDependencyOperation;
+import org.kireibpm.studio.common.event.BdmEvents;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.maven.RemoveDependencyOperation;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.NullProgressMonitor;

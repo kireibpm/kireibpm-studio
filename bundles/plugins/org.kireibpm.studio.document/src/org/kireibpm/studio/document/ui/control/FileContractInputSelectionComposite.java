@@ -16,10 +16,10 @@ package org.kireibpm.studio.document.ui.control;
 
 import static com.google.common.base.Preconditions.checkArgument;
 import static java.util.function.Predicate.not;
-import static org.bonitasoft.studio.common.predicate.ContractInputPredicates.withContractInputType;
-import static org.bonitasoft.studio.common.predicate.ContractInputPredicates.withMultipleInHierarchy;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.predicate.ContractInputPredicates.withContractInputType;
+import static org.kireibpm.studio.common.predicate.ContractInputPredicates.withMultipleInHierarchy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.neverUpdateValueStrategy;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.util.List;
 import java.util.stream.Collectors;
@@ -28,7 +28,7 @@ import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.ContractInputLabelProvider;
 import org.eclipse.core.databinding.ValidationStatusProvider;

@@ -19,9 +19,9 @@ import java.util.Properties;
 import java.util.Set;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.databinding.validator.TypedValidator;
-import org.bonitasoft.studio.common.extension.properties.PagePropertyConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.databinding.validator.TypedValidator;
+import org.kireibpm.studio.common.extension.properties.PagePropertyConstants;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.builder.validator.Location;
 import org.bonitasoft.studio.maven.builder.validator.LocationResolver;
@@ -94,7 +94,7 @@ public class RestAPIPagePropertiesValidator extends TypedValidator<IFile, MultiS
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.databinding.validator.TypedValidator#doValidate(java.lang.Object)
+     * @see org.kireibpm.studio.common.databinding.validator.TypedValidator#doValidate(java.lang.Object)
      */
     @Override
     protected MultiStatus doValidate(final IFile pagePropertyFile) {

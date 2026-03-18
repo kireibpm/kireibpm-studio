@@ -18,7 +18,7 @@ package org.bonitasoft.studio.properties.sections.iteration;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.DataUtil;
+import org.kireibpm.studio.common.DataUtil;
 import org.bonitasoft.bpm.model.process.Data;
 import org.eclipse.jface.viewers.Viewer;
 import org.eclipse.jface.viewers.ViewerFilter;

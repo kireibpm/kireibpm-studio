@@ -26,16 +26,16 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.model.NamespaceUtil;
-import org.bonitasoft.studio.common.model.validator.ModelNamespaceValidator;
-import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidator;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.model.NamespaceUtil;
+import org.kireibpm.studio.common.model.validator.ModelNamespaceValidator;
+import org.kireibpm.studio.common.model.validator.XMLModelCompatibilityValidator;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.bonitasoft.studio.identity.IdentityPlugin;
 import org.bonitasoft.studio.identity.organization.model.organization.DocumentRoot;
 import org.bonitasoft.studio.identity.organization.model.organization.Organization;
@@ -87,7 +87,7 @@ public class OrganizationRepositoryStore extends AbstractEMFRepositoryStore<Orga
 	/*
 	 * (non-Javadoc)
 	 * 
-	 * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#
+	 * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#
 	 * createRepositoryFileStore(java.lang.String)
 	 */
 	@Override
@@ -98,7 +98,7 @@ public class OrganizationRepositoryStore extends AbstractEMFRepositoryStore<Orga
 	/*
 	 * (non-Javadoc)
 	 * 
-	 * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#getName()
+	 * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#getName()
 	 */
 	@Override
 	public String getName() {
@@ -108,7 +108,7 @@ public class OrganizationRepositoryStore extends AbstractEMFRepositoryStore<Orga
 	/*
 	 * (non-Javadoc)
 	 * 
-	 * @see org.bonitasoft.studio.common.repository.model.IRepositoryStore#
+	 * @see org.kireibpm.studio.common.repository.model.IRepositoryStore#
 	 * getCompatibleExtensions()
 	 */
 	@Override
@@ -210,8 +210,8 @@ public class OrganizationRepositoryStore extends AbstractEMFRepositoryStore<Orga
 		if (filename != null && filename.toLowerCase().endsWith(".xml")) {
 			return new XMLModelCompatibilityValidator(new ModelNamespaceValidator(
 					ModelVersion.CURRENT_ORGANIZATION_NAMESPACE,
-					String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-					String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility, filename),
+					String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+					String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility, filename),
 					LEGACY_ORGA_NAMESPACES)).validate(inputStream);
 		}
 		return super.validate(filename, inputStream);

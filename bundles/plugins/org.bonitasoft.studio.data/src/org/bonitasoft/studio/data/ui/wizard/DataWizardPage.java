@@ -16,10 +16,10 @@ package org.bonitasoft.studio.data.ui.wizard;
 
 import static com.google.common.collect.Iterables.filter;
 import static com.google.common.collect.Iterables.transform;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
-import static org.bonitasoft.studio.common.databinding.validator.ValidatorFactory.multiValidator;
-import static org.bonitasoft.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.groovyReferenceValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.maxLengthValidator;
+import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.multiValidator;
+import static org.kireibpm.studio.common.ui.jface.databinding.UpdateStrategyFactory.updateValueStrategy;
 
 import java.io.BufferedReader;
 import java.io.ByteArrayOutputStream;
@@ -59,16 +59,16 @@ import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.bpm.model.process.XMLType;
 import org.bonitasoft.bpm.model.process.util.ProcessSwitch;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.DateUtil;
-import org.bonitasoft.studio.common.IBonitaVariableContext;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.extension.IWidgetContribtution;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.ui.DateWidgetUtil;
+import org.kireibpm.studio.common.DateUtil;
+import org.kireibpm.studio.common.IBonitaVariableContext;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.extension.IWidgetContribtution;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.ui.DateWidgetUtil;
 import org.bonitasoft.studio.data.DataPlugin;
 import org.bonitasoft.studio.data.i18n.Messages;
 import org.bonitasoft.studio.data.ui.dialog.EnumDataTypeDialog;
@@ -1438,7 +1438,7 @@ public class DataWizardPage extends WizardPage implements IBonitaVariableContext
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#isOverViewContext()
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#isOverViewContext()
      */
     @Override
     public boolean isOverViewContext() {
@@ -1447,7 +1447,7 @@ public class DataWizardPage extends WizardPage implements IBonitaVariableContext
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
+     * @see org.kireibpm.studio.common.IBonitaVariableContext#setIsOverviewContext(boolean)
      */
     @Override
     public void setIsOverviewContext(final boolean isOverviewContext) {

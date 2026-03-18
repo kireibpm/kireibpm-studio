@@ -39,7 +39,7 @@ import org.bonitasoft.studio.businessobject.editor.model.BusinessObjectModel;
 import org.bonitasoft.studio.businessobject.editor.model.Package;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.businessobject.validator.BusinessObjectListValidator;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.ui.editors.xmlEditors.AbstractEditorContribution;
 import org.kireibpm.studio.ui.editors.xmlEditors.AbstractMultiSourceFormEditor;
 import org.kireibpm.studio.ui.editors.xmlEditors.ReadOnlyStructuredTextEditor;

@@ -18,7 +18,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.net.URL;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.importer.processors.ToProcProcessor;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.core.runtime.IConfigurationElement;

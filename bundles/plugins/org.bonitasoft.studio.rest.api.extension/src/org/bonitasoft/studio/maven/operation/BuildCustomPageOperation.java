@@ -18,7 +18,7 @@ import java.io.InputStream;
 import java.lang.reflect.InvocationTargetException;
 
 import org.apache.maven.project.MavenProject;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.bonitasoft.studio.maven.ExtensionProjectDescriptor;
 import org.bonitasoft.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.rest.api.extension.RestAPIExtensionActivator;

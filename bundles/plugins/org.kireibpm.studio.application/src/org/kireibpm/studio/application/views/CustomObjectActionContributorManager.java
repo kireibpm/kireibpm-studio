@@ -12,7 +12,7 @@ import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.ui.internal.IObjectContributor;
 import org.eclipse.ui.internal.ObjectActionContributor;

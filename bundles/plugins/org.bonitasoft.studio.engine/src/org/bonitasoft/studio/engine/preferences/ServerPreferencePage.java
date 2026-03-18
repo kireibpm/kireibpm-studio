@@ -28,11 +28,11 @@ import org.kireibpm.engine.exception.UpdateException;
 import org.kireibpm.engine.platform.PlatformLoginException;
 import org.kireibpm.engine.platform.PlatformLogoutException;
 import org.kireibpm.engine.session.SessionNotFoundException;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.PortSelector;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.PortSelector;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.BOSWebServerManager;
@@ -159,7 +159,7 @@ public class ServerPreferencePage extends AbstractBonitaPreferencePage implement
         }
         if (newPort != -1) {
             final String informationMessage = NLS.bind(Messages.updatePortWarningMessage,
-                    org.bonitasoft.studio.common.Messages.uiDesignerModuleName);
+                    org.kireibpm.studio.common.Messages.uiDesignerModuleName);
             if (!MessageDialog.openConfirm(getShell(), Messages.updatePortWarningTitle, informationMessage)) {
                 return false;
             }

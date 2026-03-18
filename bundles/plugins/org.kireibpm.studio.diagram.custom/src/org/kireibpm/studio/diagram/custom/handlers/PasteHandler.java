@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.handlers;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.handlers.DefaultPasteHandler;
+import org.kireibpm.studio.common.handlers.DefaultPasteHandler;
 import org.kireibpm.studio.diagram.custom.clipboard.Clipboard;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Lane;

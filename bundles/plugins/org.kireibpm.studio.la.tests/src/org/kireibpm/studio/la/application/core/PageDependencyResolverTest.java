@@ -23,7 +23,7 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 import org.kireibpm.engine.api.PageAPI;
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.eclipse.core.runtime.IStatus;

@@ -20,7 +20,7 @@ package org.bonitasoft.studio.properties.sections.catchmessage;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ListExpression;

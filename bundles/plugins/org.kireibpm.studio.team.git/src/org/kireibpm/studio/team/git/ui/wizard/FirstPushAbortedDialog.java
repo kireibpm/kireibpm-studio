@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.team.git.ui.wizard;
 
-import org.bonitasoft.studio.common.ProductVersion;
+import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;
 import org.kireibpm.studio.ui.widget.BulletPointWidget;

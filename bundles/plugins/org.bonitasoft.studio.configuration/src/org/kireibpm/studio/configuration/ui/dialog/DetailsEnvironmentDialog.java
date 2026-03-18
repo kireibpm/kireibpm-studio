@@ -3,11 +3,11 @@ package org.kireibpm.studio.configuration.ui.dialog;
 import java.util.Objects;
 import java.util.Optional;
 
-import org.bonitasoft.studio.common.databinding.validator.FileNameValidator;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.common.ui.jface.databinding.DialogSupport;
+import org.kireibpm.studio.common.databinding.validator.FileNameValidator;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.ui.jface.databinding.DialogSupport;
 import org.kireibpm.studio.configuration.environment.Environment;
 import org.kireibpm.studio.configuration.i18n.Messages;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;

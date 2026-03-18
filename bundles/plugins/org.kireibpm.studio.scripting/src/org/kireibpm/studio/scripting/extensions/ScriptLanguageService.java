@@ -17,8 +17,8 @@ package org.kireibpm.studio.scripting.extensions;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.runtime.IConfigurationElement;
 
 /**

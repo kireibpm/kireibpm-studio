@@ -34,10 +34,10 @@ import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifac
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifactDependencyVersion;
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaMarketPlaceItem;
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaMarketplace;
-import org.bonitasoft.studio.common.Strings;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.Strings;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.widget.SearchWidget;
@@ -87,7 +87,7 @@ public class BonitaMarketplacePage implements ControlSupplier {
     public static final String ACTOR_FILTER_TYPE = org.bonitasoft.studio.identity.i18n.Messages.actorFilterType;
     public static final String ALL_TYPE = Messages.all;
     public static final String DATABASE_DRIVER_TYPE = Messages.databaseDriver;
-    public static final String APPLICATION_TYPE = org.bonitasoft.studio.common.repository.Messages.application;
+    public static final String APPLICATION_TYPE = org.kireibpm.studio.common.repository.Messages.application;
 
     private static final Map<String, String> EXTENSIONS_TYPE = Map.of(
             APPLICATION_TYPE, BonitaMarketplace.APPLICATION_TYPE,

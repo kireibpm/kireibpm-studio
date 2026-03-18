@@ -21,8 +21,8 @@ import java.util.List;
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.UnloadableConnectorDefinition;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.kireibpm.studio.connector.model.definition.AbstractDefinitionRepositoryStore;
 import org.kireibpm.studio.connector.model.definition.dialog.DefinitionCategoryContentProvider;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
@@ -115,7 +115,7 @@ public class ConnectorConfigurationContentProvider implements
                     }
                 } else {
                     if (def.getCategory().isEmpty()
-                            && cat.getId().equals(org.bonitasoft.studio.common.repository.Messages.uncategorized)) {//FIXME category id is nls string????
+                            && cat.getId().equals(org.kireibpm.studio.common.repository.Messages.uncategorized)) {//FIXME category id is nls string????
                         result.addAll(connectorConfStore.getConnectorConfigurationsFor(def.getId(), def.getVersion()));
                     }
                     for (final Category c : def.getCategory()) {

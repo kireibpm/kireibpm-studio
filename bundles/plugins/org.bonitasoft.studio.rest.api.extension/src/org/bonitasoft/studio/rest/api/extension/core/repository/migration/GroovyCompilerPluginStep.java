@@ -21,9 +21,9 @@ import java.util.function.Predicate;
 import org.apache.maven.model.Build;
 import org.apache.maven.model.Model;
 import org.apache.maven.model.Plugin;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.core.migration.MavenModelMigration;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.migration.MavenModelMigration;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
 
 public class GroovyCompilerPluginStep implements MavenModelMigration {
 

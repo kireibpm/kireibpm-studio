@@ -10,7 +10,7 @@ package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.bpm.connector.model.definition.Array;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;

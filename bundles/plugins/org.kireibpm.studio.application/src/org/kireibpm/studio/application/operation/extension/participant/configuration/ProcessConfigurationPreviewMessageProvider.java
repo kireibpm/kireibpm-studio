@@ -15,7 +15,7 @@
 package org.kireibpm.studio.application.operation.extension.participant.configuration;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.repository.extension.update.preview.PreviewMessageProvider;
+import org.kireibpm.studio.common.repository.extension.update.preview.PreviewMessageProvider;
 
 public class ProcessConfigurationPreviewMessageProvider implements PreviewMessageProvider {
 

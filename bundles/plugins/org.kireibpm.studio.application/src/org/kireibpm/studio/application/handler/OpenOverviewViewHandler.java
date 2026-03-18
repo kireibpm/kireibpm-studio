@@ -18,8 +18,8 @@ import java.util.Optional;
 
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorInput;
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.eclipse.e4.core.di.annotations.CanExecute;
 import org.eclipse.e4.core.di.annotations.Execute;
 import org.eclipse.ui.IWorkbench;

@@ -25,13 +25,13 @@ import java.util.stream.Stream;
 import org.kireibpm.engine.business.application.exporter.ApplicationNodeContainerConverter;
 import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
-import org.bonitasoft.studio.common.ModelVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.model.validator.ModelNamespaceValidator;
-import org.bonitasoft.studio.common.model.validator.XMLModelCompatibilityValidator;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore;
+import org.kireibpm.studio.common.ModelVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.model.validator.ModelNamespaceValidator;
+import org.kireibpm.studio.common.model.validator.XMLModelCompatibilityValidator;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;
@@ -54,7 +54,7 @@ public class ApplicationRepositoryStore extends AbstractRepositoryStore<Applicat
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore#createRepositoryFileStore(java.lang.String)
+     * @see org.kireibpm.studio.common.repository.store.AbstractRepositoryStore#createRepositoryFileStore(java.lang.String)
      */
     @Override
     public ApplicationFileStore createRepositoryFileStore(String fileName) {
@@ -63,7 +63,7 @@ public class ApplicationRepositoryStore extends AbstractRepositoryStore<Applicat
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.common.repository.store.AbstractRepositoryStore#getCompatibleExtensions()
+     * @see org.kireibpm.studio.common.repository.store.AbstractRepositoryStore#getCompatibleExtensions()
      */
     @Override
     public Set<String> getCompatibleExtensions() {
@@ -167,8 +167,8 @@ public class ApplicationRepositoryStore extends AbstractRepositoryStore<Applicat
         if (filename != null && filename.endsWith("." + XML_EXTENSION)) {
             return new XMLModelCompatibilityValidator(new ModelNamespaceValidator(
                     ModelVersion.CURRENT_APPLICATION_DESCRIPTOR_NAMESPACE,
-                    String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename),
-                    String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility,
+                    String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+                    String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility,
                             filename)))
                                     .validate(inputStream);
         }

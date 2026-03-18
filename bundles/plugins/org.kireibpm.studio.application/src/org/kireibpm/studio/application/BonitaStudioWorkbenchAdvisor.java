@@ -28,16 +28,16 @@ import org.kireibpm.studio.application.contribution.RecoverWorkspaceContribution
 import org.kireibpm.studio.application.dialog.ExitDialog;
 import org.kireibpm.studio.application.handler.OpenReleaseNoteHandler;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.common.DateUtil;
-import org.bonitasoft.studio.common.FileUtil;
-import org.bonitasoft.studio.common.extension.BonitaStudioExtensionRegistryManager;
-import org.bonitasoft.studio.common.extension.IPostStartupContribution;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.net.PortSelector;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.DateUtil;
+import org.kireibpm.studio.common.FileUtil;
+import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
+import org.kireibpm.studio.common.extension.IPostStartupContribution;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.net.PortSelector;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.engine.BOSWebServerManager;
@@ -117,7 +117,7 @@ public class BonitaStudioWorkbenchAdvisor extends WorkbenchAdvisor implements IS
             UIDesignerServerManager.getInstance().stop();
             Job.getJobManager().cancel(RepositoryManager.class);
             RepositoryManager.getInstance().getCurrentRepository()
-                    .ifPresent(org.bonitasoft.studio.common.repository.model.IRepository::disableOpenIntroListener);
+                    .ifPresent(org.kireibpm.studio.common.repository.model.IRepository::disableOpenIntroListener);
             executePreShutdownContribution();
             new ActiveOrganizationProvider().flush();
             if (BOSWebServerManager.getInstance().serverIsStarted() && BOSEngineManager.getInstance().isRunning()) {
@@ -728,7 +728,7 @@ public class BonitaStudioWorkbenchAdvisor extends WorkbenchAdvisor implements IS
     private void executePostStartupContributions() {
         final IConfigurationElement[] elements = BonitaStudioExtensionRegistryManager.getInstance()
                 .getConfigurationElements(
-                        "org.bonitasoft.studio.common.ui.poststartup"); //$NON-NLS-1$
+                        "org.kireibpm.studio.common.ui.poststartup"); //$NON-NLS-1$
         for (final IConfigurationElement elem : elements) {
             final Workbench workbench = (Workbench) PlatformUI.getWorkbench();
             try {

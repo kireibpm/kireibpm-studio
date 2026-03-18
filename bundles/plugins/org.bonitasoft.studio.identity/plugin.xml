@@ -335,7 +335,7 @@
       </catalogContribution>
    </extension>
    <extension
-         point="org.bonitasoft.studio.common.ui.dashboardContribution">
+         point="org.kireibpm.studio.common.ui.dashboardContribution">
       <dashboardContribution
             class="org.bonitasoft.studio.identity.organization.overview.OrganizationOverviewContribution">
       </dashboardContribution>
@@ -353,7 +353,7 @@
            adaptableType="org.bonitasoft.studio.identity.organization.model.organization.Organization"
            class="org.bonitasoft.studio.identity.organization.ui.internal.DisplayableAdapterFactory">
         <adapter
-              type="org.bonitasoft.studio.common.ui.IDisplayable">
+              type="org.kireibpm.studio.common.ui.IDisplayable">
         </adapter>
      </factory>
    </extension>

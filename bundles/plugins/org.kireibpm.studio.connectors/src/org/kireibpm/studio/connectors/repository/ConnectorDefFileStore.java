@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.connectors.repository;
 
-import org.bonitasoft.studio.common.repository.store.AbstractEMFRepositoryStore;
+import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.connector.model.definition.AbstractDefFileStore;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.osgi.framework.Bundle;

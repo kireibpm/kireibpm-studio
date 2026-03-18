@@ -53,15 +53,15 @@ import org.kireibpm.studio.application.ui.control.model.FileStoreArtifact;
 import org.kireibpm.studio.application.ui.control.model.RepositoryModel;
 import org.kireibpm.studio.application.ui.control.model.RepositoryStore;
 import org.kireibpm.studio.application.ui.control.model.TenantArtifact;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.DeployOptions;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.ui.jface.BonitaErrorDialog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.DeployOptions;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.configuration.EnvironmentProviderFactory;
 import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
@@ -135,7 +135,7 @@ public class DeployArtifactsHandler {
             int result = new MultiStatusDialog(activeShell, Messages.incompatibleModelFoundTitle,
                     Messages.incompatibleModelFoundMsg,
                     shouldUpdateModels
-                            ? new String[] { org.bonitasoft.studio.common.repository.Messages.updateAllModels,
+                            ? new String[] { org.kireibpm.studio.common.repository.Messages.updateAllModels,
                                     IDialogConstants.ABORT_LABEL }
                             : new String[] { IDialogConstants.PROCEED_LABEL },
                     validator.getStatus())

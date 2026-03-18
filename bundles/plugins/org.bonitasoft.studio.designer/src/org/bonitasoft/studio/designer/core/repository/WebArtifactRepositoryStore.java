@@ -18,9 +18,9 @@ import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.store.AbstractFolderRepositoryStore;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.store.AbstractFolderRepositoryStore;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.CoreException;
@@ -73,8 +73,8 @@ public abstract class WebArtifactRepositoryStore<T extends IRepositoryFileStore>
     @Override
     public IStatus validate(String filename, InputStream inputStream) {
         if (filename != null && filename.endsWith(".json")) {
-            return new UIDModelValidator(String.format(org.bonitasoft.studio.common.Messages.incompatibleModelVersion, filename), 
-                    String.format(org.bonitasoft.studio.common.Messages.migrationWillBreakRetroCompatibility, filename)).validate(inputStream);
+            return new UIDModelValidator(String.format(org.kireibpm.studio.common.Messages.incompatibleModelVersion, filename),
+                    String.format(org.kireibpm.studio.common.Messages.migrationWillBreakRetroCompatibility, filename)).validate(inputStream);
         }
         return super.validate(filename, inputStream);
     }

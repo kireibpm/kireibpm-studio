@@ -19,11 +19,11 @@ import java.util.List;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.common.RedirectURLBuilder;
-import org.bonitasoft.studio.common.extension.OverviewContribution;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.RedirectURLBuilder;
+import org.kireibpm.studio.common.extension.OverviewContribution;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
@@ -81,7 +81,7 @@ public class BdmOverviewContribution implements OverviewContribution {
     private void createToolbarButtons(Composite parent) {
         if (bdmIsPresent()) {
             new DynamicButtonWidget.Builder()
-                    .withLabel(org.bonitasoft.studio.common.Messages.open)
+                    .withLabel(org.kireibpm.studio.common.Messages.open)
                     .withImage(Pics.getImage(PicsConstants.open))
                     .withHotImage(Pics.getImage(PicsConstants.openHot))
                     .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)
@@ -91,7 +91,7 @@ public class BdmOverviewContribution implements OverviewContribution {
 
         } else {
             new DynamicButtonWidget.Builder()
-                    .withLabel(org.bonitasoft.studio.common.Messages.create)
+                    .withLabel(org.kireibpm.studio.common.Messages.create)
                     .withImage(Pics.getImage(PicsConstants.add_simple))
                     .withHotImage(Pics.getImage(PicsConstants.add_simple_hot))
                     .withCssclass(BonitaThemeConstants.CARD_BACKGROUND)

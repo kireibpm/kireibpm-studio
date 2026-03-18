@@ -17,7 +17,7 @@ package org.kireibpm.studio.importer.bos.model;
 import java.util.Set;
 import java.util.zip.ZipEntry;
 
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.model.IRepository;
 
 public interface BosArchiveEntryHandler {
    

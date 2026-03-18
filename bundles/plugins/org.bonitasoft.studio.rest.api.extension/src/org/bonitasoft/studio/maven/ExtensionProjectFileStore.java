@@ -30,27 +30,27 @@ import org.apache.maven.model.Dependency;
 import org.apache.maven.project.MavenProject;
 import org.kireibpm.engine.session.APISession;
 import org.kireibpm.studio.application.views.BonitaProjectExplorer;
-import org.bonitasoft.studio.common.extension.properties.ExtensionPagePropertiesReader;
-import org.bonitasoft.studio.common.extension.properties.PagePropertyConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.common.repository.BuildScheduler;
-import org.bonitasoft.studio.common.repository.core.BonitaProject;
-import org.bonitasoft.studio.common.repository.core.maven.MavenModelOperation;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.repository.core.maven.RemoveDependencyOperation;
-import org.bonitasoft.studio.common.repository.core.maven.model.GAV;
-import org.bonitasoft.studio.common.repository.filestore.AbstractFileStore;
-import org.bonitasoft.studio.common.repository.model.IBuildable;
-import org.bonitasoft.studio.common.repository.model.IDeployable;
-import org.bonitasoft.studio.common.repository.model.IRenamable;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.common.repository.ui.validator.MavenIdValidator;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.common.ui.perspectives.BonitaPerspectivesUtils;
+import org.kireibpm.studio.common.extension.properties.ExtensionPagePropertiesReader;
+import org.kireibpm.studio.common.extension.properties.PagePropertyConstants;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.BuildScheduler;
+import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.core.maven.MavenModelOperation;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.repository.core.maven.RemoveDependencyOperation;
+import org.kireibpm.studio.common.repository.core.maven.model.GAV;
+import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
+import org.kireibpm.studio.common.repository.model.IBuildable;
+import org.kireibpm.studio.common.repository.model.IDeployable;
+import org.kireibpm.studio.common.repository.model.IRenamable;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.common.repository.ui.validator.MavenIdValidator;
+import org.kireibpm.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.perspectives.BonitaPerspectivesUtils;
 import org.bonitasoft.studio.maven.operation.BuildCustomPageOperation;
 import org.bonitasoft.studio.maven.operation.ImportCustomPageProjectOperation;
 import org.bonitasoft.studio.rest.api.extension.RestAPIExtensionActivator;
@@ -229,7 +229,7 @@ public class ExtensionProjectFileStore<T extends ExtensionProjectDescriptor> ext
             }
         }
         return ValidationStatus.error(String
-                .format(org.bonitasoft.studio.common.repository.Messages.failedToRetrieveResourceToExport, getName()));
+                .format(org.kireibpm.studio.common.repository.Messages.failedToRetrieveResourceToExport, getName()));
     }
 
     protected List<IResource> findResourcesToExport(final ExtensionProjectDescriptor raed) {

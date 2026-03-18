@@ -17,9 +17,9 @@ package org.bonitasoft.studio.properties.sections.catchmessage;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.expression.editor.operation.OperationsComposite;
@@ -162,7 +162,7 @@ public class CatchMessageContentEventSection extends AbstractBonitaDescriptionSe
                         final Expression dataExpression = ExpressionFactory.eINSTANCE.createExpression();
                         dataExpression.setName(data.getName());
                         dataExpression.setContent(data.getName());
-                        dataExpression.setReturnType(org.bonitasoft.studio.common.DataUtil.getTechnicalTypeFor(data));
+                        dataExpression.setReturnType(org.kireibpm.studio.common.DataUtil.getTechnicalTypeFor(data));
                         dataExpression.setType(ExpressionConstants.VARIABLE_TYPE);
                         dataExpression.getReferencedElements().add(ExpressionHelper.createDependencyFromEObject(data));
                         newActionMessageContent.setLeftOperand(dataExpression);

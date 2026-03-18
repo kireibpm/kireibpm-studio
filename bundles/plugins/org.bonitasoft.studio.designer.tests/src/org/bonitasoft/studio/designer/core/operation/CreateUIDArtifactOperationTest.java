@@ -6,7 +6,7 @@ import static org.mockito.Mockito.mock;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.operation.CreateUIDArtifactOperation.ArtifactyType;
 import org.junit.Before;

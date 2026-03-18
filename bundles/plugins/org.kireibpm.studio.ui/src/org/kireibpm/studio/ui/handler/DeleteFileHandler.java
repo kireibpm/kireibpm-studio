@@ -22,9 +22,9 @@ import java.util.stream.Stream;
 
 import jakarta.inject.Named;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.ui.i18n.Messages;
 import org.kireibpm.studio.ui.page.SelectionPage;
 import org.kireibpm.studio.ui.wizard.WizardBuilder;

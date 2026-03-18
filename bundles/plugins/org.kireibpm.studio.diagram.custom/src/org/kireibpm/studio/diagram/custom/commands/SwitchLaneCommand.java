@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.commands;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.diagram.custom.editPolicies.SwitchPoolSelectionEditPolicy;
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolCompartmentEditPart;

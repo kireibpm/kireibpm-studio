@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.actormapping.DocumentRoot;
 import org.bonitasoft.bpm.model.actormapping.util.ActorMappingResourceFactoryImpl;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.extension.IConfigurationImportAction;
 import org.bonitasoft.studio.identity.i18n.Messages;
 import org.bonitasoft.studio.pics.Pics;

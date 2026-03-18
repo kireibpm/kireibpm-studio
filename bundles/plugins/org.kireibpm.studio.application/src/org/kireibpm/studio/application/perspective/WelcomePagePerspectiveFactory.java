@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.perspective;
 
-import org.bonitasoft.studio.common.ui.perspectives.AbstractPerspectiveFactory;
+import org.kireibpm.studio.common.ui.perspectives.AbstractPerspectiveFactory;
 import org.eclipse.ui.IEditorPart;
 import org.eclipse.ui.IPageLayout;
 import org.eclipse.ui.internal.intro.IIntroConstants;

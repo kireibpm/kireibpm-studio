@@ -59,6 +59,6 @@ public class GroupIdValidator extends MavenIdValidator {
 
     @Override
     protected String emptyIdMessage() {
-        return Messages.bind(org.bonitasoft.studio.common.Messages.emptyField, Messages.groupId);
+        return Messages.bind(org.kireibpm.studio.common.Messages.emptyField, Messages.groupId);
     }
 }

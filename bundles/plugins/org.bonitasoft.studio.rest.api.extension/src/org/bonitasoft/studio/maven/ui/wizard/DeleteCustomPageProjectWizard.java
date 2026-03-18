@@ -8,8 +8,8 @@
  *******************************************************************************/
 package org.bonitasoft.studio.maven.ui.wizard;
 
-import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.common.ui.jface.FileActionDialog;
+import org.kireibpm.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.maven.i18n.Messages;

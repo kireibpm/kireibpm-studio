@@ -11,7 +11,7 @@ package org.bonitasoft.studio.maven.operation;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.maven.ExtensionProjectFileStore;
 import org.bonitasoft.studio.maven.builder.validator.PomFileValidator;
 import org.bonitasoft.studio.maven.i18n.Messages;

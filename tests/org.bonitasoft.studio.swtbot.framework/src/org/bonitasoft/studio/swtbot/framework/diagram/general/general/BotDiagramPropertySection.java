@@ -35,9 +35,9 @@ public class BotDiagramPropertySection extends BotBase {
         bot.button("Edit...").click();
 
         // Open new Shell
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
 
-        bot.textWithLabel(org.bonitasoft.studio.common.Messages.name, 0).setText(pName);
+        bot.textWithLabel(org.kireibpm.studio.common.Messages.name, 0).setText(pName);
         bot.button(IDialogConstants.OK_LABEL).click();
         return this;
     }
@@ -47,15 +47,15 @@ public class BotDiagramPropertySection extends BotBase {
         bot.button("Edit...").click();
 
         // Open new Shell
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
 
-        bot.textWithLabel(org.bonitasoft.studio.common.Messages.version, 0).setText(pVersion);
+        bot.textWithLabel(org.kireibpm.studio.common.Messages.version, 0).setText(pVersion);
         bot.button(IDialogConstants.OK_LABEL).click();
         return this;
     }
 
     public BotDiagramPropertySection setDescription(final String description) {
-        bot.textWithLabel(org.bonitasoft.studio.common.Messages.descriptionTitle).setText(description);
+        bot.textWithLabel(org.kireibpm.studio.common.Messages.descriptionTitle).setText(description);
         return this;
     }
 

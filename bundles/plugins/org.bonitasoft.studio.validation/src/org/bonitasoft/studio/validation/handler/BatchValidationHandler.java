@@ -19,14 +19,14 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.Map;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReport;
-import org.bonitasoft.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.common.ui.jface.ValidationDialog;
-import org.bonitasoft.studio.common.ui.perspectives.ViewIds;
+import org.kireibpm.studio.common.core.IRunnableWithStatus;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReport;
+import org.kireibpm.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.ui.IDisplayable;
+import org.kireibpm.studio.common.ui.jface.ValidationDialog;
+import org.kireibpm.studio.common.ui.perspectives.ViewIds;
 import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
@@ -261,7 +261,7 @@ public class BatchValidationHandler extends AbstractHandler {
                         statusContainsError(aggregatedStatus) ? Messages.validationErrorMessage
                                 : Messages.validationWarningMessage,
                         showMigrateButton
-                                ? new String[] { org.bonitasoft.studio.common.repository.Messages.updateAllModels,
+                                ? new String[] { org.kireibpm.studio.common.repository.Messages.updateAllModels,
                                         IDialogConstants.CLOSE_LABEL }
                                 : new String[] { IDialogConstants.CLOSE_LABEL },
                         aggregatedStatus);
@@ -280,7 +280,7 @@ public class BatchValidationHandler extends AbstractHandler {
                     } catch (InvocationTargetException | InterruptedException e) {
                         BonitaStudioLog.error(e);
                         MessageDialog.openError(Display.getDefault().getActiveShell(),
-                                org.bonitasoft.studio.common.repository.Messages.migrationError, e.getMessage());
+                                org.kireibpm.studio.common.repository.Messages.migrationError, e.getMessage());
                     }
                 }
             } else {

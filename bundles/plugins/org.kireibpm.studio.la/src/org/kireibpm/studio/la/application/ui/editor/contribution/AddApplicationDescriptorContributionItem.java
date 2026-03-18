@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.la.application.ui.editor.contribution;
 
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.ui.jface.SWTBotConstants;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.la.application.ui.editor.ApplicationFormPage;
 import org.kireibpm.studio.la.application.ui.editor.listener.AddApplicationDescriptorListener;
 import org.kireibpm.studio.la.i18n.Messages;

@@ -18,7 +18,7 @@ import static com.google.common.collect.Iterables.tryFind;
 
 import java.util.List;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.studio.refactoring.core.script.ReferenceDiff;
 import org.codehaus.groovy.ast.ASTNode;
 import org.codehaus.groovy.ast.ClassCodeVisitorSupport;

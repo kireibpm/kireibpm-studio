@@ -27,9 +27,9 @@ import org.kireibpm.studio.application.operation.extension.UpdateExtensionOperat
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifactDependency;
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifactDependencyVersion;
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.repository.core.maven.UpdateDependencyVersionOperation;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.repository.core.maven.UpdateDependencyVersionOperation;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;

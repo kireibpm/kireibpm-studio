@@ -31,19 +31,19 @@ import org.kireibpm.studio.application.ui.control.ExtensionTypeHandler;
 import org.kireibpm.studio.application.ui.control.ImportExtensionPage;
 import org.kireibpm.studio.application.ui.control.ImportExtensionPage.ImportMode;
 import org.kireibpm.studio.application.ui.control.model.dependency.ArtifactType;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.common.repository.core.maven.DependencyGetOperation;
-import org.bonitasoft.studio.common.repository.core.maven.MavenProjectHelper;
-import org.bonitasoft.studio.common.repository.core.maven.MavenRepositoryRegistry;
-import org.bonitasoft.studio.common.repository.core.maven.UpdateDependencyVersionOperation;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup.Status;
-import org.bonitasoft.studio.common.repository.core.maven.model.GAV;
-import org.bonitasoft.studio.common.repository.extension.update.DependencyUpdate;
-import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
+import org.kireibpm.studio.common.repository.core.maven.DependencyGetOperation;
+import org.kireibpm.studio.common.repository.core.maven.MavenProjectHelper;
+import org.kireibpm.studio.common.repository.core.maven.MavenRepositoryRegistry;
+import org.kireibpm.studio.common.repository.core.maven.UpdateDependencyVersionOperation;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup.Status;
+import org.kireibpm.studio.common.repository.core.maven.model.GAV;
+import org.kireibpm.studio.common.repository.extension.update.DependencyUpdate;
+import org.kireibpm.studio.common.repository.store.LocalDependenciesStore;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.wizard.WizardBuilder;
 import org.eclipse.core.runtime.CoreException;
@@ -83,7 +83,7 @@ public class ImportExtensionHandler {
     @CanExecute
     public boolean canExecute() {
         return repositoryAccessor.getCurrentRepository()
-                .filter(org.bonitasoft.studio.common.repository.model.IRepository::isLoaded)
+                .filter(org.kireibpm.studio.common.repository.model.IRepository::isLoaded)
                 .isPresent();
     }
 
@@ -147,7 +147,7 @@ public class ImportExtensionHandler {
     }
 
     protected Model loadMavenModel(MavenProjectHelper mavenProjectHelper,
-            org.bonitasoft.studio.common.repository.model.IRepository currentRepository) {
+            org.kireibpm.studio.common.repository.model.IRepository currentRepository) {
         try {
             return MavenProjectHelper.getMavenModel(currentRepository.getProject());
         } catch (CoreException e) {
@@ -158,7 +158,7 @@ public class ImportExtensionHandler {
 
     private Optional<Boolean> performFinish(IWizardContainer container,
             ImportExtensionPage importExtensionPage,
-            org.bonitasoft.studio.common.repository.model.IRepository currentRepository,
+            org.kireibpm.studio.common.repository.model.IRepository currentRepository,
             Model mavenModel,
             ExtensionTypeHandler extensionTypeHandler) {
         var dependencytoUpdate = mavenProjectHelper.findDependencyInAnyVersion(mavenModel,
@@ -183,7 +183,7 @@ public class ImportExtensionHandler {
 
     protected Optional<Boolean> doExtensionUpdate(IWizardContainer container,
             ImportExtensionPage importExtensionPage,
-            org.bonitasoft.studio.common.repository.model.IRepository currentRepository,
+            org.kireibpm.studio.common.repository.model.IRepository currentRepository,
             Model mavenModel,
             ExtensionTypeHandler extensionTypeHandler,
             UpdateExtensionOperationDecorator updateExtensionDecorator) {

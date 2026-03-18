@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.projectExplorer;
 
-import org.bonitasoft.studio.diagram.custom.i18n.Messages;
+import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
@@ -47,11 +47,11 @@ public class DiagramProjectExplorerBot extends ProjectExplorerBot {
      */
     public void duplicateDiagram(String diagramName, String version) {
         clickOnContextualMenu(getDiagramTreeItem(diagramName, version), "Duplicate...");
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
         SWTBotShell activeShell = bot.activeShell();
         activeShell.setFocus();
-        bot.textWithId("org.bonitasoft.studio.common.diagram.dialog.name.text").setText(diagramName + "-copy");
-        SWTBotText poolText = bot.textWithId("org.bonitasoft.studio.common.diagram.dialog.poolName.text");
+        bot.textWithId("org.kireibpm.studio.common.diagram.dialog.name.text").setText(diagramName + "-copy");
+        SWTBotText poolText = bot.textWithId("org.kireibpm.studio.common.diagram.dialog.poolName.text");
         poolText.setText(poolText.getText() + "-copy");
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));
@@ -59,12 +59,12 @@ public class DiagramProjectExplorerBot extends ProjectExplorerBot {
 
     public void renameDiagram(String oldDiagramName, String newDiagramName, String version, String newPoolName) {
         clickOnContextualMenu(getDiagramTreeItem(oldDiagramName, version), "Rename...");
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.openNameAndVersionDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.openNameAndVersionDialogTitle));
         SWTBotShell activeShell = bot.activeShell();
         activeShell.setFocus();
-        bot.textWithId("org.bonitasoft.studio.common.diagram.dialog.name.text").setText(newDiagramName);
+        bot.textWithId("org.kireibpm.studio.common.diagram.dialog.name.text").setText(newDiagramName);
         if(newPoolName != null) {
-            bot.textWithId("org.bonitasoft.studio.common.diagram.dialog.poolName.text").setText(newPoolName);
+            bot.textWithId("org.kireibpm.studio.common.diagram.dialog.poolName.text").setText(newPoolName);
         }
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));

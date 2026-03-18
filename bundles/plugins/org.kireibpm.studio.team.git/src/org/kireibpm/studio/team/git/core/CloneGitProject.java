@@ -10,12 +10,12 @@ package org.kireibpm.studio.team.git.core;
 
 import java.util.HashMap;
 
-import org.bonitasoft.studio.common.ProductVersion;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.common.repository.core.migration.report.MigrationReportWriter;
-import org.bonitasoft.studio.common.ui.PlatformUtil;
+import org.kireibpm.studio.common.ProductVersion;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
+import org.kireibpm.studio.common.repository.core.migration.report.MigrationReportWriter;
+import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.team.git.i18n.Messages;
 import org.kireibpm.studio.team.git.ui.wizard.CustomGitCloneWizard;
 import org.eclipse.core.commands.AbstractHandler;

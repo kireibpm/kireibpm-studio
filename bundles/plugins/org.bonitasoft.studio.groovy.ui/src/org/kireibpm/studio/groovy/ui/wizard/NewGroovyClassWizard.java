@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.groovy.ui.wizard;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.codehaus.groovy.eclipse.wizards.NewTypeWizard;

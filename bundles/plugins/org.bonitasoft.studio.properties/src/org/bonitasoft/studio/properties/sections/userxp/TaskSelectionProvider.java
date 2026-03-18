@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.properties.sections.userxp;
 
-import org.bonitasoft.studio.common.ui.jface.selection.EObjectAdaptableSelectionProvider;
+import org.kireibpm.studio.common.ui.jface.selection.EObjectAdaptableSelectionProvider;
 import org.bonitasoft.bpm.model.process.Task;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.e4.core.di.annotations.Creatable;

@@ -44,9 +44,9 @@ import javax.xml.transform.stream.StreamResult;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.NamingUtils;
-import org.bonitasoft.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.NamingUtils;
+import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinitionFactory;
 import org.bonitasoft.bpm.connector.model.definition.Output;
 import org.kireibpm.studio.importer.ImporterPlugin;

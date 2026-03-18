@@ -21,7 +21,7 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.intro.Activator;
 import org.kireibpm.studio.intro.content.DOMContentProvider;
 import org.w3c.dom.Document;

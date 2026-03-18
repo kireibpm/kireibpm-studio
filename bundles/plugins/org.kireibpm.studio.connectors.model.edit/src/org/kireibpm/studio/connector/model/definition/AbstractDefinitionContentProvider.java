@@ -20,10 +20,10 @@ import java.util.List;
 import org.bonitasoft.bpm.connector.model.definition.Category;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.UnloadableConnectorDefinition;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.provider.DefinitionResourceProvider;
-import org.bonitasoft.studio.common.repository.provider.ExtendedCategory;
-import org.bonitasoft.studio.common.repository.provider.ExtendedConnectorDefinition;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
+import org.kireibpm.studio.common.repository.provider.ExtendedCategory;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.dialog.DefinitionCategoryContentProvider;
 import org.eclipse.jface.viewers.ITreeContentProvider;
 import org.eclipse.jface.viewers.Viewer;
@@ -87,7 +87,7 @@ public abstract class AbstractDefinitionContentProvider implements ITreeContentP
                     }
                 } else {
                     if (def.getCategory().isEmpty()
-                            && cat.getId().equals(org.bonitasoft.studio.common.repository.Messages.uncategorized)) {
+                            && cat.getId().equals(org.kireibpm.studio.common.repository.Messages.uncategorized)) {
                         result.add(def);
                     }
                     for (final Category c : def.getCategory()) {

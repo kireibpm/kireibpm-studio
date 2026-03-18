@@ -26,9 +26,9 @@ import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifac
 import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifactDependencyConverter;
 import org.kireibpm.studio.application.views.extension.ExtensionComposite.DependencyResolution;
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.maven.migration.model.DependencyLookup;
-import org.bonitasoft.studio.common.repository.store.LocalDependenciesStore;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.maven.migration.model.DependencyLookup;
+import org.kireibpm.studio.common.repository.store.LocalDependenciesStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

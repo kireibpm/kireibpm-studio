@@ -4,6 +4,6 @@ Bundle-Name: Local Maven Repository Fragment
 Bundle-SymbolicName: org.kireibpm.studio.local.repository
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.common.repository
+Fragment-Host: org.kireibpm.studio.common.repository
 Automatic-Module-Name: org.kireibpm.studio.local.repository
 Bundle-RequiredExecutionEnvironment: JavaSE-17

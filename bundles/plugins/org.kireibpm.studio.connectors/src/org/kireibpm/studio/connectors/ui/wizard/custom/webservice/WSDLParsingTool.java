@@ -55,7 +55,7 @@ import javax.xml.xpath.XPathFactory;
 
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.common.util.URI;

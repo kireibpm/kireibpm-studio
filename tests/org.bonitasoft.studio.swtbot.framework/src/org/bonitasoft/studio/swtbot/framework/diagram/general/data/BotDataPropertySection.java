@@ -41,7 +41,7 @@ public class BotDataPropertySection extends BotBase {
 
     public BotDataPropertySection remove() {
         bot.buttonWithId(SWTBOT_ID_REMOVE_PROCESS_DATA).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.common.Messages.removalConfirmationDialogTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.common.Messages.removalConfirmationDialogTitle));
         bot.button(IDialogConstants.OK_LABEL).click();
         return this;
     }

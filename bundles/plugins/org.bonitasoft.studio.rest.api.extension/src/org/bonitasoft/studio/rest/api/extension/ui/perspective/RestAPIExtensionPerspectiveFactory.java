@@ -9,8 +9,8 @@
 package org.bonitasoft.studio.rest.api.extension.ui.perspective;
 
 import org.kireibpm.studio.application.views.BonitaProjectExplorer;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.ui.perspectives.AbstractPerspectiveFactory;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.ui.perspectives.AbstractPerspectiveFactory;
 import org.bonitasoft.studio.rest.api.extension.ui.view.MavenConsoleView;
 import org.eclipse.jdt.internal.junit.ui.TestRunnerViewPart;
 import org.eclipse.ui.IEditorPart;

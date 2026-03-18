@@ -14,9 +14,9 @@
  */
 package org.kireibpm.studio.parameters.property.section.editingsupport;
 
-import org.bonitasoft.studio.common.databinding.validator.GroovyReferenceValidator;
-import org.bonitasoft.studio.common.databinding.validator.InputLengthValidator;
-import org.bonitasoft.studio.common.ui.jface.CellEditorValidationStatusListener;
+import org.kireibpm.studio.common.databinding.validator.GroovyReferenceValidator;
+import org.kireibpm.studio.common.databinding.validator.InputLengthValidator;
+import org.kireibpm.studio.common.ui.jface.CellEditorValidationStatusListener;
 import org.bonitasoft.bpm.model.parameter.Parameter;
 import org.bonitasoft.bpm.model.parameter.ParameterPackage;
 import org.bonitasoft.bpm.model.process.AbstractProcess;

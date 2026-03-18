@@ -12,8 +12,8 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.document.core.repository.DocumentRepositoryStore;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
 
 /**
  * Usefull methods through STudio API.

@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.clipboard;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;
 
 /**

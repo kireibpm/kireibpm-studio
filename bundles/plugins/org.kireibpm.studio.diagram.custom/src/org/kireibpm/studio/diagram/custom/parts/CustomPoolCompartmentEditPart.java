@@ -18,8 +18,8 @@ import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
 
-import org.bonitasoft.studio.common.gmf.tools.CustomRubberbandDragTracker;
-import org.bonitasoft.studio.common.gmf.tools.GMFTools;
+import org.kireibpm.studio.common.gmf.tools.CustomRubberbandDragTracker;
+import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
 import org.kireibpm.studio.diagram.custom.figures.CustomShapeCompartmentFigure;

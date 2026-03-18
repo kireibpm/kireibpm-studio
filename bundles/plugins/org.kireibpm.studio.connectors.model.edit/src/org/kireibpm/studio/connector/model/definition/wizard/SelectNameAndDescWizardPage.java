@@ -23,7 +23,7 @@ import java.util.Set;
 
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.databinding.validator.InputLengthValidator;
+import org.kireibpm.studio.common.databinding.validator.InputLengthValidator;
 import org.kireibpm.studio.connector.model.i18n.Messages;
 import org.kireibpm.studio.ui.widget.TextAreaWidget;
 import org.kireibpm.studio.ui.widget.TextWidget;

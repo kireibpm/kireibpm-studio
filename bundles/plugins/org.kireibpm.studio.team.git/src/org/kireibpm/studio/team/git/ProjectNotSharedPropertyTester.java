@@ -8,8 +8,8 @@
  *******************************************************************************/
 package org.kireibpm.studio.team.git;
 
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.model.IRepository;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepository;
 import org.eclipse.core.expressions.PropertyTester;
 
 public class ProjectNotSharedPropertyTester extends PropertyTester {

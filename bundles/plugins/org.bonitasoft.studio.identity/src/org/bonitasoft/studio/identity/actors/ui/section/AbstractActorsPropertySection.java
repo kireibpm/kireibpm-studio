@@ -32,13 +32,13 @@ import org.bonitasoft.bpm.model.process.Assignable;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.common.CommandExecutor;
-import org.bonitasoft.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.common.repository.core.ProjectDependenciesStore;
-import org.bonitasoft.studio.common.ui.properties.AbstractBonitaDescriptionSection;
+import org.kireibpm.studio.common.CommandExecutor;
+import org.kireibpm.studio.common.emf.tools.ModelHelper;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.core.ProjectDependenciesStore;
+import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigrator;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
@@ -382,7 +382,7 @@ public abstract class AbstractActorsPropertySection extends AbstractBonitaDescri
     private void openActorFilterWizard() {
         try {
             PlatformUI.getWorkbench().getProgressService().busyCursorWhile(monitor -> {
-                monitor.beginTask(org.bonitasoft.studio.common.repository.Messages.analyzeProjectDependencies,
+                monitor.beginTask(org.kireibpm.studio.common.repository.Messages.analyzeProjectDependencies,
                         IProgressMonitor.UNKNOWN);
                 Job.getJobManager()
                         .join(ProjectDependenciesStore.ANALYZE_PPROJECT_DEPENDENCIES_FAMILY, new NullProgressMonitor());

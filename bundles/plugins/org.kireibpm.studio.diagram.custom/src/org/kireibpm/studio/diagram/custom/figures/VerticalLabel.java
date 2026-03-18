@@ -16,7 +16,7 @@ package org.kireibpm.studio.diagram.custom.figures;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.common.log.BonitaStudioLog;
+import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.draw2d.FigureUtilities;
 import org.eclipse.draw2d.Graphics;

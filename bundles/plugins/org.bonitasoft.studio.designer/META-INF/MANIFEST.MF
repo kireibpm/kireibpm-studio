@@ -22,9 +22,9 @@ Export-Package: org.bonitasoft.studio.designer,
  org.kireibpm.web.designer.model.contract
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
- org.bonitasoft.studio.common.repository,
+ org.kireibpm.studio.common.repository,
  org.kireibpm.studio.preferences,
- org.bonitasoft.studio.common,
+ org.kireibpm.studio.common,
  org.eclipse.jdt.launching,
  org.eclipse.e4.ui.model.workbench,
  org.eclipse.e4.ui.di,
@@ -57,7 +57,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.wst.server.core,
  org.eclipse.osgi.services,
  org.eclipse.e4.core.services,
- org.bonitasoft.studio.common.ui,
+ org.kireibpm.studio.common.ui,
  org.bonitasoft.bonita2bar
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
