@@ -63,7 +63,7 @@ import org.kireibpm.studio.common.repository.model.DeployOptions;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.configuration.EnvironmentProviderFactory;
-import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
+import org.kireibpm.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.engine.BOSEngineManager;

@@ -23,7 +23,7 @@ import java.nio.file.Paths;
 import org.kireibpm.studio.common.FileUtil;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
-import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
+import org.kireibpm.studio.designer.core.UIDesignerServerManager;
 import org.kireibpm.studio.engine.EnginePlugin;
 import org.kireibpm.studio.engine.preferences.EnginePreferenceConstants;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;

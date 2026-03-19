@@ -19,7 +19,7 @@ import java.util.List;
 
 import org.kireibpm.studio.common.repository.IBonitaProjectListener;
 import org.kireibpm.studio.common.repository.core.IBonitaProjectListenerProvider;
-import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
+import org.kireibpm.studio.designer.core.UIDesignerServerManager;
 import org.kireibpm.studio.engine.BOSWebServerManager;
 
 

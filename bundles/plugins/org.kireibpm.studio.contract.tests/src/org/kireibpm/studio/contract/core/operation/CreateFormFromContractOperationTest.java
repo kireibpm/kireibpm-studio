@@ -14,8 +14,8 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelF
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.contract.core.mapping.treeMaching.BusinessDataStore;
-import org.bonitasoft.studio.designer.core.FormScope;
-import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
+import org.kireibpm.studio.designer.core.FormScope;
+import org.kireibpm.studio.designer.core.PageDesignerURLFactory;
 import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
 import org.kireibpm.studio.model.businessObject.FieldBuilder;
 import org.bonitasoft.bpm.model.process.Contract;

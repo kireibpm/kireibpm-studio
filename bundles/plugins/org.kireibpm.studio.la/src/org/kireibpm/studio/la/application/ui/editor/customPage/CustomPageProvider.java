@@ -18,8 +18,8 @@ import java.util.stream.Stream;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageFileStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.core.BonitaPagesRegistry;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.eclipse.core.databinding.conversion.IConverter;

@@ -9,7 +9,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.application">
          <dynamic
-               class="org.bonitasoft.studio.designer.menu.NewPageMenuContribution"
+               class="org.kireibpm.studio.designer.menu.NewPageMenuContribution"
                id="org.bonitasoft.studio.designer.pop.menu.page.new">
             <visibleWhen
                   checkEnabled="false">
@@ -32,7 +32,7 @@
             </visibleWhen>
          </dynamic>
          <dynamic
-               class="org.bonitasoft.studio.designer.menu.NewLayoutMenuContribution"
+               class="org.kireibpm.studio.designer.menu.NewLayoutMenuContribution"
                id="org.bonitasoft.studio.designer.popup.menu.layout.new">
             <visibleWhen
                   checkEnabled="false">
@@ -55,7 +55,7 @@
             </visibleWhen>
          </dynamic>
          <dynamic
-               class="org.bonitasoft.studio.designer.menu.NewFragmentMenuContribution"
+               class="org.kireibpm.studio.designer.menu.NewFragmentMenuContribution"
                id="org.bonitasoft.studio.designer.popup.menu.fragment.new">
             <visibleWhen
                   checkEnabled="false">
@@ -78,7 +78,7 @@
             </visibleWhen>
          </dynamic>
          <dynamic
-               class="org.bonitasoft.studio.designer.menu.NewWidgetMenuContribution"
+               class="org.kireibpm.studio.designer.menu.NewWidgetMenuContribution"
                id="org.bonitasoft.studio.designer.popup.menu.widget.new">
             <visibleWhen
                   checkEnabled="false">
@@ -151,7 +151,7 @@
 <extension
       point="org.eclipse.ui.commands">
    <command
-         defaultHandler="org.bonitasoft.studio.designer.ui.handler.OpenUIDesignerHandler"
+         defaultHandler="org.kireibpm.studio.designer.ui.handler.OpenUIDesignerHandler"
          id="org.bonitasoft.studio.pagedesigner.open.command"
          name="%OpenPageDesigner">
    </command>
@@ -159,13 +159,13 @@
 <extension
       point="org.bonitasoft.studio.repositoryStore">
    <repositoryStore
-         class="org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore">
+         class="org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore">
    </repositoryStore>
    <repositoryStore
-         class="org.bonitasoft.studio.designer.core.repository.WebFragmentRepositoryStore">
+         class="org.kireibpm.studio.designer.core.repository.WebFragmentRepositoryStore">
    </repositoryStore>
    <repositoryStore
-         class="org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore">
+         class="org.kireibpm.studio.designer.core.repository.WebWidgetRepositoryStore">
    </repositoryStore>
 </extension>
 <extension
@@ -178,14 +178,14 @@
       point="org.bonitasoft.studio.expression.proposalListener">
    <proposalListner
          name="%createNewFormLabel"
-         providerClass="org.bonitasoft.studio.designer.core.expression.CreateNewFormProposalListener"
+         providerClass="org.kireibpm.studio.designer.core.expression.CreateNewFormProposalListener"
          type="FORM_REFERENCE_TYPE">
    </proposalListner>
 </extension>
 <extension
       point="org.bonitasoft.studio.expression.expressionProvider">
    <expressionProvider
-         providerClass="org.bonitasoft.studio.designer.core.expression.FormReferenceExpressionProvider">
+         providerClass="org.kireibpm.studio.designer.core.expression.FormReferenceExpressionProvider">
    </expressionProvider>
 </extension>
 <extension
@@ -217,24 +217,24 @@
    <propertySections
          contributorId="org.bonitasoft.studio.diagram">
       <propertySection
-            class="org.bonitasoft.studio.designer.ui.property.section.EntryFormMappingPropertySection"
+            class="org.kireibpm.studio.designer.ui.property.section.EntryFormMappingPropertySection"
             enablesFor="1"
-            filter="org.bonitasoft.studio.designer.ui.property.filter.TaskFilter"
+            filter="org.kireibpm.studio.designer.ui.property.filter.TaskFilter"
             id="TaskEntryFormMapping"
             tab="tab.form.mapping.entry"
             viewID="org.bonitasoft.studio.views.properties.process.execution">
       </propertySection>
       <propertySection
-            class="org.bonitasoft.studio.designer.ui.property.section.CaseStartFormMappingPropertySection"
+            class="org.kireibpm.studio.designer.ui.property.section.CaseStartFormMappingPropertySection"
             enablesFor="1"
-            filter="org.bonitasoft.studio.designer.ui.property.filter.PoolOrLaneFilter"
+            filter="org.kireibpm.studio.designer.ui.property.filter.PoolOrLaneFilter"
             id="PoolEntryFormMapping"
             tab="tab.form.mapping.caseStart"
             viewID="org.bonitasoft.studio.views.properties.process.execution">
       </propertySection>
       <propertySection
-            class="org.bonitasoft.studio.designer.ui.property.section.CaseOverviewFormMappingPropertySection"
-            filter="org.bonitasoft.studio.designer.ui.property.filter.PoolOrLaneFilter"
+            class="org.kireibpm.studio.designer.ui.property.section.CaseOverviewFormMappingPropertySection"
+            filter="org.kireibpm.studio.designer.ui.property.filter.PoolOrLaneFilter"
             id="PoolOverviewFormMapping"
             tab="tab.form.mapping.overview"
             viewID="org.bonitasoft.studio.views.properties.process.execution">
@@ -244,13 +244,13 @@
 <extension
       point="org.bonitasoft.studio.bosArchiveProvider">
    <bosArchiveProvider
-         providerClass="org.bonitasoft.studio.designer.core.bos.WebFormBOSArchiveFileStoreProvider">
+         providerClass="org.kireibpm.studio.designer.core.bos.WebFormBOSArchiveFileStoreProvider">
    </bosArchiveProvider>
 </extension>
 <extension
       point="org.kireibpm.studio.common.ui.coolbarContributionItem">
    <coolbarItem
-         class="org.bonitasoft.studio.designer.ui.contribution.OpenUIDesignerCoolBarItem"
+         class="org.kireibpm.studio.designer.ui.contribution.OpenUIDesignerCoolBarItem"
          priority="0"
          toolbarPosition="11">
    </coolbarItem>
@@ -265,7 +265,7 @@
 <extension
       point="org.eclipse.ui.handlers">
    <handler
-         class="org.bonitasoft.studio.designer.ui.handler.CreateCustomWidgetHandler"
+         class="org.kireibpm.studio.designer.ui.handler.CreateCustomWidgetHandler"
          commandId="org.kireibpm.studio.application.new">
       <activeWhen>
          <with
@@ -287,7 +287,7 @@
 <extension
       point="org.eclipse.core.expressions.propertyTesters">
    <propertyTester
-         class="org.bonitasoft.studio.designer.core.propertytester.WebArtifactPropertyTester"
+         class="org.kireibpm.studio.designer.core.propertytester.WebArtifactPropertyTester"
          id="org.bonitasoft.studio.designer.propertyTester"
          namespace="org.bonitasoft.studio.designer"
          properties="isWebPageFolder,isWebWidgetFolder,isWebFragmentFolder"
@@ -297,7 +297,7 @@
 <extension
       point="org.kireibpm.studio.common.ui.dashboardContribution">
    <dashboardContribution
-         class="org.bonitasoft.studio.designer.ui.overview.PageAndFormOverviewContribution">
+         class="org.kireibpm.studio.designer.ui.overview.PageAndFormOverviewContribution">
    </dashboardContribution>
 </extension>
 </plugin>

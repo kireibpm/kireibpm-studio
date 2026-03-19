@@ -55,7 +55,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.designer.core.operation.INewFormOperationFactory"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.designer.core.operation.INewFormOperationFactory"/>
                </appinfo>
             </annotation>
          </attribute>

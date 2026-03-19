@@ -23,8 +23,8 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doReturn;
 
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageFileStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.eclipse.core.databinding.validation.ValidationStatus;

@@ -18,10 +18,10 @@ package org.kireibpm.studio.contract.core.operation;
 
 import org.bonitasoft.bpm.model.process.Contract;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.designer.core.FormScope;
-import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
-import org.bonitasoft.studio.designer.core.operation.CreateUIDArtifactOperation;
-import org.bonitasoft.studio.designer.core.operation.INewFormOperationFactory;
+import org.kireibpm.studio.designer.core.FormScope;
+import org.kireibpm.studio.designer.core.PageDesignerURLFactory;
+import org.kireibpm.studio.designer.core.operation.CreateUIDArtifactOperation;
+import org.kireibpm.studio.designer.core.operation.INewFormOperationFactory;
 
 
 public class NewFormFromContractOperationFactory implements INewFormOperationFactory {

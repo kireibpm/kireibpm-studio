@@ -5,20 +5,20 @@ Bundle-SymbolicName: org.bonitasoft.studio.designer;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .,
  lib/ui-designer-backend-contract.jar
-Bundle-Activator: org.bonitasoft.studio.designer.UIDesignerPlugin
+Bundle-Activator: org.kireibpm.studio.designer.UIDesignerPlugin
 Bundle-Vendor: Bonitasoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.designer,
- org.bonitasoft.studio.designer.core,
- org.bonitasoft.studio.designer.core.bar,
- org.bonitasoft.studio.designer.core.exception,
- org.bonitasoft.studio.designer.core.expression,
- org.bonitasoft.studio.designer.core.operation,
- org.bonitasoft.studio.designer.core.preference,
- org.bonitasoft.studio.designer.core.repository,
- org.bonitasoft.studio.designer.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework",
- org.bonitasoft.studio.designer.ui.contribution,
- org.bonitasoft.studio.designer.ui.property.section.control,
+Export-Package: org.kireibpm.studio.designer,
+ org.kireibpm.studio.designer.core,
+ org.kireibpm.studio.designer.core.bar,
+ org.kireibpm.studio.designer.core.exception,
+ org.kireibpm.studio.designer.core.expression,
+ org.kireibpm.studio.designer.core.operation,
+ org.kireibpm.studio.designer.core.preference,
+ org.kireibpm.studio.designer.core.repository,
+ org.kireibpm.studio.designer.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework",
+ org.kireibpm.studio.designer.ui.contribution,
+ org.kireibpm.studio.designer.ui.property.section.control,
  org.kireibpm.web.designer.model.contract
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,

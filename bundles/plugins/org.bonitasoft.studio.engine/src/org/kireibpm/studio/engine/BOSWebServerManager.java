@@ -43,7 +43,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
+import org.kireibpm.studio.designer.core.UIDesignerServerManager;
 import org.kireibpm.studio.engine.i18n.Messages;
 import org.kireibpm.studio.engine.preferences.EnginePreferenceConstants;
 import org.kireibpm.studio.engine.server.PortConfigurator;

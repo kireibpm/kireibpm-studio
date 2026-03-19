@@ -24,9 +24,9 @@ import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.connectors.repository.ConnectorImplRepositoryStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
-import org.bonitasoft.studio.designer.core.repository.WebFragmentRepositoryStore;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebFragmentRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
 import org.kireibpm.studio.groovy.repository.GroovyRepositoryStore;
@@ -74,11 +74,11 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof ProcessConfigurationRepositoryStore) {
             return org.kireibpm.studio.diagram.custom.i18n.Messages.configurations;
         } else if (repositoryStore instanceof WebFragmentRepositoryStore) {
-            return org.bonitasoft.studio.designer.i18n.Messages.fragmentRepository;
+            return org.kireibpm.studio.designer.i18n.Messages.fragmentRepository;
         } else if (repositoryStore instanceof WebPageRepositoryStore) {
-            return org.bonitasoft.studio.designer.i18n.Messages.formRepository;
+            return org.kireibpm.studio.designer.i18n.Messages.formRepository;
         } else if (repositoryStore instanceof WebWidgetRepositoryStore) {
-            return org.bonitasoft.studio.designer.i18n.Messages.widgetRepository;
+            return org.kireibpm.studio.designer.i18n.Messages.widgetRepository;
         } else if (repositoryStore instanceof BusinessObjectModelRepositoryStore<?>) {
             return org.bonitasoft.studio.businessobject.i18n.Messages.businessObjectRepositoryStoreName;
         } else if (repositoryStore instanceof DatabaseConnectorPropertiesRepositoryStore) {

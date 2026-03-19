@@ -9,7 +9,7 @@ import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
-import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
+import org.kireibpm.studio.designer.core.repository.WebPageFileStore;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IResource;

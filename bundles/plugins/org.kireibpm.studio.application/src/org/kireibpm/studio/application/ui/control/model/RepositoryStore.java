@@ -23,7 +23,7 @@ import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.Adapters;

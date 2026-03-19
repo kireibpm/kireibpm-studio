@@ -17,7 +17,7 @@ package org.kireibpm.studio.engine.preferences;
 
 import org.kireibpm.studio.common.extension.BonitaStudioExtensionRegistryManager;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.designer.core.preference.DesignerPreferenceConstants;
+import org.kireibpm.studio.designer.core.preference.DesignerPreferenceConstants;
 import org.kireibpm.studio.engine.EnginePlugin;
 import org.kireibpm.studio.preferences.extension.IPreferenceInitializerExtension;
 import org.eclipse.core.runtime.CoreException;

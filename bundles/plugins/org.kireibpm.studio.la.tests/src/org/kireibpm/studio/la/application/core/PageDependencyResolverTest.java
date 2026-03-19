@@ -24,8 +24,8 @@ import java.util.stream.Stream;
 
 import org.kireibpm.engine.api.PageAPI;
 import org.kireibpm.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageFileStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;
 import org.mockito.Mockito;

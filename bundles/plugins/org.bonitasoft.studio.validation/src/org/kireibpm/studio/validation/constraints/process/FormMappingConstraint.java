@@ -32,7 +32,7 @@ import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.kireibpm.studio.validation.i18n.Messages;
 import org.eclipse.core.runtime.IStatus;

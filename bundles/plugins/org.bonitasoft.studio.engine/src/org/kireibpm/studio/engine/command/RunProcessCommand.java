@@ -30,7 +30,7 @@ import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.preferences.ConfigurationPreferenceConstants;
-import org.bonitasoft.studio.designer.core.operation.IndexingUIDOperation;
+import org.kireibpm.studio.designer.core.operation.IndexingUIDOperation;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.engine.EnginePlugin;

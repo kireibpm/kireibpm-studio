@@ -18,7 +18,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.core.migration.dependencies.operation.ConfigurationSynchronizationOperation;
 import org.kireibpm.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperation;
 import org.kireibpm.studio.common.repository.core.migration.dependencies.operation.DependenciesUpdateOperationFactory;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;
 import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;

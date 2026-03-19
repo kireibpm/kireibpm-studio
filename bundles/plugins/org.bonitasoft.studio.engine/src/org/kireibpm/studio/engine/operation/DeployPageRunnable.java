@@ -26,7 +26,7 @@ import org.kireibpm.engine.api.PageAPI;
 import org.kireibpm.engine.page.Page;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
+import org.kireibpm.studio.designer.core.repository.WebPageFileStore;
 import org.kireibpm.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.engine.i18n.Messages;
 import org.eclipse.core.runtime.IProgressMonitor;

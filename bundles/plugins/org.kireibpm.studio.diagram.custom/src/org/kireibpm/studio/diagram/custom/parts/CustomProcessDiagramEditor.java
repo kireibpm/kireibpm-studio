@@ -13,7 +13,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.designer.ui.property.section.control.WebPageNameResourceChangeListener;
+import org.kireibpm.studio.designer.ui.property.section.control.WebPageNameResourceChangeListener;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;

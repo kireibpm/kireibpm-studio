@@ -149,13 +149,13 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
                             Pics.getImage(PicsConstants.organization));
                     listener.addSeparator();
                     
-                    listener.add("org.bonitasoft.studio.designer.command.create.page", Messages.applicationPage,
+                    listener.add("org.kireibpm.studio.designer.command.create.page", Messages.applicationPage,
                             Pics.getImage(PicsConstants.page));
-                    listener.add("org.bonitasoft.studio.designer.command.create.layout", Messages.layout,
+                    listener.add("org.kireibpm.studio.designer.command.create.layout", Messages.layout,
                             Pics.getImage(PicsConstants.page));
-                    listener.add("org.bonitasoft.studio.designer.command.create.fragment", Messages.fragment,
+                    listener.add("org.kireibpm.studio.designer.command.create.fragment", Messages.fragment,
                             Pics.getImage(PicsConstants.fragment));
-                    listener.add("org.bonitasoft.studio.designer.command.create.widget", Messages.customWidget,
+                    listener.add("org.kireibpm.studio.designer.command.create.widget", Messages.customWidget,
                             Pics.getImage(PicsConstants.widget));                 
                     listener.addSeparator();
                     

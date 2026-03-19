@@ -19,7 +19,7 @@ import javax.xml.bind.JAXBException;
 import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.engine.business.application.xml.ApplicationNodeContainer;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.application.ui.editor.listener.AddApplicationDescriptorListener;
 import org.kireibpm.studio.la.i18n.Messages;

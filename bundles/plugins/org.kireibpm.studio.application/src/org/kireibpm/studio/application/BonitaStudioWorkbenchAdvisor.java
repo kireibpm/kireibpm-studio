@@ -38,7 +38,7 @@ import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
+import org.kireibpm.studio.designer.core.UIDesignerServerManager;
 import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.engine.BOSWebServerManager;
 import org.kireibpm.studio.engine.EnginePlugin;

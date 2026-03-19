@@ -6,7 +6,7 @@ import java.net.InetAddress;
 import java.net.InetSocketAddress;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.designer.UIDesignerPlugin;
+import org.kireibpm.studio.designer.UIDesignerPlugin;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 

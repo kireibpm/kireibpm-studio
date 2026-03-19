@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.BonitaProjectNature;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
+import org.kireibpm.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IResource;
