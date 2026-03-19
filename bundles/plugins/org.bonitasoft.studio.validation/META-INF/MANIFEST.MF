@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: org.bonitasoft.studio.validation
 Bundle-SymbolicName: org.bonitasoft.studio.validation;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.validation.ValidationPlugin
+Bundle-Activator: org.kireibpm.studio.validation.ValidationPlugin
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.bonitasoft.studio.diagram,
@@ -46,8 +46,8 @@ Import-Package: jakarta.inject;version="2.0.1",
  org.bonitasoft.plugin.analyze.report.model,
  org.bonitasoft.studio.businessobject.core.repository,
  org.bonitasoft.studio.properties.i18n
-Export-Package: org.bonitasoft.studio.validation,
- org.bonitasoft.studio.validation.constraints,
- org.bonitasoft.studio.validation.constraints.connector,
- org.bonitasoft.studio.validation.constraints.process;x-friends:="org.bonitasoft.studio.validation.test",
- org.bonitasoft.studio.validation.i18n
+Export-Package: org.kireibpm.studio.validation,
+ org.kireibpm.studio.validation.constraints,
+ org.kireibpm.studio.validation.constraints.connector,
+ org.kireibpm.studio.validation.constraints.process;x-friends:="org.bonitasoft.studio.validation.test",
+ org.kireibpm.studio.validation.i18n

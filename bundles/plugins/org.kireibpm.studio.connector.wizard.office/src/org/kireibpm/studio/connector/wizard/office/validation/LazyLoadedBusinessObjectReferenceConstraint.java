@@ -24,7 +24,7 @@ import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.AbstractExpression;
 import org.bonitasoft.bpm.model.expression.TableExpression;
 import org.bonitasoft.bpm.model.process.Connector;
-import org.bonitasoft.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
+import org.kireibpm.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.kireibpm.studio.connector.wizard.office.templating.TableExpressionWithoutLazyLoadedRefs;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.validation.IValidationContext;

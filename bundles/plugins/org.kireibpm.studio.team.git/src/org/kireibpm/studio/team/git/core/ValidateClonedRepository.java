@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.BonitaProject;
 import org.kireibpm.studio.team.git.TeamGitPlugin;
 import org.kireibpm.studio.team.git.i18n.Messages;
-import org.bonitasoft.studio.validation.ModelFileCompatibilityValidator;
+import org.kireibpm.studio.validation.ModelFileCompatibilityValidator;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IProjectDescription;
 import org.eclipse.core.resources.ResourcesPlugin;

@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.swtbot.framework.diagram.validation;
 
 import org.bonitasoft.studio.swtbot.framework.BotBase;
-import org.bonitasoft.studio.validation.i18n.Messages;
+import org.kireibpm.studio.validation.i18n.Messages;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 
 public class BotValidationPropertiesView extends BotBase {

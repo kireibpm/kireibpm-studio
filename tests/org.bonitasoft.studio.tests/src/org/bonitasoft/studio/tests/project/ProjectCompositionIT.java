@@ -358,7 +358,7 @@ public class ProjectCompositionIT {
             protected void makeAssert() throws Exception {
                 assertThat(ResourceMarkerHelper.findErrors(project))
                         .contains(NLS.bind(
-                                org.bonitasoft.studio.validation.i18n.Messages.Validation_ConnectorDefUpdateRequired,
+                                org.kireibpm.studio.validation.i18n.Messages.Validation_ConnectorDefUpdateRequired,
                                 "email",
                                 "email--1.0.0"));
             }
@@ -385,7 +385,7 @@ public class ProjectCompositionIT {
         worbenchBot.waitEndOfBuilds();
 
         new ProjectExplorerBot(bot).validate();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.validation.i18n.Messages.validationTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.validation.i18n.Messages.validationTitle));
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(new AssertionCondition() {
 
