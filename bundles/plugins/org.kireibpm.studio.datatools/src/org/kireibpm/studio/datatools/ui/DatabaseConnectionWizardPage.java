@@ -22,7 +22,7 @@ import java.util.List;
 
 import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorConfigurationWizardPage;
 import org.kireibpm.studio.datatools.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.eclipse.datatools.connectivity.drivers.jdbc.IJDBCDriverDefinitionConstants;
 import org.eclipse.datatools.connectivity.drivers.models.TemplateDescriptor;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

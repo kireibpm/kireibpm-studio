@@ -40,7 +40,7 @@ import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMap
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.operation.BusinessObjectInstantiationException;
 import org.kireibpm.studio.contract.core.mapping.operation.DefaultFormatterPreferences;
-import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
+import org.kireibpm.studio.expression.editor.ExpressionProviderService;
 import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
 import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
 import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;

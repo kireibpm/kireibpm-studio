@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Page;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfigurationFactory;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;

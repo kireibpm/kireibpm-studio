@@ -3,13 +3,13 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Expression Editor Plugin
 Bundle-SymbolicName: org.bonitasoft.studio.expression.editor;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.expression.editor.ExpressionEditorPlugin
+Bundle-Activator: org.kireibpm.studio.expression.editor.ExpressionEditorPlugin
 Bundle-Vendor: BonitaSoft S.A.
-Export-Package: org.bonitasoft.studio.expression.editor,
- org.bonitasoft.studio.expression.editor.autocompletion,
- org.bonitasoft.studio.expression.editor.constant,
- org.bonitasoft.studio.expression.editor.filter,
- org.bonitasoft.studio.expression.editor.i18n;
+Export-Package: org.kireibpm.studio.expression.editor,
+ org.kireibpm.studio.expression.editor.autocompletion,
+ org.kireibpm.studio.expression.editor.constant,
+ org.kireibpm.studio.expression.editor.filter,
+ org.kireibpm.studio.expression.editor.i18n;
   x-friends:="org.bonitasoft.studio.properties.test,
    org.bonitasoft.studio.test.swtbot.util,
    org.bonitasoft.studio.tests.ex,
@@ -19,13 +19,13 @@ Export-Package: org.bonitasoft.studio.expression.editor,
    org.bonitasoft.studio.qa.pt.test,
    org.bonitasoft.studio.tests,
    org.bonitasoft.studio.swtbot.framework",
- org.bonitasoft.studio.expression.editor.operation,
- org.bonitasoft.studio.expression.editor.pattern,
- org.bonitasoft.studio.expression.editor.pattern.contentAssist,
- org.bonitasoft.studio.expression.editor.pattern.richtext,
- org.bonitasoft.studio.expression.editor.provider,
- org.bonitasoft.studio.expression.editor.viewer,
- org.bonitasoft.studio.expression.editor.widget
+ org.kireibpm.studio.expression.editor.operation,
+ org.kireibpm.studio.expression.editor.pattern,
+ org.kireibpm.studio.expression.editor.pattern.contentAssist,
+ org.kireibpm.studio.expression.editor.pattern.richtext,
+ org.kireibpm.studio.expression.editor.provider,
+ org.kireibpm.studio.expression.editor.viewer,
+ org.kireibpm.studio.expression.editor.widget
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.bonitasoft.studio.pics,

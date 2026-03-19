@@ -18,8 +18,8 @@ import java.util.Collections;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
@@ -36,7 +36,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public Set<Expression> getExpressions(final EObject context) {
@@ -45,7 +45,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
      */
     @Override
     public String getExpressionType() {
@@ -54,7 +54,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public Image getIcon(final Expression expression) {
@@ -69,7 +69,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
      */
     @Override
     public Image getTypeIcon() {
@@ -78,7 +78,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public String getProposalLabel(final Expression expression) {
@@ -87,7 +87,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public boolean isRelevantFor(final EObject context) {
@@ -96,7 +96,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
      */
     @Override
     public String getTypeLabel() {
@@ -105,7 +105,7 @@ public class ScriptExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor()
      */
     @Override
     public IExpressionEditor getExpressionEditor(final Expression expression, final EObject context) {

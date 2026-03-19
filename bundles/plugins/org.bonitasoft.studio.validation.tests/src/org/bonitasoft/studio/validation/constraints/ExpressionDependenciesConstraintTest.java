@@ -23,7 +23,7 @@ import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.expression.editor.provider.ExpressionTypeLabelProvider;
+import org.kireibpm.studio.expression.editor.provider.ExpressionTypeLabelProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

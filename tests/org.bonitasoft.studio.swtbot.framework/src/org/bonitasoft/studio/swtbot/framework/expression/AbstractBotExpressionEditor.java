@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.expression;
 
-import org.bonitasoft.studio.expression.editor.i18n.Messages;
+import org.kireibpm.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 

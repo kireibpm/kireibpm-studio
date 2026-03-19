@@ -11,7 +11,7 @@ package org.kireibpm.studio.connector.wizard.sapjco3.pages;
 import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
 import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionCollectionViewer;
 import org.bonitasoft.bpm.model.expression.AbstractExpression;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;

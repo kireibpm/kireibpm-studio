@@ -18,7 +18,7 @@ import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.designer.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionValidator;
+import org.kireibpm.studio.expression.editor.provider.IExpressionValidator;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.eclipse.core.databinding.validation.ValidationStatus;
@@ -64,7 +64,7 @@ public class FormReferenceExpressionValidator implements IExpressionValidator {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setInputExpression(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setInputExpression(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public void setInputExpression(final Expression inputExpression) {
@@ -73,7 +73,7 @@ public class FormReferenceExpressionValidator implements IExpressionValidator {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setDomain(org.eclipse.emf.edit.domain.EditingDomain)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setDomain(org.eclipse.emf.edit.domain.EditingDomain)
      */
     @Override
     public void setDomain(final EditingDomain domain) {
@@ -82,7 +82,7 @@ public class FormReferenceExpressionValidator implements IExpressionValidator {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setContext(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setContext(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public void setContext(final EObject context) {
@@ -90,7 +90,7 @@ public class FormReferenceExpressionValidator implements IExpressionValidator {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#isRelevantForExpressionType(java.lang.String)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#isRelevantForExpressionType(java.lang.String)
      */
     @Override
     public boolean isRelevantForExpressionType(final String type) {

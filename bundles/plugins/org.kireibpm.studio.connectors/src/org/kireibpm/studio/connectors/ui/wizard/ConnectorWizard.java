@@ -82,7 +82,7 @@ import org.kireibpm.studio.connectors.ui.wizard.page.SelectAdvancedConnectorDefi
 import org.kireibpm.studio.connectors.ui.wizard.page.SelectDatabaseOutputTypeWizardPage;
 import org.kireibpm.studio.connectors.ui.wizard.page.SelectEventConnectorNameAndDescWizardPage;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.pics.Pics;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;

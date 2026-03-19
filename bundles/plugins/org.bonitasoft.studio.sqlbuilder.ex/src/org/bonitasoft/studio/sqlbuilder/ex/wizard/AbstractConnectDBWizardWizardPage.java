@@ -36,11 +36,11 @@ import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorCo
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFileStore;
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.datatools.ConnectionProfileUtil;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.pattern.GroovyExpressionPartitioner;
-import org.bonitasoft.studio.expression.editor.pattern.PatternExpressionModelBuilder;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionContentProvider;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.pattern.GroovyExpressionPartitioner;
+import org.kireibpm.studio.expression.editor.pattern.PatternExpressionModelBuilder;
+import org.kireibpm.studio.expression.editor.provider.ExpressionContentProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;

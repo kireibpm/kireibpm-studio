@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.scripting.extensions;
 
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
 import org.eclipse.swt.graphics.Image;
 
 /**

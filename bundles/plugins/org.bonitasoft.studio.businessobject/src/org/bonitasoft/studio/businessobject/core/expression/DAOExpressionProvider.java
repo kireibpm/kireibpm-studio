@@ -30,8 +30,8 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.model.IJavaContainer;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.studio.pics.Pics;
@@ -49,7 +49,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public Set<Expression> getExpressions(final EObject context) {
@@ -76,7 +76,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
      */
     @Override
     public String getExpressionType() {
@@ -85,7 +85,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public Image getIcon(final Expression expression) {
@@ -94,7 +94,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
      */
     @Override
     public Image getTypeIcon() {
@@ -103,7 +103,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public String getProposalLabel(final Expression expression) {
@@ -112,7 +112,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public boolean isRelevantFor(final EObject context) {
@@ -121,7 +121,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
      */
     @Override
     public String getTypeLabel() {
@@ -130,7 +130,7 @@ public class DAOExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.expression.Expression,
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.expression.Expression,
      * org.eclipse.emf.ecore.EObject)
      */
     @Override

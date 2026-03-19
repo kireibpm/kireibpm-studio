@@ -16,7 +16,7 @@ package org.kireibpm.studio.document.ui;
 
 import org.kireibpm.studio.document.ui.dialog.DocumentWizardDialog;
 import org.kireibpm.studio.document.ui.wizard.DocumentWizard;
-import org.bonitasoft.studio.expression.editor.provider.IProposalListener;
+import org.kireibpm.studio.expression.editor.provider.IProposalListener;
 import org.bonitasoft.bpm.model.process.Document;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.emf.ecore.EObject;

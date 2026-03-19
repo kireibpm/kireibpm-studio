@@ -25,7 +25,7 @@ import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.expression.FieldToContractInputMappingExpressionBuilder;
 import org.kireibpm.studio.contract.i18n.Messages;
 import org.kireibpm.studio.contract.ui.wizard.GenerationOptions.EditMode;
-import org.bonitasoft.studio.expression.editor.filter.ExpressionReturnTypeFilter;
+import org.kireibpm.studio.expression.editor.filter.ExpressionReturnTypeFilter;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.expression.Operation;
 import org.bonitasoft.bpm.model.expression.Operator;

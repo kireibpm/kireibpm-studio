@@ -13,7 +13,7 @@
  **/
 package org.kireibpm.studio.identity.actors.ui.wizard.connector;
 
-import org.bonitasoft.studio.expression.editor.provider.ExpressionLabelProvider;
+import org.kireibpm.studio.expression.editor.provider.ExpressionLabelProvider;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.swt.graphics.Image;

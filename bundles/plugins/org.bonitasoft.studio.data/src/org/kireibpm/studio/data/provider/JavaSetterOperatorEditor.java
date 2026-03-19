@@ -21,7 +21,7 @@ import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.data.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.provider.IOperatorEditor;
+import org.kireibpm.studio.expression.editor.provider.IOperatorEditor;
 import org.kireibpm.studio.groovy.ui.JDTMethodHelper;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.Operator;
@@ -59,7 +59,7 @@ public class JavaSetterOperatorEditor implements IOperatorEditor {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IOperatorEditor#appliesTo(java.lang.String)
+     * @see org.kireibpm.studio.expression.editor.provider.IOperatorEditor#appliesTo(java.lang.String)
      */
     @Override
     public boolean appliesTo(final String operatorType) {

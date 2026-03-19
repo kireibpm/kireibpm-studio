@@ -41,8 +41,8 @@ import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
@@ -157,7 +157,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
      */
     @Override
     public String getExpressionType() {
@@ -167,7 +167,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.
+     * org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.
      * Expression)
      */
     @Override
@@ -177,7 +177,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
      */
     @Override
     public Image getTypeIcon() {
@@ -187,7 +187,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.
+     * org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.
      * expression.Expression)
      */
     @Override
@@ -197,7 +197,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
      */
     @Override
     public boolean isRelevantFor(final EObject context) {
@@ -207,7 +207,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
      */
     @Override
     public String getTypeLabel() {
@@ -217,7 +217,7 @@ public class QueryExpressionProvider implements IExpressionProvider {
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.
+     * org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.
      * expression.Expression,
      * org.eclipse.emf.ecore.EObject)
      */

@@ -31,7 +31,7 @@ import org.bonitasoft.studio.designer.core.operation.INewFormOperationFactory;
 import org.bonitasoft.studio.designer.core.operation.NewFormOperationFactoryDelegate;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.expression.editor.provider.IProposalAdapter;
+import org.kireibpm.studio.expression.editor.provider.IProposalAdapter;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractContainer;
@@ -71,7 +71,7 @@ public class CreateNewFormProposalListener extends IProposalAdapter implements B
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IProposalListener#handleEvent(org.eclipse.emf.ecore.EObject,
+     * @see org.kireibpm.studio.expression.editor.provider.IProposalListener#handleEvent(org.eclipse.emf.ecore.EObject,
      * java.lang.String)
      */
     @Override
@@ -117,7 +117,7 @@ public class CreateNewFormProposalListener extends IProposalAdapter implements B
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IProposalAdapter#isRelevant(org.eclipse.emf.ecore.EObject,
+     * @see org.kireibpm.studio.expression.editor.provider.IProposalAdapter#isRelevant(org.eclipse.emf.ecore.EObject,
      * org.eclipse.jface.viewers.ISelection)
      */
     @Override

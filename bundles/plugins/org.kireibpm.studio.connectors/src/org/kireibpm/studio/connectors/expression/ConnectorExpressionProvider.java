@@ -25,8 +25,8 @@ import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.swt.graphics.Image;
 

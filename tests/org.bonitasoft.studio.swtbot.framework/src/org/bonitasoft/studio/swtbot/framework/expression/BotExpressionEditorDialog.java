@@ -10,7 +10,7 @@ package org.bonitasoft.studio.swtbot.framework.expression;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.expression.editor.i18n.Messages;
+import org.kireibpm.studio.expression.editor.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotDialog;
 import org.eclipse.core.runtime.Platform;
 import org.eclipse.swt.custom.StyledText;

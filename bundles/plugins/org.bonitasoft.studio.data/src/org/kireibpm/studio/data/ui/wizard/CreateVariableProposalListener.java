@@ -23,7 +23,7 @@ import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
 import org.kireibpm.studio.data.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.provider.IDataProposalListener;
+import org.kireibpm.studio.expression.editor.provider.IDataProposalListener;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.Data;

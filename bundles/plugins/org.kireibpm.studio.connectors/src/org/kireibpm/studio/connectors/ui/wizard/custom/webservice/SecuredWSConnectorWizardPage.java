@@ -45,10 +45,10 @@ import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorCo
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.wizard.custom.webservice.WSDLParsingTool.SOAP_PROTOCOL;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionLabelProvider;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionSynchronizer;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewerCellEditor;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.provider.ExpressionLabelProvider;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionSynchronizer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewerCellEditor;
 import org.bonitasoft.studio.pics.Pics;
 import org.kireibpm.studio.xml.ui.SelectPathDialog;
 import org.kireibpm.studio.xml.ui.XSDContentProvider;

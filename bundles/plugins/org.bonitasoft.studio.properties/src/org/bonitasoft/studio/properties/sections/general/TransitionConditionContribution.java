@@ -37,8 +37,8 @@ import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionCo
 import org.kireibpm.studio.decision.ui.DecisionTableWizard;
 import org.kireibpm.studio.decision.ui.condition.MaximizableWizardDialog;
 import org.kireibpm.studio.decision.ui.condition.TakeTransitionLabelProvider;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.bonitasoft.studio.properties.i18n.Messages;

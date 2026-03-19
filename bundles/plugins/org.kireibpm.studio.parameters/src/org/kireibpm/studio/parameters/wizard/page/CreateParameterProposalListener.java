@@ -23,7 +23,7 @@ import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.configuration.EnvironmentProviderFactory;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
-import org.bonitasoft.studio.expression.editor.provider.IProposalListener;
+import org.kireibpm.studio.expression.editor.provider.IProposalListener;
 import org.bonitasoft.bpm.model.configuration.Configuration;
 import org.bonitasoft.bpm.model.configuration.ConfigurationPackage;
 import org.bonitasoft.bpm.model.parameter.Parameter;

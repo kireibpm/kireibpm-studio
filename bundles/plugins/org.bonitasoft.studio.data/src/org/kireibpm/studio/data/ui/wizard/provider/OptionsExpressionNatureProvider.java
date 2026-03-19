@@ -20,7 +20,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.EnumType;
@@ -39,7 +39,7 @@ public class OptionsExpressionNatureProvider implements IExpressionNatureProvide
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider#getExpressions()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider#getExpressions()
      */
     @Override
     public Expression[] getExpressions(final EObject context) {

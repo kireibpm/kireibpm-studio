@@ -18,7 +18,7 @@
 package org.bonitasoft.studio.properties.sections.catchmessage;
 
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ListExpression;
 import org.bonitasoft.bpm.model.expression.TableExpression;

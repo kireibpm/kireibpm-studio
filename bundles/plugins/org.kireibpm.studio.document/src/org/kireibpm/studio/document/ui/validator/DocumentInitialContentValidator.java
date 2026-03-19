@@ -16,7 +16,7 @@
 package org.kireibpm.studio.document.ui.validator;
 
 import org.kireibpm.studio.document.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.viewer.DefaultExpressionValidator;
+import org.kireibpm.studio.expression.editor.viewer.DefaultExpressionValidator;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.DocumentType;

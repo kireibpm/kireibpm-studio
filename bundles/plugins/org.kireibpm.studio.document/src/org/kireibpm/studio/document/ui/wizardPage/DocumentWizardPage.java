@@ -33,10 +33,10 @@ import org.kireibpm.studio.document.ui.control.MultipleFileContractInputSelectio
 import org.kireibpm.studio.document.ui.control.SingleFileContractInputSelectionComposite;
 import org.kireibpm.studio.document.ui.dialog.SelectResourceDialog;
 import org.kireibpm.studio.document.ui.validator.DocumentInitialContentValidator;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.expression.editor.viewer.GroovyOnlyExpressionViewer;
-import org.bonitasoft.studio.expression.editor.viewer.ObservableExpressionContentProvider;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.GroovyOnlyExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ObservableExpressionContentProvider;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.eclipse.core.databinding.Binding;

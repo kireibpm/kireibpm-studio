@@ -19,7 +19,7 @@ package org.bonitasoft.studio.properties.sections.index;
 import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionValidator;
+import org.kireibpm.studio.expression.editor.provider.IExpressionValidator;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.SearchIndex;
@@ -59,7 +59,7 @@ public class SearchIndexNameUnicityValidator implements IExpressionValidator {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setInputExpression(org.bonitasoft.bpm.model.expression.Expression)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setInputExpression(org.bonitasoft.bpm.model.expression.Expression)
 	 */
 	@Override
 	public void setInputExpression(final Expression inputExpression) {
@@ -67,7 +67,7 @@ public class SearchIndexNameUnicityValidator implements IExpressionValidator {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setDomain(org.eclipse.emf.edit.domain.EditingDomain)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setDomain(org.eclipse.emf.edit.domain.EditingDomain)
 	 */
 	@Override
 	public void setDomain(final EditingDomain domain) {
@@ -76,7 +76,7 @@ public class SearchIndexNameUnicityValidator implements IExpressionValidator {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionValidator#setContext(org.eclipse.emf.ecore.EObject)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionValidator#setContext(org.eclipse.emf.ecore.EObject)
 	 */
 	@Override
 	public void setContext(final EObject context) {

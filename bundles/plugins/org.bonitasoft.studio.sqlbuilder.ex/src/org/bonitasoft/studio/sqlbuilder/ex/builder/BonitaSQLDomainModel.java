@@ -19,8 +19,8 @@ package org.bonitasoft.studio.sqlbuilder.ex.builder;
 
 import java.util.List;
 
-import org.bonitasoft.studio.expression.editor.pattern.GroovyExpressionPartitioner;
-import org.bonitasoft.studio.expression.editor.pattern.TextViewerDocumentViewerDelegate;
+import org.kireibpm.studio.expression.editor.pattern.GroovyExpressionPartitioner;
+import org.kireibpm.studio.expression.editor.pattern.TextViewerDocumentViewerDelegate;
 import org.eclipse.datatools.connectivity.sqm.core.definition.DatabaseDefinition;
 import org.eclipse.datatools.modelbase.sql.query.QueryStatement;
 import org.eclipse.datatools.modelbase.sql.query.helper.BonitaExpressionBinding;

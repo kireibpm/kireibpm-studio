@@ -18,7 +18,7 @@ import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
 import org.kireibpm.studio.connector.wizard.sapjco3.pages.dialogs.SapNewOutputDialog;
 import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapFunctionField;
 import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionCollectionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;

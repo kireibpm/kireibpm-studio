@@ -20,7 +20,7 @@ import java.util.Set;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionTypeLabelProvider;
+import org.kireibpm.studio.expression.editor.provider.ExpressionTypeLabelProvider;
 import org.bonitasoft.studio.validation.i18n.Messages;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.ecore.EObject;

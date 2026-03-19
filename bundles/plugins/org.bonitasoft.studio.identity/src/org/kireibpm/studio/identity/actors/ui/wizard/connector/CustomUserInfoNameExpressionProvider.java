@@ -19,7 +19,7 @@ import java.util.List;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition;
 import org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions;
 import org.kireibpm.studio.identity.organization.model.organization.Organization;

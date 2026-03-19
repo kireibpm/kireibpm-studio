@@ -9,9 +9,9 @@ import org.kireibpm.studio.connector.model.definition.wizard.ConnectorConfigurat
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.wizard.sapjco3.i18n.Messages;
 import org.kireibpm.studio.connector.wizard.sapjco3.tooling.SapTool;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionNatureProvider;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionCollectionViewer;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.provider.ExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionCollectionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorParameter;
 import org.bonitasoft.bpm.model.expression.Expression;

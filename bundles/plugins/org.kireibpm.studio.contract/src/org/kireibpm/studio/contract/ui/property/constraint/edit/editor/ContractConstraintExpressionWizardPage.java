@@ -27,7 +27,7 @@ import org.kireibpm.studio.contract.core.constraint.ConstraintInputIndexer;
 import org.kireibpm.studio.contract.core.expression.ContractInputExpressionProvider;
 import org.kireibpm.studio.contract.i18n.Messages;
 import org.kireibpm.studio.contract.ui.property.constraint.edit.editor.contentassist.ContractInputCompletionProposalComputer;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.studio.groovy.ScriptVariable;
 import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.kireibpm.studio.groovy.ui.viewer.GroovyViewer;

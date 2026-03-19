@@ -36,10 +36,10 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.ui.jface.databinding.converter.BooleanInverserConverter;
 import org.kireibpm.studio.common.ui.jface.databinding.observables.DocumentObservable;
 import org.kireibpm.studio.dependencies.ui.dialog.ManageConnectorJarDialog;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionContentProvider;
-import org.bonitasoft.studio.expression.editor.provider.SelectionAwareExpressionEditor;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.expression.editor.viewer.SelectDependencyDialog;
+import org.kireibpm.studio.expression.editor.provider.ExpressionContentProvider;
+import org.kireibpm.studio.expression.editor.provider.SelectionAwareExpressionEditor;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.SelectDependencyDialog;
 import org.bonitasoft.studio.groovy.GroovyDocumentUtil;
 import org.bonitasoft.studio.groovy.ScriptVariable;
 import org.kireibpm.studio.groovy.ui.Messages;
@@ -527,7 +527,7 @@ public class GroovyScriptExpressionEditor extends SelectionAwareExpressionEditor
     /*
      * (non-Javadoc)
      * @see
-     * org.bonitasoft.studio.expression.editor.provider.IExpressionEditor#canFinish
+     * org.kireibpm.studio.expression.editor.provider.IExpressionEditor#canFinish
      * ()
      */
     @Override

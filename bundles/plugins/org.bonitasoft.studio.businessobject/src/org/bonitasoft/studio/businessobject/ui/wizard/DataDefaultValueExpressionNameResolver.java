@@ -15,7 +15,7 @@
 package org.bonitasoft.studio.businessobject.ui.wizard;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionNameResolver;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionNameResolver;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 
@@ -30,7 +30,7 @@ public class DataDefaultValueExpressionNameResolver implements ExpressionNameRes
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.viewer.ExpressionNameResolver#getName(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.viewer.ExpressionNameResolver#getName(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public String getName(Expression expression) {

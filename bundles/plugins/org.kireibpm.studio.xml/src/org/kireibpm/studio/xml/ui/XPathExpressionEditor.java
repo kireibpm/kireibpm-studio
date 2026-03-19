@@ -32,11 +32,11 @@ import org.kireibpm.studio.common.BonitaConstants;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.ui.jface.DataStyledTreeLabelProvider;
 import org.kireibpm.studio.common.ui.jface.TableColumnSorter;
-import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
-import org.bonitasoft.studio.expression.editor.provider.SelectionAwareExpressionEditor;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.ExpressionProviderService;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.provider.SelectionAwareExpressionEditor;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.kireibpm.studio.xml.Messages;
 import org.kireibpm.studio.xml.api.XPathReturnType;
 import org.kireibpm.studio.xml.repository.XSDRepositoryStore;
@@ -108,7 +108,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionEditor#createExpressionEditor(org.eclipse.swt.widgets.Composite)
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionEditor#createExpressionEditor(org.eclipse.swt.widgets.Composite)
      */
     @Override
     public Control createExpressionEditor(final Composite parent, final EMFDataBindingContext ctx) {
@@ -172,7 +172,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionEditor#canFinish()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionEditor#canFinish()
      */
     @Override
     public boolean canFinish() {
@@ -181,7 +181,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionEditor#dispose()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionEditor#dispose()
      */
     @Override
     public void dispose() {
@@ -190,7 +190,7 @@ public class XPathExpressionEditor extends SelectionAwareExpressionEditor implem
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IExpressionEditor#okPressed()
+     * @see org.kireibpm.studio.expression.editor.provider.IExpressionEditor#okPressed()
      */
     @Override
     public void okPressed() {

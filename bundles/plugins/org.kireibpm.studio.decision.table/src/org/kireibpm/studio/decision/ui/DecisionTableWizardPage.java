@@ -19,9 +19,9 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.decision.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.expression.editor.viewer.IExpressionValidationListener;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.IExpressionValidationListener;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.Element;

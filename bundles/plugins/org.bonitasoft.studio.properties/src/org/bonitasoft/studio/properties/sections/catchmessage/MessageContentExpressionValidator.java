@@ -21,7 +21,7 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionValidator;
+import org.kireibpm.studio.expression.editor.provider.IExpressionValidator;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ListExpression;
 import org.bonitasoft.bpm.model.expression.TableExpression;

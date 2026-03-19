@@ -22,7 +22,7 @@ import java.util.List;
 import org.kireibpm.studio.common.BonitaConstants;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.expression.editor.provider.IOperatorEditor;
+import org.kireibpm.studio.expression.editor.provider.IOperatorEditor;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.Operator;
 import org.bonitasoft.bpm.model.process.XMLData;
@@ -61,7 +61,7 @@ public class XPathOperatorEditor implements IOperatorEditor {
     private TreeViewer xsdViewer;
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IOpeartorEditor#appliesTo(java.lang.String)
+     * @see org.kireibpm.studio.expression.editor.provider.IOpeartorEditor#appliesTo(java.lang.String)
      */
     @Override
     public boolean appliesTo(String operatorType) {
@@ -79,7 +79,7 @@ public class XPathOperatorEditor implements IOperatorEditor {
     }
     
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IOpeartorEditor#canFinish()
+     * @see org.kireibpm.studio.expression.editor.provider.IOpeartorEditor#canFinish()
      */
     @Override
     public boolean canFinish() {
@@ -87,7 +87,7 @@ public class XPathOperatorEditor implements IOperatorEditor {
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.provider.IOpeartorEditor#createOpeartorEditor(org.eclipse.swt.widgets.Composite)
+     * @see org.kireibpm.studio.expression.editor.provider.IOpeartorEditor#createOpeartorEditor(org.eclipse.swt.widgets.Composite)
      */
     @Override
     public Composite createOpeartorEditor(Composite parent,final Operator operator,final Expression sourceExpression) {

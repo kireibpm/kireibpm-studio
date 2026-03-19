@@ -55,7 +55,7 @@ Require-Bundle: org.eclipse.core.runtime,
 Import-Package: jakarta.inject;version="2.0.1",
  org.kireibpm.studio.common.databinding.validator,
  org.kireibpm.studio.common.ui.jface,
- org.bonitasoft.studio.expression.editor.filter
+ org.kireibpm.studio.expression.editor.filter
 Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Export-Package: org.kireibpm.studio.identity;uses:="org.osgi.framework,org.eclipse.ui.plugin",

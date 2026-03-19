@@ -9,7 +9,7 @@
 package org.bonitasoft.studio.swtbot.framework.diagram.general.connectors;
 
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;

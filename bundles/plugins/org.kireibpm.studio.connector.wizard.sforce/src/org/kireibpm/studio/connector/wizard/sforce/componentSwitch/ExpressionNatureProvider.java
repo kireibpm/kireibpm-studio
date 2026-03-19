@@ -19,7 +19,7 @@ package org.kireibpm.studio.connector.wizard.sforce.componentSwitch;
 import java.util.List;
 
 import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.emf.ecore.EObject;

@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.swtbot.framework;
 
-import static org.bonitasoft.studio.expression.editor.i18n.Messages.editExpression;
-import static org.bonitasoft.studio.expression.editor.i18n.Messages.returnType;
+import static org.kireibpm.studio.expression.editor.i18n.Messages.editExpression;
+import static org.kireibpm.studio.expression.editor.i18n.Messages.returnType;
 import static org.kireibpm.studio.identity.i18n.Messages.selectActor;
 import static org.kireibpm.studio.identity.i18n.Messages.setAsProcessInitiator;
 import static org.kireibpm.studio.identity.i18n.Messages.useTaskActors;
@@ -37,7 +37,7 @@ import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
 import org.bonitasoft.studio.engine.command.RunProcessCommand;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.bonitasoft.studio.swtbot.framework.conditions.BonitaBPMConditions;

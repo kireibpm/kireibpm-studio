@@ -20,7 +20,7 @@ package org.bonitasoft.studio.sqlbuilder.ex.builder.viewer;
 import java.lang.reflect.Field;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.expression.editor.pattern.GroovyExpressionPartitioner;
+import org.kireibpm.studio.expression.editor.pattern.GroovyExpressionPartitioner;
 import org.eclipse.jface.contentassist.IContentAssistSubjectControl;
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.jface.text.ITypedRegion;

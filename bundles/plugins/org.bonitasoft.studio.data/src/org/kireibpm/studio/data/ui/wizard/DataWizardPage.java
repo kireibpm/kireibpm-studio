@@ -76,8 +76,8 @@ import org.kireibpm.studio.data.ui.wizard.provider.BooleanExpressionNatureProvid
 import org.kireibpm.studio.data.ui.wizard.provider.NowDateExpressionNatureProvider;
 import org.kireibpm.studio.data.ui.wizard.provider.OptionsExpressionNatureProvider;
 import org.kireibpm.studio.data.util.DataUtil;
-import org.bonitasoft.studio.expression.editor.provider.ExpressionContentProvider;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.provider.ExpressionContentProvider;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

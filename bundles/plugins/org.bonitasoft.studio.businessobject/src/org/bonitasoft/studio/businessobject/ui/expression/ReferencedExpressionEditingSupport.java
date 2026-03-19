@@ -14,9 +14,9 @@
  */
 package org.bonitasoft.studio.businessobject.ui.expression;
 
-import org.bonitasoft.studio.expression.editor.autocompletion.IExpressionProposalLabelProvider;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewerCellEditor;
+import org.kireibpm.studio.expression.editor.autocompletion.IExpressionProposalLabelProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewerCellEditor;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.eclipse.emf.edit.domain.EditingDomain;
 import org.eclipse.jface.viewers.CellEditor;

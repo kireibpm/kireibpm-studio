@@ -18,7 +18,7 @@ import static com.google.common.collect.Iterables.tryFind;
 import static org.kireibpm.studio.common.predicate.DataPredicates.withName;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.Activity;
 import org.eclipse.jface.viewers.ISelectionProvider;

@@ -21,8 +21,8 @@ import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.bonitasoft.studio.designer.core.command.UpdateFormMappingCommand;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.expression.editor.viewer.EditExpressionDialog;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer;
+import org.kireibpm.studio.expression.editor.viewer.EditExpressionDialog;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.process.FormMapping;
 import org.eclipse.core.databinding.conversion.Converter;
@@ -64,7 +64,7 @@ public class FormReferenceExpressionViewer extends ExpressionViewer {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.viewer.ExpressionViewer#getNameConverter()
+     * @see org.kireibpm.studio.expression.editor.viewer.ExpressionViewer#getNameConverter()
      */
     @Override
     protected Converter getNameConverter() {

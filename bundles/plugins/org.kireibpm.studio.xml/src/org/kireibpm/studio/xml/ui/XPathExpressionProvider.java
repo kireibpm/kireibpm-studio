@@ -21,9 +21,9 @@ import java.util.HashSet;
 import java.util.Set;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.ExpressionProviderService;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionEditor;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionProvider;
+import org.kireibpm.studio.expression.editor.ExpressionProviderService;
+import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
+import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.studio.pics.Pics;
@@ -39,7 +39,7 @@ import org.eclipse.swt.graphics.Image;
 public class XPathExpressionProvider implements IExpressionProvider {
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressions(org.eclipse.emf.ecore.EObject)
 	 */
 	public Set<Expression> getExpressions(EObject context) {
 		Set<Expression> exprSet = new HashSet<Expression>();
@@ -55,35 +55,35 @@ public class XPathExpressionProvider implements IExpressionProvider {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionType()
 	 */
 	public String getExpressionType() {
 		return ExpressionConstants.XPATH_TYPE;
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getIcon(org.bonitasoft.bpm.model.expression.Expression)
 	 */
 	public Image getIcon(Expression expression) {
 		return Pics.getImage(PicsConstants.xml);
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeIcon()
 	 */
 	public Image getTypeIcon() {
 		return Pics.getImage(PicsConstants.xml);
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getProposalLabel(org.bonitasoft.bpm.model.expression.Expression)
 	 */
 	public String getProposalLabel(Expression expression) {
 		return null;
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#isRelevantFor(org.eclipse.emf.ecore.EObject)
 	 */
 	public boolean isRelevantFor(EObject context) {
 		IExpressionProvider provider = ExpressionProviderService.getInstance().getExpressionProvider(ExpressionConstants.VARIABLE_TYPE) ;
@@ -99,14 +99,14 @@ public class XPathExpressionProvider implements IExpressionProvider {
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getTypeLabel()
 	 */
 	public String getTypeLabel() {
 		return Messages.xpathExpressionType;
 	}
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.expression.Expression)
+	 * @see org.kireibpm.studio.expression.editor.provider.IExpressionProvider#getExpressionEditor(org.bonitasoft.bpm.model.expression.Expression)
 	 */
 	public IExpressionEditor getExpressionEditor(Expression expression,EObject context) {
 		return new XPathExpressionEditor();

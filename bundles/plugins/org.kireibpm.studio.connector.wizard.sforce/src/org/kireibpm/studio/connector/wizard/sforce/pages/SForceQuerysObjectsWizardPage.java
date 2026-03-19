@@ -27,9 +27,9 @@ import org.kireibpm.studio.connector.wizard.sforce.componentSwitch.AbstractSforc
 import org.kireibpm.studio.connector.wizard.sforce.i18n.Messages;
 import org.kireibpm.studio.connector.wizard.sforce.querys.QueryCondition;
 import org.kireibpm.studio.connector.wizard.sforce.querys.QueryHelper;
-import org.bonitasoft.studio.expression.editor.filter.AvailableExpressionTypeFilter;
-import org.bonitasoft.studio.expression.editor.pattern.ITextControl;
-import org.bonitasoft.studio.expression.editor.pattern.PatternExpressionViewer;
+import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilter;
+import org.kireibpm.studio.expression.editor.pattern.ITextControl;
+import org.kireibpm.studio.expression.editor.pattern.PatternExpressionViewer;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.ecore.EObject;

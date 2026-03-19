@@ -15,7 +15,7 @@
 package org.kireibpm.studio.connector.model.definition.wizard;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.expression.editor.viewer.ExpressionNameResolver;
+import org.kireibpm.studio.expression.editor.viewer.ExpressionNameResolver;
 import org.bonitasoft.bpm.model.expression.Expression;
 
 import com.google.common.base.Strings;
@@ -30,7 +30,7 @@ public class ConnectorInputNameResolver implements ExpressionNameResolver {
     }
 
     /* (non-Javadoc)
-     * @see org.bonitasoft.studio.expression.editor.viewer.ExpressionNameResolver#getName(org.bonitasoft.bpm.model.expression.Expression)
+     * @see org.kireibpm.studio.expression.editor.viewer.ExpressionNameResolver#getName(org.bonitasoft.bpm.model.expression.Expression)
      */
     @Override
     public String getName(Expression expression) {

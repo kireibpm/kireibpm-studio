@@ -20,7 +20,7 @@ import org.assertj.core.api.Assertions;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.document.core.repository.DocumentRepositoryStore;
-import org.bonitasoft.studio.expression.editor.operation.OperatorLabelProvider;
+import org.kireibpm.studio.expression.editor.operation.OperatorLabelProvider;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.composite.BotOperationComposite;
 import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;

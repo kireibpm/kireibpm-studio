@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.IBonitaVariableContext;
 import org.kireibpm.studio.common.repository.provider.DefinitionResourceProvider;
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.expression.editor.provider.IExpressionNatureProvider;
+import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.jface.databinding.wizard.WizardPageSupport;

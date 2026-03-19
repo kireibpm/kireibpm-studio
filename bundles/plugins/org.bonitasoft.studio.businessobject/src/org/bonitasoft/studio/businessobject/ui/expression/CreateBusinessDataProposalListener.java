@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
-import org.bonitasoft.studio.expression.editor.provider.IDataProposalListener;
+import org.kireibpm.studio.expression.editor.provider.IDataProposalListener;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.Data;
