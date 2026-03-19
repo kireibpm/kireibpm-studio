@@ -23,8 +23,8 @@ import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
-import org.bonitasoft.studio.theme.ThemeFileStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
+import org.kireibpm.studio.theme.ThemeFileStore;
 
 public class ThemeDependencyResolver {
 

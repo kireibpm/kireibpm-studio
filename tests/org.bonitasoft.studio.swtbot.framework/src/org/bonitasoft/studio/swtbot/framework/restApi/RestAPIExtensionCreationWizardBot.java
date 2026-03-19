@@ -10,7 +10,7 @@ package org.bonitasoft.studio.swtbot.framework.restApi;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.maven.i18n.Messages;
+import org.kireibpm.studio.maven.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

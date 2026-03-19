@@ -4,19 +4,19 @@ Bundle-Localization: plugin
 Bundle-Name: Rest API Extension Plug-in
 Bundle-SymbolicName: org.bonitasoft.studio.rest.api.extension;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.rest.api.extension.RestAPIExtensionActivator
+Bundle-Activator: org.kireibpm.studio.rest.api.extension.RestAPIExtensionActivator
 Bundle-Vendor: Bonitasoft S.A.
-Export-Package: org.bonitasoft.studio.maven,
- org.bonitasoft.studio.maven.i18n,
- org.bonitasoft.studio.maven.model,
- org.bonitasoft.studio.maven.operation,
- org.bonitasoft.studio.rest.api.extension,
- org.bonitasoft.studio.rest.api.extension.core.maven,
- org.bonitasoft.studio.rest.api.extension.core.repository,
- org.bonitasoft.studio.rest.api.extension.core.validation,
- org.bonitasoft.studio.rest.api.extension.ui.perspective,
- org.bonitasoft.studio.rest.api.extension.ui.view,
- org.bonitasoft.studio.theme
+Export-Package: org.kireibpm.studio.maven,
+ org.kireibpm.studio.maven.i18n,
+ org.kireibpm.studio.maven.model,
+ org.kireibpm.studio.maven.operation,
+ org.kireibpm.studio.rest.api.extension,
+ org.kireibpm.studio.rest.api.extension.core.maven,
+ org.kireibpm.studio.rest.api.extension.core.repository,
+ org.kireibpm.studio.rest.api.extension.core.validation,
+ org.kireibpm.studio.rest.api.extension.ui.perspective,
+ org.kireibpm.studio.rest.api.extension.ui.view,
+ org.kireibpm.studio.theme
 Require-Bundle: org.eclipse.ui,
  org.eclipse.m2e.core;visibility:=reexport,
  org.eclipse.m2e.maven.runtime;visibility:=reexport,

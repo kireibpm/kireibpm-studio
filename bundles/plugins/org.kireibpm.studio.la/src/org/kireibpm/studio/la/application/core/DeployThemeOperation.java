@@ -23,8 +23,8 @@ import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.engine.http.HttpClientFactory;
 import org.bonitasoft.studio.engine.operation.DeployCustomPageOperation;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.maven.operation.BuildCustomPageOperation;
-import org.bonitasoft.studio.theme.ThemeFileStore;
+import org.kireibpm.studio.maven.operation.BuildCustomPageOperation;
+import org.kireibpm.studio.theme.ThemeFileStore;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IProgressMonitor;
 

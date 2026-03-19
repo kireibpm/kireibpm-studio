@@ -1,0 +1,28 @@
+package org.kireibpm.studio.theme;
+
+import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
+import org.kireibpm.studio.maven.ExtensionProjectFileStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
+import org.eclipse.core.resources.IProject;
+
+public class ThemeFileStore extends ExtensionProjectFileStore<ThemeExtensionDescriptor> {
+
+    public ThemeFileStore(String fileName, ExtensionRepositoryStore parentStore) {
+        super(fileName, parentStore);
+    }
+
+    @Override
+    protected ThemeExtensionDescriptor doGetContent() throws ReadFileStoreException {
+        final IProject project = getProject();
+        if (!project.exists()) {
+            throw new ReadFileStoreException(String.format("Project with name %s does not exist", project.getName()));
+        }
+        return new ThemeExtensionDescriptor(project);
+    }
+
+    @Override
+    protected String getBuildFolder() {
+        return "theme";
+    }
+
+}

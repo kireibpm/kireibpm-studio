@@ -34,7 +34,7 @@ import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
-import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.eclipse.e4.core.contexts.IEclipseContext;
 
 public class ApplicationDependencyResolver implements DependencyResolver<ApplicationFileStore> {

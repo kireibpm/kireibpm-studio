@@ -21,7 +21,7 @@ import org.kireibpm.studio.common.ui.IDisplayable;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.core.BonitaPagesRegistry;
-import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.eclipse.core.databinding.conversion.IConverter;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.resources.IResourceChangeEvent;

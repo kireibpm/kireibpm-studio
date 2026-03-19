@@ -17,7 +17,7 @@ package org.kireibpm.studio.la.application.ui.editor.customPage;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.ui.provider.ProfileProposalProvider;
-import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 
 public class ApplicationEditorProviders {
 

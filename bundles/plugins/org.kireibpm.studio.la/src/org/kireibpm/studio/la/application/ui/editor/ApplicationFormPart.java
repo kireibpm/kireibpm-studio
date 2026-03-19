@@ -23,7 +23,7 @@ import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.application.ui.editor.listener.AddApplicationDescriptorListener;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.maven.ExtensionRepositoryStore;
+import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
