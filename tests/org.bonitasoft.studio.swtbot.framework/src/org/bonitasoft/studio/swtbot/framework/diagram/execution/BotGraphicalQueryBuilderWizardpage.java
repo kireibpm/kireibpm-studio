@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.diagram.execution;
 
-import org.bonitasoft.studio.sqlbuilder.ex.Messages;
+import org.kireibpm.studio.sqlbuilder.ex.Messages;
 import org.bonitasoft.studio.swtbot.framework.AbstractBotWizardPage;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

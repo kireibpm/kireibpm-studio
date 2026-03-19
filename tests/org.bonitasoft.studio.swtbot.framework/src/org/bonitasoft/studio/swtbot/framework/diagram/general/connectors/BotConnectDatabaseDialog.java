@@ -19,16 +19,16 @@ public class BotConnectDatabaseDialog extends BotDialog {
     private SWTBotShell activeShell;
 
     public BotConnectDatabaseDialog(final SWTGefBot bot, SWTBotShell activeShell) {
-        super(bot, org.bonitasoft.studio.sqlbuilder.ex.Messages.connectionInfoDialogTitle);
+        super(bot, org.kireibpm.studio.sqlbuilder.ex.Messages.connectionInfoDialogTitle);
         this.activeShell = activeShell;
     }
 
     public BotConnectDatabaseDialog configure(final String driverClassName, final String jdbcURL, final String userName,
             final String password) {
-        bot.textWithLabel(org.bonitasoft.studio.sqlbuilder.ex.Messages.className).setText(driverClassName);
-        bot.textWithLabel(org.bonitasoft.studio.sqlbuilder.ex.Messages.JDBCUrl).setText(jdbcURL);
-        bot.textWithLabel(org.bonitasoft.studio.sqlbuilder.ex.Messages.username).setText(userName);
-        bot.textWithLabel(org.bonitasoft.studio.sqlbuilder.ex.Messages.password).setText(password);
+        bot.textWithLabel(org.kireibpm.studio.sqlbuilder.ex.Messages.className).setText(driverClassName);
+        bot.textWithLabel(org.kireibpm.studio.sqlbuilder.ex.Messages.JDBCUrl).setText(jdbcURL);
+        bot.textWithLabel(org.kireibpm.studio.sqlbuilder.ex.Messages.username).setText(userName);
+        bot.textWithLabel(org.kireibpm.studio.sqlbuilder.ex.Messages.password).setText(password);
         return this;
     }
 
@@ -36,11 +36,11 @@ public class BotConnectDatabaseDialog extends BotDialog {
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(IDialogConstants.OK_LABEL)));
         bot.button(IDialogConstants.OK_LABEL).click();
 
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.sqlbuilder.ex.Messages.connect));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.sqlbuilder.ex.Messages.connect));
         bot.button(IDialogConstants.OK_LABEL).click();
 
         if (isAskingUpdateConnectorConfiguration) {
-            bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.sqlbuilder.ex.Messages.updateConfigurationTitle));
+            bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.sqlbuilder.ex.Messages.updateConfigurationTitle));
             bot.button(IDialogConstants.YES_LABEL).click();
         }
         activeShell.setFocus();

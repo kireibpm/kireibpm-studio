@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: SqlBuilder Plugin Ex
 Bundle-SymbolicName: org.bonitasoft.studio.sqlbuilder.ex;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.sqlbuilder.ex.SQLBuilderExPlugin
+Bundle-Activator: org.kireibpm.studio.sqlbuilder.ex.SQLBuilderExPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.core.resources,
@@ -43,9 +43,8 @@ Require-Bundle: org.eclipse.core.runtime,
  org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.sqlbuilder.ex,org.bonitasoft.stu
- dio.sqlbuilder.ex.action,org.bonitasoft.studio.sqlbuilder.ex.builder,
- org.bonitasoft.studio.sqlbuilder.ex.builder.viewer.provider,org.bonit
- asoft.studio.sqlbuilder.ex.util,org.bonitasoft.studio.sqlbuilder.ex.w
- izard
+Export-Package: org.kireibpm.studio.sqlbuilder.ex,org.kireibpm.studio.sq
+ lbuilder.ex.action,org.kireibpm.studio.sqlbuilder.ex.builder,
+ org.kireibpm.studio.sqlbuilder.ex.builder.viewer.provider,org.kireibp
+ m.studio.sqlbuilder.ex.util,org.kireibpm.studio.sqlbuilder.ex.wizard
 Automatic-Module-Name: org.bonitasoft.studio.sqlbuilder.ex

@@ -9,16 +9,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.MySqlConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.MySqlConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -27,16 +27,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.DB2ConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.DB2ConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -45,16 +45,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.H2ConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.H2ConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -63,16 +63,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.HSQLConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.HSQLConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -81,16 +81,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.OracleConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.OracleConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -99,16 +99,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.OracleConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.OracleConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -117,16 +117,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.PostgresConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.PostgresConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -135,16 +135,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.PostgresConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.PostgresConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -153,16 +153,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.SQLServerConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.SQLServerConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -171,16 +171,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.IngresConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.IngresConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -189,16 +189,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.SybaseConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.SybaseConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
       <connectorWizard
@@ -207,16 +207,16 @@
             useDefaultGeneratedPages="false"
             useDefaultOutputPage="true">
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.specific.InformixConfigExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.specific.InformixConfigExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorConnectionInfoWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.SQLBuilderExtendedWizardPage">
          </configurationPage>
          <configurationPage
-               page="org.bonitasoft.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
+               page="org.kireibpm.studio.sqlbuilder.ex.wizard.DatabaseConnectorQueryWizardPage">
          </configurationPage>
       </connectorWizard>
    </extension>
