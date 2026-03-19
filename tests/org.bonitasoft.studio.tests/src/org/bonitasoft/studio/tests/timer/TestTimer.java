@@ -23,7 +23,7 @@ import java.text.ParseException;
 import java.util.Date;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.properties.i18n.Messages;
+import org.kireibpm.studio.properties.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;

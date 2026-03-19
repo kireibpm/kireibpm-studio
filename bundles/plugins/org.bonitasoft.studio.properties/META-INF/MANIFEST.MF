@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Bonita Process Properties
 Bundle-SymbolicName: org.bonitasoft.studio.properties;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.properties.Activator
+Bundle-Activator: org.kireibpm.studio.properties.Activator
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.bonitasoft.studio.diagram,
  org.eclipse.gmf.runtime.diagram.ui.properties,
@@ -48,8 +48,8 @@ Require-Bundle: org.bonitasoft.studio.diagram,
  org.kireibpm.engine.bonita-common
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.properties.filters,
- org.bonitasoft.studio.properties.i18n;
+Export-Package: org.kireibpm.studio.properties.filters,
+ org.kireibpm.studio.properties.i18n;
   x-friends:="org.bonitasoft.studio.diagram.test,
    org.bonitasoft.studio.groovy.ui,
    org.bonitasoft.studio.properties.test,
@@ -60,16 +60,16 @@ Export-Package: org.bonitasoft.studio.properties.filters,
    org.bonitasoft.studio.properties.ex,
    org.bonitasoft.studio.swtbot.framework,
    org.bonitasoft.studio.swtbot.framework.ex",
- org.bonitasoft.studio.properties.operation,
- org.bonitasoft.studio.properties.sections,
- org.bonitasoft.studio.properties.sections.callActivity,
- org.bonitasoft.studio.properties.sections.general,
- org.bonitasoft.studio.properties.sections.general.activities,
- org.bonitasoft.studio.properties.sections.index,
- org.bonitasoft.studio.properties.sections.lane,
- org.bonitasoft.studio.properties.sections.message,
- org.bonitasoft.studio.properties.sections.message.commands,
- org.bonitasoft.studio.properties.sections.message.wizards
+ org.kireibpm.studio.properties.operation,
+ org.kireibpm.studio.properties.sections,
+ org.kireibpm.studio.properties.sections.callActivity,
+ org.kireibpm.studio.properties.sections.general,
+ org.kireibpm.studio.properties.sections.general.activities,
+ org.kireibpm.studio.properties.sections.index,
+ org.kireibpm.studio.properties.sections.lane,
+ org.kireibpm.studio.properties.sections.message,
+ org.kireibpm.studio.properties.sections.message.commands,
+ org.kireibpm.studio.properties.sections.message.wizards
 Import-Package: jakarta.annotation;version="2.1.1",
  jakarta.inject;version="2.0.1"
 Bundle-ClassPath: .,

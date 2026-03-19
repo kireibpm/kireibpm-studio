@@ -31,7 +31,7 @@ import org.bonitasoft.bpm.model.process.builders.ContractBuilder;
 import org.bonitasoft.bpm.model.process.builders.ContractInputBuilder;
 import org.bonitasoft.bpm.model.process.builders.InputMappingBuilder;
 import org.bonitasoft.bpm.model.process.builders.PoolBuilder;
-import org.bonitasoft.studio.properties.sections.callActivity.CallActivityHelper;
+import org.kireibpm.studio.properties.sections.callActivity.CallActivityHelper;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.Status;
 import org.eclipse.emf.ecore.EObject;

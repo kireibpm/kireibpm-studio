@@ -21,7 +21,7 @@ import java.io.IOException;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.properties.i18n.Messages;
+import org.kireibpm.studio.properties.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.bonitasoft.studio.tests.util.ProjectUtil;

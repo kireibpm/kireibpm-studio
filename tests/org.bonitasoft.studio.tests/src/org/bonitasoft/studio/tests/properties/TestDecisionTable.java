@@ -14,8 +14,8 @@
  */
 package org.bonitasoft.studio.tests.properties;
 
-import static org.bonitasoft.studio.properties.i18n.Messages.editDecisionTable;
-import static org.bonitasoft.studio.properties.i18n.Messages.useDecisionTable;
+import static org.kireibpm.studio.properties.i18n.Messages.editDecisionTable;
+import static org.kireibpm.studio.properties.i18n.Messages.useDecisionTable;
 
 import java.io.IOException;
 

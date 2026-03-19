@@ -34,7 +34,7 @@ import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
-import org.bonitasoft.studio.properties.sections.message.commands.UpdateMessageCommand;
+import org.kireibpm.studio.properties.sections.message.commands.UpdateMessageCommand;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;

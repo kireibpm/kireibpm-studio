@@ -89,7 +89,7 @@ public class EmptyNameConstraint extends AbstractLiveValidationMarkerConstraint 
                 /*
                  * It looks like AbstractProcess also needs this validation, according to previous
                  * org.kireibpm.studio.common.diagram.dialog.OpenNameAndVersionDialog.nameUpdateStrategy() and
-                 * org.bonitasoft.studio.properties.sections.general.ProcessElementNameContribution.nameValidationStatusProvider(IObservableValue)
+                 * org.kireibpm.studio.properties.sections.general.ProcessElementNameContribution.nameValidationStatusProvider(IObservableValue)
                  * implementations.
                  */
                 || ProcessPackage.Literals.ABSTRACT_PROCESS.isSuperTypeOf(elementsEClass);

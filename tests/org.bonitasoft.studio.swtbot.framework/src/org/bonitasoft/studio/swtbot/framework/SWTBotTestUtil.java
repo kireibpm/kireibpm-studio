@@ -451,8 +451,8 @@ public class SWTBotTestUtil implements SWTBotConstants {
     public static void addNewCustomDataInitWithScript(final SWTGefBot bot,
             final String name, final String type, final String defaultValueAsScript) {
         bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.data.i18n.Messages.newVariable));
-        bot.textWithLabel(org.bonitasoft.studio.properties.i18n.Messages.name).setText(name);
-        bot.comboBoxWithLabel(org.bonitasoft.studio.properties.i18n.Messages.datatypeLabel)
+        bot.textWithLabel(org.kireibpm.studio.properties.i18n.Messages.name).setText(name);
+        bot.comboBoxWithLabel(org.kireibpm.studio.properties.i18n.Messages.datatypeLabel)
                 .setSelection(org.kireibpm.studio.common.Messages.JavaType);
         bot.button(org.kireibpm.studio.data.i18n.Messages.browseClasses).click();
         bot.text().setText(type);
@@ -478,8 +478,8 @@ public class SWTBotTestUtil implements SWTBotConstants {
             final Map<String, List<String>> options,
             final boolean isMultiple, final String defaultValue) {
         bot.waitUntil(Conditions.shellIsActive("New variable"));
-        bot.textWithLabel(org.bonitasoft.studio.properties.i18n.Messages.name + " *").setText(name);
-        bot.comboBoxWithLabel(org.bonitasoft.studio.properties.i18n.Messages.datatypeLabel).setSelection(type);
+        bot.textWithLabel(org.kireibpm.studio.properties.i18n.Messages.name + " *").setText(name);
+        bot.comboBoxWithLabel(org.kireibpm.studio.properties.i18n.Messages.datatypeLabel).setSelection(type);
         SWTBotShell activeShell = bot.activeShell();
         bot.button("List of options...").click();
         bot.waitUntil(Conditions.shellIsActive("List of options"));
@@ -503,7 +503,7 @@ public class SWTBotTestUtil implements SWTBotConstants {
             bot.checkBox("Is multiple").select();
         }
         if (defaultValue != null) {
-            bot.textWithLabel(org.bonitasoft.studio.properties.i18n.Messages.defaultValueLabel).setText(defaultValue);
+            bot.textWithLabel(org.kireibpm.studio.properties.i18n.Messages.defaultValueLabel).setText(defaultValue);
             bot.sleep(1000);
         }
         bot.button(IDialogConstants.FINISH_LABEL).click();

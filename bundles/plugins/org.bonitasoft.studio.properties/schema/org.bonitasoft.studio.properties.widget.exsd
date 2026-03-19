@@ -62,7 +62,7 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.bonitasoft.studio.properties.sections.data.contribution.IWidgetContribtution"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.properties.sections.data.contribution.IWidgetContribtution"/>
                </appinfo>
             </annotation>
          </attribute>

@@ -17,7 +17,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */-->
 <plugin>
-   <extension-point id="org.bonitasoft.studio.properties.widget" name="Widget Contribution" schema="schema/org.bonitasoft.studio.properties.widget.exsd"/>
+      <extension-point id="org.bonitasoft.studio.properties.widget" name="Widget Contribution" schema="schema/org.bonitasoft.studio.properties.widget.exsd"/>
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs contributorId="org.bonitasoft.studio.diagram">
@@ -141,139 +141,139 @@
    <extension point="org.eclipse.ui.views.properties.tabbed.propertySections">
       <propertySections contributorId="org.bonitasoft.studio.diagram">
          <propertySection
-               class="org.bonitasoft.studio.properties.sections.diagram.DiagramSection"
+               class="org.kireibpm.studio.properties.sections.diagram.DiagramSection"
                enablesFor="1"
-               filter="org.bonitasoft.studio.properties.filters.DiagramFilter"
+               filter="org.kireibpm.studio.properties.filters.DiagramFilter"
                id="DiagramSection"
                tab="tab.diagram"
                viewID="org.bonitasoft.studio.views.properties.process.general">
          </propertySection>
          <propertySection
-               class="org.bonitasoft.studio.properties.sections.general.GeneralExtensibleGridPropertySection"
+               class="org.kireibpm.studio.properties.sections.general.GeneralExtensibleGridPropertySection"
                enablesFor="1"
-               filter="org.bonitasoft.studio.properties.filters.ElementExceptContainersFilter"
+               filter="org.kireibpm.studio.properties.filters.ElementExceptContainersFilter"
                id="GeneralSection"
                tab="tab.general"
                viewID="org.bonitasoft.studio.views.properties.process.general">
          </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.general.PoolGeneralPropertySection"
+              class="org.kireibpm.studio.properties.sections.general.PoolGeneralPropertySection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.PoolOrLaneFilter"
+              filter="org.kireibpm.studio.properties.filters.PoolOrLaneFilter"
               id="PoolSection"
               tab="tab.pool"
               viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.lane.LaneSection"
+              class="org.kireibpm.studio.properties.sections.lane.LaneSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.LaneFilter"
+              filter="org.kireibpm.studio.properties.filters.LaneFilter"
               id="LaneSection"
               tab="tab.lane"
               viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.iteration.IterationPropertySection"
+              class="org.kireibpm.studio.properties.sections.iteration.IterationPropertySection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.ActivityFilter"
+              filter="org.kireibpm.studio.properties.filters.ActivityFilter"
               id="LoopSection"
               tab="tab.loop"
               viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.callActivity.CallActivitySection"
+              class="org.kireibpm.studio.properties.sections.callActivity.CallActivitySection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.SubProcessFilter"
+              filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="CallActivitySection"
               tab="tab.callActivity"
               viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.callActivity.InputParametersMappingSection"
+              class="org.kireibpm.studio.properties.sections.callActivity.InputParametersMappingSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.SubProcessFilter"
+              filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="InputMappingSection"
               tab="tab.callActivityMapping.input"
               viewID="org.bonitasoft.studio.views.properties.process.execution">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.callActivity.OutputParametersMappingSection"
+              class="org.kireibpm.studio.properties.sections.callActivity.OutputParametersMappingSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.SubProcessFilter"
+              filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="OutputMappingSection"
               tab="tab.callActivityMapping.output"
               viewID="org.bonitasoft.studio.views.properties.process.execution">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.userxp.UserXPSection"
+              class="org.kireibpm.studio.properties.sections.userxp.UserXPSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.filters.UserXPTabFilter"
+              filter="org.kireibpm.studio.properties.filters.UserXPTabFilter"
               id="UserXPSection"
               tab="tab.userxp"
               viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.appearance.ColorAndFontPropertySection"
-              filter="org.bonitasoft.studio.properties.filters.FillColorSectionFilter"
+              class="org.kireibpm.studio.properties.sections.appearance.ColorAndFontPropertySection"
+              filter="org.kireibpm.studio.properties.filters.FillColorSectionFilter"
               id="section.appearance.color.font"
               tab="tab.color.font"
               viewID="org.bonitasoft.studio.views.properties.process.appearance">
         </propertySection>
         <propertySection
-              class="org.bonitasoft.studio.properties.sections.appearance.VisibiltyExtensibleGridPropertySection"
-              filter="org.bonitasoft.studio.properties.filters.VisibilitySectionFilter"
+              class="org.kireibpm.studio.properties.sections.appearance.VisibiltyExtensibleGridPropertySection"
+              filter="org.kireibpm.studio.properties.filters.VisibilitySectionFilter"
               id="section.appearance.visibility"
               tab="tab.visibility"
               viewID="org.bonitasoft.studio.views.properties.process.appearance">
         </propertySection>
                 <propertySection
-              class="org.bonitasoft.studio.properties.sections.appearance.BonitaRulerGridPropertySection"
-              filter="org.bonitasoft.studio.properties.filters.RulerGridFilter"
+              class="org.kireibpm.studio.properties.sections.appearance.BonitaRulerGridPropertySection"
+              filter="org.kireibpm.studio.properties.filters.RulerGridFilter"
               id="section.appearance.ruler.grid"
               tab="tab.ruler.grid"
               viewID="org.bonitasoft.studio.views.properties.process.appearance">
         </propertySection>
                 <propertySection
-                      class="org.bonitasoft.studio.properties.sections.catchmessage.CatchMessageContentEventSection"
-                      filter="org.bonitasoft.studio.properties.filters.CatchMessageEventFilter"
+                      class="org.kireibpm.studio.properties.sections.catchmessage.CatchMessageContentEventSection"
+                      filter="org.kireibpm.studio.properties.filters.CatchMessageEventFilter"
                       id="section.general.tab.catchMessage.content"
                       tab="tab.catchMessage.content"
                       viewID="org.bonitasoft.studio.views.properties.process.general">
                 </propertySection>
                 <propertySection
-                      class="org.bonitasoft.studio.properties.sections.catchmessage.CatchMessageEventCorrelationSection"
-                      filter="org.bonitasoft.studio.properties.filters.CatchMessageEventCorrelationFilter"
+                      class="org.kireibpm.studio.properties.sections.catchmessage.CatchMessageEventCorrelationSection"
+                      filter="org.kireibpm.studio.properties.filters.CatchMessageEventCorrelationFilter"
                       id="section.general.tab.catchMessage.correlation"
                       tab="tab.catchMessage.correlation"
                       viewID="org.bonitasoft.studio.views.properties.process.general">
                 </propertySection>
                 <propertySection
-                      class="org.bonitasoft.studio.properties.sections.operation.OperationsPropertySection"
+                      class="org.kireibpm.studio.properties.sections.operation.OperationsPropertySection"
                       enablesFor="1"
-                      filter="org.bonitasoft.studio.properties.filters.OperationContainerFilter"
+                      filter="org.kireibpm.studio.properties.filters.OperationContainerFilter"
                       id="OperationsSection"
                       tab="tab.operations"
                       viewID="org.bonitasoft.studio.views.properties.process.execution">
                 </propertySection>
                 <propertySection
-                      class="org.bonitasoft.studio.properties.sections.transitionordering.TransitionOrderingPropertySection"
-                      filter="org.bonitasoft.studio.properties.filters.ExclusiveGatewayFilter"
+                      class="org.kireibpm.studio.properties.sections.transitionordering.TransitionOrderingPropertySection"
+                      filter="org.kireibpm.studio.properties.filters.ExclusiveGatewayFilter"
                       id="section.general.tab.transitionordering"
                       tab="tab.transitionordering"
                       viewID="org.bonitasoft.studio.views.properties.process.general">
                 </propertySection>
                  <propertySection
-		              class="org.bonitasoft.studio.properties.sections.message.ThrowEventSection"
+		              class="org.kireibpm.studio.properties.sections.message.ThrowEventSection"
 		              enablesFor="1"
-		              filter="org.bonitasoft.studio.properties.filters.ThrowMessageEventFilter"
+		              filter="org.kireibpm.studio.properties.filters.ThrowMessageEventFilter"
 		              id="ThrowMessageSection"
 		              tab="tab.throwMessage"
 		              viewID="org.bonitasoft.studio.views.properties.process.general">
         </propertySection>
          <propertySection
-              class="org.bonitasoft.studio.properties.sections.index.IndexSection"
+              class="org.kireibpm.studio.properties.sections.index.IndexSection"
               enablesFor="1"
-              filter="org.bonitasoft.studio.properties.sections.index.IndexFilter"
+              filter="org.kireibpm.studio.properties.sections.index.IndexFilter"
               id="IndexSection"
               tab="tab.index"
               viewID="org.bonitasoft.studio.views.properties.process.general">
@@ -283,7 +283,7 @@
  <extension
        point="org.bonitasoft.studio.expression.expressionProvider">
     <expressionProvider
-          providerClass="org.bonitasoft.studio.properties.sections.index.SearchIndexExpressionProvider">
+          providerClass="org.kireibpm.studio.properties.sections.index.SearchIndexExpressionProvider">
     </expressionProvider>
  </extension>
 </plugin>
