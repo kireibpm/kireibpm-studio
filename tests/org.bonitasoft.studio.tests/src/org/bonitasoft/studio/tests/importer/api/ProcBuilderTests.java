@@ -29,7 +29,7 @@ import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.StartEvent;
 import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.repository.AbstractRepository;
-import org.bonitasoft.studio.engine.operation.DeployProcessOperation;
+import org.kireibpm.studio.engine.operation.DeployProcessOperation;
 import org.bonitasoft.studio.importer.builder.IProcBuilder;
 import org.bonitasoft.studio.importer.builder.IProcBuilder.EventType;
 import org.bonitasoft.studio.importer.builder.ProcBuilder;

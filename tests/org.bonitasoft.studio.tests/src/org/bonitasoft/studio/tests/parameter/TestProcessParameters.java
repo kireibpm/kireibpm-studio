@@ -33,7 +33,7 @@ import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.configuration.ConfigurationSynchronizer;
-import org.bonitasoft.studio.engine.export.BarExporter;
+import org.kireibpm.studio.engine.export.BarExporter;
 import org.kireibpm.studio.parameters.action.ExportParametersAction;
 import org.kireibpm.studio.parameters.action.ImportParametersAction;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;

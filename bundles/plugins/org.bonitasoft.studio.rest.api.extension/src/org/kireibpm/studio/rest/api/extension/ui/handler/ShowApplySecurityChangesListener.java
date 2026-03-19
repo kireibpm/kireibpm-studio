@@ -24,7 +24,7 @@ import org.kireibpm.engine.session.SessionNotFoundException;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.maven.i18n.Messages;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.preference.IPreferenceStore;

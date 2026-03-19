@@ -11,7 +11,7 @@ package org.kireibpm.studio.maven.ui.handler;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.jface.CustomWizardDialog;
-import org.bonitasoft.studio.engine.http.HttpClientFactory;
+import org.kireibpm.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.eclipse.core.commands.ExecutionException;

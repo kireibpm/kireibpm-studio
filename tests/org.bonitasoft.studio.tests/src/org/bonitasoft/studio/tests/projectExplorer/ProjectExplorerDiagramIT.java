@@ -34,7 +34,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.DiagramProjectExplorerBot;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;

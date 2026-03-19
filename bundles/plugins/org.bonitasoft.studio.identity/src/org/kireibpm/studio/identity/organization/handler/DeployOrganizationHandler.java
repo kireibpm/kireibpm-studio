@@ -151,7 +151,7 @@ public class DeployOrganizationHandler {
                             .getService(ICommandService.class);
                     final IHandlerService handlerService = PlatformUI.getWorkbench()
                             .getService(IHandlerService.class);
-                    final Command cmd = service.getCommand("org.bonitasoft.studio.engine.installOrganization");
+                    final Command cmd = service.getCommand("org.kireibpm.studio.engine.installOrganization");
                     try {
                         final Parameterization p = new Parameterization(cmd.getParameter("artifact"),
                                 fileStore.getName());

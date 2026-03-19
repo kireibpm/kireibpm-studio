@@ -60,8 +60,8 @@ import org.kireibpm.studio.common.repository.core.maven.repository.MavenReposito
 import org.kireibpm.studio.common.repository.core.migration.BonitaProjectMigrator;
 import org.kireibpm.studio.common.ui.jface.MessageDialogWithLink;
 import org.bonitasoft.studio.designer.UIDesignerPlugin;
-import org.bonitasoft.studio.engine.BOSWebServerManager;
-import org.bonitasoft.studio.engine.preferences.EnginePreferenceConstants;
+import org.kireibpm.studio.engine.BOSWebServerManager;
+import org.kireibpm.studio.engine.preferences.EnginePreferenceConstants;
 import org.eclipse.core.commands.operations.OperationHistoryFactory;
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IProjectDescription;

@@ -16,7 +16,7 @@ package org.bonitasoft.studio.tests.diagram;
 
 import org.kireibpm.engine.api.ProcessManagementAPI;
 import org.kireibpm.engine.session.APISession;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.core.runtime.NullProgressMonitor;

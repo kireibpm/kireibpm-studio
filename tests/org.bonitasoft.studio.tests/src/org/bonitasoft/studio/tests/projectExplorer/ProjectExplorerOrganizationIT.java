@@ -24,7 +24,7 @@ import java.util.stream.Collectors;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.identity.i18n.Messages;
 import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
 import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;

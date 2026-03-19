@@ -36,7 +36,7 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
 import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEditPolicy;
-import org.bonitasoft.studio.engine.command.RunProcessCommand;
+import org.kireibpm.studio.engine.command.RunProcessCommand;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;

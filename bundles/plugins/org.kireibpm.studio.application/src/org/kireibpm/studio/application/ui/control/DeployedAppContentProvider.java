@@ -43,7 +43,7 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.engine.operation.ApplicationURLBuilder;
+import org.kireibpm.studio.engine.operation.ApplicationURLBuilder;
 import org.eclipse.core.runtime.IStatus;
 
 public class DeployedAppContentProvider {

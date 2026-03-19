@@ -24,7 +24,7 @@ import org.kireibpm.engine.search.SearchOptionsBuilder;
 import org.kireibpm.engine.session.APISession;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.la.LivingApplicationPlugin;
 import org.kireibpm.studio.la.application.core.BonitaPagesRegistry;
 import org.kireibpm.studio.la.application.handler.NewApplicationHandler;

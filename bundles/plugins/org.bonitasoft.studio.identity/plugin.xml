@@ -54,7 +54,7 @@
       </command>
       <command
             name="%installOrganization"
-            id="org.bonitasoft.studio.engine.installOrganization">
+            id="org.kireibpm.studio.engine.installOrganization">
          <commandParameter
                name="artifact"
                optional="false"
@@ -173,7 +173,7 @@
       </migrator>
    </extension>
    <extension
-         point="org.bonitasoft.studio.engine.postEngineAction">
+         point="org.kireibpm.studio.engine.postEngineAction">
       <action
             class="org.kireibpm.studio.identity.organization.action.PublishActiveOrganizationAction">
       </action>
@@ -193,7 +193,7 @@
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            commandId="org.bonitasoft.studio.engine.installOrganization"
+            commandId="org.kireibpm.studio.engine.installOrganization"
             class="org.kireibpm.studio.identity.organization.handler.InstallOrganizationHandler">
          <activeWhen>
             <reference

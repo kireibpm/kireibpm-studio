@@ -1,25 +1,25 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Bonita Workflow Engine
-Bundle-SymbolicName: org.bonitasoft.studio.engine;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.engine;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.engine.EnginePlugin
+Bundle-Activator: org.kireibpm.studio.engine.EnginePlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.engine,
- org.bonitasoft.studio.engine.command,
- org.bonitasoft.studio.engine.contribution,
- org.bonitasoft.studio.engine.expression,
- org.bonitasoft.studio.engine.export,
- org.bonitasoft.studio.engine.http,
- org.bonitasoft.studio.engine.i18n;x-friends:="org.bonitasoft.studio.engine.test",
- org.bonitasoft.studio.engine.operation,
- org.bonitasoft.studio.engine.preferences,
- org.bonitasoft.studio.engine.server,
- org.bonitasoft.studio.engine.ui,
- org.bonitasoft.studio.engine.ui.contributionItem,
- org.bonitasoft.studio.engine.ui.dialog,
- org.bonitasoft.studio.engine.ui.wizard
+Export-Package: org.kireibpm.studio.engine,
+ org.kireibpm.studio.engine.command,
+ org.kireibpm.studio.engine.contribution,
+ org.kireibpm.studio.engine.expression,
+ org.kireibpm.studio.engine.export,
+ org.kireibpm.studio.engine.http,
+ org.kireibpm.studio.engine.i18n;x-friends:="org.kireibpm.studio.engine.tests",
+ org.kireibpm.studio.engine.operation,
+ org.kireibpm.studio.engine.preferences,
+ org.kireibpm.studio.engine.server,
+ org.kireibpm.studio.engine.ui,
+ org.kireibpm.studio.engine.ui.contributionItem,
+ org.kireibpm.studio.engine.ui.dialog,
+ org.kireibpm.studio.engine.ui.wizard
 Require-Bundle: org.bonitasoft.bpm.model,
  org.kireibpm.studio.preferences,
  org.kireibpm.studio.common,

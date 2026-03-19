@@ -31,7 +31,7 @@ import org.bonitasoft.studio.designer.core.PageDesignerURLFactory;
 import org.bonitasoft.studio.designer.core.UIDesignerServerManager;
 import org.bonitasoft.studio.designer.core.operation.CreateFormOperation;
 import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.bonitasoft.studio.tests.util.ProjectUtil;

@@ -12,7 +12,7 @@ import java.util.Objects;
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
 import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;

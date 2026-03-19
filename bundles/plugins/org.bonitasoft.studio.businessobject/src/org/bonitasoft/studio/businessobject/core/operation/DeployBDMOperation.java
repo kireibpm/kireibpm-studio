@@ -41,7 +41,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.core.DatabaseHandler;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.eclipse.core.commands.ParameterizedCommand;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.e4.core.commands.ECommandService;

@@ -26,7 +26,7 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelR
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.resources.IFile;

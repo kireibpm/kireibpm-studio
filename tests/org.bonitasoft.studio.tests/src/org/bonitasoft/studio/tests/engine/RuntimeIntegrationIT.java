@@ -4,8 +4,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import java.io.File;
 
-import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.engine.BOSWebServerManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSWebServerManager;
 import org.bonitasoft.studio.tests.util.InitialProjectRule;
 import org.junit.Before;
 import org.junit.Rule;

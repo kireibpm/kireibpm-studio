@@ -20,7 +20,7 @@ import java.util.stream.Stream;
 
 import org.kireibpm.engine.api.PageAPI;
 import org.kireibpm.studio.common.core.IRunnableWithStatus;
-import org.bonitasoft.studio.engine.http.HttpClientFactory;
+import org.kireibpm.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvider;
 import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;

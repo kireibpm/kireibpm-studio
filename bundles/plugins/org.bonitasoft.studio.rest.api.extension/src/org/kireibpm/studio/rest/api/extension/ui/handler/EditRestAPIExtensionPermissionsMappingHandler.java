@@ -23,7 +23,7 @@ import org.kireibpm.engine.platform.PlatformLogoutException;
 import org.kireibpm.engine.session.SessionNotFoundException;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.rest.api.extension.RestAPIExtensionActivator;
 import org.eclipse.core.filesystem.EFS;
 import org.eclipse.core.runtime.CoreException;

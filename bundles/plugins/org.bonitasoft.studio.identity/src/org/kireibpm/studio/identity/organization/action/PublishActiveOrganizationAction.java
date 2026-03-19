@@ -25,7 +25,7 @@ import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.common.repository.extension.IEngineAction;
 import org.kireibpm.studio.common.repository.model.IRepository;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.identity.i18n.Messages;
 import org.kireibpm.studio.identity.organization.operation.PublishOrganizationOperation;
 import org.kireibpm.studio.identity.organization.operation.UpdateOrganizationOperation;

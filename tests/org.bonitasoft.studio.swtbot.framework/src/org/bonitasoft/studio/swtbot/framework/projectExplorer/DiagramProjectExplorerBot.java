@@ -76,7 +76,7 @@ public class DiagramProjectExplorerBot extends ProjectExplorerBot {
 
     public void deploy(String diagramName, String version) {
         clickOnContextualMenu(getDiagramTreeItem(diagramName, version), "Deploy");
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.engine.i18n.Messages.deployDoneTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.engine.i18n.Messages.deployDoneTitle));
         SWTBotShell activeShell = bot.activeShell();
         activeShell.setFocus();
         bot.button(IDialogConstants.OK_LABEL).click();

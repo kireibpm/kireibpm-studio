@@ -18,7 +18,7 @@
 package org.kireibpm.studio.application.actions;
 
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.engine.command.AbstractOpenConsoleCommand;
+import org.kireibpm.studio.engine.command.AbstractOpenConsoleCommand;
 
 public class OpenConsoleCommand extends AbstractOpenConsoleCommand {
 

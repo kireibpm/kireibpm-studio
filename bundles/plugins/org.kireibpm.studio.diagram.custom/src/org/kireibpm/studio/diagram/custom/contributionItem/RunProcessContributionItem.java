@@ -28,7 +28,7 @@ import org.eclipse.swt.widgets.Listener;
 
 public class RunProcessContributionItem extends ListProcessContributionItem {
 
-    private static final String RUN_COMMAND = "org.bonitasoft.studio.engine.runCommand";
+    private static final String RUN_COMMAND = "org.kireibpm.studio.engine.runCommand";
 
     @Override
     protected Listener createSelectionListener(AbstractProcess process) {

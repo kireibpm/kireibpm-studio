@@ -69,7 +69,7 @@ public class WebPageFileStore extends InFolderJSONFileStore
     public static final String LAYOUT_TYPE = "layout";
     public static final String PAGE_TYPE = "page";
     public static final String FORM_TYPE = "form";
-    public static final String DEPLOY_PAGE_COMMAND = "org.bonitasoft.studio.engine.deploy.page.command";
+    public static final String DEPLOY_PAGE_COMMAND = "org.kireibpm.studio.engine.deploy.page.command";
     private ObjectMapper objectMapper = new ObjectMapper();
 
     private FormBuilder formBuilder;

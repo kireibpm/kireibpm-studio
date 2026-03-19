@@ -16,7 +16,7 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.common.repository,
  org.kireibpm.studio.diagram.custom,
  org.kireibpm.studio.importer,
- org.bonitasoft.studio.engine,
+ org.kireibpm.studio.engine,
  org.kireibpm.studio.preferences,
  org.eclipse.e4.ui.workbench,
  org.kireibpm.studio.common.ui

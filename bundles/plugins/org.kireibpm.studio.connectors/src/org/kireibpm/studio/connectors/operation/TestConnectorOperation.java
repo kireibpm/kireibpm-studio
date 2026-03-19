@@ -86,9 +86,9 @@ import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesFile
 import org.kireibpm.studio.connectors.repository.DatabaseConnectorPropertiesRepositoryStore;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
-import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.engine.expression.EngineExpressionUtil;
-import org.bonitasoft.studio.engine.export.BarExporter;
+import org.kireibpm.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.expression.EngineExpressionUtil;
+import org.kireibpm.studio.engine.export.BarExporter;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

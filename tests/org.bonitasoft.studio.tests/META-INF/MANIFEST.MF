@@ -10,7 +10,7 @@ Bundle-ClassPath: .
 Bundle-Activator: org.bonitasoft.studio.tests.Activator
 Require-Bundle: org.eclipse.ui.workbench,
  org.junit,
- org.bonitasoft.studio.engine,
+ org.kireibpm.studio.engine,
  org.kireibpm.studio.common,
  org.kireibpm.studio.common.repository,
  org.bonitasoft.studio.diagram,

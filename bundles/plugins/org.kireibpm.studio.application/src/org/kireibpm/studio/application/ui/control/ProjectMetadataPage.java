@@ -28,7 +28,7 @@ import org.kireibpm.studio.common.repository.core.maven.BonitaProjectBuilder.Bon
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.kireibpm.studio.common.repository.core.maven.repository.MavenRepositories;
 import org.kireibpm.studio.common.repository.ui.validator.MavenIdValidator;
-import org.bonitasoft.studio.engine.BOSWebServerManager;
+import org.kireibpm.studio.engine.BOSWebServerManager;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.kireibpm.studio.ui.validator.MultiValidator;
 import org.kireibpm.studio.ui.widget.ComboWidget;

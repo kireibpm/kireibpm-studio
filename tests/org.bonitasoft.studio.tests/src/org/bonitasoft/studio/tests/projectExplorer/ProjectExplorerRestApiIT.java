@@ -15,7 +15,7 @@ import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.model.RestAPIExtensionArchetypeConfiguration;
 import org.kireibpm.studio.rest.api.extension.core.maven.CreateRestAPIExtensionProjectOperation;

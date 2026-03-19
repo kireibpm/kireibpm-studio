@@ -91,9 +91,9 @@ import com.google.common.base.Predicates;
 public class DiagramFileStore extends EMFFileStore<MainProcess> implements IDeployable, IRenamable, IBuildable {
 
     public static final String PROC_EXT = "proc";
-    public static final String DEPLOY_DIAGRAM_COMMAND = "org.bonitasoft.studio.engine.deployDiagramCommand";
+    public static final String DEPLOY_DIAGRAM_COMMAND = "org.kireibpm.studio.engine.deployDiagramCommand";
     public static final String RENAME_DIAGRAM_COMMAND = "org.kireibpm.studio.application.command.rename";
-    public static final String BUILD_DIAGRAM_COMMAND = "org.bonitasoft.studio.engine.command.buildDiagram";
+    public static final String BUILD_DIAGRAM_COMMAND = "org.kireibpm.studio.engine.command.buildDiagram";
 
     public DiagramFileStore(final String fileName, IRepositoryStore<? extends EMFFileStore<MainProcess>> store) {
         super(fileName, store);

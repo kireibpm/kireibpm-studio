@@ -43,7 +43,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="menu:org.bonitasoft.studio.menu.run?before=org.bonitasoft.studio.engine.runCommand">
+            locationURI="menu:org.bonitasoft.studio.menu.run?before=org.kireibpm.studio.engine.runCommand">
          <command
                commandId="org.bonitasoft.studio.configuration.configure"
                icon="icons/configure.png"

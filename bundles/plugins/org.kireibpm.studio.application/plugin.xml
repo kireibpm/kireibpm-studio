@@ -89,7 +89,7 @@
                   visible="true">
             </separator>
             <command
-                  commandId="org.bonitasoft.studio.engine.resetServerCommand"
+                  commandId="org.kireibpm.studio.engine.resetServerCommand"
                   style="push">
             </command>
             <command

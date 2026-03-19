@@ -16,8 +16,8 @@ import java.util.Objects;
 
 import org.apache.http.HttpException;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.engine.http.HttpClientFactory;
-import org.bonitasoft.studio.engine.http.HttpRequest;
+import org.kireibpm.studio.engine.http.HttpClientFactory;
+import org.kireibpm.studio.engine.http.HttpRequest;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;

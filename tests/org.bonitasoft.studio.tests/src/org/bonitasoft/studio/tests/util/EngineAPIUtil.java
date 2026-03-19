@@ -24,7 +24,7 @@ import org.kireibpm.engine.search.SearchOptionsBuilder;
 import org.kireibpm.engine.search.SearchResult;
 import org.kireibpm.engine.session.APISession;
 import org.kireibpm.engine.session.InvalidSessionException;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 
 public class EngineAPIUtil {
 

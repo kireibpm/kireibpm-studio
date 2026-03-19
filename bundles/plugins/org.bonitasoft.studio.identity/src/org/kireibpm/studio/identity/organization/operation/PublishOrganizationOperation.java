@@ -39,7 +39,7 @@ import org.kireibpm.engine.session.APISession;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
-import org.bonitasoft.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.identity.IdentityPlugin;
 import org.kireibpm.studio.identity.i18n.Messages;
 import org.kireibpm.studio.identity.organization.model.organization.Organization;

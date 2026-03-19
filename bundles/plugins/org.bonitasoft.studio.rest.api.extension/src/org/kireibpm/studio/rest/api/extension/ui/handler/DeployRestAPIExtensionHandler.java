@@ -9,8 +9,8 @@
 package org.kireibpm.studio.rest.api.extension.ui.handler;
 
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
-import org.bonitasoft.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.engine.http.HttpClientFactory;
+import org.kireibpm.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.http.HttpClientFactory;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.i18n.Messages;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
