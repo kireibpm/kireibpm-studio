@@ -27,7 +27,7 @@ import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
 import org.apache.commons.io.input.NullInputStream;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;

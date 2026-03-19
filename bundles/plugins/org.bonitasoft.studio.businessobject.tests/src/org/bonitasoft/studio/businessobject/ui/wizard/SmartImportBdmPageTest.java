@@ -20,9 +20,9 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelR
 import org.bonitasoft.studio.businessobject.model.OverwriteImportBdmModel;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;

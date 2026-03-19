@@ -24,7 +24,7 @@ import java.nio.file.StandardCopyOption;
 import java.util.Optional;
 
 import org.apache.maven.project.MavenProject;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.rest.api.extension.core.repository.RestAPIExtensionDescriptor;
 import org.eclipse.core.resources.IContainer;
 import org.eclipse.core.resources.IProject;

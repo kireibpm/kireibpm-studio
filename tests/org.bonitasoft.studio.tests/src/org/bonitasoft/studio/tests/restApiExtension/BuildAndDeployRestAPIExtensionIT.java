@@ -10,7 +10,7 @@ package org.bonitasoft.studio.tests.restApiExtension;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.awaitility.Awaitility.await;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import java.io.File;
 import java.lang.reflect.InvocationTargetException;
@@ -20,7 +20,7 @@ import java.util.Properties;
 import java.util.zip.ZipFile;
 
 import org.kireibpm.engine.page.Page;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.BuildScheduler;

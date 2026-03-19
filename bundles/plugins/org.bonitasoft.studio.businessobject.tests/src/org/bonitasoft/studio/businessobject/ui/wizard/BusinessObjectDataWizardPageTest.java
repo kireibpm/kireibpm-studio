@@ -32,7 +32,7 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelR
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.builders.BusinessObjectDataTypeBuilder;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.ValidationStatusProvider;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

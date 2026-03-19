@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.configuration.ui.dialog;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 

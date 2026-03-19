@@ -15,14 +15,14 @@
 package org.kireibpm.studio.document.ui.validator;
 
 import static com.google.common.collect.Lists.newArrayList;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 import static org.bonitasoft.bpm.model.process.builders.DocumentBuilder.aDocument;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.DocumentType;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.ValidationStatusProvider;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.runtime.IStatus;

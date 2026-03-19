@@ -5,13 +5,13 @@ Bundle-SymbolicName: org.bonitasoft.studio.tests-utils
 Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Export-Package: org.bonitasoft.studio.assertions,
- org.bonitasoft.studio.fakes,
- org.bonitasoft.studio.junit.rules,
- org.bonitasoft.studio.model.businessObject,
- org.bonitasoft.studio.swt,
- org.bonitasoft.studio.swt.finder,
- org.bonitasoft.studio.swt.rules
+Export-Package: org.kireibpm.studio.assertions,
+ org.kireibpm.studio.fakes,
+ org.kireibpm.studio.junit.rules,
+ org.kireibpm.studio.model.businessObject,
+ org.kireibpm.studio.swt,
+ org.kireibpm.studio.swt.finder,
+ org.kireibpm.studio.swt.rules
 Require-Bundle: assertj-core,
  org.bonitasoft.bpm.model,
  org.eclipse.swt,

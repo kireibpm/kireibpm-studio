@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.bonitasoft.studio.tests.searchindex;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 

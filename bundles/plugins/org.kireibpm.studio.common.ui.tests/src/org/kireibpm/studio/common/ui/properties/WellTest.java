@@ -16,7 +16,7 @@ package org.kireibpm.studio.common.ui.properties;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.graphics.GC;

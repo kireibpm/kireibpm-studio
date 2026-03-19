@@ -10,7 +10,7 @@ package org.bonitasoft.studio.tests.projectExplorer;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;

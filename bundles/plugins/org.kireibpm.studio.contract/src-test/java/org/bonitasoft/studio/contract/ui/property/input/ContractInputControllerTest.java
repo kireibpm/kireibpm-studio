@@ -46,7 +46,7 @@ import org.bonitasoft.bpm.model.process.assertions.ContractInputAssert;
 import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFactory;
 import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperation;
 import org.kireibpm.studio.refactoring.core.script.IScriptRefactoringOperationFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.emf.transaction.impl.TransactionalEditingDomainImpl;

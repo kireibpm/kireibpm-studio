@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.fakes;
+package org.kireibpm.studio.fakes;
 
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;

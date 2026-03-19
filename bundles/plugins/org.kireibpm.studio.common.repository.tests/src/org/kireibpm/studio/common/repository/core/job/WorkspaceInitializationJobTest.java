@@ -15,7 +15,7 @@
 package org.kireibpm.studio.common.repository.core.job;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doCallRealMethod;
 import static org.mockito.Mockito.verify;

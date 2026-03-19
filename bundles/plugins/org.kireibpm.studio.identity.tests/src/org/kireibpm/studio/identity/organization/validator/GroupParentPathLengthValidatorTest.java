@@ -3,7 +3,7 @@ package org.kireibpm.studio.identity.organization.validator;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.identity.organization.model.organization.Group;
 import org.junit.Test;
 

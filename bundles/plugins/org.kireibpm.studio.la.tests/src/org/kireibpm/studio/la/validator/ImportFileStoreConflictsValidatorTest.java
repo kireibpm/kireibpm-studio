@@ -3,7 +3,7 @@ package org.kireibpm.studio.la.validator;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.store.AbstractRepositoryStore;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;

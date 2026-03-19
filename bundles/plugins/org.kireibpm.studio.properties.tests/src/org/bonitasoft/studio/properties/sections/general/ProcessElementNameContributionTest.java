@@ -19,7 +19,7 @@ import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
 import org.bonitasoft.bpm.model.process.Task;
 import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.databinding.validation.MultiValidator;
 import org.eclipse.core.runtime.IStatus;

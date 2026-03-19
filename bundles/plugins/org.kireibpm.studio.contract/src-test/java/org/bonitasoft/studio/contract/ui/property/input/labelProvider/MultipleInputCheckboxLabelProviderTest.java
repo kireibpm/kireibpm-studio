@@ -6,7 +6,7 @@ import static org.mockito.Mockito.when;
 
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.set.WritableSet;
 import org.eclipse.jface.viewers.ColumnViewer;
 import org.junit.Before;

@@ -8,13 +8,13 @@ import static org.mockito.Mockito.spy;
 import java.util.Arrays;
 
 import org.kireibpm.engine.bdm.BDMQueryUtil;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.editor.model.Query;
 import org.bonitasoft.studio.businessobject.editor.model.QueryParameter;
 import org.bonitasoft.studio.businessobject.editor.model.builder.QueryBuilder;
 import org.bonitasoft.studio.businessobject.editor.model.builder.QueryParameterBuilder;
 import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.databinding.validation.ValidationStatus;

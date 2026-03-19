@@ -28,7 +28,7 @@ import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMap
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.contract.ui.wizard.GenerationOptions.EditMode;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.set.IObservableSet;
 import org.eclipse.core.databinding.observable.set.WritableSet;
 import org.eclipse.core.databinding.observable.value.WritableValue;

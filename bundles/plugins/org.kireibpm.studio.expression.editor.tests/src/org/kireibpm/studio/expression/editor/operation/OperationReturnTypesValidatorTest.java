@@ -30,7 +30,7 @@ import org.bonitasoft.bpm.model.expression.Operator;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.Task;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.expression.editor.i18n.Messages;
 import org.eclipse.core.runtime.IStatus;

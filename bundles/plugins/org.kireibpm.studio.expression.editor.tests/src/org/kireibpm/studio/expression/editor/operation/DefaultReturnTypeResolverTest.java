@@ -20,7 +20,7 @@ import static org.bonitasoft.bpm.model.expression.builders.OperationBuilder.anOp
 import static org.bonitasoft.bpm.model.expression.builders.OperatorBuilder.anOperator;
 
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.junit.Rule;

@@ -36,11 +36,11 @@ import org.kireibpm.studio.contract.core.mapping.operation.BusinessObjectInstant
 import org.kireibpm.studio.contract.core.mapping.operation.FieldToContractInputMappingOperationBuilder;
 import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.kireibpm.studio.groovy.ui.viewer.GroovyViewer;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.list.WritableList;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.jdt.core.JavaModelException;

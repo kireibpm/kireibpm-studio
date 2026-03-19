@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.common.repository.core.maven;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import org.kireibpm.studio.common.ProductVersion;
 import org.junit.jupiter.api.Test;

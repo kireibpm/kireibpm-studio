@@ -1,6 +1,6 @@
 package org.kireibpm.studio.common.model.validator;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import java.util.Collections;
 

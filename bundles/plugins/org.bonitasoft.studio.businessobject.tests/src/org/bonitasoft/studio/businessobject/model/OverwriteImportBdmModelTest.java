@@ -15,8 +15,8 @@ import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelF
 import org.kireibpm.studio.common.model.ConflictStatus;
 import org.kireibpm.studio.common.model.ImportAction;
 import org.kireibpm.studio.common.repository.model.smartImport.SmartImportableUnit;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;

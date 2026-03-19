@@ -29,7 +29,7 @@ import java.util.function.Supplier;
 
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
-import org.bonitasoft.studio.fakes.IResourceFakesBuilder;
+import org.kireibpm.studio.fakes.IResourceFakesBuilder;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.runtime.FileLocator;

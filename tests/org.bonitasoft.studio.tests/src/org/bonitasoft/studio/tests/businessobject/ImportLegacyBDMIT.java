@@ -20,7 +20,7 @@ import java.io.File;
 import java.nio.file.Files;
 
 import org.kireibpm.engine.bdm.model.BusinessObjectModel;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.AbstractRepository;

@@ -21,9 +21,9 @@ import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.junit.Test;
 
 public class FieldTypeColumnLabelProviderTest {

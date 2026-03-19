@@ -5,7 +5,7 @@ import static org.mockito.Mockito.when;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.bonitasoft.bpm.model.configuration.ConfigurationFactory;

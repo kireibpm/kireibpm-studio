@@ -14,12 +14,12 @@
  */
 package org.kireibpm.studio.common.diagram.dialog;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.MainProcessBuilder.aMainProcess;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.junit.Rule;
 import org.junit.Test;

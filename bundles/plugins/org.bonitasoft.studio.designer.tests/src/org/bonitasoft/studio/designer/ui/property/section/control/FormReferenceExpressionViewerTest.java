@@ -25,7 +25,7 @@ import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.bpm.model.expression.assertions.ExpressionAssert;
 import org.bonitasoft.bpm.model.process.FormMapping;
 import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.resources.IWorkspace;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;
 import org.eclipse.emf.transaction.impl.TransactionalEditingDomainImpl;

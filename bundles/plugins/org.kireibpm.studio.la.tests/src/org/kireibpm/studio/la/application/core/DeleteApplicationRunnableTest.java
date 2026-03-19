@@ -36,7 +36,7 @@ import org.kireibpm.engine.search.SearchOptions;
 import org.kireibpm.engine.search.SearchOptionsBuilder;
 import org.kireibpm.engine.search.SearchResult;
 import org.kireibpm.engine.search.impl.SearchResultImpl;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.eclipse.core.runtime.NullProgressMonitor;
 import org.junit.Rule;
 import org.junit.Test;

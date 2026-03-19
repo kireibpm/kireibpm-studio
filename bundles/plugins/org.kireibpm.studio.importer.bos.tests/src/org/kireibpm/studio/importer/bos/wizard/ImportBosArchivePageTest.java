@@ -25,7 +25,7 @@ import org.kireibpm.studio.importer.bos.model.BosArchive;
 import org.kireibpm.studio.importer.bos.model.DefaultBosArchiveEntryHandler;
 import org.kireibpm.studio.importer.bos.model.ImportArchiveModel;
 import org.kireibpm.studio.importer.bos.operation.ImportConflictsChecker;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IProject;

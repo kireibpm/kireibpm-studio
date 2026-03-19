@@ -30,7 +30,7 @@ import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.SequenceFlow;
 import org.bonitasoft.bpm.model.util.IModelSearch;
 import org.bonitasoft.bpm.model.util.ModelSearch;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.repository.RepositoryManager;

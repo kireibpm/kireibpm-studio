@@ -25,10 +25,10 @@ import java.util.List;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.Query;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder;
 import org.kireibpm.studio.validation.i18n.Messages;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.runtime.IStatus;

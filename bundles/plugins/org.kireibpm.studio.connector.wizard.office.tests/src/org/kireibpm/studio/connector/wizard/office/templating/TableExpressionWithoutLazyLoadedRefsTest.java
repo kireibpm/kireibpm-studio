@@ -23,7 +23,7 @@ import static org.bonitasoft.bpm.model.expression.builders.TableExpressionBuilde
 import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder.aBusinessData;
 import static org.bonitasoft.bpm.model.process.builders.DataBuilder.aData;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.eclipse.core.runtime.IStatus;

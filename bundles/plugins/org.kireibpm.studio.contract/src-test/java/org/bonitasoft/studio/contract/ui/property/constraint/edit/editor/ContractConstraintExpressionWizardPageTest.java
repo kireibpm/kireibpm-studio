@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.codehaus.groovy.eclipse.editor.GroovyEditor;
 import org.eclipse.jface.text.Document;
 import org.eclipse.jface.text.DocumentEvent;

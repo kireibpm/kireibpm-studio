@@ -31,7 +31,7 @@ import org.bonitasoft.studio.designer.i18n.Messages;
 import org.bonitasoft.bpm.model.process.FormMappingType;
 import org.bonitasoft.bpm.model.process.PageFlow;
 import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.emf.edit.domain.EditingDomain;
 import org.eclipse.emf.transaction.impl.TransactionalEditingDomainImpl;
 import org.eclipse.jface.viewers.ISelectionProvider;

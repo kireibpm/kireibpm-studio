@@ -2,7 +2,7 @@ package org.kireibpm.studio.identity.organization.validator;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.junit.Test;
 
 public class DisplayNameValidatorTest {

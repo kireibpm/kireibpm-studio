@@ -16,7 +16,7 @@ package org.kireibpm.studio.contract.core.mapping;
 
 import static com.google.common.collect.Lists.newArrayList;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder.aBO;
+import static org.kireibpm.studio.model.businessObject.BusinessObjectBuilder.aBO;
 import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder.aBusinessData;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
@@ -41,7 +41,7 @@ import org.kireibpm.studio.contract.core.mapping.expression.FieldToContractInput
 import org.kireibpm.studio.contract.core.mapping.operation.FieldToContractInputMappingOperationBuilder;
 import org.kireibpm.studio.contract.core.mapping.operation.OperationCreationException;
 import org.kireibpm.studio.contract.ui.wizard.GenerationOptions.EditMode;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;

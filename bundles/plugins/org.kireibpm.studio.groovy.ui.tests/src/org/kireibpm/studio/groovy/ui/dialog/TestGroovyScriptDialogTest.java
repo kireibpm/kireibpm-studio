@@ -20,9 +20,9 @@ import static org.mockito.Mockito.mock;
 import java.io.Serializable;
 import java.util.Collections;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.groovy.ScriptVariable;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.codehaus.jdt.groovy.model.GroovyCompilationUnit;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.junit.Rule;

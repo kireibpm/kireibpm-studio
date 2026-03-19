@@ -15,7 +15,7 @@
 package org.kireibpm.studio.common.databinding.validator;
 
 import static com.google.common.collect.Lists.newArrayList;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.kireibpm.studio.common.databinding.validator.ValidatorFactory.uniqueValidator;
 
 import org.eclipse.core.runtime.IStatus;

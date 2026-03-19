@@ -31,7 +31,7 @@ import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.Document;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.junit.Rule;
 import org.junit.Test;

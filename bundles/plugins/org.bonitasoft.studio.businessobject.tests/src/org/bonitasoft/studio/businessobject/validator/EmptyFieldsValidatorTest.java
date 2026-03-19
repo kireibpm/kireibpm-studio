@@ -1,6 +1,6 @@
 package org.bonitasoft.studio.businessobject.validator;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.editor.model.builder.BusinessObjectBuilder;
 import org.bonitasoft.studio.businessobject.editor.model.builder.SimpleFieldBuilder;

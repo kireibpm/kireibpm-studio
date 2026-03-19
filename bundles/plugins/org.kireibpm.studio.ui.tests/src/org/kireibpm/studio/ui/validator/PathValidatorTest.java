@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.ui.validator;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import java.io.File;
 import java.nio.file.InvalidPathException;

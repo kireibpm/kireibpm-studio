@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.configuration;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.configuration.builders.ConfigurationBuilder.aConfiguration;
 import static org.bonitasoft.bpm.model.configuration.builders.DefinitionMappingBuilder.aDefinitionMapping;
 import static org.bonitasoft.bpm.model.parameter.builders.ParameterBuilder.aParameter;

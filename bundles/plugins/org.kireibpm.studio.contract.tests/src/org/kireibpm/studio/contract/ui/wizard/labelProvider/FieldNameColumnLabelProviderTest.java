@@ -21,9 +21,9 @@ import org.kireibpm.engine.bdm.model.field.SimpleField;
 import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.UnselectLazyReferencesInMultipleContainer;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.junit.Test;
 
 public class FieldNameColumnLabelProviderTest {

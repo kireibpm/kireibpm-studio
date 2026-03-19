@@ -6,7 +6,7 @@ import java.util.Arrays;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.studio.common.model.ConflictStatus;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
 import org.junit.Test;
 
 public class SmartImportPackageModelTest {

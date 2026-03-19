@@ -12,15 +12,15 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.i18n.Messages;
 import org.kireibpm.studio.maven.model.RestAPIExtensionArchetypeConfiguration;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.rest.api.extension.core.RestAPIAddressResolver;
-import org.bonitasoft.studio.swt.WidgetFinder;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.WidgetFinder;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.list.IObservableList;
 import org.eclipse.core.databinding.observable.list.WritableList;
 import org.eclipse.core.databinding.validation.MultiValidator;

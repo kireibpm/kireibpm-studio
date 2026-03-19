@@ -19,7 +19,7 @@ import static org.bonitasoft.bpm.model.process.builders.DocumentBuilder.aDocumen
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 
 import org.bonitasoft.bpm.model.process.Document;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.junit.Rule;
 import org.junit.Test;

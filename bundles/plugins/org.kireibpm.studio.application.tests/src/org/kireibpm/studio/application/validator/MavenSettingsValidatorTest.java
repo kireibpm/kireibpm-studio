@@ -9,7 +9,7 @@ import org.apache.maven.settings.Proxy;
 import org.apache.maven.settings.Repository;
 import org.kireibpm.studio.application.ApplicationPlugin;
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;
 import org.junit.jupiter.api.BeforeEach;

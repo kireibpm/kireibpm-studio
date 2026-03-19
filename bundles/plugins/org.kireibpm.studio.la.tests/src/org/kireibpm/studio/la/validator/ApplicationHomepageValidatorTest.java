@@ -4,7 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.engine.business.application.xml.ApplicationPageNode;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.la.i18n.Messages;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;

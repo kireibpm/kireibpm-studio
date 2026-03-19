@@ -15,11 +15,11 @@
 package org.kireibpm.studio.common.diagram.dialog;
 
 import static com.google.common.collect.Lists.newArrayList;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 
 import org.kireibpm.studio.common.diagram.Identifier;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Rule;

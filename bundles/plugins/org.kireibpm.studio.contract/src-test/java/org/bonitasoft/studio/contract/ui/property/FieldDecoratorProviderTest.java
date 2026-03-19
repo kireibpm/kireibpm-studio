@@ -16,7 +16,7 @@ package org.kireibpm.studio.contract.ui.property;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.jface.fieldassist.ControlDecoration;
 import org.eclipse.jface.fieldassist.FieldDecorationRegistry;
 import org.eclipse.swt.SWT;

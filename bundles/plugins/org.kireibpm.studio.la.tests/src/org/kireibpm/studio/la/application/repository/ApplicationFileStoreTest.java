@@ -16,7 +16,7 @@ package org.kireibpm.studio.la.application.repository;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
-import static org.bonitasoft.studio.fakes.IResourceFakesBuilder.anIFile;
+import static org.kireibpm.studio.fakes.IResourceFakesBuilder.anIFile;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.notNull;
 import static org.mockito.Mockito.doReturn;

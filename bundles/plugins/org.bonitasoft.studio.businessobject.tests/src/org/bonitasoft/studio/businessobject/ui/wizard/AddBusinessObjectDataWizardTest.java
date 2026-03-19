@@ -25,7 +25,7 @@ import org.bonitasoft.studio.businessobject.i18n.Messages;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.bonitasoft.bpm.model.process.DataAware;
 import org.bonitasoft.bpm.model.process.util.ProcessAdapterFactory;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;
 import org.eclipse.emf.transaction.impl.TransactionalEditingDomainImpl;
 import org.junit.Before;

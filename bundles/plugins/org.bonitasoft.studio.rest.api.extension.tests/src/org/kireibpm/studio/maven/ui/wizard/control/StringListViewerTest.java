@@ -16,7 +16,7 @@ import java.util.List;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.maven.ui.wizard.control.StringListViewer;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.list.WritableList;
 import org.eclipse.jface.layout.GridLayoutFactory;
 import org.eclipse.swt.SWT;

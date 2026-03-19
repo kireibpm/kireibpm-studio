@@ -19,12 +19,12 @@ import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 
 import org.kireibpm.engine.bpm.connector.ConnectorEvent;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.databinding.validator.MultiValidator;
 import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.Task;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Rule;

@@ -2,7 +2,7 @@ package org.bonitasoft.studio.businessobject.validator;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.editor.model.RelationField;
 import org.bonitasoft.studio.businessobject.editor.model.RelationType;

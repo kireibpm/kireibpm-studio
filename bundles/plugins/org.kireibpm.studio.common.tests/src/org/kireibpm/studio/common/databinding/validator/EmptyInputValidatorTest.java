@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.common.databinding.validator;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;

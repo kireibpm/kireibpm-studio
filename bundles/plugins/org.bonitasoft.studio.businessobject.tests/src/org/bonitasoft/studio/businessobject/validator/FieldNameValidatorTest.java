@@ -7,7 +7,7 @@ import static org.mockito.Mockito.spy;
 
 import java.util.Arrays;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.studio.businessobject.editor.model.BusinessObject;
 import org.bonitasoft.studio.businessobject.editor.model.Field;
 import org.bonitasoft.studio.businessobject.editor.model.builder.BusinessObjectBuilder;

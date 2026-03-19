@@ -23,7 +23,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationMigratorFactory;
 import org.kireibpm.studio.connector.model.definition.migration.ConnectorConfigurationToConnectorDefinitionConverter;
 import org.kireibpm.studio.connectors.ui.wizard.ConnectorWizard;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;

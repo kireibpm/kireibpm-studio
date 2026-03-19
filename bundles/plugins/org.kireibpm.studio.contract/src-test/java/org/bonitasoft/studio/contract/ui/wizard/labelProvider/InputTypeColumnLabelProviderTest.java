@@ -21,9 +21,9 @@ import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
-import org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.junit.Test;
 

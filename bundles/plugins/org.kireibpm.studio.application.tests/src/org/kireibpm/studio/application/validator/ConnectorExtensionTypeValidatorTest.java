@@ -3,7 +3,7 @@ package org.kireibpm.studio.application.validator;
 import java.io.File;
 import java.io.IOException;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.eclipse.core.runtime.FileLocator;
 import org.junit.jupiter.api.Test;
 

@@ -15,7 +15,7 @@
 package org.kireibpm.studio.diagram.custom.repository;
 
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 
 import java.io.InputStream;
 

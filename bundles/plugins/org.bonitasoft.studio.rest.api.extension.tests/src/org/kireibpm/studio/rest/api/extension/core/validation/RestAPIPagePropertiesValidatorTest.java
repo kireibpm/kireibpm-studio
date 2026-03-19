@@ -28,7 +28,7 @@ import java.io.StringWriter;
 import java.util.Properties;
 
 import org.assertj.core.data.MapEntry;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.builder.validator.Location;
 import org.kireibpm.studio.maven.builder.validator.LocationResolver;

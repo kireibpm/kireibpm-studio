@@ -17,7 +17,7 @@ package org.bonitasoft.studio.tests.bar;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
 import static org.kireibpm.engine.bpm.bar.BusinessArchiveFactory.readBusinessArchive;
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.eclipse.core.runtime.FileLocator.toFileURL;
 
 import java.io.File;

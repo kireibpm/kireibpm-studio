@@ -15,9 +15,9 @@
 package org.kireibpm.studio.contract.core.mapping.operation.initializer;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder.aBO;
-import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aStringField;
-import static org.bonitasoft.studio.model.businessObject.FieldBuilder.anAggregationField;
+import static org.kireibpm.studio.model.businessObject.BusinessObjectBuilder.aBO;
+import static org.kireibpm.studio.model.businessObject.FieldBuilder.aStringField;
+import static org.kireibpm.studio.model.businessObject.FieldBuilder.anAggregationField;
 import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder.aBusinessData;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 

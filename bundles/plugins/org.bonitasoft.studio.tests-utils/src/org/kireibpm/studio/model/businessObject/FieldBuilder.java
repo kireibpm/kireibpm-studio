@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.model.businessObject;
+package org.kireibpm.studio.model.businessObject;
 
 import static org.kireibpm.engine.bdm.model.field.FieldType.BOOLEAN;
 import static org.kireibpm.engine.bdm.model.field.FieldType.DATE;

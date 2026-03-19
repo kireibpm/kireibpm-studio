@@ -17,7 +17,7 @@
 package org.kireibpm.studio.contract.core.mapping.operation;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder.aBO;
+import static org.kireibpm.studio.model.businessObject.BusinessObjectBuilder.aBO;
 
 import org.junit.Test;
 

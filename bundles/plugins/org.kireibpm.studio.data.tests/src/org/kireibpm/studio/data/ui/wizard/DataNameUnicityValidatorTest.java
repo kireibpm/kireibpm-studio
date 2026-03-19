@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.data.ui.wizard;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.DataBuilder.aData;
 
 import java.util.Collections;

@@ -17,7 +17,7 @@ package org.kireibpm.studio.contract.ui.wizard.labelProvider;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.junit.Test;
 
 /**

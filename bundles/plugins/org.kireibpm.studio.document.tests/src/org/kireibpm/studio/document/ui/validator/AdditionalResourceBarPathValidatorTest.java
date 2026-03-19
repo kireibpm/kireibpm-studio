@@ -1,6 +1,6 @@
 package org.kireibpm.studio.document.ui.validator;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.bonitasoft.bpm.model.process.AdditionalResource;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessFactory;

@@ -15,9 +15,9 @@
 package org.kireibpm.studio.contract.core.mapping;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder.aBO;
-import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aRelationField;
-import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aStringField;
+import static org.kireibpm.studio.model.businessObject.BusinessObjectBuilder.aBO;
+import static org.kireibpm.studio.model.businessObject.FieldBuilder.aRelationField;
+import static org.kireibpm.studio.model.businessObject.FieldBuilder.aStringField;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 import static org.bonitasoft.bpm.model.process.builders.TaskBuilder.aTask;
 import static org.mockito.Mockito.mock;
@@ -31,8 +31,8 @@ import org.kireibpm.engine.bdm.model.field.Field;
 import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilder;
 import org.junit.Test;

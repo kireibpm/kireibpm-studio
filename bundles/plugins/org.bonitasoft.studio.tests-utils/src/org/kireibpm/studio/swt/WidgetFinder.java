@@ -12,11 +12,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.swt;
+package org.kireibpm.studio.swt;
 
 import java.util.List;
 
-import org.bonitasoft.studio.swt.finder.ControlFinder;
+import org.kireibpm.studio.swt.finder.ControlFinder;
 import org.eclipse.swt.widgets.Shell;
 import org.eclipse.swt.widgets.Widget;
 import org.eclipse.swtbot.swt.finder.finders.Finder;

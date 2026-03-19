@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.ui.validator;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;
 

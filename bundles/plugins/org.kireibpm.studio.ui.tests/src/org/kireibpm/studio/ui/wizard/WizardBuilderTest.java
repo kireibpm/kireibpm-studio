@@ -21,7 +21,7 @@ import static org.kireibpm.studio.ui.wizard.WizardPageBuilder.newPage;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.kireibpm.studio.ui.validator.EmptyInputValidator;
 import org.kireibpm.studio.ui.widget.ButtonWidget;
 import org.kireibpm.studio.ui.widget.CComboWidget;

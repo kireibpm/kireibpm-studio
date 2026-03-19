@@ -5,13 +5,13 @@ import static org.assertj.core.api.Assertions.assertThat;
 import java.util.Arrays;
 import java.util.Objects;
 
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.identity.i18n.Messages;
 import org.kireibpm.studio.identity.organization.model.organization.Organization;
 import org.kireibpm.studio.identity.organization.model.organization.OrganizationFactory;
 import org.kireibpm.studio.identity.organization.model.organization.User;
 import org.kireibpm.studio.identity.organization.model.organization.Users;
-import org.bonitasoft.studio.swt.rules.RealmWithDisplay;
+import org.kireibpm.studio.swt.rules.RealmWithDisplay;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.core.runtime.IStatus;

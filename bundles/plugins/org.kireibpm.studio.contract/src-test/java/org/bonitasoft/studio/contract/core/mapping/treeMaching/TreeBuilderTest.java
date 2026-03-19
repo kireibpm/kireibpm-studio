@@ -2,7 +2,7 @@ package org.kireibpm.studio.contract.core.mapping.treeMaching;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
-import static org.bonitasoft.studio.model.businessObject.BusinessObjectBuilder.aBO;
+import static org.kireibpm.studio.model.businessObject.BusinessObjectBuilder.aBO;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
@@ -12,8 +12,8 @@ import java.util.List;
 import java.util.Optional;
 
 import org.kireibpm.engine.bdm.model.field.RelationField;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
-import org.bonitasoft.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
+import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractInputType;

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.validation.constraints;
 
-import static org.bonitasoft.studio.assertions.StatusAssert.assertThat;
+import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import static org.bonitasoft.bpm.model.expression.builders.ExpressionBuilder.aConstantExpression;
 import static org.bonitasoft.bpm.model.expression.builders.ExpressionBuilder.aVariableExpression;
 import static org.bonitasoft.bpm.model.process.builders.DataBuilder.aData;

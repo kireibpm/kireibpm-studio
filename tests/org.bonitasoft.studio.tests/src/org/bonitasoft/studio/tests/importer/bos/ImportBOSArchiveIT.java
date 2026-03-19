@@ -22,7 +22,7 @@ import java.lang.reflect.InvocationTargetException;
 import java.util.Objects;
 
 import org.apache.maven.model.Dependency;
-import org.bonitasoft.studio.assertions.StatusAssert;
+import org.kireibpm.studio.assertions.StatusAssert;
 import org.kireibpm.studio.common.model.ImportAction;
 import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;

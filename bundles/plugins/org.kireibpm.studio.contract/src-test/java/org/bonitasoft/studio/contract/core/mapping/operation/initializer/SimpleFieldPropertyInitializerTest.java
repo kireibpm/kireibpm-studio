@@ -15,7 +15,7 @@
 package org.kireibpm.studio.contract.core.mapping.operation.initializer;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.bonitasoft.studio.model.businessObject.FieldBuilder.aSimpleField;
+import static org.kireibpm.studio.model.businessObject.FieldBuilder.aSimpleField;
 import static org.bonitasoft.bpm.model.process.builders.ContractInputBuilder.aContractInput;
 
 import org.kireibpm.engine.bdm.model.field.FieldType;
