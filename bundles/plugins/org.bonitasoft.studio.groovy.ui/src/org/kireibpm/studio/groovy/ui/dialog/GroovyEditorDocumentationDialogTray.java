@@ -15,10 +15,10 @@
 package org.kireibpm.studio.groovy.ui.dialog;
 
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.groovy.GroovyPlugin;
-import org.bonitasoft.studio.groovy.library.FunctionsRepositoryFactory;
-import org.bonitasoft.studio.groovy.library.IFunction;
-import org.bonitasoft.studio.groovy.library.IFunctionCategory;
+import org.kireibpm.studio.groovy.GroovyPlugin;
+import org.kireibpm.studio.groovy.library.FunctionsRepositoryFactory;
+import org.kireibpm.studio.groovy.library.IFunction;
+import org.kireibpm.studio.groovy.library.IFunctionCategory;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.groovy.ui.viewer.GroovyViewer;
 import org.eclipse.jface.dialogs.DialogTray;

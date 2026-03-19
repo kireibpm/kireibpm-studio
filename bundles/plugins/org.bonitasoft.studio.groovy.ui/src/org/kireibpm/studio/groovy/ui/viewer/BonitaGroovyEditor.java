@@ -18,8 +18,8 @@ package org.kireibpm.studio.groovy.ui.viewer;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.BonitaScriptGroovyCompilationUnit;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.codehaus.groovy.eclipse.GroovyPlugin;
 import org.codehaus.groovy.eclipse.editor.GroovyEditor;
 import org.codehaus.groovy.eclipse.editor.GroovyTextTools;

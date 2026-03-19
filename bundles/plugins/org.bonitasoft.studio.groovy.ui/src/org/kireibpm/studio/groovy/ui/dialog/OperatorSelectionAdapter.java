@@ -18,7 +18,7 @@
  
 package org.kireibpm.studio.groovy.ui.dialog;
 
-import org.bonitasoft.studio.groovy.GroovyPlugin;
+import org.kireibpm.studio.groovy.GroovyPlugin;
 import org.eclipse.jface.text.BadLocationException;
 import org.eclipse.jface.text.IDocument;
 import org.eclipse.swt.custom.StyledText;

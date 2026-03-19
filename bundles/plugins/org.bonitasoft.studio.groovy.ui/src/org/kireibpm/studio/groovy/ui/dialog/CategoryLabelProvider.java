@@ -18,7 +18,7 @@
  
 package org.kireibpm.studio.groovy.ui.dialog;
 
-import org.bonitasoft.studio.groovy.library.IFunctionCategory;
+import org.kireibpm.studio.groovy.library.IFunctionCategory;
 import org.eclipse.jface.viewers.LabelProvider;
 
 /**

@@ -48,7 +48,7 @@ import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilte
 import org.kireibpm.studio.expression.editor.provider.IProposalListener;
 import org.kireibpm.studio.expression.editor.viewer.DefaultExpressionNameResolver;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.groovy.DisplayEngineExpressionWithName;
+import org.kireibpm.studio.groovy.DisplayEngineExpressionWithName;
 import org.bonitasoft.studio.pics.Pics;
 import org.bonitasoft.studio.pics.PicsConstants;
 import org.bonitasoft.studio.properties.i18n.Messages;

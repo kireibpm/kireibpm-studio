@@ -31,7 +31,7 @@ import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.common.ui.jface.databinding.DialogSupport;
 import org.kireibpm.studio.common.ui.jface.databinding.UpdateValueStrategyFactory;
 import org.kireibpm.studio.dependencies.ui.dialog.ManageConnectorJarDialog;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.groovy.ui.dialog.control.BooleanRadioGroup;
 import org.kireibpm.studio.groovy.ui.dialog.control.DateTimeControl;
@@ -164,7 +164,7 @@ public class TestGroovyScriptDialog extends Dialog {
                 final Combo varValueCombo = new Combo(group, SWT.READ_ONLY);
                 varValueCombo.setLayoutData(GridDataFactory.fillDefaults().grab(true, false).indent(10, 0).create());
                 final ScriptVariable node = TestGroovyScriptUtil.getProcessVariable(var.getKey(), nodes);
-                final List<String> values = org.bonitasoft.studio.groovy.GroovyUtil.getTypeValues(node.getType());
+                final List<String> values = org.kireibpm.studio.groovy.GroovyUtil.getTypeValues(node.getType());
                 for (final String f : values) {
                     varValueCombo.add(f);
                 }

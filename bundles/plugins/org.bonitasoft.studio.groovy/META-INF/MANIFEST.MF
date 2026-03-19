@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Bonita Studio Groovy Editor
 Bundle-SymbolicName: org.bonitasoft.studio.groovy;singleton:=true
 Bundle-Version: 10.1.0
-Bundle-Activator: org.bonitasoft.studio.groovy.GroovyPlugin
+Bundle-Activator: org.kireibpm.studio.groovy.GroovyPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
@@ -44,8 +44,8 @@ Import-Package: jakarta.inject;version="2.0.1",
  org.eclipse.jdt.core,
  org.eclipse.ui.part
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.groovy,
- org.bonitasoft.studio.groovy.contentassist,
- org.bonitasoft.studio.groovy.library,
- org.bonitasoft.studio.groovy.provider,
- org.bonitasoft.studio.groovy.repository
+Export-Package: org.kireibpm.studio.groovy,
+ org.kireibpm.studio.groovy.contentassist,
+ org.kireibpm.studio.groovy.library,
+ org.kireibpm.studio.groovy.provider,
+ org.kireibpm.studio.groovy.repository

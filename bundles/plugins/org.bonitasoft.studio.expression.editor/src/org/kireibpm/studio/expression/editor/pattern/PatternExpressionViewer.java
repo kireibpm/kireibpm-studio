@@ -31,7 +31,7 @@ import org.kireibpm.studio.expression.editor.provider.ExpressionContentProvider;
 import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionNameResolver;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.groovy.GroovyUtil;
+import org.kireibpm.studio.groovy.GroovyUtil;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.studio.pics.Pics;

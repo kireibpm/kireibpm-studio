@@ -23,7 +23,7 @@ import java.util.stream.Stream;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
-import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
+import org.kireibpm.studio.groovy.repository.GroovyRepositoryStore;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.ui.page.SelectionMultiPage;
 import org.kireibpm.studio.ui.provider.FileStoreLabelProvider;

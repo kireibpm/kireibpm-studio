@@ -20,8 +20,8 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.Set;
 
-import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.BonitaScriptGroovyCompilationUnit;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.codehaus.groovy.ast.stmt.BlockStatement;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.core.runtime.IStatus;

@@ -22,8 +22,8 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 
-import org.bonitasoft.studio.groovy.library.IFunction;
-import org.bonitasoft.studio.groovy.library.IFunctionCategory;
+import org.kireibpm.studio.groovy.library.IFunction;
+import org.kireibpm.studio.groovy.library.IFunctionCategory;
 import org.eclipse.jface.viewers.ITreeContentProvider;
 import org.eclipse.jface.viewers.Viewer;
 

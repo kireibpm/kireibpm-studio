@@ -31,8 +31,8 @@ import org.bonitasoft.bpm.model.util.FragmentTypes;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.configuration.extension.IConfigurationExportAction;
-import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
-import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
+import org.kireibpm.studio.groovy.repository.GroovyFileStore;
+import org.kireibpm.studio.groovy.repository.GroovyRepositoryStore;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.jface.action.Action;
 

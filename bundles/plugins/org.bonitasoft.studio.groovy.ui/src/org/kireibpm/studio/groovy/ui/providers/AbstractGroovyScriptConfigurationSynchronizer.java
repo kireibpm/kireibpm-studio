@@ -31,7 +31,7 @@ import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.extension.IConfigurationSynchronizer;
-import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
+import org.kireibpm.studio.groovy.repository.GroovyRepositoryStore;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.resources.IResourceVisitor;

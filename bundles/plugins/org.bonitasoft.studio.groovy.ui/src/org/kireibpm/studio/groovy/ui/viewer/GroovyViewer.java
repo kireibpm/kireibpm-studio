@@ -48,10 +48,10 @@ import org.kireibpm.studio.expression.editor.provider.ICustomExpressionNaturePro
 import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
-import org.bonitasoft.studio.groovy.GroovyUtil;
-import org.bonitasoft.studio.groovy.ScriptVariable;
-import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
+import org.kireibpm.studio.groovy.BonitaScriptGroovyCompilationUnit;
+import org.kireibpm.studio.groovy.GroovyUtil;
+import org.kireibpm.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.repository.GroovyFileStore;
 import org.kireibpm.studio.groovy.ui.Activator;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.groovy.ui.job.UnknownElementsIndexer;

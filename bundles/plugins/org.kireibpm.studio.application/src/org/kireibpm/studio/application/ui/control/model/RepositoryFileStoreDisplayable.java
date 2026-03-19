@@ -32,7 +32,7 @@ import org.kireibpm.studio.dependencies.repository.MavenDependencyFileStore;
 import org.bonitasoft.studio.designer.core.repository.NamedJSONFileStore;
 import org.bonitasoft.studio.designer.core.repository.WebPageFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.groovy.repository.GroovyFileStore;
+import org.kireibpm.studio.groovy.repository.GroovyFileStore;
 import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
 import org.kireibpm.studio.identity.organization.styler.ActiveOrganizationStyler;
 import org.bonitasoft.studio.pics.Pics;

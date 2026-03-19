@@ -18,7 +18,7 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.groovy.contentassist.ExtendedJavaCompletionProcessor;
+import org.kireibpm.studio.groovy.contentassist.ExtendedJavaCompletionProcessor;
 import org.codehaus.groovy.eclipse.editor.GroovyColorManager;
 import org.codehaus.groovy.eclipse.editor.GroovyConfiguration;
 import org.eclipse.jdt.groovy.core.util.ReflectionUtils;

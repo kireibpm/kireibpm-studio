@@ -17,7 +17,7 @@ package org.kireibpm.studio.expression.editor.pattern.contentAssist;
 import java.util.Collections;
 import java.util.List;
 
-import org.bonitasoft.studio.groovy.contentassist.ExtendedJavaContentAssistInvocationContext;
+import org.kireibpm.studio.groovy.contentassist.ExtendedJavaContentAssistInvocationContext;
 import org.codehaus.groovy.eclipse.codeassist.requestor.GroovyCompletionProposalComputer;
 import org.codehaus.jdt.groovy.model.GroovyCompilationUnit;
 import org.eclipse.core.runtime.IProgressMonitor;

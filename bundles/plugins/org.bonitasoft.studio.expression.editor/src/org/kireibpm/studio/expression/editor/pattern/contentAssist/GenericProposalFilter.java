@@ -19,7 +19,7 @@ import static com.google.common.base.Predicates.not;
 import java.util.List;
 import java.util.Set;
 
-import org.bonitasoft.studio.groovy.contentassist.ExtendedJavaContentAssistInvocationContext;
+import org.kireibpm.studio.groovy.contentassist.ExtendedJavaContentAssistInvocationContext;
 import org.codehaus.groovy.ast.ClassNode;
 import org.codehaus.groovy.ast.FieldNode;
 import org.codehaus.groovy.ast.MethodNode;

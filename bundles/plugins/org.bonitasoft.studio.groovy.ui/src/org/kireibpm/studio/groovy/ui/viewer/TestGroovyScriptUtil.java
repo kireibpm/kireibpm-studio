@@ -36,8 +36,8 @@ import org.kireibpm.studio.common.emf.tools.ExpressionHelper;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
-import org.bonitasoft.studio.groovy.GroovyDocumentUtil;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.GroovyDocumentUtil;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.kireibpm.studio.groovy.ui.Messages;
 import org.kireibpm.studio.groovy.ui.dialog.PropertyValue;
 import org.kireibpm.studio.groovy.ui.dialog.ScriptResultDialog;
@@ -171,7 +171,7 @@ public class TestGroovyScriptUtil {
                 } else if (TYPES.contains(typeName)) {
                     variableMap.put(variable, typeName);
                 } else {
-                    final List<String> typeValues = org.bonitasoft.studio.groovy.GroovyUtil.getTypeValues(typeName);
+                    final List<String> typeValues = org.kireibpm.studio.groovy.GroovyUtil.getTypeValues(typeName);
                     if (typeValues != null
                             && !typeValues.isEmpty()) {
                         variableMap.put(variable, LIST);

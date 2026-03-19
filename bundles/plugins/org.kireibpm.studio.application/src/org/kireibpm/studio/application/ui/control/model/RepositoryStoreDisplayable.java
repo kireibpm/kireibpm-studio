@@ -29,7 +29,7 @@ import org.bonitasoft.studio.designer.core.repository.WebPageRepositoryStore;
 import org.bonitasoft.studio.designer.core.repository.WebWidgetRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
-import org.bonitasoft.studio.groovy.repository.GroovyRepositoryStore;
+import org.kireibpm.studio.groovy.repository.GroovyRepositoryStore;
 import org.kireibpm.studio.identity.IdentityPlugin;
 import org.kireibpm.studio.identity.actors.repository.ActorFilterConfRepositoryStore;
 import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
@@ -88,7 +88,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof ActorFilterSourceRepositoryStore) {
             return org.kireibpm.studio.identity.i18n.Messages.filtersSourceRepositoryName;
         } else if (repositoryStore instanceof GroovyRepositoryStore) {
-            return org.bonitasoft.studio.groovy.Messages.groovyScriptRepository;
+            return org.kireibpm.studio.groovy.Messages.groovyScriptRepository;
         }
 
         // by default, just use the name

@@ -32,9 +32,9 @@ import org.kireibpm.studio.contract.core.mapping.operation.BusinessObjectInstant
 import org.kireibpm.studio.contract.core.mapping.operation.MappingOperationScriptBuilder;
 import org.kireibpm.studio.expression.editor.ExpressionProviderService;
 import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
-import org.bonitasoft.studio.groovy.BonitaScriptGroovyCompilationUnit;
-import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.BonitaScriptGroovyCompilationUnit;
+import org.kireibpm.studio.groovy.GroovyCompilationUnitFactory;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.kireibpm.studio.groovy.ui.job.ComputeScriptDependenciesJob;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.BusinessObjectData;

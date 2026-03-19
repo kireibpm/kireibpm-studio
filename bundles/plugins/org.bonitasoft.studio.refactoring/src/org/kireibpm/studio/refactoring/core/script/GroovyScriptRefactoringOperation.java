@@ -19,7 +19,7 @@ import java.util.List;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
+import org.kireibpm.studio.groovy.GroovyCompilationUnitFactory;
 import org.kireibpm.studio.refactoring.core.ProcessVariableRenamer;
 import org.codehaus.groovy.eclipse.codeassist.requestor.CompletionNodeFinder;
 import org.codehaus.groovy.eclipse.codeassist.requestor.ContentAssistContext;

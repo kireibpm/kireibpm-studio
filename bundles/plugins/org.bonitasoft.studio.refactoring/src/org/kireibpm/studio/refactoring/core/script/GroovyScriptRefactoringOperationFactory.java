@@ -18,7 +18,7 @@ import java.util.List;
 
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.groovy.GroovyCompilationUnitFactory;
+import org.kireibpm.studio.groovy.GroovyCompilationUnitFactory;
 
 public class GroovyScriptRefactoringOperationFactory implements IScriptRefactoringOperationFactory {
 

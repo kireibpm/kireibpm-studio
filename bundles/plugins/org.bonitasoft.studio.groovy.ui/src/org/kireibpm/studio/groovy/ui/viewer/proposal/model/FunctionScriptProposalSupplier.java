@@ -16,7 +16,7 @@ package org.kireibpm.studio.groovy.ui.viewer.proposal.model;
 
 import java.util.stream.Collectors;
 
-import org.bonitasoft.studio.groovy.library.IFunction;
+import org.kireibpm.studio.groovy.library.IFunction;
 import org.codehaus.groovy.eclipse.quickfix.GroovyQuickFixPlugin;
 import org.eclipse.jface.text.templates.Template;
 

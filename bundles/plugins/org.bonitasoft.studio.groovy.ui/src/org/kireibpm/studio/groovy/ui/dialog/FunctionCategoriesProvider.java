@@ -18,7 +18,7 @@
 
 package org.kireibpm.studio.groovy.ui.dialog;
 
-import org.bonitasoft.studio.groovy.library.IFunctionsCategories;
+import org.kireibpm.studio.groovy.library.IFunctionsCategories;
 import org.eclipse.jface.viewers.IStructuredContentProvider;
 import org.eclipse.jface.viewers.Viewer;
 

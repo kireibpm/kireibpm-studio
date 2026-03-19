@@ -3,7 +3,7 @@ package org.kireibpm.studio.groovy.ui.contentassist;
 import java.util.List;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.groovy.ScriptVariable;
+import org.kireibpm.studio.groovy.ScriptVariable;
 import org.codehaus.groovy.ast.ClassNode;
 import org.codehaus.groovy.ast.ImmutableClassNode;
 import org.codehaus.jdt.groovy.model.GroovyCompilationUnit;
