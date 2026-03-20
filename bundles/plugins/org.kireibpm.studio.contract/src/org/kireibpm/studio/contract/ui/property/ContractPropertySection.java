@@ -34,7 +34,7 @@ import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.Task;
-import org.bonitasoft.studio.businessobject.ui.expression.CreateBusinessDataProposalListener;
+import org.kireibpm.studio.businessobject.ui.expression.CreateBusinessDataProposalListener;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.ui.jface.databinding.CustomEMFEditObservables;
 import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;

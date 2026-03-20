@@ -28,8 +28,8 @@ import java.util.Optional;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.field.RelationField;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.model.businessObject.FieldBuilder.RelationFieldBuilder;
 import org.kireibpm.studio.model.businessObject.FieldBuilder.SimpleFieldBuilder;

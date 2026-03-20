@@ -16,7 +16,7 @@ package org.kireibpm.studio.contract.ui.property.input.labelProvider;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.builders.ContractInputBuilder;

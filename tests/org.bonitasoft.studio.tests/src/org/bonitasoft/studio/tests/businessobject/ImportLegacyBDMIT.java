@@ -21,8 +21,8 @@ import java.nio.file.Files;
 
 import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.kireibpm.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;

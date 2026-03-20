@@ -16,7 +16,7 @@ package org.kireibpm.studio.connector.wizard.office.validation;
 
 import static org.kireibpm.studio.common.predicate.ConnectorParameterPredicates.withInputName;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.databinding.validator.TypedValidator;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.bonitasoft.bpm.model.connectorconfiguration.ConnectorConfiguration;

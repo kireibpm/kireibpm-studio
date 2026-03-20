@@ -204,17 +204,17 @@ public class BotApplicationWorkbenchWindow extends AbstractBotMenu {
     public BotBdmEditor defineBDM() {
         waitForMainShell(bot);
         bot.getDisplay()
-                .asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.businessobject.define", null));
+                .asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.businessobject.define", null));
         return new BotBdmEditor(bot);
     }
 
     public ImportBdmWizardBot importBDM() {
         waitForMainShell(bot);
         bot.getDisplay().asyncExec(
-                () -> commandExecutor.executeCommand("org.bonitasoft.studio.businessobject.command.import", null));
+                () -> commandExecutor.executeCommand("org.kireibpm.studio.businessobject.command.import", null));
         bot.waitUntil(
-                Conditions.shellIsActive(org.bonitasoft.studio.businessobject.i18n.Messages.importBdm));
-        bot.shell(org.bonitasoft.studio.businessobject.i18n.Messages.importBdm).activate().setFocus();
+                Conditions.shellIsActive(org.kireibpm.studio.businessobject.i18n.Messages.importBdm));
+        bot.shell(org.kireibpm.studio.businessobject.i18n.Messages.importBdm).activate().setFocus();
         return new ImportBdmWizardBot(bot);
     }
 

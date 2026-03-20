@@ -26,7 +26,7 @@ import org.kireibpm.studio.application.ui.control.model.ProcessArtifact;
 import org.kireibpm.studio.application.ui.control.model.RepositoryModel;
 import org.kireibpm.studio.application.ui.control.model.RepositoryStore;
 import org.kireibpm.studio.application.ui.control.model.TenantArtifact;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.model.IDeployable;
 import org.kireibpm.studio.common.repository.model.IRepository;

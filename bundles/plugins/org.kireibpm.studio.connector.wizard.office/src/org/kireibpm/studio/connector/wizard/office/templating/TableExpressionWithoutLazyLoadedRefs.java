@@ -19,7 +19,7 @@ package org.kireibpm.studio.connector.wizard.office.templating;
 import java.util.List;
 import java.util.Objects;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.databinding.validator.TypedValidator;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;

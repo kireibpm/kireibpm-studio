@@ -17,8 +17,8 @@ package org.kireibpm.studio.data.ui.property.section;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.doCallRealMethod;
 
-import org.bonitasoft.studio.businessobject.ui.wizard.AddBusinessObjectDataWizard;
-import org.bonitasoft.studio.businessobject.ui.wizard.EditBusinessObjectDataWizard;
+import org.kireibpm.studio.businessobject.ui.wizard.AddBusinessObjectDataWizard;
+import org.kireibpm.studio.businessobject.ui.wizard.EditBusinessObjectDataWizard;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.eclipse.jface.viewers.ViewerFilter;

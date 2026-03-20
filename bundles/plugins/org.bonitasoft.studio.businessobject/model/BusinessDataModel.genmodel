@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
     xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/org.bonitasoft.studio.businessobject/src" modelPluginID="org.bonitasoft.studio.businessobject"
-    modelName="BusinessDataModel" editPluginClass="org.bonitasoft.studio.businessobject.editor.model.provider.BusinessDataModelEditPlugin"
-    editorPluginClass="org.bonitasoft.studio.businessobject.editor.model.presentation.BusinessDataModelEditorPlugin"
-    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" testSuiteClass="org.bonitasoft.studio.businessobject.editor.model.tests.BusinessDataModelAllTests"
+    modelName="BusinessDataModel" editPluginClass="org.kireibpm.studio.businessobject.editor.model.provider.BusinessDataModelEditPlugin"
+    editorPluginClass="org.kireibpm.studio.businessobject.editor.model.presentation.BusinessDataModelEditorPlugin"
+    rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" testSuiteClass="org.kireibpm.studio.businessobject.editor.model.tests.BusinessDataModelAllTests"
     importerID="org.eclipse.emf.importer.ecore" bundleManifest="false" complianceLevel="8.0"
     copyrightFields="false" operationReflection="true" importOrganizing="true">
   <foreignModel>BusinessDataModel.ecore</foreignModel>
-  <genPackages prefix="BusinessDataModel" basePackage="org.bonitasoft.studio.businessobject.editor"
+  <genPackages prefix="BusinessDataModel" basePackage="org.kireibpm.studio.businessobject.editor"
       disposableProviderFactory="true" ecorePackage="BusinessDataModel.ecore#/">
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="BusinessDataModel.ecore#//FieldType">
       <genEnumLiterals ecoreEnumLiteral="BusinessDataModel.ecore#//FieldType/STRING"/>

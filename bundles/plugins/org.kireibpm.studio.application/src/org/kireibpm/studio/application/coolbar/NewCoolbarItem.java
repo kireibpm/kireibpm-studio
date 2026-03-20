@@ -15,8 +15,8 @@
 package org.kireibpm.studio.application.coolbar;
 
 import org.kireibpm.studio.application.i18n.Messages;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.extension.IBonitaContributionItem;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;
@@ -140,7 +140,7 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
                             .getRepositoryStore(BusinessObjectModelRepositoryStore.class)
                             .getChild(BusinessObjectModelFileStore.BOM_FILENAME, true) == null;
                     if (hasNewBDM) {
-                        hasNewBDM = listener.add("org.bonitasoft.studio.businessobject.define",
+                        hasNewBDM = listener.add("org.kireibpm.studio.businessobject.define",
                                 Messages.businessDataModel, Pics.getImage(PicsConstants.bdm));
                     }
                     listener.addSeparator();

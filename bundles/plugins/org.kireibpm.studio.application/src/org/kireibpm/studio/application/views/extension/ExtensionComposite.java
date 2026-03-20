@@ -35,8 +35,8 @@ import org.kireibpm.studio.application.views.extension.card.ExtensionCardFactory
 import org.kireibpm.studio.application.views.extension.card.zoom.ZoomListener;
 import org.kireibpm.studio.application.views.extension.card.zoom.Zoomable;
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;

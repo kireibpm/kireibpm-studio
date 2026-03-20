@@ -7,8 +7,8 @@ import java.util.regex.Pattern;
 
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.model.edit.ProcessEditPlugin;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
 import org.kireibpm.studio.common.repository.filestore.DefinitionConfigurationFileStore;

@@ -44,7 +44,7 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-Vendor: BonitaSoft S.A.
 Import-Package: jakarta.inject;version="2.0.1",
  org.bonitasoft.plugin.analyze.report.model,
- org.bonitasoft.studio.businessobject.core.repository,
+ org.kireibpm.studio.businessobject.core.repository,
  org.kireibpm.studio.properties.i18n
 Export-Package: org.kireibpm.studio.validation,
  org.kireibpm.studio.validation.constraints,

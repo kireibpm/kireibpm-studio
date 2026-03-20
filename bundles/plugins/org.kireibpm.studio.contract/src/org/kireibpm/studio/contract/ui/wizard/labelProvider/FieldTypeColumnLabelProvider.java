@@ -18,7 +18,7 @@ import org.kireibpm.engine.bdm.BDMSimpleNameProvider;
 import org.kireibpm.engine.bdm.model.field.Field;
 import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.kireibpm.engine.bdm.model.field.SimpleField;
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.eclipse.jface.viewers.ColumnLabelProvider;
 

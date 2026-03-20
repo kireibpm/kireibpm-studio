@@ -17,7 +17,7 @@ package org.kireibpm.studio.data.ui.property.section;
 import jakarta.inject.Inject;
 
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.ui.properties.AbstractBonitaDescriptionSection;
 import org.kireibpm.studio.data.i18n.Messages;

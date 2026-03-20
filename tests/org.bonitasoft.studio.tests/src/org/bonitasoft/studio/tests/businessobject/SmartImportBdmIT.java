@@ -22,8 +22,8 @@ import java.io.InputStream;
 import java.net.URL;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.ZipUtil;
 import org.kireibpm.studio.common.model.ImportAction;
 import org.kireibpm.studio.common.repository.RepositoryManager;
@@ -120,17 +120,17 @@ public class SmartImportBdmIT {
 
         SWTBotTreeItem treeItem = importTree.getTreeItem(HUMAN_PACKAGE);
         treeItem.expand();
-        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.bonitasoft.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
+        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.kireibpm.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
         bot.waitUntil(importBot.treeNodeNotAvailable(treeItem, String.format("%s (%s)", ADDRESS_BO, Messages.skipped)));
 
         assertThat(treeItem.cell(1)).isEqualTo(ImportAction.OVERWRITE.toString());
 
         importBot.setImportAction(HUMAN_PACKAGE, ImportAction.KEEP.toString());
-        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.bonitasoft.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
+        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.kireibpm.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
         bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format("%s (%s)", ADDRESS_BO, Messages.skipped)));
 
         importBot.setImportAction(HUMAN_PACKAGE, ImportAction.OVERWRITE.toString());
-        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.bonitasoft.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
+        bot.waitUntil(importBot.treeNodeAvailable(treeItem, String.format(org.kireibpm.studio.businessobject.i18n.Messages.conflictingWithSameObject, PERSON_BO)));
         bot.waitUntil(importBot.treeNodeNotAvailable(treeItem, String.format("%s (%s)", ADDRESS_BO, Messages.skipped)));
 
         importBot.doImport();
@@ -157,8 +157,8 @@ public class SmartImportBdmIT {
         businessTreeItem.expand();
         personTreeItem.expand();
 
-        bot.waitUntil(importBot.treeNodeAvailable(businessTreeItem, String.format(org.bonitasoft.studio.businessobject.i18n.Messages.conflictingWithSameObject, LOAN_BO)));
-        bot.waitUntil(importBot.treeNodeAvailable(personTreeItem, String.format(org.bonitasoft.studio.businessobject.i18n.Messages.objectAlreadyExistsInAnotherPackage, PERSON_BO, "com.company.human")));
+        bot.waitUntil(importBot.treeNodeAvailable(businessTreeItem, String.format(org.kireibpm.studio.businessobject.i18n.Messages.conflictingWithSameObject, LOAN_BO)));
+        bot.waitUntil(importBot.treeNodeAvailable(personTreeItem, String.format(org.kireibpm.studio.businessobject.i18n.Messages.objectAlreadyExistsInAnotherPackage, PERSON_BO, "com.company.human")));
 
         importBot.doImport();
 

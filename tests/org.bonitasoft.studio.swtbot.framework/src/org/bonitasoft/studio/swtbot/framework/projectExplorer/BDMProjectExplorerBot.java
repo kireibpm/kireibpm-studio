@@ -14,7 +14,7 @@
  */
 package org.bonitasoft.studio.swtbot.framework.projectExplorer;
 
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.bdm.BotBdmEditor;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

@@ -14,11 +14,11 @@
  */
 package org.kireibpm.studio.data.ui.property.section.control;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.businessobject.ui.BusinessObjectDataStyledLabelProvider;
-import org.bonitasoft.studio.businessobject.ui.wizard.AddBusinessObjectDataWizard;
-import org.bonitasoft.studio.businessobject.ui.wizard.EditBusinessObjectDataWizard;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.ui.BusinessObjectDataStyledLabelProvider;
+import org.kireibpm.studio.businessobject.ui.wizard.AddBusinessObjectDataWizard;
+import org.kireibpm.studio.businessobject.ui.wizard.EditBusinessObjectDataWizard;
 import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.common.ui.widgets.CustomStackLayout;
@@ -60,7 +60,7 @@ import org.eclipse.ui.views.properties.tabbed.TabbedPropertySheetWidgetFactory;
 
 public class BusinessDataViewer extends DataViewer implements IResourceChangeListener {
 
-    private static final String DEFINE_BDM_COMMAND = "org.bonitasoft.studio.businessobject.define";
+    private static final String DEFINE_BDM_COMMAND = "org.kireibpm.studio.businessobject.define";
 
     private final BusinessObjectModelRepositoryStore store;
     private CommandExecutor commandExecutor;
@@ -184,7 +184,7 @@ public class BusinessDataViewer extends DataViewer implements IResourceChangeLis
     protected void createToolItems(ToolBar toolBar) {
         ToolItem defineBdmToolItem = new ToolItem(toolBar, SWT.PUSH);
         defineBdmToolItem.setImage(Pics.getImage(PicsConstants.bdm));
-        defineBdmToolItem.setText(org.bonitasoft.studio.businessobject.i18n.Messages.manageBusinessDataModelTitle);
+        defineBdmToolItem.setText(org.kireibpm.studio.businessobject.i18n.Messages.manageBusinessDataModelTitle);
         defineBdmToolItem.addListener(SWT.Selection, e -> commandExecutor.executeCommand(DEFINE_BDM_COMMAND, null));
     }
 

@@ -20,12 +20,12 @@ import org.kireibpm.engine.bdm.model.BusinessObjectModel;
 import org.kireibpm.engine.bdm.model.field.FieldType;
 import org.kireibpm.engine.bdm.model.field.RelationField.Type;
 import org.kireibpm.engine.bdm.model.field.SimpleField;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.attribute.AttributeEditionControl;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
-import org.bonitasoft.studio.businessobject.helper.PackageHelper;
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.attribute.AttributeEditionControl;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
+import org.kireibpm.studio.businessobject.helper.PackageHelper;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryManager;
@@ -197,7 +197,7 @@ public class CreateDeployExportBusinessObjectIT {
     }
 
     protected void exportBDM() {
-        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.bonitasoft.studio.businessobject.exportCommand", null));
+        bot.getDisplay().asyncExec(() -> new CommandExecutor().executeCommand("org.kireibpm.studio.businessobject.exportCommand", null));
         assertTrue("Export button should be enabled", bot.button("Export").isEnabled());
 
         bot.text().setText("/User/FakePath/");

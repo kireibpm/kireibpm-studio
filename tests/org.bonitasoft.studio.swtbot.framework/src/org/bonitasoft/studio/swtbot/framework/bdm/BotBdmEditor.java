@@ -16,8 +16,8 @@ package org.bonitasoft.studio.swtbot.framework.bdm;
 
 import static org.eclipse.swtbot.eclipse.finder.matchers.WidgetMatcherFactory.withPartId;
 
-import org.bonitasoft.studio.businessobject.editor.editor.ui.contribution.DeployContributionItem;
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.editor.editor.ui.contribution.DeployContributionItem;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
 import org.eclipse.jface.dialogs.IDialogConstants;
@@ -29,7 +29,7 @@ import org.eclipse.swtbot.swt.finder.widgets.SWTBotShell;
 
 public class BotBdmEditor extends BotBase {
 
-    private static final String BDM_EDITOR_ID = "org.bonitasoft.studio.businessobject.editor";
+    private static final String BDM_EDITOR_ID = "org.kireibpm.studio.businessobject.editor";
     protected SWTBotMultiPageEditor editor;
     private BotBdmModelEditor botBdmModelEditor;
     private BotBdmConstraintsEditor botBdmConstraintsEditor;

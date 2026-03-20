@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.maven.ui.wizard.validator;
 
-import org.bonitasoft.studio.businessobject.ui.wizard.validator.MavenIdValidator;
+import org.kireibpm.studio.businessobject.ui.wizard.validator.MavenIdValidator;
 import org.kireibpm.studio.maven.i18n.Messages;
 import org.eclipse.core.databinding.validation.ValidationStatus;
 import org.eclipse.core.resources.IWorkspace;

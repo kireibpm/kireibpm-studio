@@ -12,11 +12,11 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.query.QueryDetailsControl;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.query.QueryEditionControl;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.editingSupport.QueryParameterTypeEditingSupport;
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.query.QueryDetailsControl;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.query.QueryEditionControl;
+import org.kireibpm.studio.businessobject.editor.editor.ui.editingSupport.QueryParameterTypeEditingSupport;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.eclipse.jface.dialogs.IDialogConstants;

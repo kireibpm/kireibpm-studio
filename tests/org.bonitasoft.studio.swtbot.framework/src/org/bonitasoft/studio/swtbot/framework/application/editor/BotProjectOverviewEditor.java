@@ -23,7 +23,7 @@ import java.util.concurrent.atomic.AtomicReference;
 
 import org.bonitasoft.studio.application.i18n.Messages;
 import org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
@@ -133,7 +133,7 @@ public class BotProjectOverviewEditor {
     public BotBdmEditor createBdm() {
         int nbEditorBefore = bot.editors().size();
         bot.toolbarButtonWithId(SWTBotConstants
-                .createArtifactButtonId(org.bonitasoft.studio.businessobject.i18n.Messages.businessDataModel)).click();
+                .createArtifactButtonId(org.kireibpm.studio.businessobject.i18n.Messages.businessDataModel)).click();
         waitForEditor(nbEditorBefore, 10000, 100);
         return new BotBdmEditor(bot);
     }

@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.contract.ui.wizard.labelProvider;
 
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.contract.i18n.Messages;

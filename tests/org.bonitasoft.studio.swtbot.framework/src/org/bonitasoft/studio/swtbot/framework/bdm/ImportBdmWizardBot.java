@@ -19,8 +19,8 @@ import java.io.IOException;
 import java.net.URL;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.businessobject.ui.wizard.SmartImportBdmPage;
+import org.kireibpm.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.ui.wizard.SmartImportBdmPage;
 import org.bonitasoft.studio.swtbot.framework.BotWizardDialog;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.eclipse.core.runtime.FileLocator;

@@ -4,7 +4,7 @@
    <extension
          point="org.bonitasoft.studio.repositoryStore">
       <repositoryStore
-            class="org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore">
+            class="org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore">
       </repositoryStore>
    </extension>
    <extension
@@ -13,7 +13,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.bdm">
          <dynamic
-               class="org.bonitasoft.studio.businessobject.menu.NewBdmContributionItem"
+               class="org.kireibpm.studio.businessobject.menu.NewBdmContributionItem"
                id="org.bonitasoft.studio.businessobject.manage.popup.menu">
             <visibleWhen
                   checkEnabled="false">
@@ -136,29 +136,29 @@
    <extension
          point="org.bonitasoft.studio.bosArchiveProvider">
       <bosArchiveProvider
-            providerClass="org.bonitasoft.studio.businessobject.core.repository.BusinessObjectBOSArchiveProvider">
+            providerClass="org.kireibpm.studio.businessobject.core.repository.BusinessObjectBOSArchiveProvider">
       </bosArchiveProvider>
    </extension>
    <extension
          point="org.bonitasoft.studio.expression.expressionProvider">
       <expressionProvider
-            providerClass="org.bonitasoft.studio.businessobject.core.expression.QueryExpressionProvider">
+            providerClass="org.kireibpm.studio.businessobject.core.expression.QueryExpressionProvider">
       </expressionProvider>
       <expressionProvider
-            providerClass="org.bonitasoft.studio.businessobject.core.expression.DAOExpressionProvider">
+            providerClass="org.kireibpm.studio.businessobject.core.expression.DAOExpressionProvider">
       </expressionProvider>
    </extension>
    <extension
          point="org.kireibpm.studio.preferences.preferenceFieldEditorContribution">
       <fieldEditor
-            class="org.bonitasoft.studio.businessobject.ui.preference.DropBusinessDataDBFieldEditorContribution">
+            class="org.kireibpm.studio.businessobject.ui.preference.DropBusinessDataDBFieldEditorContribution">
       </fieldEditor>
    </extension>
    <extension
          point="org.bonitasoft.studio.expression.proposalListener">
       <proposalListner
             name="%createBusinessDataLabel"
-            providerClass="org.bonitasoft.studio.businessobject.ui.expression.CreateBusinessDataProposalListener"
+            providerClass="org.kireibpm.studio.businessobject.ui.expression.CreateBusinessDataProposalListener"
             type="TYPE_VARIABLE">
       </proposalListner>
    </extension>
@@ -172,7 +172,7 @@
    <extension
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
-            class="org.bonitasoft.studio.businessobject.ui.BDMPropertyTester"
+            class="org.kireibpm.studio.businessobject.ui.BDMPropertyTester"
             id="org.bonitasoft.studio.businessobject.BDMPropertyTester"
             namespace="org.bonitasoft.studio.businessobject"
             properties="bdmExists,isBDMFolder,isBDMFile"
@@ -182,7 +182,7 @@
    <extension
          point="org.eclipse.ui.handlers">
       <handler
-            class="org.bonitasoft.studio.businessobject.ui.handler.SmartImportBdmHandler"
+            class="org.kireibpm.studio.businessobject.ui.handler.SmartImportBdmHandler"
             commandId="org.kireibpm.studio.application.import">
          <activeWhen>
             <with
@@ -209,7 +209,7 @@
          </activeWhen>
       </handler>
       <handler
-            class="org.bonitasoft.studio.businessobject.ui.handler.ExportBusinessDataModelHandler"
+            class="org.kireibpm.studio.businessobject.ui.handler.ExportBusinessDataModelHandler"
             commandId="org.kireibpm.studio.application.export">
          <activeWhen>
          <with
@@ -231,7 +231,7 @@
    <extension
          point="org.eclipse.ui.perspectives">
       <perspective
-            class="org.bonitasoft.studio.businessobject.editor.BdmPerspectiveFactory"
+            class="org.kireibpm.studio.businessobject.editor.BdmPerspectiveFactory"
             icon="icons/manage-bdm.png"
             id="org.bonitasoft.studio.businessobject.perspective"
             name="%bdmPerspective">
@@ -245,14 +245,14 @@
             name="Business Data Model content type"
             priority="normal">
          <describer
-               class="org.bonitasoft.studio.businessobject.core.BusinessDataModelContentDescriber">
+               class="org.kireibpm.studio.businessobject.core.BusinessDataModelContentDescriber">
          </describer>
       </content-type>
    </extension>
    <extension
          point="org.eclipse.ui.editors">
       <editor
-            class="org.bonitasoft.studio.businessobject.editor.editor.BusinessDataModelEditor"
+            class="org.kireibpm.studio.businessobject.editor.editor.BusinessDataModelEditor"
             default="false"
             extensions="xml"
             id="org.bonitasoft.studio.businessobject.editor"
@@ -278,7 +278,7 @@
    <extension
          point="org.kireibpm.studio.editor.contribution">
       <contribution
-            class="org.bonitasoft.studio.businessobject.editor.editor.BusinessDataModelEditorContribution"
+            class="org.kireibpm.studio.businessobject.editor.editor.BusinessDataModelEditorContribution"
             name="bdmEditorContribution">
       </contribution>
    </extension>
@@ -287,14 +287,14 @@
       <!-- @generated BusinessDataModel -->
       <package
             uri="http://www.bonitasoft.org/studio/bdm"
-            class="org.bonitasoft.studio.businessobject.editor.model.BusinessDataModelPackage"
+            class="org.kireibpm.studio.businessobject.editor.model.BusinessDataModelPackage"
             genModel="model/BusinessDataModel.genmodel"/>
    </extension>
    <extension
          point="org.eclipse.ui.decorators">
       <decorator
             adaptable="true"
-            class="org.bonitasoft.studio.businessobject.ui.decorator.BdmLightweightDecorator"
+            class="org.kireibpm.studio.businessobject.ui.decorator.BdmLightweightDecorator"
             id="org.bonitasoft.studio.businessobject.decorator"
             label="BDM decorator"
             lightweight="true"
@@ -309,7 +309,7 @@
    <extension
          point="org.kireibpm.studio.common.ui.dashboardContribution">
       <dashboardContribution
-            class="org.bonitasoft.studio.businessobject.overview.BdmOverviewContribution">
+            class="org.kireibpm.studio.businessobject.overview.BdmOverviewContribution">
       </dashboardContribution>
    </extension>
 

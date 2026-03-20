@@ -26,8 +26,8 @@ import static org.mockito.Mockito.when;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;

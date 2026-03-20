@@ -10,8 +10,8 @@ import java.util.Arrays;
 import java.util.Optional;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.contract.core.mapping.treeMaching.BusinessDataStore;
 import org.kireibpm.studio.designer.core.FormScope;

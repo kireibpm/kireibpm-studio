@@ -11,11 +11,11 @@ package org.bonitasoft.studio.swtbot.framework.bdm;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.attribute.AttributeEditionControl;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.editingSupport.FieldTypeEditingSupport;
-import org.bonitasoft.studio.businessobject.helper.PackageHelper;
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.attribute.AttributeEditionControl;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
+import org.kireibpm.studio.businessobject.editor.editor.ui.editingSupport.FieldTypeEditingSupport;
+import org.kireibpm.studio.businessobject.helper.PackageHelper;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
 import org.eclipse.jface.dialogs.IDialogConstants;

@@ -18,7 +18,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.kireibpm.engine.bdm.model.field.SimpleField;
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;

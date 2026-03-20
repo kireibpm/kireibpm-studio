@@ -24,8 +24,8 @@ import static org.bonitasoft.bpm.model.process.builders.BusinessObjectDataBuilde
 import static org.bonitasoft.bpm.model.process.builders.DataBuilder.aData;
 
 import org.kireibpm.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.eclipse.core.runtime.IStatus;
 import org.junit.Test;
 import org.junit.runner.RunWith;

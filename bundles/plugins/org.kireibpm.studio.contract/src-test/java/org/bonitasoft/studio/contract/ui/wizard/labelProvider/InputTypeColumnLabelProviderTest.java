@@ -18,7 +18,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.bonitasoft.bpm.model.process.builders.ContractBuilder.aContract;
 import static org.bonitasoft.bpm.model.process.builders.PoolBuilder.aPool;
 
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.kireibpm.studio.contract.core.mapping.RelationFieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.SimpleFieldToContractInputMapping;
 import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;

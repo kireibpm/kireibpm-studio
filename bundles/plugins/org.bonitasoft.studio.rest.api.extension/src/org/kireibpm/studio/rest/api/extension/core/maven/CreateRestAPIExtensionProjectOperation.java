@@ -13,8 +13,8 @@ import java.nio.file.Files;
 import java.util.Set;
 
 import org.apache.maven.model.Dependency;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.model.RestAPIExtensionArchetype;

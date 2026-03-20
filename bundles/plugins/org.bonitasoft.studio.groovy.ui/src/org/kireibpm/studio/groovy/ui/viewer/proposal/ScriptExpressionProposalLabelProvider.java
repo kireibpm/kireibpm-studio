@@ -7,7 +7,7 @@ import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.bonitasoft.studio.businessobject.editor.editor.ui.styler.AttributeTypeStyler;
+import org.kireibpm.studio.businessobject.editor.editor.ui.styler.AttributeTypeStyler;
 import org.kireibpm.studio.common.NamingUtils;
 import org.kireibpm.studio.groovy.ui.viewer.proposal.model.Category;
 import org.kireibpm.studio.groovy.ui.viewer.proposal.model.ScriptProposal;

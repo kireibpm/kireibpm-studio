@@ -16,7 +16,7 @@ package org.kireibpm.studio.application.handler;
 
 import java.util.Optional;
 
-import org.bonitasoft.studio.businessobject.i18n.Messages;
+import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.filestore.AbstractFileStore;
 import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;

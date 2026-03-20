@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.contract.ui.property.input.labelProvider;
 
-import org.bonitasoft.studio.businessobject.ui.DateTypeLabels;
+import org.kireibpm.studio.businessobject.ui.DateTypeLabels;
 import org.bonitasoft.bpm.model.process.ContractInput;
 import org.bonitasoft.bpm.model.process.ContractInputType;
 import org.kireibpm.studio.preferences.PreferenceUtil;

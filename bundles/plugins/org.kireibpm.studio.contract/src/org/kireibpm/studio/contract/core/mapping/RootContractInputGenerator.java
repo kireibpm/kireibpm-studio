@@ -19,8 +19,8 @@ import java.util.List;
 
 import org.kireibpm.engine.bdm.model.field.RelationField;
 import org.kireibpm.engine.bdm.model.field.RelationField.Type;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.contract.core.mapping.expression.FieldToContractInputMappingExpressionBuilder;
 import org.kireibpm.studio.contract.core.mapping.operation.BusinessObjectInstantiationException;

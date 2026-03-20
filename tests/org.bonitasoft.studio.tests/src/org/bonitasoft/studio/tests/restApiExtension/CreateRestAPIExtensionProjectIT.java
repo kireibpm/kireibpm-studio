@@ -14,8 +14,8 @@ import static org.assertj.core.api.Assertions.tuple;
 
 import org.apache.maven.model.Model;
 import org.kireibpm.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
-import org.bonitasoft.studio.businessobject.ui.handler.DefineBusinessDataModelHandler;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.ui.handler.DefineBusinessDataModelHandler;
 import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryManager;

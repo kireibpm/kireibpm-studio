@@ -10,8 +10,8 @@
 package org.kireibpm.studio.validation.constraints.process;
 
 import org.bonitasoft.bpm.model.process.BusinessObjectData;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.kireibpm.studio.validation.i18n.Messages;

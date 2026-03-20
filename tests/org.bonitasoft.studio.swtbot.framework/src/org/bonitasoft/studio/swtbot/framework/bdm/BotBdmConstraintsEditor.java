@@ -11,8 +11,8 @@ package org.bonitasoft.studio.swtbot.framework.bdm;
 import java.util.Arrays;
 import java.util.List;
 
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.constraint.ConstraintEditionControl;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectList;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.constraint.ConstraintEditionControl;
 import org.bonitasoft.studio.swtbot.framework.BotBase;
 import org.eclipse.swtbot.eclipse.finder.widgets.SWTBotMultiPageEditor;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

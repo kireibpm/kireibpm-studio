@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.importer.bos.validator;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.kireibpm.studio.importer.bos.status.ImportBosArchiveStatusBuilder;

@@ -26,7 +26,7 @@ import java.util.List;
 import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.Query;
 import org.kireibpm.studio.assertions.StatusAssert;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.kireibpm.studio.model.businessObject.BusinessObjectBuilder;
 import org.kireibpm.studio.model.businessObject.FieldBuilder;
 import org.kireibpm.studio.validation.i18n.Messages;

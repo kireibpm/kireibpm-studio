@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.application.ui.control.model;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore;
@@ -80,7 +80,7 @@ public class RepositoryStoreDisplayable implements IDisplayable {
         } else if (repositoryStore instanceof WebWidgetRepositoryStore) {
             return org.kireibpm.studio.designer.i18n.Messages.widgetRepository;
         } else if (repositoryStore instanceof BusinessObjectModelRepositoryStore<?>) {
-            return org.bonitasoft.studio.businessobject.i18n.Messages.businessObjectRepositoryStoreName;
+            return org.kireibpm.studio.businessobject.i18n.Messages.businessObjectRepositoryStoreName;
         } else if (repositoryStore instanceof DatabaseConnectorPropertiesRepositoryStore) {
             return org.kireibpm.studio.connectors.i18n.Messages.databaseConnectorsProperties;
         } else if (repositoryStore instanceof DependencyRepositoryStore) {

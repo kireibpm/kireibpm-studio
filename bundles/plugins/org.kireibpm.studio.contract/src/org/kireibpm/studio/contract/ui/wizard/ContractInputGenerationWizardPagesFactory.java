@@ -16,7 +16,7 @@ package org.kireibpm.studio.contract.ui.wizard;
 
 import java.util.List;
 
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMappingFactory;
 import org.kireibpm.studio.contract.core.mapping.expression.FieldToContractInputMappingExpressionBuilder;

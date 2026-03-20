@@ -31,8 +31,8 @@ import java.util.Optional;
 
 import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.kireibpm.engine.bdm.model.field.RelationField;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelFileStore;
-import org.bonitasoft.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
+import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRepositoryStore;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMapping;
 import org.kireibpm.studio.contract.core.mapping.FieldToContractInputMappingFactory;
 import org.kireibpm.studio.contract.core.mapping.operation.VariableNameResolver;

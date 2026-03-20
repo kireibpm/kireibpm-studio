@@ -32,7 +32,7 @@ import org.bonitasoft.bpm.model.process.Connector;
 import org.bonitasoft.bpm.model.process.Element;
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
-import org.bonitasoft.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectViewerComparator;
+import org.kireibpm.studio.businessobject.editor.editor.ui.control.businessObject.BusinessObjectViewerComparator;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;

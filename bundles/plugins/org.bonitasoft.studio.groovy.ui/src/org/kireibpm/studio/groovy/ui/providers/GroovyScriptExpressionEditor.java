@@ -373,12 +373,12 @@ public class GroovyScriptExpressionEditor extends SelectionAwareExpressionEditor
 
         ToolItem expandItem = new ToolItem(toolBar, SWT.PUSH);
         expandItem.setImage(Pics.getImage(PicsConstants.expandAll));
-        expandItem.setToolTipText(org.bonitasoft.studio.businessobject.i18n.Messages.expandAll);
+        expandItem.setToolTipText(org.kireibpm.studio.businessobject.i18n.Messages.expandAll);
         expandItem.addListener(SWT.Selection, e -> proposalsViewer.expandAll());
 
         ToolItem collapseItem = new ToolItem(toolBar, SWT.PUSH);
         collapseItem.setImage(Pics.getImage(PicsConstants.collapseAll));
-        collapseItem.setToolTipText(org.bonitasoft.studio.businessobject.i18n.Messages.collapseAll);
+        collapseItem.setToolTipText(org.kireibpm.studio.businessobject.i18n.Messages.collapseAll);
         collapseItem.addListener(SWT.Selection, e -> proposalsViewer.collapseAll());
     }
 
