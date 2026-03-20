@@ -13,7 +13,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-package org.bonitasoft.studio.test.swtbot.suite;
+package org.kireibpm.studio.test.swtbot.suite;
 
 import org.bonitasoft.studio.tests.applicationDescriptor.ApplicationDescriptorIT;
 import org.bonitasoft.studio.tests.applicationDescriptor.ApplicationDescriptorOverviewIT;

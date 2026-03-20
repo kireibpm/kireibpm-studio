@@ -12,7 +12,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.bonitasoft.studio.test.suite;
+package org.kireibpm.studio.test.suite;
 
 import org.bonitasoft.studio.tests.BonitaProjectIT;
 import org.bonitasoft.studio.tests.ProductVersionIT;

@@ -16,6 +16,6 @@ Require-Bundle: org.eclipse.core.runtime,
  org.kireibpm.studio.engine
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.bonitasoft.studio.test.swtbot.suite
+Export-Package: org.kireibpm.studio.test.swtbot.suite
 Import-Package: org.junit.jupiter.api
 Automatic-Module-Name: org.bonitasoft.studio.test.swtbot.suite
