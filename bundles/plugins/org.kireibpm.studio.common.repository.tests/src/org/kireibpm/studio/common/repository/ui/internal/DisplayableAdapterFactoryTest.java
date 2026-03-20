@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.repository.CommonRepositoryPlugin;
 import org.kireibpm.studio.common.repository.core.BonitaProject;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.IDisplayable;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.runtime.Adapters;
 import org.junit.jupiter.api.Test;
 

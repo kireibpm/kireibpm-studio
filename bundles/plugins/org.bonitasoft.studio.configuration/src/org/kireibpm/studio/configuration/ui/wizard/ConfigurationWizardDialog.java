@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.extension.IConfigurationExportAction;
 import org.kireibpm.studio.configuration.extension.IProcessConfigurationWizardPage;
 import org.kireibpm.studio.configuration.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.IProgressMonitor;

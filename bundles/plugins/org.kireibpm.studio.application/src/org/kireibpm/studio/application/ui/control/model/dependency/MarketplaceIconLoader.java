@@ -23,8 +23,8 @@ import java.nio.file.Path;
 import java.util.Objects;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.jface.resource.ImageDescriptor;
 import org.eclipse.jface.resource.LocalResourceManager;
 import org.eclipse.swt.SWT;

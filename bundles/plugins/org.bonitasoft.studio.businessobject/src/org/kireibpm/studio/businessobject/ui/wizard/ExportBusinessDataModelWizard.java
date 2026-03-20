@@ -25,7 +25,7 @@ import org.kireibpm.studio.businessobject.i18n.Messages;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.common.ui.jface.FileActionDialog;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.operation.IRunnableWithProgress;

@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.businessobject.editor.editor;
 
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.editors.xmlEditors.AbstractMultiSourceFormEditor;
 import org.eclipse.swt.graphics.Image;
 

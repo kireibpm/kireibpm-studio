@@ -17,7 +17,7 @@
 package org.kireibpm.studio.common.gmf.tools;
 
 import org.kireibpm.studio.common.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.gef.palette.ToolEntry;
 import org.eclipse.jface.resource.ImageDescriptor;
 

@@ -43,8 +43,8 @@ import org.kireibpm.studio.la.application.ui.editor.customPage.CustomPageProvide
 import org.kireibpm.studio.la.application.ui.editor.listener.CloneApplicationDescriptorListener;
 import org.kireibpm.studio.la.application.ui.editor.listener.DeleteApplicationDescriptorListener;
 import org.kireibpm.studio.la.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.eclipse.core.databinding.DataBindingContext;

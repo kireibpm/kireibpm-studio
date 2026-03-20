@@ -22,7 +22,7 @@ import org.kireibpm.studio.groovy.ui.viewer.GroovySourceViewerFactory;
 import org.bonitasoft.bpm.model.process.Contract;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.ContractInput;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.jface.wizard.Wizard;

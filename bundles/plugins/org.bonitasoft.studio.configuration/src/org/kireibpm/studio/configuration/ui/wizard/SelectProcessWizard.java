@@ -19,7 +19,7 @@ package org.kireibpm.studio.configuration.ui.wizard;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.kireibpm.studio.configuration.ui.wizard.page.SelectProcessWizardPage;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.wizard.Wizard;
 
 /**

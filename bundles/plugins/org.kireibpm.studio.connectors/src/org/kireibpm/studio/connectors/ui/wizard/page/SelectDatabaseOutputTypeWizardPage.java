@@ -21,8 +21,8 @@ import org.kireibpm.studio.connector.model.definition.wizard.AbstractConnectorCo
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.ui.wizard.page.sqlutil.SQLQueryUtil;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.eclipse.core.databinding.UpdateValueStrategy;

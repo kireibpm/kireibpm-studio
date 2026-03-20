@@ -26,7 +26,7 @@ import org.kireibpm.studio.application.maven.MavenSettingsIO;
 import org.kireibpm.studio.common.Strings;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.kireibpm.studio.ui.wizard.WizardPageBuilder;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

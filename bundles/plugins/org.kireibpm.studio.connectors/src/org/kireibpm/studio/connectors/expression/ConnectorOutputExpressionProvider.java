@@ -31,7 +31,7 @@ import org.kireibpm.studio.connectors.i18n.Messages;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
 import org.kireibpm.studio.expression.editor.provider.IExpressionProvider;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.swt.graphics.Image;
 

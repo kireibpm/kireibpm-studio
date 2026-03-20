@@ -16,8 +16,8 @@ package org.kireibpm.studio.la.application.menu;
 
 import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.common.CommandExecutor;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.jface.action.ContributionItem;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.widgets.Menu;

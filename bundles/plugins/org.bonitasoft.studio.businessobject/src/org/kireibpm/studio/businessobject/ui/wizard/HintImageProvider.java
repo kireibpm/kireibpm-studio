@@ -16,8 +16,8 @@
  */
 package org.kireibpm.studio.businessobject.ui.wizard;
 
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.swt.graphics.Image;
 
 /**

@@ -24,7 +24,7 @@ import java.util.Map;
 
 import org.kireibpm.studio.common.palette.ProcessPaletteLabelProvider;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.Figure;
 import org.eclipse.draw2d.FreeformLayer;
 import org.eclipse.draw2d.IFigure;

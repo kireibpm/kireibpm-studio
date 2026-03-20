@@ -19,8 +19,8 @@ import java.util.Map;
 
 import org.kireibpm.studio.common.ui.jface.TableColumnSorter;
 import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.kireibpm.studio.validation.i18n.Messages;
 import org.eclipse.core.resources.IMarker;

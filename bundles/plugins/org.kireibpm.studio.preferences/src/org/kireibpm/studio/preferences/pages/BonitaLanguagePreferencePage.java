@@ -28,8 +28,8 @@ import java.util.Properties;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.platform.tools.ClearPersistedStateIndication;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.preferences.LocaleUtil;

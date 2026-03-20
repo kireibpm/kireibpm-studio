@@ -39,8 +39,8 @@ import org.kireibpm.studio.identity.organization.model.organization.Organization
 import org.kireibpm.studio.identity.organization.model.organization.PasswordType;
 import org.kireibpm.studio.identity.organization.model.organization.User;
 import org.kireibpm.studio.identity.organization.validator.UserListValidator;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
 import org.kireibpm.studio.ui.util.StatusCollectors;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;

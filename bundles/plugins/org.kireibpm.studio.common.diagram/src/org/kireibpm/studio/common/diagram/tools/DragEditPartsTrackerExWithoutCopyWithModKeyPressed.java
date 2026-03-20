@@ -18,7 +18,7 @@
 package org.kireibpm.studio.common.diagram.tools;
 
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.geometry.Point;
 import org.eclipse.gef.EditPart;
 import org.eclipse.gef.commands.CompoundCommand;

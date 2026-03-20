@@ -44,8 +44,8 @@ import org.kireibpm.studio.importer.bos.operation.ArchiveLocalDependencyInputStr
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
 import org.kireibpm.studio.importer.bos.validator.DependencyLookupConflictHandler;
 import org.kireibpm.studio.importer.bos.wizard.MessagePanel.MessageControlSupplier;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.browser.OpenSystemBrowserListener;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.viewer.EditingSupportBuilder;

@@ -22,7 +22,7 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.process.Activity;
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.Cursors;
 import org.eclipse.draw2d.Graphics;

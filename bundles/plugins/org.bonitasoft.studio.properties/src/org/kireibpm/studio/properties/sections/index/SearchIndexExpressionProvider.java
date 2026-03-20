@@ -23,7 +23,7 @@ import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.SearchIndex;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.properties.Activator;
 import org.kireibpm.studio.properties.i18n.Messages;
 import org.eclipse.emf.ecore.EObject;

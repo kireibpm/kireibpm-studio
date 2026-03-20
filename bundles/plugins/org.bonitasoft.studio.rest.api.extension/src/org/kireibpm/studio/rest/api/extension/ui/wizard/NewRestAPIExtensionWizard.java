@@ -20,7 +20,7 @@ import org.kireibpm.studio.maven.i18n.Messages;
 import org.kireibpm.studio.maven.model.RestAPIExtensionArchetypeConfiguration;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.maven.ui.wizard.NewCustomPageArtifactConfigurationPage;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.rest.api.extension.RestAPIExtensionActivator;
 import org.kireibpm.studio.rest.api.extension.core.RestAPIAddressResolver;
 import org.kireibpm.studio.rest.api.extension.core.maven.CreateRestAPIExtensionProjectOperation;

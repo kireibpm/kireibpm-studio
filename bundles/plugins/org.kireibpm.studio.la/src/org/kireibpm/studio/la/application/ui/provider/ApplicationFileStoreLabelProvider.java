@@ -21,7 +21,7 @@ import org.kireibpm.engine.business.application.xml.ApplicationNode;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.la.application.repository.ApplicationFileStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.UIPlugin;
 import org.kireibpm.studio.ui.provider.FileStoreLabelProvider;
 import org.eclipse.jface.viewers.DecorationOverlayIcon;

@@ -17,7 +17,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.BonitaProject;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.PlatformUtil;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.team.git.TeamGitPlugin;
 import org.kireibpm.studio.team.git.core.CloneGitProject;
 import org.kireibpm.studio.team.git.core.CustomEvaluationContext;

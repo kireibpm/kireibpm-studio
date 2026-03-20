@@ -25,7 +25,7 @@ import org.kireibpm.studio.contract.ui.property.constraint.edit.DescriptionObser
 import org.kireibpm.studio.contract.ui.property.constraint.edit.ErrorMessageObservableEditingSupport;
 import org.bonitasoft.bpm.model.process.ContractConstraint;
 import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFactory;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.emf.databinding.EMFDataBindingContext;
 import org.eclipse.emf.edit.ui.provider.AdapterFactoryContentProvider;

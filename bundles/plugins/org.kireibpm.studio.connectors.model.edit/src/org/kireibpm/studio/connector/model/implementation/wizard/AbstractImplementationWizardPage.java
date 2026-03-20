@@ -29,7 +29,7 @@ import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.connector.model.i18n.Messages;
 import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.ui.dialog.SelectJarsDialog;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.observable.Realm;

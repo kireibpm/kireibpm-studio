@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.ui.jface.BonitaErrorDialog;
 import org.kireibpm.studio.engine.i18n.Messages;
 import org.kireibpm.studio.engine.operation.ExportBarOperation;
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.core.runtime.MultiStatus;

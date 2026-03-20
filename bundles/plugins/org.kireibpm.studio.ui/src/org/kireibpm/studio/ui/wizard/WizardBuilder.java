@@ -21,7 +21,7 @@ import java.util.Optional;
 import java.util.stream.Stream;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.i18n.Messages;
 import org.eclipse.jface.dialogs.IDialogConstants;

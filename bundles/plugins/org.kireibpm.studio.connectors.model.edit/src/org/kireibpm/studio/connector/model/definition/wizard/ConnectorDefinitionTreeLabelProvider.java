@@ -19,8 +19,8 @@ import org.kireibpm.studio.common.repository.provider.ExtendedCategory;
 import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.AbstractUniqueDefinitionContentProvider;
 import org.kireibpm.studio.connector.model.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.jface.viewers.LabelProvider;
 import org.eclipse.swt.graphics.Image;
 

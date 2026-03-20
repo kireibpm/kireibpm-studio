@@ -26,7 +26,7 @@ import org.kireibpm.studio.importer.ImporterPlugin;
 import org.kireibpm.studio.importer.ImporterPriorityDisplayComparator;
 import org.kireibpm.studio.importer.ImporterRegistry;
 import org.kireibpm.studio.importer.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

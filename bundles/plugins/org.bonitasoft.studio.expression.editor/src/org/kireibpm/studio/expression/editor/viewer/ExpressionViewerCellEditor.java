@@ -18,7 +18,7 @@ import org.kireibpm.studio.expression.editor.autocompletion.IExpressionProposalL
 import org.kireibpm.studio.expression.editor.i18n.Messages;
 import org.kireibpm.studio.expression.editor.provider.IExpressionNatureProvider;
 import org.bonitasoft.bpm.model.expression.Expression;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.edit.domain.EditingDomain;
 import org.eclipse.jface.fieldassist.ControlDecoration;

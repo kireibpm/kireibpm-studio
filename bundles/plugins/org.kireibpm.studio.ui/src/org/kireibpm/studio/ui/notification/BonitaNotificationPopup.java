@@ -12,8 +12,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.notification.BonitaNotificator.NOTIFICATION_LEVEL;
 import org.eclipse.jface.layout.GridDataFactory;

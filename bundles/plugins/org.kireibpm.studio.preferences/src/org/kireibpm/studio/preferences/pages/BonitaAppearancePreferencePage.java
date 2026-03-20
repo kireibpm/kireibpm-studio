@@ -19,8 +19,8 @@ import static org.kireibpm.studio.common.Messages.bonitaStudioModuleName;
 import java.util.Objects;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaCoolBarPreferenceConstant;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

@@ -36,8 +36,8 @@ import org.kireibpm.studio.common.repository.core.maven.MavenProjectDependencies
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;

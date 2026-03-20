@@ -19,7 +19,7 @@ import java.util.Set;
 
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.dialogs.IDialogSettings;
 import org.eclipse.jface.wizard.Wizard;
 import org.eclipse.ui.internal.WorkbenchPlugin;

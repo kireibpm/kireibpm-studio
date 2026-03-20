@@ -21,7 +21,7 @@ import java.util.List;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.bonitasoft.bpm.model.process.Actor;
 import org.kireibpm.studio.identity.actors.ui.wizard.page.SelectActorWizardPage;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.wizard.Wizard;
 
 /**

@@ -37,8 +37,8 @@ import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilte
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.kireibpm.studio.expression.editor.viewer.GroovyOnlyExpressionViewer;
 import org.kireibpm.studio.expression.editor.viewer.ObservableExpressionContentProvider;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.core.databinding.Binding;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.conversion.Converter;

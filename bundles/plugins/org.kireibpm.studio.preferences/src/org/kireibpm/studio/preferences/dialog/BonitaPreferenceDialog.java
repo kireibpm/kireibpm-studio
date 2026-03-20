@@ -26,8 +26,8 @@ import java.util.Set;
 
 import org.kireibpm.studio.common.ui.jface.BonitaStudioFontRegistry;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.kireibpm.studio.preferences.i18n.Messages;
 import org.eclipse.core.text.StringMatcher;

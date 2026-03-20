@@ -23,7 +23,7 @@ import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.configuration.i18n.Messages;
 import org.kireibpm.studio.configuration.ui.wizard.page.ImportConfigurationWizardPage;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.jface.action.IAction;
 import org.eclipse.jface.operation.IRunnableWithProgress;

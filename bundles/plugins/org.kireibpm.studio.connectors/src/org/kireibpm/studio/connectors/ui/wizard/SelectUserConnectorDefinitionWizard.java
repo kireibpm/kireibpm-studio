@@ -26,7 +26,7 @@ import org.kireibpm.studio.connector.model.i18n.Messages;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.connectors.ui.wizard.page.SelectUserConnectorDefinitionWizardPage;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.wizard.Wizard;
 
 public class SelectUserConnectorDefinitionWizard extends Wizard {

@@ -37,7 +37,7 @@ import org.bonitasoft.bpm.model.expression.ExpressionPackage;
 import org.bonitasoft.bpm.model.parameter.Parameter;
 import org.bonitasoft.bpm.model.process.Data;
 import org.bonitasoft.bpm.model.process.Element;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.jface.dialogs.MessageDialog;

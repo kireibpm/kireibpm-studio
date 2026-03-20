@@ -36,8 +36,8 @@ import org.kireibpm.studio.identity.organization.model.organization.util.Organiz
 import org.kireibpm.studio.identity.organization.model.organization.util.OrganizationXMLProcessor;
 import org.kireibpm.studio.identity.organization.repository.OrganizationFileStore;
 import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.editors.xmlEditors.AbstractEditor;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;

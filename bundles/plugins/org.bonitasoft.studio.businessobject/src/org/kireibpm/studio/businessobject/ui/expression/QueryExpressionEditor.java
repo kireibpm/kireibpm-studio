@@ -34,8 +34,8 @@ import org.kireibpm.studio.expression.editor.provider.ExpressionColumnLabelProvi
 import org.kireibpm.studio.expression.editor.provider.IExpressionEditor;
 import org.kireibpm.studio.expression.editor.provider.SelectionAwareExpressionEditor;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.databinding.UpdateValueStrategy;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;

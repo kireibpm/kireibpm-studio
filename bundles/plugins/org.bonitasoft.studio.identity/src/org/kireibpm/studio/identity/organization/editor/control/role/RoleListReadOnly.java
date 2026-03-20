@@ -15,8 +15,8 @@
 package org.kireibpm.studio.identity.organization.editor.control.role;
 
 import org.kireibpm.studio.identity.organization.editor.formpage.AbstractOrganizationFormPage;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.swt.widgets.Composite;

@@ -27,8 +27,8 @@ import org.kireibpm.studio.application.maven.BonitaMavenConfigurationManager.Res
 import org.kireibpm.studio.common.RedirectURLBuilder;
 import org.kireibpm.studio.common.ui.PlatformUtil;
 import org.kireibpm.studio.common.ui.jface.MessageDialogWithPrompt;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.jface.dialogs.MessageDialog;
 import org.eclipse.jface.layout.GridDataFactory;

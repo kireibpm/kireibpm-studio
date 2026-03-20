@@ -39,7 +39,7 @@ import org.kireibpm.studio.dependencies.repository.DependencyFileStore;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
 import org.kireibpm.studio.dependencies.ui.MissingDependenciesDecorator;
 import org.kireibpm.studio.dependencies.ui.dialog.SelectJarsDialog;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.ecore.EStructuralFeature;
 import org.eclipse.jface.layout.GridDataFactory;

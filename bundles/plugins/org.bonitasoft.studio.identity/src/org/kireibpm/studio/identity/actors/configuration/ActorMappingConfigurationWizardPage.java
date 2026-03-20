@@ -46,7 +46,7 @@ import org.kireibpm.studio.identity.organization.model.organization.Organization
 import org.kireibpm.studio.identity.organization.model.organization.Role;
 import org.kireibpm.studio.identity.organization.model.organization.User;
 import org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.edit.provider.ComposedAdapterFactory;
 import org.eclipse.emf.edit.ui.provider.AdapterFactoryContentProvider;
 import org.eclipse.jface.layout.GridDataFactory;

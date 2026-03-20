@@ -24,8 +24,8 @@ import org.kireibpm.studio.application.ui.control.model.dependency.BonitaArtifac
 import org.kireibpm.studio.application.views.extension.card.ExtensionCard;
 import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.Strings;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget.Builder;

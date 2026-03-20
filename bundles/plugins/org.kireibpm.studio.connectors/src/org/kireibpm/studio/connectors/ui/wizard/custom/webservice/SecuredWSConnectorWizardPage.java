@@ -49,7 +49,7 @@ import org.kireibpm.studio.expression.editor.filter.AvailableExpressionTypeFilte
 import org.kireibpm.studio.expression.editor.provider.ExpressionLabelProvider;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionSynchronizer;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewerCellEditor;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.xml.ui.SelectPathDialog;
 import org.kireibpm.studio.xml.ui.XSDContentProvider;
 import org.kireibpm.studio.xml.ui.XSDLabelProvider;

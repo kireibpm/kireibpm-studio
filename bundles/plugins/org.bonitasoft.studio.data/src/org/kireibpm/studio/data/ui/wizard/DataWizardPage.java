@@ -78,8 +78,8 @@ import org.kireibpm.studio.data.ui.wizard.provider.OptionsExpressionNatureProvid
 import org.kireibpm.studio.data.util.DataUtil;
 import org.kireibpm.studio.expression.editor.provider.ExpressionContentProvider;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.kireibpm.studio.xml.repository.XSDFileStore;

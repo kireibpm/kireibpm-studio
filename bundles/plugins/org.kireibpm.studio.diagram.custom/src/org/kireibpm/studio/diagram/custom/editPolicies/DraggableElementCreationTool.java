@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.gmf.tools.GMFTools;
 import org.bonitasoft.studio.model.process.diagram.edit.commands.SequenceFlowCreateCommand;
 import org.bonitasoft.studio.model.process.diagram.edit.commands.TextAnnotationAttachmentCreateCommand;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.core.runtime.IProgressMonitor;

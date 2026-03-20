@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.ui.editors.contribution;
 
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.editors.xmlEditors.AbstractFormPage;
 import org.kireibpm.studio.ui.i18n.Messages;
 import org.eclipse.core.runtime.NullProgressMonitor;

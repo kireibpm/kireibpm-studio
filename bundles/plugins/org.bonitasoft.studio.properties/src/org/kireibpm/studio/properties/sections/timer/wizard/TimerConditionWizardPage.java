@@ -29,7 +29,7 @@ import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.AbstractTimerEvent;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.StartTimerEvent;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.properties.i18n.Messages;
 import org.kireibpm.studio.properties.sections.timer.cron.CronEditor;
 import org.eclipse.core.databinding.validation.ValidationStatus;

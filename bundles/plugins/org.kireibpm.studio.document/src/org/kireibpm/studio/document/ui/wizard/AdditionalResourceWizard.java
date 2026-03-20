@@ -23,7 +23,7 @@ import org.kireibpm.studio.document.ui.wizardPage.AdditionalResourceWizardPage;
 import org.bonitasoft.bpm.model.process.AdditionalResource;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.emf.ecore.util.EcoreUtil;
 import org.eclipse.emf.edit.command.AddCommand;

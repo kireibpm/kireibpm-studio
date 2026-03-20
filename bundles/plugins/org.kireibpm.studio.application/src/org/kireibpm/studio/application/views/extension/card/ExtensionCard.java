@@ -37,8 +37,8 @@ import org.kireibpm.studio.common.repository.core.maven.migration.model.Dependen
 import org.kireibpm.studio.common.repository.extension.ExtensionActionRegistry;
 import org.kireibpm.studio.common.repository.store.LocalDependenciesStore;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.preferences.browser.OpenBrowserOperation;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;

@@ -24,8 +24,8 @@ import java.util.stream.Stream;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.i18n.Messages;
 import org.eclipse.core.databinding.Binding;

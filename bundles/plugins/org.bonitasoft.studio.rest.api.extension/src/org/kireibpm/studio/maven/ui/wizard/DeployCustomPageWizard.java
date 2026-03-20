@@ -27,7 +27,7 @@ import org.kireibpm.studio.maven.operation.BuildCustomPageOperation;
 import org.kireibpm.studio.maven.operation.DeployCustomPageProjectOperation;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.maven.ui.handler.CustomPageProjectSelectionProvider;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.rest.api.extension.RestAPIExtensionActivator;
 import org.kireibpm.studio.rest.api.extension.core.repository.RestAPIExtensionFileStore;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

@@ -20,7 +20,7 @@ import static org.eclipse.jface.layout.GridDataFactory.swtDefaults;
 
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.databinding.DataBindingContext;
 import org.eclipse.core.databinding.conversion.Converter;
 import org.eclipse.core.databinding.conversion.IConverter;

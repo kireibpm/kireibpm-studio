@@ -5,7 +5,7 @@ import java.util.List;
 import java.util.Optional;
 
 import org.kireibpm.studio.groovy.ui.Activator;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.codehaus.groovy.eclipse.editor.GroovyEditor;
 import org.codehaus.groovy.eclipse.quickfix.GroovyQuickFixPlugin;
 import org.codehaus.groovy.eclipse.quickfix.templates.GroovyContext;

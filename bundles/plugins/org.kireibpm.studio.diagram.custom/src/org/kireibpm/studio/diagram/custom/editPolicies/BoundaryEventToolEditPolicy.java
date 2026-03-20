@@ -49,7 +49,7 @@ import org.bonitasoft.studio.model.process.diagram.edit.parts.ServiceTaskEditPar
 import org.bonitasoft.studio.model.process.diagram.edit.parts.Task2EditPart;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.TaskEditPart;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.FreeformLayer;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.ImageFigure;

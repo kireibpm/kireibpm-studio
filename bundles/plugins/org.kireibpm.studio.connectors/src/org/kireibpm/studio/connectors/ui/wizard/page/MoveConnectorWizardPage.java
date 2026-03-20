@@ -27,7 +27,7 @@ import org.kireibpm.engine.bpm.connector.ConnectorEvent;
 import org.kireibpm.studio.common.databinding.validator.MultiValidator;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.connectors.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.databinding.UpdateStrategyFactory;
 import org.eclipse.core.databinding.beans.typed.PojoProperties;
 import org.eclipse.core.databinding.observable.value.IObservableValue;

@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.repository.model.IRepositoryStore;
 import org.kireibpm.studio.identity.actors.repository.ActorFilterDefRepositoryStore;
 import org.kireibpm.studio.identity.actors.ui.wizard.page.SelectUserFilterDefinitionWizardPage;
 import org.kireibpm.studio.identity.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.wizard.Wizard;
 
 public class SelectUserFilterDefinitionWizard extends Wizard {

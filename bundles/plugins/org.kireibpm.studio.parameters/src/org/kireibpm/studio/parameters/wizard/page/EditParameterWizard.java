@@ -26,7 +26,7 @@ import org.bonitasoft.bpm.model.process.AbstractProcess;
 import org.kireibpm.studio.parameters.ParameterPlugin;
 import org.kireibpm.studio.parameters.action.RefactorParametersOperation;
 import org.kireibpm.studio.parameters.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.resources.IncrementalProjectBuilder;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.CoreException;

@@ -17,7 +17,7 @@ package org.kireibpm.studio.connector.model.implementation.wizard;
 import org.bonitasoft.bpm.connector.model.implementation.ConnectorImplementation;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.viewers.IContentProvider;
 import org.eclipse.jface.viewers.LabelProvider;
 import org.eclipse.jface.wizard.Wizard;

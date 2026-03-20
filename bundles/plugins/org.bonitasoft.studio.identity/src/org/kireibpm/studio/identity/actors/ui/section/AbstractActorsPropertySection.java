@@ -49,8 +49,8 @@ import org.kireibpm.studio.identity.actors.ui.wizard.ActorFilterDefinitionWizard
 import org.kireibpm.studio.identity.actors.ui.wizard.AddActorWizard;
 import org.kireibpm.studio.identity.actors.ui.wizard.FilterWizard;
 import org.kireibpm.studio.identity.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.core.runtime.IProgressMonitor;

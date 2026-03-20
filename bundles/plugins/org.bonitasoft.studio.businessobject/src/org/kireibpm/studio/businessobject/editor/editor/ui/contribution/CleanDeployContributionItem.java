@@ -16,8 +16,8 @@ package org.kireibpm.studio.businessobject.editor.editor.ui.contribution;
 
 import org.kireibpm.studio.businessobject.editor.editor.ui.formpage.AbstractBdmFormPage;
 import org.kireibpm.studio.businessobject.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.widgets.ToolBar;
 import org.eclipse.swt.widgets.ToolItem;

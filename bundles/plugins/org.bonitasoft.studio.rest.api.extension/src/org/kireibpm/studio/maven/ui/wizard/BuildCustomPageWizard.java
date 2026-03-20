@@ -16,7 +16,7 @@ import org.kireibpm.studio.maven.i18n.Messages;
 import org.kireibpm.studio.maven.operation.BuildAndExportCustomPageOperation;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.maven.ui.handler.CustomPageProjectSelectionProvider;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.dialog.MultiStatusDialog;
 import org.eclipse.core.databinding.observable.set.IObservableSet;
 import org.eclipse.core.databinding.observable.set.WritableSet;

@@ -40,7 +40,7 @@ import org.kireibpm.studio.configuration.ui.wizard.page.JavaDependenciesConfigur
 import org.kireibpm.studio.configuration.ui.wizard.page.RunConfigurationWizardPage;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationFileStore;
 import org.kireibpm.studio.diagram.custom.repository.ProcessConfigurationRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.runtime.Assert;
 import org.eclipse.core.runtime.IConfigurationElement;
 import org.eclipse.core.runtime.IProgressMonitor;

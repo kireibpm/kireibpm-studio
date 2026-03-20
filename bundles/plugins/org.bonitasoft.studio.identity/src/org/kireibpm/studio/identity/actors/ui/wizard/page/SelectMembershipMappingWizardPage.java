@@ -28,7 +28,7 @@ import org.kireibpm.studio.identity.organization.model.organization.Organization
 import org.kireibpm.studio.identity.organization.model.organization.OrganizationFactory;
 import org.kireibpm.studio.identity.organization.model.organization.Role;
 import org.kireibpm.studio.identity.organization.ui.provider.content.GroupContentProvider;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.layout.GridDataFactory;
 import org.eclipse.jface.layout.GridLayoutFactory;
 import org.eclipse.jface.viewers.IStructuredSelection;

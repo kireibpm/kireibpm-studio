@@ -65,7 +65,7 @@ import org.kireibpm.studio.diagram.custom.figures.SlideMenuBarFigure;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
 import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.FreeformLayer;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.ImageFigure;

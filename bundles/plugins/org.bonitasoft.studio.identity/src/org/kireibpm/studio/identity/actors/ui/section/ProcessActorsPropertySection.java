@@ -32,7 +32,7 @@ import org.kireibpm.studio.identity.IdentityPlugin;
 import org.kireibpm.studio.identity.actors.ui.section.editingsupport.ActorDescripitonEditingSupport;
 import org.kireibpm.studio.identity.actors.ui.section.editingsupport.ActorNameEditingSupport;
 import org.kireibpm.studio.identity.i18n.Messages;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.databinding.observable.Realm;
 import org.eclipse.emf.common.command.CompoundCommand;
 import org.eclipse.emf.databinding.EMFDataBindingContext;

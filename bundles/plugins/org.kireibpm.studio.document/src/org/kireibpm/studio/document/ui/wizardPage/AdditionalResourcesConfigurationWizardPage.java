@@ -22,7 +22,7 @@ import org.kireibpm.studio.document.DocumentPlugin;
 import org.kireibpm.studio.document.i18n.Messages;
 import org.kireibpm.studio.document.ui.editingSupport.AdditionalResourcesFileEditingSupport;
 import org.kireibpm.studio.document.ui.validator.AdditionalResourceProjectPathValidator;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;
 import org.eclipse.core.databinding.validation.IValidator;
 import org.eclipse.core.runtime.IStatus;

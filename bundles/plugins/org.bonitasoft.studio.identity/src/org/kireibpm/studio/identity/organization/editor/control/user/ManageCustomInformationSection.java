@@ -29,8 +29,8 @@ import org.kireibpm.studio.identity.organization.model.organization.CustomUserIn
 import org.kireibpm.studio.identity.organization.model.organization.OrganizationFactory;
 import org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage;
 import org.kireibpm.studio.identity.organization.model.organization.User;
-import org.bonitasoft.studio.pics.Pics;
-import org.bonitasoft.studio.pics.PicsConstants;
+import org.kireibpm.studio.pics.Pics;
+import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.databinding.ComputedValueBuilder;
 import org.kireibpm.studio.ui.viewer.EditingSupportBuilder;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;

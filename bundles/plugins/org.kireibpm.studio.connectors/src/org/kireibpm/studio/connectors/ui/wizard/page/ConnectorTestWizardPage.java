@@ -25,7 +25,7 @@
 //import org.bonitasoft.studio.connector.definition.ConnectorDefinition;
 //import org.kireibpm.studio.connectors.i18n.Messages;
 //import org.kireibpm.studio.connectors.ui.wizard.DefaultSetConnectorFieldsWizard;
-//import org.bonitasoft.studio.pics.Pics;
+//import org.kireibpm.studio.pics.Pics;
 //import org.eclipse.jface.wizard.IWizardPage;
 //import org.eclipse.jface.wizard.WizardPage;
 //import org.eclipse.swt.SWT;

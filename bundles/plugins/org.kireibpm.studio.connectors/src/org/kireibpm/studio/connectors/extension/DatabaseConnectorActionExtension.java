@@ -16,7 +16,7 @@ import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.repository.extension.ExtensionAction;
 import org.kireibpm.studio.common.repository.extension.ExtensionActionRegistry;
 import org.kireibpm.studio.connectors.ConnectorPlugin;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;
 import org.kireibpm.studio.ui.widget.DynamicButtonWidget;
 import org.eclipse.jface.layout.GridDataFactory;

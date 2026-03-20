@@ -28,7 +28,7 @@ import org.kireibpm.studio.connector.model.definition.wizard.SelectConnectorConf
 import org.kireibpm.studio.connector.model.definition.wizard.SelectNameAndDescWizardPage;
 import org.kireibpm.studio.connector.model.i18n.Messages;
 import org.kireibpm.studio.connector.model.implementation.IImplementationRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.jface.dialogs.Dialog;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.jface.layout.GridDataFactory;

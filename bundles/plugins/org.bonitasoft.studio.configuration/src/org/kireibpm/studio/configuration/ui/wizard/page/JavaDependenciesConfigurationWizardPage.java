@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.configuration.ConfigurationPlugin;
 import org.kireibpm.studio.configuration.i18n.Messages;
 import org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.swt.graphics.Image;
 

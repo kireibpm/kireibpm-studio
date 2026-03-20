@@ -15,7 +15,7 @@ import org.kireibpm.studio.maven.ExtensionRepositoryStore;
 import org.kireibpm.studio.maven.i18n.Messages;
 import org.kireibpm.studio.maven.ui.WidgetFactory;
 import org.kireibpm.studio.maven.ui.handler.CustomPageProjectSelectionProvider;
-import org.bonitasoft.studio.pics.Pics;
+import org.kireibpm.studio.pics.Pics;
 import org.eclipse.core.databinding.observable.value.IObservableValue;
 import org.eclipse.core.databinding.observable.value.WritableValue;
 import org.eclipse.jface.viewers.Viewer;
