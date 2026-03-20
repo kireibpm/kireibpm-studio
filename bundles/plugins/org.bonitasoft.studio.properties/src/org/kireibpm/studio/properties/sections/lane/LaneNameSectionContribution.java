@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.ui.properties.ExtensibleGridPropertySection;
 import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionContribution;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.Lane;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.properties.sections.general.ProcessElementNameContribution;
 import org.eclipse.core.databinding.observable.ChangeEvent;
 import org.eclipse.core.databinding.observable.IChangeListener;

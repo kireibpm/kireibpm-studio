@@ -17,8 +17,8 @@ package org.kireibpm.studio.validation.ui.view;
 import java.util.stream.Stream;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.kireibpm.studio.validation.ModelFileCompatibilityValidator;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.CoreException;

@@ -18,7 +18,7 @@ import java.util.Arrays;
 import java.util.Map;
 
 import org.kireibpm.studio.common.ui.jface.TableColumnSorter;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
 import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.pics.PicsConstants;
 import org.kireibpm.studio.ui.viewer.LabelProviderBuilder;

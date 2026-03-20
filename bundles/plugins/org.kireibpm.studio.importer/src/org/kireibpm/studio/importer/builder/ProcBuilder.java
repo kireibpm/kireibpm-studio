@@ -88,9 +88,9 @@ import org.bonitasoft.bpm.model.process.ThrowMessageEvent;
 import org.bonitasoft.bpm.model.process.XMLData;
 import org.bonitasoft.bpm.model.process.decision.DecisionFactory;
 import org.bonitasoft.bpm.model.process.decision.DecisionTable;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.commands.operations.OperationHistoryFactory;
 import org.eclipse.core.resources.IFile;
@@ -1179,7 +1179,7 @@ public class ProcBuilder implements IProcBuilder {
 
         for (final Resource resource : diagramResources.values()) {
             try {
-                resource.save(org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil.getSaveOptions());
+                resource.save(org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorUtil.getSaveOptions());
             } catch (final IOException e) {
                 ProcessDiagramEditorPlugin.getInstance().logError("Unable to store model and diagram resources", e); //$NON-NLS-1$
             }

@@ -39,7 +39,7 @@ import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizePoolSelectionEd
 import org.kireibpm.studio.engine.command.RunProcessCommand;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.kireibpm.studio.swtbot.framework.conditions.BonitaBPMConditions;
 import org.kireibpm.studio.swtbot.framework.conditions.ShellIsActiveWithThreadSTacksOnFailure;
 import org.kireibpm.studio.swtbot.framework.expression.BotExpressionEditorDialog;

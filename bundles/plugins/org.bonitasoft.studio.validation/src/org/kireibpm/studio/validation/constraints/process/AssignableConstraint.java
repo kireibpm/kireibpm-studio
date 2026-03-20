@@ -20,7 +20,7 @@ import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
 import org.bonitasoft.bpm.model.process.Task;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.kireibpm.studio.validation.constraints.AbstractLiveValidationMarkerConstraint;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.emf.ecore.EObject;

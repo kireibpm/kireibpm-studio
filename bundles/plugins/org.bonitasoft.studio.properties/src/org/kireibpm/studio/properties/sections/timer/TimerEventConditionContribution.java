@@ -22,7 +22,7 @@ import org.kireibpm.studio.common.ui.properties.IExtensibleGridPropertySectionCo
 import org.kireibpm.studio.common.ui.widgets.GTKStyleHandler;
 import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.AbstractTimerEvent;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.properties.i18n.Messages;
 import org.kireibpm.studio.properties.sections.timer.wizard.EditTimerConditionWizard;
 import org.eclipse.emf.ecore.EObject;

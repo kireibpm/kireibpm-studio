@@ -21,8 +21,8 @@ import org.eclipse.ui.IEditorReference;
 
 public class DefaultTabbedPropertyProvider implements ITabbedPropertySelectionProvider {
 
-    private static final String PROCESS_EDITOR_EX_ID = "org.bonitasoft.studio.model.process.diagram.custom.ex.part.ProcessDiagramEditorExID";
-	private static final String PROCESS_EDITOR_ID = "org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID";
+    private static final String PROCESS_EDITOR_EX_ID = "org.kireibpm.studio.model.process.diagram.custom.ex.part.ProcessDiagramEditorExID";
+	private static final String PROCESS_EDITOR_ID = "org.kireibpm.studio.model.process.diagram.part.CustomProcessDiagramEditorID";
 	private final String viewId;
     private String tabId;
     private GeneralTabResolver resolver;

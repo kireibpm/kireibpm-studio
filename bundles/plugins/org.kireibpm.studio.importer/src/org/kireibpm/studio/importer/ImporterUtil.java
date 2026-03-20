@@ -19,16 +19,16 @@
 package org.kireibpm.studio.importer;
 
 import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.Activity2EditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivity2EditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivityEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.Task2EditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.TaskEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.Activity2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.ActivityEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.CallActivity2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.CallActivityEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.LaneEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.Task2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.TaskEditPart;
 import org.eclipse.gef.EditPart;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.DiagramEditPart;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;

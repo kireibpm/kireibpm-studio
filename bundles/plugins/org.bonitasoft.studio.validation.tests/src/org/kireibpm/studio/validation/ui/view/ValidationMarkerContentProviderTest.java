@@ -18,8 +18,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.kireibpm.studio.validation.ModelFileCompatibilityValidator;
 import org.eclipse.core.resources.IMarker;
 import org.eclipse.core.resources.IResource;

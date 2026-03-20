@@ -17,7 +17,7 @@ import org.kireibpm.studio.diagram.custom.editPolicies.UpdateSizeLaneSelectionEd
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolNameEditPart;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.bonitasoft.bpm.model.process.impl.LaneImpl;
 import org.bonitasoft.bpm.model.process.impl.PoolImpl;
 import org.kireibpm.studio.swtbot.framework.BotQAConstants;

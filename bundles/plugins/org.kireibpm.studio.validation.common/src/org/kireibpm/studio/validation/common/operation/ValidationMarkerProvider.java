@@ -27,9 +27,9 @@ import java.util.stream.Stream;
 import org.kireibpm.studio.common.Triple;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IMarker;
 import org.eclipse.core.resources.IResource;
@@ -139,7 +139,7 @@ public class ValidationMarkerProvider {
             return;
         }
 
-        final IMarker marker = org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider
+        final IMarker marker = org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider
                 .addMarker(target, elementId, location,
                         message, statusSeverity);
         addConstraintId(constraintId, marker);

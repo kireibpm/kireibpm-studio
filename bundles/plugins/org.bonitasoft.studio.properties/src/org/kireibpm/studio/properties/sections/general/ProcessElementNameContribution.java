@@ -41,7 +41,7 @@ import org.kireibpm.studio.common.ui.properties.AbstractNamePropertySectionContr
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart;
 import org.kireibpm.studio.diagram.custom.refactoring.ProcessNamingTools;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.LaneEditPart;
 import org.kireibpm.studio.properties.i18n.Messages;
 import org.kireibpm.studio.properties.operation.RenameDiagramOperation;
 import org.eclipse.core.commands.ExecutionEvent;

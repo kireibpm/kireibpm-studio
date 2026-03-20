@@ -29,7 +29,7 @@ import org.bonitasoft.bpm.model.process.ProcessFactory;
 import org.bonitasoft.bpm.model.process.SequenceFlow;
 import org.bonitasoft.bpm.model.process.StartEvent;
 import org.bonitasoft.bpm.model.process.Task;
-import org.bonitasoft.studio.model.process.diagram.providers.ElementInitializers;
+import org.kireibpm.studio.model.process.diagram.providers.ElementInitializers;
 import org.eclipse.emf.ecore.EObject;
 import org.junit.Before;
 import org.junit.Test;

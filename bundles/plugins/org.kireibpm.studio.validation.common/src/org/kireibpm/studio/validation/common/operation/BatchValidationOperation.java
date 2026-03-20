@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.validation.common.operation;
 
-import static org.bonitasoft.studio.model.process.diagram.providers.ProcessValidationProvider.runWithConstraints;
+import static org.kireibpm.studio.model.process.diagram.providers.ProcessValidationProvider.runWithConstraints;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
@@ -26,7 +26,7 @@ import java.util.concurrent.atomic.AtomicReference;
 
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.bonitasoft.bpm.model.process.MainProcess;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider;
 import org.kireibpm.studio.validation.common.ValidationCommonPlugin;
 import org.kireibpm.studio.validation.common.i18n.Messages;
 import org.eclipse.core.resources.IFile;
