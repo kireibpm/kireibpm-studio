@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: SqlBuilder Plugin Ex
-Bundle-SymbolicName: org.bonitasoft.studio.sqlbuilder.ex;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.sqlbuilder.ex;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.sqlbuilder.ex.SQLBuilderExPlugin
 Bundle-Vendor: BonitaSoft S.A.
@@ -47,4 +47,4 @@ Export-Package: org.kireibpm.studio.sqlbuilder.ex,org.kireibpm.studio.sq
  lbuilder.ex.action,org.kireibpm.studio.sqlbuilder.ex.builder,
  org.kireibpm.studio.sqlbuilder.ex.builder.viewer.provider,org.kireibp
  m.studio.sqlbuilder.ex.util,org.kireibpm.studio.sqlbuilder.ex.wizard
-Automatic-Module-Name: org.bonitasoft.studio.sqlbuilder.ex
+Automatic-Module-Name: org.kireibpm.studio.sqlbuilder.ex

@@ -26,7 +26,7 @@ import org.osgi.framework.BundleContext;
 public class SQLBuilderExPlugin extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.sqlbuilder.ex"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "org.kireibpm.studio.sqlbuilder.ex"; //$NON-NLS-1$
 
 	// The shared instance
 	private static SQLBuilderExPlugin plugin;

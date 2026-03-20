@@ -77,7 +77,7 @@
         <module>org.kireibpm.studio.sap.dependency</module>
         <module>org.kireibpm.studio.sap.mock</module>
         <module>org.kireibpm.studio.scripting</module>
-        <module>org.bonitasoft.studio.sqlbuilder.ex</module>
+        <module>org.kireibpm.studio.sqlbuilder.ex</module>
         <module>org.kireibpm.studio.team.git</module>
         <module>org.kireibpm.studio.ui</module>
         <module>org.bonitasoft.studio.validation</module>
