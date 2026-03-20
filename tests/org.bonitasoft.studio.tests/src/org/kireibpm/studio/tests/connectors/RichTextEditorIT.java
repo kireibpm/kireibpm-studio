@@ -18,10 +18,10 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
-import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
-import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;
-import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.connectors.BotAddConnectorDialog;
+import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
+import org.kireibpm.studio.swtbot.framework.conditions.AssertionCondition;
+import org.kireibpm.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
+import org.kireibpm.studio.swtbot.framework.diagram.general.connectors.BotAddConnectorDialog;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.browser.Browser;
 import org.eclipse.swt.graphics.Point;

@@ -21,11 +21,11 @@ import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRep
 import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.engine.BOSEngineManager;
-import org.bonitasoft.studio.swtbot.framework.ConditionBuilder;
-import org.bonitasoft.studio.swtbot.framework.bdm.BotBdmEditor;
-import org.bonitasoft.studio.swtbot.framework.projectExplorer.BDMProjectExplorerBot;
-import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.ConditionBuilder;
+import org.kireibpm.studio.swtbot.framework.bdm.BotBdmEditor;
+import org.kireibpm.studio.swtbot.framework.projectExplorer.BDMProjectExplorerBot;
+import org.kireibpm.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.junit.SWTBotJunit4ClassRunner;
 import org.eclipse.swtbot.swt.finder.waits.ICondition;

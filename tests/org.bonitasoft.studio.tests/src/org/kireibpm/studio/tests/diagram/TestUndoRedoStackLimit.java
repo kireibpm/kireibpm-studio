@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.tests.diagram;
 
-import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
+import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
 import org.eclipse.core.commands.operations.IOperationHistory;
 import org.eclipse.core.commands.operations.IUndoContext;
 import org.eclipse.swtbot.eclipse.finder.widgets.SWTBotEditor;

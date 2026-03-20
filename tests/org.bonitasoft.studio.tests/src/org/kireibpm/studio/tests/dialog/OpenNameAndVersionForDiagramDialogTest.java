@@ -27,7 +27,7 @@ import org.kireibpm.studio.common.diagram.dialog.OpenNameAndVersionForDiagramDia
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swt.widgets.Display;
 import org.eclipse.swt.widgets.Shell;

@@ -21,7 +21,7 @@ import org.bonitasoft.bpm.model.process.BoundarySignalEvent;
 import org.bonitasoft.bpm.model.process.BoundaryTimerEvent;
 import org.bonitasoft.bpm.model.process.IntermediateErrorCatchEvent;
 import org.kireibpm.studio.common.Messages;
-import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
+import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
 import org.eclipse.draw2d.geometry.Point;
 import org.eclipse.gef.EditPart;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;

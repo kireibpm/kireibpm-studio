@@ -21,10 +21,10 @@ import java.io.IOException;
 
 import org.kireibpm.studio.decision.i18n.Messages;
 import org.kireibpm.studio.expression.editor.viewer.ExpressionViewer;
-import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
-import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
-import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
+import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
+import org.kireibpm.studio.swtbot.framework.conditions.AssertionCondition;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.finder.widgets.SWTBotEditor;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

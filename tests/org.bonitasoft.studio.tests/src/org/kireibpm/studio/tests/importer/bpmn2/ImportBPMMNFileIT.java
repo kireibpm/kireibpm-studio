@@ -21,8 +21,8 @@ import java.io.IOException;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;
 import org.eclipse.swtbot.eclipse.finder.widgets.SWTBotEditor;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

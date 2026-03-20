@@ -5,9 +5,9 @@ import static org.junit.Assert.assertEquals;
 
 import org.bonitasoft.bpm.model.process.Pool;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
-import org.bonitasoft.studio.swtbot.framework.projectExplorer.EnvironmentsProjectExplorerBot;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
+import org.kireibpm.studio.swtbot.framework.projectExplorer.EnvironmentsProjectExplorerBot;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.kireibpm.studio.tests.util.ProjectUtil;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.jface.dialogs.IDialogConstants;

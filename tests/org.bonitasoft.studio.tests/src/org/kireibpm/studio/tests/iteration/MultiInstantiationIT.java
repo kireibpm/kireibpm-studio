@@ -30,23 +30,23 @@ import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.properties.i18n.Messages;
-import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
-import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
-import org.bonitasoft.studio.swtbot.framework.composite.BotOperationComposite;
-import org.bonitasoft.studio.swtbot.framework.conditions.AssertionCondition;
-import org.bonitasoft.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.actors.BotActorDefinitionPropertySection;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.data.BotAddDataWizardPage;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.iteration.BotDataBasedStackPanel;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.iteration.BotMultiInstanceTypeStackPanel;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.iteration.BotNumberBasedStackPanel;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.iteration.BotReccurencePropertySection;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.iteration.BotStandardLoopTypeStackPanel;
-import org.bonitasoft.studio.swtbot.framework.diagram.general.operations.BotOperationsPropertySection;
-import org.bonitasoft.studio.swtbot.framework.draw.BotGefProcessDiagramEditor;
-import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;
-import org.bonitasoft.studio.swtbot.framework.expression.BotScriptExpressionEditor;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
+import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
+import org.kireibpm.studio.swtbot.framework.composite.BotOperationComposite;
+import org.kireibpm.studio.swtbot.framework.conditions.AssertionCondition;
+import org.kireibpm.studio.swtbot.framework.diagram.BotProcessDiagramPerspective;
+import org.kireibpm.studio.swtbot.framework.diagram.general.actors.BotActorDefinitionPropertySection;
+import org.kireibpm.studio.swtbot.framework.diagram.general.data.BotAddDataWizardPage;
+import org.kireibpm.studio.swtbot.framework.diagram.general.iteration.BotDataBasedStackPanel;
+import org.kireibpm.studio.swtbot.framework.diagram.general.iteration.BotMultiInstanceTypeStackPanel;
+import org.kireibpm.studio.swtbot.framework.diagram.general.iteration.BotNumberBasedStackPanel;
+import org.kireibpm.studio.swtbot.framework.diagram.general.iteration.BotReccurencePropertySection;
+import org.kireibpm.studio.swtbot.framework.diagram.general.iteration.BotStandardLoopTypeStackPanel;
+import org.kireibpm.studio.swtbot.framework.diagram.general.operations.BotOperationsPropertySection;
+import org.kireibpm.studio.swtbot.framework.draw.BotGefProcessDiagramEditor;
+import org.kireibpm.studio.swtbot.framework.expression.BotExpressionEditorDialog;
+import org.kireibpm.studio.swtbot.framework.expression.BotScriptExpressionEditor;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.core.runtime.IStatus;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.junit.SWTBotJunit4ClassRunner;
@@ -357,7 +357,7 @@ public class MultiInstantiationIT implements SWTBotConstants {
 
         // remove vip collection and vipName Text
         drawDiagram.selectElement(proc.getName());
-        org.bonitasoft.studio.swtbot.framework.diagram.general.data.BotDataPropertySection selectDataTab = botProcessDiagramPerspective
+        org.kireibpm.studio.swtbot.framework.diagram.general.data.BotDataPropertySection selectDataTab = botProcessDiagramPerspective
                 .getDiagramPropertiesPart().selectDataTab().selectPoolDataTab();
         botProcessDiagramPerspective.getDiagramPropertiesPart().selectDataTab().selectPoolDataTab().processDataList()
                 .select("vip -- java.util.List -- Default value: vipScript");

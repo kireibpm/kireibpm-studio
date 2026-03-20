@@ -24,11 +24,11 @@ import java.util.Date;
 
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.kireibpm.studio.properties.i18n.Messages;
-import org.bonitasoft.studio.swtbot.framework.SWTBotTestUtil;
-import org.bonitasoft.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
-import org.bonitasoft.studio.swtbot.framework.expression.BotExpressionEditorDialog;
-import org.bonitasoft.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
-import org.bonitasoft.studio.swtbot.framework.rule.SWTGefBotRule;
+import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
+import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
+import org.kireibpm.studio.swtbot.framework.expression.BotExpressionEditorDialog;
+import org.kireibpm.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
+import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.kireibpm.studio.tests.util.ProjectUtil;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.draw2d.geometry.Point;
