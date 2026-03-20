@@ -29,7 +29,7 @@
         <module>org.kireibpm.engine.bonita-common</module>
         <module>org.bonitasoft.studio-models</module>
         <module>org.kireibpm.studio.application</module>
-        <module>org.bonitasoft.studio.runtime-bundle</module>
+        <module>org.kireibpm.studio.runtime-bundle</module>
         <module>org.kireibpm.studio.tests-utils</module>
         <module>org.bonitasoft.studio.diagram</module>
         <module>org.bonitasoft.studio.businessobject</module>
