@@ -87,7 +87,7 @@ class BonitaStudioApplicationMigrationTest {
     @Test
     void should_try_and_migrate() throws Exception {
         /*
-         * We do require org.bonitasoft.studio as plugin dependency for this test.
+         * We do require org.kireibpm.studio as plugin dependency for this test.
          * Or Studio version won't be resolved.
          * Note that although it is mostly representative, workspace_7_14_0.zip is not a vanilla 7.14.0 workspace.
          * To reduce the size, the following folders have been removed:
