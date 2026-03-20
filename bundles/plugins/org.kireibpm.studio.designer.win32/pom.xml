@@ -10,7 +10,7 @@
 		<version>10.1.0</version>
 	</parent>
 	<groupId>org.kireibpm.studio.bundles.plugins</groupId>
-	<artifactId>org.bonitasoft.studio.designer.win32</artifactId>
+	<artifactId>org.kireibpm.studio.designer.win32</artifactId>
 	<packaging>eclipse-plugin</packaging>
 
 	<properties>

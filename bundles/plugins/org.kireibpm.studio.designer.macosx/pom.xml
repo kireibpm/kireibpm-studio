@@ -10,7 +10,7 @@
 		<version>10.1.0</version>
 	</parent>
 	<groupId>org.kireibpm.studio.bundles.plugins</groupId>
-	<artifactId>org.bonitasoft.studio.designer.linux</artifactId>
+	<artifactId>org.kireibpm.studio.designer.macosx</artifactId>
 	<packaging>eclipse-plugin</packaging>
 
 	<properties>
@@ -25,7 +25,7 @@
 				<configuration>
 					<environments>
 						<environment>
-							<os>linux</os>
+							<os>macosx</os>
 							<arch>x86_64</arch>
 						</environment>
 					</environments>
@@ -46,7 +46,7 @@
 									<groupId>org.bonitasoft.web</groupId>
 									<artifactId>bonita-data-repository</artifactId>
 									<version>${business.data.repository.version}</version>
-									<classifier>linux-x64</classifier>
+									<classifier>macos-x64</classifier>
 									<type>zip</type>
 									<overWrite>true</overWrite>
 									<destFileName>bonita-data-repository.zip</destFileName>

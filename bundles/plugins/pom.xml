@@ -50,10 +50,10 @@
         <module>org.kireibpm.studio.decision.table</module>
         <module>org.kireibpm.studio.dependencies</module>
         <module>org.bonitasoft.studio.designer</module>
-        <module>org.bonitasoft.studio.designer.linux</module>
-        <module>org.bonitasoft.studio.designer.macosx</module>
+        <module>org.kireibpm.studio.designer.linux</module>
+        <module>org.kireibpm.studio.designer.macosx</module>
         <module>org.bonitasoft.studio.designer.war</module>
-        <module>org.bonitasoft.studio.designer.win32</module>
+        <module>org.kireibpm.studio.designer.win32</module>
         <module>org.kireibpm.studio.diagram.custom</module>
         <module>org.kireibpm.studio.document</module>
         <module>org.bonitasoft.studio.engine</module>
@@ -70,7 +70,7 @@
         <module>org.bonitasoft.studio.refactoring</module>
         <module>org.kireibpm.studio.parameters</module>
         <module>org.bonitasoft.studio.pics</module>
-        <module>org.bonitasoft.studio.pics.bonitasoft</module>
+        <module>org.kireibpm.studio.pics.bonitasoft</module>
         <module>org.kireibpm.studio.preferences</module>
         <module>org.bonitasoft.studio.properties</module>
         <module>org.bonitasoft.studio.rest.api.extension</module>
