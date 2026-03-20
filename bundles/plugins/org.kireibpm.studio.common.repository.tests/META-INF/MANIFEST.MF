@@ -7,7 +7,7 @@ Bundle-Vendor: Bonitasoft S.A.
 Fragment-Host: org.kireibpm.studio.common.repository;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.common.repository.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
-Require-Bundle: org.bonitasoft.studio.tests-utils,
+Require-Bundle: org.kireibpm.studio.tests-utils,
  assertj-core,
  org.mockito.mockito-core,
  net.bytebuddy.byte-buddy,

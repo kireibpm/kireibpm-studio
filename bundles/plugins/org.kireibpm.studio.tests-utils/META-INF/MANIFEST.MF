@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Process Model Assertions
-Bundle-SymbolicName: org.bonitasoft.studio.tests-utils
+Bundle-SymbolicName: org.kireibpm.studio.tests-utils
 Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-RequiredExecutionEnvironment: JavaSE-17

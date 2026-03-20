@@ -10,7 +10,7 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: assertj-core,
  org.mockito.mockito-core,
  org.mockito.junit-jupiter,
- org.bonitasoft.studio.tests-utils,
+ org.kireibpm.studio.tests-utils,
  org.objenesis,
  net.bytebuddy.byte-buddy,
  org.kireibpm.studio,
