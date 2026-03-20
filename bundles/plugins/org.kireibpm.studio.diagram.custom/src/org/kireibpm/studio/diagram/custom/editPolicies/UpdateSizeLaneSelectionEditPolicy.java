@@ -26,7 +26,7 @@ import org.kireibpm.studio.diagram.custom.commands.UpdatePoolSizeCommand;
 import org.kireibpm.studio.diagram.custom.parts.CustomLaneEditPart;
 import org.kireibpm.studio.diagram.custom.parts.CustomMainProcessEditPart;
 import org.bonitasoft.bpm.model.process.Lane;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.core.commands.ExecutionException;

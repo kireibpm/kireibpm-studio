@@ -25,7 +25,7 @@ import org.kireibpm.studio.diagram.custom.editPolicies.CustomMainProcessItemSema
 import org.kireibpm.studio.diagram.custom.editPolicies.CustomSnapFeedbackPolicy;
 import org.kireibpm.studio.diagram.custom.layout.CustomGravityConstrainedFlowLayout;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.MarginBorder;
 import org.eclipse.gef.EditPolicy;
@@ -57,7 +57,7 @@ public class CustomMainProcessEditPart extends MainProcessEditPart {
 	}
 	
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart#createDefaultEditPolicies()
+	 * @see org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart#createDefaultEditPolicies()
 	 */
 	@Override
 	protected void createDefaultEditPolicies() {

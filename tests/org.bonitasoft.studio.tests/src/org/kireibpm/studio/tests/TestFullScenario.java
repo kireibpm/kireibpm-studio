@@ -40,7 +40,7 @@ import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.engine.command.RunProcessCommand;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.commands.Command;
 import org.eclipse.core.commands.ExecutionEvent;

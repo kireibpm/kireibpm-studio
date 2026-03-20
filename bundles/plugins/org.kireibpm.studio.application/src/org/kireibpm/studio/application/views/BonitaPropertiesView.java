@@ -16,7 +16,7 @@ package org.kireibpm.studio.application.views;
 
 import org.kireibpm.studio.common.ui.perspectives.BonitaPerspectivesUtils;
 import org.kireibpm.studio.common.ui.views.BonitaPropertiesBrowserPage;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.eclipse.core.runtime.Adapters;
 import org.eclipse.ui.ISaveablePart;
 import org.eclipse.ui.IWorkbenchPart;

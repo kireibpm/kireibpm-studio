@@ -21,7 +21,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.kireibpm.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.emf.ecore.EClass;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.GraphicalEditPart;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.ShapeCompartmentEditPart;

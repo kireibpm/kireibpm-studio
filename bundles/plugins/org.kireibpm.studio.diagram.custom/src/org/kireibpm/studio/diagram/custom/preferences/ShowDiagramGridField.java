@@ -24,7 +24,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
 import org.kireibpm.studio.preferences.extension.IPreferenceFieldEditorContribution;
 import org.eclipse.gmf.runtime.diagram.ui.l10n.DiagramUIMessages;
 import org.eclipse.gmf.runtime.diagram.ui.preferences.IPreferenceConstants;

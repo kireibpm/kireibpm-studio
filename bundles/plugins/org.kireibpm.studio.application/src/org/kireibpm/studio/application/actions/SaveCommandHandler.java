@@ -29,7 +29,7 @@ import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.runtime.IProgressMonitor;
 import org.eclipse.emf.common.util.URI;

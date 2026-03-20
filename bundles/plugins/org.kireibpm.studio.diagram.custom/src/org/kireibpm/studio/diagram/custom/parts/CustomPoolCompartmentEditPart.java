@@ -26,7 +26,7 @@ import org.kireibpm.studio.diagram.custom.figures.CustomShapeCompartmentFigure;
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.LayoutAnimator;
 import org.eclipse.gef.DragTracker;

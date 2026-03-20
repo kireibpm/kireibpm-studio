@@ -43,7 +43,7 @@ import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.engine.BOSWebServerManager;
 import org.kireibpm.studio.engine.EnginePlugin;
 import org.kireibpm.studio.engine.preferences.EnginePreferenceConstants;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
 import org.kireibpm.studio.preferences.BonitaPreferenceConstants;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.preferences.BonitaThemeConstants;

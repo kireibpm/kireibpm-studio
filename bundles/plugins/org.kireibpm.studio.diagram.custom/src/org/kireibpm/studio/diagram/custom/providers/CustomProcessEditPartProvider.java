@@ -19,7 +19,7 @@
 package org.kireibpm.studio.diagram.custom.providers;
 
 
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessEditPartProvider;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessEditPartProvider;
 
 /**
  * @author Romain Bioteau

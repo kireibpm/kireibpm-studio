@@ -4,7 +4,7 @@ package org.kireibpm.studio.application.views;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.emf.workspace.util.WorkspaceSynchronizer;
 import org.eclipse.gmf.runtime.diagram.ui.parts.DiagramEditor;

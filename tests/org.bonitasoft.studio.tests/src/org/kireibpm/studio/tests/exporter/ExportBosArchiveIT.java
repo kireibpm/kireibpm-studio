@@ -14,7 +14,7 @@ import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.designer.core.PageDesignerURLFactory;
 import org.kireibpm.studio.designer.core.operation.CreateFormOperation;
 import org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.kireibpm.studio.preferences.BonitaStudioPreferencesPlugin;
 import org.kireibpm.studio.exporter.Messages;
 import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;

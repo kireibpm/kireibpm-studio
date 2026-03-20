@@ -18,7 +18,7 @@
 package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateCatchTimerEvent2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateCatchTimerEvent2EditPart;
 import org.eclipse.draw2d.geometry.PointList;
 import org.eclipse.draw2d.geometry.Rectangle;
 import org.eclipse.gmf.runtime.gef.ui.figures.DefaultSizeNodeFigure;

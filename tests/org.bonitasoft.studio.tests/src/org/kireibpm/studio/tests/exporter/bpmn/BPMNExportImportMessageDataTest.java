@@ -44,7 +44,7 @@ import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.connectors.repository.ConnectorDefRepositoryStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.kireibpm.studio.tests.util.ProjectUtil;

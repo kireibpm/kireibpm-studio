@@ -30,7 +30,7 @@ import org.bonitasoft.bpm.model.process.Message;
 import org.bonitasoft.bpm.model.process.MessageFlow;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;
 import org.eclipse.core.commands.ExecutionException;

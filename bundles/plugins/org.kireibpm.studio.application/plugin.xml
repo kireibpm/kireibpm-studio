@@ -943,7 +943,7 @@
             <with
                   variable="activeEditor">
                <instanceof
-                     value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                     value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                </instanceof>
             </with>
          </or>
@@ -1060,7 +1060,7 @@
          <with
                variable="activeEditor">
             <instanceof
-                  value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                  value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
             </instanceof>
          </with>
       </definition>

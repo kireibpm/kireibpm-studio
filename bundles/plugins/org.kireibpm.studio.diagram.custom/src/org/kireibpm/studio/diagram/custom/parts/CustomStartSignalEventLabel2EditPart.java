@@ -9,7 +9,7 @@
 package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.StartSignalEventLabel2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.StartSignalEventLabel2EditPart;
 import org.eclipse.gmf.runtime.notation.View;
 import org.eclipse.jface.preference.IPreferenceStore;
 import org.eclipse.swt.graphics.Color;

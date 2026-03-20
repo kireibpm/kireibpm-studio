@@ -20,8 +20,8 @@ package org.kireibpm.studio.diagram.custom;
 
 import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.TextAnnotation;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessVisualIDRegistry;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.part.ProcessVisualIDRegistry;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart;
 import org.eclipse.gmf.runtime.emf.type.core.IElementType;

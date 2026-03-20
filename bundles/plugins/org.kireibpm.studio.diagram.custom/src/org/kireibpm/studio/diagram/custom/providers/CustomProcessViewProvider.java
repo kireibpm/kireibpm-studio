@@ -17,12 +17,12 @@ package org.kireibpm.studio.diagram.custom.providers;
 import java.util.ArrayList;
 
 import org.kireibpm.studio.diagram.custom.parts.CustomPoolEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MessageFlowEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MessageFlowLabelEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessVisualIDRegistry;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessViewProvider;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MessageFlowEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MessageFlowLabelEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.SequenceFlowEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;
+import org.kireibpm.studio.model.process.diagram.part.ProcessVisualIDRegistry;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessViewProvider;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.gmf.runtime.diagram.core.preferences.PreferencesHint;
 import org.eclipse.gmf.runtime.diagram.core.util.ViewUtil;

@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.diagram.custom.parts;
 
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramActionBarContributor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramActionBarContributor;
 
 public class CustomProcessDiagramActionBarContributor extends ProcessDiagramActionBarContributor {
 

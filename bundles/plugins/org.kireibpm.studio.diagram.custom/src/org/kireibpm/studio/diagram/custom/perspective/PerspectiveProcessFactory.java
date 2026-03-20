@@ -17,7 +17,7 @@ package org.kireibpm.studio.diagram.custom.perspective;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.ui.perspectives.AbstractPerspectiveFactory;
 import org.kireibpm.studio.common.ui.perspectives.BonitaPerspectivesUtils;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.eclipse.ui.IEditorPart;
 import org.eclipse.ui.IFolderLayout;
 import org.eclipse.ui.IPageLayout;

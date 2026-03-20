@@ -15,7 +15,7 @@
 package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart;
 import org.kireibpm.studio.preferences.PreferenceUtil;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.Graphics;
@@ -74,7 +74,7 @@ public class CustomTextAnnotation2EditPart extends TextAnnotation2EditPart {
     /**
      * Use a CustomFigureDescriptor in order to have gradient.
      * 
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart#createNodeShape()
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.TextAnnotation2EditPart#createNodeShape()
      */
     @Override
     protected IFigure createNodeShape() {

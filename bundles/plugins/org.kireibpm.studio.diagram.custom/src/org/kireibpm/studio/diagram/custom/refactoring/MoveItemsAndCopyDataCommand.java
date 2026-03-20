@@ -40,7 +40,7 @@ import org.bonitasoft.bpm.model.process.InputMappingAssignationType;
 import org.bonitasoft.bpm.model.process.OutputMapping;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessFactory;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.commands.operations.IUndoableOperation;
 import org.eclipse.core.runtime.IAdaptable;

@@ -26,7 +26,7 @@ import org.kireibpm.studio.common.gmf.tools.GMFTools.ElementTypeResolver;
 import org.kireibpm.studio.diagram.custom.BonitaNodesElementTypeResolver;
 import org.bonitasoft.bpm.model.process.BoundaryTimerEvent;
 import org.bonitasoft.bpm.model.process.NonInterruptingBoundaryTimerEvent;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.MouseListener;
 import org.eclipse.draw2d.geometry.Point;

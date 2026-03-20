@@ -18,7 +18,7 @@ import static org.junit.Assert.assertFalse;
 
 import org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramActionBarContributor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramActionBarContributor;
 import org.kireibpm.studio.tests.util.InitialProjectRule;
 import org.eclipse.jface.action.IContributionItem;
 import org.eclipse.ui.IEditorPart;

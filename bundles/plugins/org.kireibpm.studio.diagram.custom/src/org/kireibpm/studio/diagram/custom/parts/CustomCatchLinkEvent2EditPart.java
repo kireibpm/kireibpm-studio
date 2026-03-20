@@ -24,7 +24,7 @@ import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.bonitasoft.bpm.model.process.CatchLinkEvent;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ThrowLinkEvent;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.CatchLinkEvent2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.CatchLinkEvent2EditPart;
 import org.eclipse.draw2d.geometry.PointList;
 import org.eclipse.draw2d.geometry.Rectangle;
 import org.eclipse.emf.common.notify.Notification;

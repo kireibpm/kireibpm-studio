@@ -16,7 +16,7 @@
 package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MessageFlowLabelEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MessageFlowLabelEditPart;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.Label;
 import org.eclipse.gmf.runtime.diagram.core.preferences.PreferencesHint;

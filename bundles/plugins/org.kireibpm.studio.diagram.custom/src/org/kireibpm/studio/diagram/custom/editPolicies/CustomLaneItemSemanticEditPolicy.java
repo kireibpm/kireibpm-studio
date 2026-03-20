@@ -29,8 +29,8 @@ import org.bonitasoft.bpm.model.process.Element;
 import org.bonitasoft.bpm.model.process.Lane;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.Task;
-import org.bonitasoft.studio.model.process.diagram.edit.policies.LaneItemSemanticEditPolicy;
-import org.bonitasoft.studio.model.process.diagram.part.ValidateAction;
+import org.kireibpm.studio.model.process.diagram.edit.policies.LaneItemSemanticEditPolicy;
+import org.kireibpm.studio.model.process.diagram.part.ValidateAction;
 import org.eclipse.core.commands.ExecutionException;
 import org.eclipse.core.runtime.IAdaptable;
 import org.eclipse.core.runtime.IProgressMonitor;
@@ -65,7 +65,7 @@ public class CustomLaneItemSemanticEditPolicy extends LaneItemSemanticEditPolicy
 
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.model.process.diagram.edit.policies.Lane2ItemSemanticEditPolicy#getDestroyElementCommand(org.eclipse.gmf.runtime.emf.type.core.requests.DestroyElementRequest)
+	 * @see org.kireibpm.studio.model.process.diagram.edit.policies.Lane2ItemSemanticEditPolicy#getDestroyElementCommand(org.eclipse.gmf.runtime.emf.type.core.requests.DestroyElementRequest)
 	 */
 	@Override
 	protected Command getDestroyElementCommand(final DestroyElementRequest req) {

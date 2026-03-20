@@ -27,7 +27,7 @@ import org.kireibpm.studio.common.repository.filestore.FileStoreFinder;
 import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.properties.operation.RenameDiagramOperation;
 import org.eclipse.core.commands.AbstractHandler;
 import org.eclipse.core.commands.ExecutionEvent;

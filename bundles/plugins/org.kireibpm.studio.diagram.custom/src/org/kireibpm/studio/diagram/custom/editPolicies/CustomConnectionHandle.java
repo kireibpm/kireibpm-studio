@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.editPolicies;
 
 import java.util.ArrayList;
 
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.kireibpm.studio.pics.Pics;
 import org.eclipse.draw2d.IFigure;
 import org.eclipse.draw2d.ImageFigure;

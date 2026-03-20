@@ -27,7 +27,7 @@ import org.bonitasoft.bpm.model.process.Message;
 import org.bonitasoft.bpm.model.process.MessageFlow;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.ThrowMessageEvent;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.MessageFlowEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.MessageFlowEditPart;
 import org.eclipse.draw2d.ConnectionAnchor;
 import org.eclipse.emf.common.notify.Notification;
 import org.eclipse.gef.ConnectionEditPart;

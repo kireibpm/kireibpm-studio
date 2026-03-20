@@ -17,9 +17,9 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.policies.ProcessTextSelectionEditPolicy;
+import org.kireibpm.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
+import org.kireibpm.studio.model.process.diagram.edit.parts.SequenceFlowNameEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.policies.ProcessTextSelectionEditPolicy;
 import org.eclipse.gef.EditPolicy;
 import org.eclipse.gef.Request;
 import org.eclipse.gef.tools.DirectEditManager;
@@ -62,7 +62,7 @@ public class CustomSequenceFlowNameEditPart extends SequenceFlowNameEditPart {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
      * DirectEditManager)
      */
     @Override

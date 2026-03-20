@@ -22,7 +22,7 @@ import java.util.List;
 
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
 import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;

@@ -40,7 +40,7 @@ import org.kireibpm.studio.engine.BOSEngineManager;
 import org.kireibpm.studio.engine.command.RunProcessCommand;
 import org.kireibpm.studio.engine.operation.ProcessSelector;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.tests.util.Await;
 import org.kireibpm.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.runtime.FileLocator;

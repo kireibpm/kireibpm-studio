@@ -49,7 +49,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   	     name="%newWizardName"
   	     icon="icons/obj16/ProcessDiagramFile.gif"
   	     category="org.eclipse.ui.Examples"
-  	     class="org.bonitasoft.studio.model.process.diagram.part.ProcessCreationWizard"
+  	     class="org.kireibpm.studio.model.process.diagram.part.ProcessCreationWizard"
   	     id="org.bonitasoft.studio.model.process.diagram.part.ProcessCreationWizardID">
   	  	 <description>%newWizardDesc</description>  
       </wizard>
@@ -63,7 +63,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             objectClass="org.eclipse.core.resources.IFile">
          <action
                label="%initDiagramActionLabel"
-               class="org.bonitasoft.studio.model.process.diagram.part.ProcessInitDiagramFileAction"
+               class="org.kireibpm.studio.model.process.diagram.part.ProcessInitDiagramFileAction"
                menubarPath="additions"
                enablesFor="1"
                id="org.bonitasoft.studio.diagram.InitDiagramAction">
@@ -102,7 +102,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension point="org.eclipse.gmf.runtime.common.ui.services.markerNavigationProviders" id="markers-navigation">
       <?gmfgen generated="true"?>
-      <MarkerNavigationProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider">
+      <MarkerNavigationProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider">
          <MarkerType name="org.bonitasoft.studio.diagram.diagnostic"/>
          <Priority name="Lowest"/>
       </MarkerNavigationProvider>
@@ -117,7 +117,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension id="validationDecoratorProvider" name="ValidationDecorations" point="org.eclipse.gmf.runtime.diagram.ui.decoratorProviders">
       <?gmfgen generated="true"?>
-      <decoratorProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessValidationDecoratorProvider">
+      <decoratorProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessValidationDecoratorProvider">
          <Priority name="Medium"/>
          <object class="org.eclipse.gmf.runtime.diagram.ui.editparts.IPrimaryEditPart(org.eclipse.gmf.runtime.diagram.ui)" id="PRIMARY_VIEW"/>
          <context decoratorTargets="PRIMARY_VIEW"/>
@@ -126,7 +126,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension point="org.eclipse.core.runtime.preferences" id="prefs">
       <?gmfgen generated="true"?>
-      <initializer class="org.bonitasoft.studio.model.process.diagram.preferences.DiagramPreferenceInitializer"/>
+      <initializer class="org.kireibpm.studio.model.process.diagram.preferences.DiagramPreferenceInitializer"/>
    </extension>
 
 
@@ -135,7 +135,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension point="org.eclipse.gmf.runtime.diagram.core.viewProviders" id="view-provider">
       <?gmfgen generated="true"?>
-      <viewProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessViewProvider">
+      <viewProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessViewProvider">
          <Priority name="Lowest"/>
          <context viewClass="org.eclipse.gmf.runtime.notation.Diagram" semanticHints="Process"/>
          <context viewClass="org.eclipse.gmf.runtime.notation.Node" semanticHints="2009,2002,2003,2004,2036,2031,2025,2026,2027,2028,2008,2030,2006,2007,2010,2011,2013,2014,2015,2017,2016,2018,2019,2020,2021,2022,2023,2024,2029,2033,2035,3029,3035,3064,3043,3052,3030,3036,3065,3044,3053,3009,3003,3063,3005,3026,3031,3025,3027,3032,3028,3033,3008,3006,3034,3013,3012,3011,3014,3015,3016,3017,3023,3022,3021,3020,3050,3062,3060,3024,3051,3007,3002,3058,3018,3019"/>
@@ -145,7 +145,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension point="org.eclipse.gmf.runtime.diagram.ui.editpartProviders" id="ep-provider">
       <?gmfgen generated="true"?>
-      <editpartProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessEditPartProvider">
+      <editpartProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessEditPartProvider">
          <Priority name="Lowest"/>
          <object class="org.eclipse.gmf.runtime.notation.Diagram" id="generated-diagram">
             <method name="getType()" value="Process"/>
@@ -168,54 +168,54 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
    <extension point="org.eclipse.gmf.runtime.emf.ui.modelingAssistantProviders" id="modelassist-provider">
       <?gmfgen generated="true"?>
-      <modelingAssistantProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessModelingAssistantProvider">
+      <modelingAssistantProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessModelingAssistantProvider">
          <Priority name="Lowest"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart" id="MainProcess_1000"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ANDGatewayEditPart" id="ANDGateway_2009"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.StartEventEditPart" id="StartEvent_2002"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EndEventEditPart" id="EndEvent_2003"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.TaskEditPart" id="Task_2004"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivityEditPart" id="CallActivity_2036"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEventEditPart" id="SubProcessEvent_2031"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ReceiveTaskEditPart" id="ReceiveTask_2025"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.SendTaskEditPart" id="SendTask_2026"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ServiceTaskEditPart" id="ServiceTask_2027"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ScriptTaskEditPart" id="ScriptTask_2028"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.XORGatewayEditPart" id="XORGateway_2008"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.InclusiveGatewayEditPart" id="InclusiveGateway_2030"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityEditPart" id="Activity_2006"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart" id="Pool_2007"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.StartMessageEventEditPart" id="StartMessageEvent_2010"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EndMessageEventEditPart" id="EndMessageEvent_2011"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateCatchMessageEventEditPart" id="IntermediateCatchMessageEvent_2013"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateThrowMessageEventEditPart" id="IntermediateThrowMessageEvent_2014"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotationEditPart" id="TextAnnotation_2015"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateCatchTimerEventEditPart" id="IntermediateCatchTimerEvent_2017"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.StartTimerEventEditPart" id="StartTimerEvent_2016"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.CatchLinkEventEditPart" id="CatchLinkEvent_2018"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.ThrowLinkEventEditPart" id="ThrowLinkEvent_2019"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateThrowSignalEventEditPart" id="IntermediateThrowSignalEvent_2020"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.IntermediateCatchSignalEventEditPart" id="IntermediateCatchSignalEvent_2021"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.StartSignalEventEditPart" id="StartSignalEvent_2022"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EndSignalEventEditPart" id="EndSignalEvent_2023"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EventEditPart" id="Event_2024"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EndErrorEventEditPart" id="EndErrorEvent_2029"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.StartErrorEventEditPart" id="StartErrorEvent_2033"/>
-         <object class="org.bonitasoft.studio.model.process.diagram.edit.parts.EndTerminatedEventEditPart" id="EndTerminatedEvent_2035"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart" id="MainProcess_1000"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ANDGatewayEditPart" id="ANDGateway_2009"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.StartEventEditPart" id="StartEvent_2002"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EndEventEditPart" id="EndEvent_2003"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.TaskEditPart" id="Task_2004"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.CallActivityEditPart" id="CallActivity_2036"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.SubProcessEventEditPart" id="SubProcessEvent_2031"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ReceiveTaskEditPart" id="ReceiveTask_2025"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.SendTaskEditPart" id="SendTask_2026"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ServiceTaskEditPart" id="ServiceTask_2027"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ScriptTaskEditPart" id="ScriptTask_2028"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.XORGatewayEditPart" id="XORGateway_2008"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.InclusiveGatewayEditPart" id="InclusiveGateway_2030"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ActivityEditPart" id="Activity_2006"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart" id="Pool_2007"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.StartMessageEventEditPart" id="StartMessageEvent_2010"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EndMessageEventEditPart" id="EndMessageEvent_2011"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateCatchMessageEventEditPart" id="IntermediateCatchMessageEvent_2013"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateThrowMessageEventEditPart" id="IntermediateThrowMessageEvent_2014"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.TextAnnotationEditPart" id="TextAnnotation_2015"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateCatchTimerEventEditPart" id="IntermediateCatchTimerEvent_2017"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.StartTimerEventEditPart" id="StartTimerEvent_2016"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.CatchLinkEventEditPart" id="CatchLinkEvent_2018"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.ThrowLinkEventEditPart" id="ThrowLinkEvent_2019"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateThrowSignalEventEditPart" id="IntermediateThrowSignalEvent_2020"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.IntermediateCatchSignalEventEditPart" id="IntermediateCatchSignalEvent_2021"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.StartSignalEventEditPart" id="StartSignalEvent_2022"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EndSignalEventEditPart" id="EndSignalEvent_2023"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EventEditPart" id="Event_2024"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EndErrorEventEditPart" id="EndErrorEvent_2029"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.StartErrorEventEditPart" id="StartErrorEvent_2033"/>
+         <object class="org.kireibpm.studio.model.process.diagram.edit.parts.EndTerminatedEventEditPart" id="EndTerminatedEvent_2035"/>
          <context elements="MainProcess_1000,ANDGateway_2009,StartEvent_2002,EndEvent_2003,Task_2004,CallActivity_2036,SubProcessEvent_2031,ReceiveTask_2025,SendTask_2026,ServiceTask_2027,ScriptTask_2028,XORGateway_2008,InclusiveGateway_2030,Activity_2006,Pool_2007,StartMessageEvent_2010,EndMessageEvent_2011,IntermediateCatchMessageEvent_2013,IntermediateThrowMessageEvent_2014,TextAnnotation_2015,IntermediateCatchTimerEvent_2017,StartTimerEvent_2016,CatchLinkEvent_2018,ThrowLinkEvent_2019,IntermediateThrowSignalEvent_2020,IntermediateCatchSignalEvent_2021,StartSignalEvent_2022,EndSignalEvent_2023,Event_2024,EndErrorEvent_2029,StartErrorEvent_2033,EndTerminatedEvent_2035"/>
       </modelingAssistantProvider>
    </extension>
 
    <extension point="org.eclipse.gmf.runtime.common.ui.services.iconProviders" id="icon-provider">
       <?gmfgen generated="true"?>
-      <IconProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessIconProvider">
+      <IconProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessIconProvider">
          <Priority name="Low"/>
       </IconProvider>
    </extension>
 
    <extension point="org.eclipse.gmf.runtime.common.ui.services.parserProviders" id="parser-provider">
       <?gmfgen generated="true"?>
-      <ParserProvider class="org.bonitasoft.studio.model.process.diagram.providers.ProcessParserProvider">
+      <ParserProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessParserProvider">
          <Priority name="Lowest"/>
       </ParserProvider>
    </extension>
@@ -228,7 +228,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.MainProcess_1000"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="MainProcess"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.MainProcessEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.MainProcessEditHelper">
             <param name="semanticHint" value="1000"/>
          </metamodelType>
       </metamodel>
@@ -238,7 +238,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.ANDGateway_2009"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ANDGateway"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ANDGatewayEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ANDGatewayEditHelper">
             <param name="semanticHint" value="2009"/>
          </metamodelType>
       </metamodel>
@@ -248,7 +248,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.StartEvent_2002"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.StartEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.StartEventEditHelper">
             <param name="semanticHint" value="2002"/>
          </metamodelType>
       </metamodel>
@@ -258,7 +258,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.EndEvent_2003"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EndEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EndEventEditHelper">
             <param name="semanticHint" value="2003"/>
          </metamodelType>
       </metamodel>
@@ -268,7 +268,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.Task_2004"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Task"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.TaskEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.TaskEditHelper">
             <param name="semanticHint" value="2004"/>
          </metamodelType>
       </metamodel>
@@ -278,7 +278,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.CallActivity_2036"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="CallActivity"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.CallActivityEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.CallActivityEditHelper">
             <param name="semanticHint" value="2036"/>
          </metamodelType>
       </metamodel>
@@ -288,7 +288,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.SubProcessEvent_2031"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="SubProcessEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.SubProcessEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.SubProcessEventEditHelper">
             <param name="semanticHint" value="2031"/>
          </metamodelType>
       </metamodel>
@@ -361,7 +361,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.Pool_2007"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Pool"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.PoolEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.PoolEditHelper">
             <param name="semanticHint" value="2007"/>
          </metamodelType>
       </metamodel>
@@ -524,7 +524,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateErrorCatchEvent_3029"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateErrorCatchEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateErrorCatchEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateErrorCatchEventEditHelper">
             <param name="semanticHint" value="3029"/>
          </metamodelType>
       </metamodel>
@@ -534,7 +534,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.BoundaryMessageEvent_3035"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundaryMessageEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.BoundaryMessageEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.BoundaryMessageEventEditHelper">
             <param name="semanticHint" value="3035"/>
          </metamodelType>
       </metamodel>
@@ -544,7 +544,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.NonInterruptingBoundaryTimerEvent_3064"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="NonInterruptingBoundaryTimerEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.NonInterruptingBoundaryTimerEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.NonInterruptingBoundaryTimerEventEditHelper">
             <param name="semanticHint" value="3064"/>
          </metamodelType>
       </metamodel>
@@ -554,7 +554,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.BoundaryTimerEvent_3043"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundaryTimerEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.BoundaryTimerEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.BoundaryTimerEventEditHelper">
             <param name="semanticHint" value="3043"/>
          </metamodelType>
       </metamodel>
@@ -564,7 +564,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.BoundarySignalEvent_3052"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundarySignalEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.BoundarySignalEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.BoundarySignalEventEditHelper">
             <param name="semanticHint" value="3052"/>
          </metamodelType>
       </metamodel>
@@ -655,7 +655,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.ReceiveTask_3026"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ReceiveTask"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ReceiveTaskEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ReceiveTaskEditHelper">
             <param name="semanticHint" value="3026"/>
          </metamodelType>
       </metamodel>
@@ -674,7 +674,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.SendTask_3025"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="SendTask"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.SendTaskEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.SendTaskEditHelper">
             <param name="semanticHint" value="3025"/>
          </metamodelType>
       </metamodel>
@@ -684,7 +684,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.ServiceTask_3027"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ServiceTask"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ServiceTaskEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ServiceTaskEditHelper">
             <param name="semanticHint" value="3027"/>
          </metamodelType>
       </metamodel>
@@ -703,7 +703,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.ScriptTask_3028"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ScriptTask"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ScriptTaskEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ScriptTaskEditHelper">
             <param name="semanticHint" value="3028"/>
          </metamodelType>
       </metamodel>
@@ -722,7 +722,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.XORGateway_3008"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="XORGateway"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.XORGatewayEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.XORGatewayEditHelper">
             <param name="semanticHint" value="3008"/>
          </metamodelType>
       </metamodel>
@@ -732,7 +732,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.Activity_3006"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Activity"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ActivityEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ActivityEditHelper">
             <param name="semanticHint" value="3006"/>
          </metamodelType>
       </metamodel>
@@ -751,7 +751,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateCatchMessageEvent_3013"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchMessageEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateCatchMessageEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateCatchMessageEventEditHelper">
             <param name="semanticHint" value="3013"/>
          </metamodelType>
       </metamodel>
@@ -761,7 +761,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.StartMessageEvent_3012"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartMessageEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.StartMessageEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.StartMessageEventEditHelper">
             <param name="semanticHint" value="3012"/>
          </metamodelType>
       </metamodel>
@@ -771,7 +771,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.EndMessageEvent_3011"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndMessageEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EndMessageEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EndMessageEventEditHelper">
             <param name="semanticHint" value="3011"/>
          </metamodelType>
       </metamodel>
@@ -781,7 +781,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateThrowMessageEvent_3014"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateThrowMessageEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateThrowMessageEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateThrowMessageEventEditHelper">
             <param name="semanticHint" value="3014"/>
          </metamodelType>
       </metamodel>
@@ -791,7 +791,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.TextAnnotation_3015"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="TextAnnotation"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.TextAnnotationEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.TextAnnotationEditHelper">
             <param name="semanticHint" value="3015"/>
          </metamodelType>
       </metamodel>
@@ -801,7 +801,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.StartTimerEvent_3016"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartTimerEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.StartTimerEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.StartTimerEventEditHelper">
             <param name="semanticHint" value="3016"/>
          </metamodelType>
       </metamodel>
@@ -811,7 +811,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateCatchTimerEvent_3017"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchTimerEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateCatchTimerEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateCatchTimerEventEditHelper">
             <param name="semanticHint" value="3017"/>
          </metamodelType>
       </metamodel>
@@ -821,7 +821,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.StartSignalEvent_3023"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartSignalEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.StartSignalEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.StartSignalEventEditHelper">
             <param name="semanticHint" value="3023"/>
          </metamodelType>
       </metamodel>
@@ -831,7 +831,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateThrowSignalEvent_3022"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateThrowSignalEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateThrowSignalEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateThrowSignalEventEditHelper">
             <param name="semanticHint" value="3022"/>
          </metamodelType>
       </metamodel>
@@ -841,7 +841,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.IntermediateCatchSignalEvent_3021"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchSignalEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.IntermediateCatchSignalEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.IntermediateCatchSignalEventEditHelper">
             <param name="semanticHint" value="3021"/>
          </metamodelType>
       </metamodel>
@@ -851,7 +851,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.EndSignalEvent_3020"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndSignalEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EndSignalEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EndSignalEventEditHelper">
             <param name="semanticHint" value="3020"/>
          </metamodelType>
       </metamodel>
@@ -861,7 +861,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.EndErrorEvent_3050"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndErrorEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EndErrorEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EndErrorEventEditHelper">
             <param name="semanticHint" value="3050"/>
          </metamodelType>
       </metamodel>
@@ -871,7 +871,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.EndTerminatedEvent_3062"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndTerminatedEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EndTerminatedEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EndTerminatedEventEditHelper">
             <param name="semanticHint" value="3062"/>
          </metamodelType>
       </metamodel>
@@ -881,7 +881,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.StartErrorEvent_3060"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartErrorEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.StartErrorEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.StartErrorEventEditHelper">
             <param name="semanticHint" value="3060"/>
          </metamodelType>
       </metamodel>
@@ -891,7 +891,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.Event_3024"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Event"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.EventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.EventEditHelper">
             <param name="semanticHint" value="3024"/>
          </metamodelType>
       </metamodel>
@@ -901,7 +901,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.InclusiveGateway_3051"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="InclusiveGateway"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.InclusiveGatewayEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.InclusiveGatewayEditHelper">
             <param name="semanticHint" value="3051"/>
          </metamodelType>
       </metamodel>
@@ -911,7 +911,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.Lane_3007"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Lane"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.LaneEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.LaneEditHelper">
             <param name="semanticHint" value="3007"/>
          </metamodelType>
       </metamodel>
@@ -939,7 +939,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.ThrowLinkEvent_3018"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ThrowLinkEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.ThrowLinkEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.ThrowLinkEventEditHelper">
             <param name="semanticHint" value="3018"/>
          </metamodelType>
       </metamodel>
@@ -949,7 +949,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.CatchLinkEvent_3019"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="CatchLinkEvent"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.CatchLinkEventEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.CatchLinkEventEditHelper">
             <param name="semanticHint" value="3019"/>
          </metamodelType>
       </metamodel>
@@ -959,7 +959,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.SequenceFlow_4001"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="SequenceFlow"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.SequenceFlowEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.SequenceFlowEditHelper">
             <param name="semanticHint" value="4001"/>
          </metamodelType>
       </metamodel>
@@ -969,7 +969,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.MessageFlow_4002"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="MessageFlow"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.MessageFlowEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.MessageFlowEditHelper">
             <param name="semanticHint" value="4002"/>
          </metamodelType>
       </metamodel>
@@ -979,7 +979,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                name="%metatype.name.TextAnnotationAttachment_4003"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="TextAnnotationAttachment"
-               edithelper="org.bonitasoft.studio.model.process.diagram.edit.helpers.TextAnnotationAttachmentEditHelper">
+               edithelper="org.kireibpm.studio.model.process.diagram.edit.helpers.TextAnnotationAttachmentEditHelper">
             <param name="semanticHint" value="4003"/>
          </metamodelType>
       </metamodel>
@@ -1085,7 +1085,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
            type="org.eclipse.emf.common.ui.URIEditorInput"
            namespace="org.bonitasoft.studio.diagram"
            properties="isURIEditorInput"
-           class="org.bonitasoft.studio.model.process.diagram.part.ProcessUriEditorInputTester">
+           class="org.kireibpm.studio.model.process.diagram.part.ProcessUriEditorInputTester">
        </propertyTester>
    </extension>
 
@@ -1110,8 +1110,8 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             id="org.bonitasoft.studio.diagram.resourceContent" 
             name="%navigatorContentName" 
             priority="normal" 
-            contentProvider="org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorContentProvider" 
-            labelProvider="org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorLabelProvider"
+            contentProvider="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorContentProvider" 
+            labelProvider="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorLabelProvider"
             icon="icons/obj16/ProcessDiagramFile.gif"
             activeByDefault="true">
          <triggerPoints>
@@ -1120,34 +1120,34 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     	          <instanceof value="org.eclipse.core.resources.IFile"/>
         	      <test property="org.eclipse.core.resources.extension" value="proc"/>
                </and>
-               <instanceof value="org.bonitasoft.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
+               <instanceof value="org.kireibpm.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
             </or>
          </triggerPoints>
          <possibleChildren>
             <or>
-         	   <instanceof value="org.bonitasoft.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
+         	   <instanceof value="org.kireibpm.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
             </or>
          </possibleChildren>
          <commonSorter 
                id="org.bonitasoft.studio.diagram.navigatorSorter" 
-               class="org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorSorter">
+               class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorSorter">
             <parentExpression>
                <or>
 	              <and>
     	             <instanceof value="org.eclipse.core.resources.IFile"/>
         	         <test property="org.eclipse.core.resources.extension" value="proc"/>
                   </and>
-                  <instanceof value="org.bonitasoft.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
+                  <instanceof value="org.kireibpm.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
                </or>
             </parentExpression>
          </commonSorter>
       </navigatorContent>
       <actionProvider
             id="org.bonitasoft.studio.diagram.navigatorActionProvider"
-            class="org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorActionProvider">
+            class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorActionProvider">
          <enablement>
             <or>
-               <instanceof value="org.bonitasoft.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
+               <instanceof value="org.kireibpm.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
             </or>
          </enablement>
       </actionProvider>
@@ -1157,7 +1157,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       <?gmfgen generated="true"?>
       <linkHelper
             id="org.bonitasoft.studio.diagram.navigatorLinkHelper"
-            class="org.bonitasoft.studio.model.process.diagram.navigator.ProcessNavigatorLinkHelper">
+            class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorLinkHelper">
          <editorInputEnablement>
             <and>
                <instanceof value="org.eclipse.emf.common.ui.URIEditorInput"/>
@@ -1165,7 +1165,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             </and>
          </editorInputEnablement>
          <selectionEnablement>
-            <instanceof value="org.bonitasoft.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
+            <instanceof value="org.kireibpm.studio.model.process.diagram.navigator.ProcessAbstractNavigatorItem"/>
          </selectionEnablement>
       </linkHelper>
    </extension>
@@ -1173,7 +1173,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       <?gmfgen generated="true"?>
       <command
          categoryId="org.eclipse.ui.category.edit"
-         defaultHandler="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramUpdateCommand"
+         defaultHandler="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramUpdateCommand"
          description="%update.diagram.description"
          id="org.bonitasoft.studio.model.process.diagram.updateDiagram"
          name="%update.diagram.name"/>
@@ -1198,9 +1198,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
          <command commandId="org.bonitasoft.studio.diagram.LoadResourceAction">
             <visibleWhen>
                <and>
-                  <with variable="activePartId"><equals value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorID"/></with>
+                  <with variable="activePartId"><equals value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorID"/></with>
                   <with variable="selection"><iterate ifEmpty="false"> 
-                     <instanceof value="org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart"/>
+                     <instanceof value="org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart"/>
                   </iterate></with>
                </and>
             </visibleWhen>
@@ -1214,7 +1214,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       <command id="org.bonitasoft.studio.diagram.LoadResourceAction"
          name="Load Resource"
          categoryId="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorID"
-         defaultHandler="org.bonitasoft.studio.model.process.diagram.part.LoadResourceAction"/>
+         defaultHandler="org.kireibpm.studio.model.process.diagram.part.LoadResourceAction"/>
    </extension>
 
    <extension point="org.eclipse.ui.handlers" id="menu-handlers">

@@ -20,7 +20,7 @@ package org.kireibpm.studio.diagram.custom.decorator.subprocessevent;
 import org.kireibpm.studio.diagram.custom.decorator.AbstractBonitaDecorator;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
 import org.bonitasoft.bpm.model.process.SubProcessEvent;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart;
 import org.eclipse.emf.ecore.EObject;
 import org.eclipse.emf.transaction.TransactionalEditingDomain;
 import org.eclipse.gef.EditPart;

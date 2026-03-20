@@ -17,8 +17,8 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.LaneNameEditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
+import org.kireibpm.studio.model.process.diagram.edit.parts.LaneNameEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
 import org.eclipse.gef.tools.DirectEditManager;
 import org.eclipse.gmf.runtime.notation.View;
 import org.eclipse.jface.preference.IPreferenceStore;
@@ -37,7 +37,7 @@ public class CustomLaneNameEditPart extends LaneNameEditPart {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
      */
     @Override
     protected DirectEditManager getManager() {
@@ -53,7 +53,7 @@ public class CustomLaneNameEditPart extends LaneNameEditPart {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
      * DirectEditManager)
      */
     @Override

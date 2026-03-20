@@ -18,8 +18,8 @@ package org.kireibpm.studio.diagram.custom.parts;
 import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
 import org.kireibpm.studio.common.diagram.tools.FiguresHelper;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.CallActivityName2EditPart;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
+import org.kireibpm.studio.model.process.diagram.edit.parts.CallActivityName2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
 import org.eclipse.draw2d.PositionConstants;
 import org.eclipse.gef.tools.DirectEditManager;
 import org.eclipse.gmf.runtime.diagram.core.preferences.PreferencesHint;
@@ -50,7 +50,7 @@ public class CustomCallActivityName2EditPart extends CallActivityName2EditPart {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
      */
     @Override
     protected DirectEditManager getManager() {
@@ -66,7 +66,7 @@ public class CustomCallActivityName2EditPart extends CallActivityName2EditPart {
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
      * DirectEditManager)
      */
     @Override

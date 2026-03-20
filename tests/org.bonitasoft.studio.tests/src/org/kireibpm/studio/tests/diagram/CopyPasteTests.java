@@ -21,7 +21,7 @@ import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.diagram.custom.editPolicies.NextElementEditPolicy;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
 import org.kireibpm.studio.swtbot.framework.projectExplorer.ProjectExplorerBot;
 import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;

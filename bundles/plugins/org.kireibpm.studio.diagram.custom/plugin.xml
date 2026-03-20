@@ -98,7 +98,7 @@
             contributorId="org.bonitasoft.studio.diagram">
          <propertySection
                tab="property.tab.Process"
-               class="org.bonitasoft.studio.model.process.diagram.sheet.ProcessPropertySection"
+               class="org.kireibpm.studio.model.process.diagram.sheet.ProcessPropertySection"
                id="property.section.Process">
          </propertySection>
       </propertySections>
@@ -121,7 +121,7 @@
                name="Medium">
          </Priority>
          <popupContribution
-               class="org.bonitasoft.studio.model.process.diagram.part.DiagramEditorContextMenuProvider">
+               class="org.kireibpm.studio.model.process.diagram.part.DiagramEditorContextMenuProvider">
             <popupPredefinedItem
                   remove="true"
                   id="formatMenu">
@@ -216,7 +216,7 @@
             </popupPredefinedItem>
          </popupContribution>
          <partContribution
-               class="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+               class="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
             <partPredefinedItem
                   removeFromToolbar="true"
                   removeFromMenubar="true"
@@ -262,7 +262,7 @@
                   <with
                         variable="activeEditor">
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                           value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                      </instanceof>
                   </with>
                </and>
@@ -280,7 +280,7 @@
                   <with
                         variable="activeEditor">
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                           value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                      </instanceof>
                   </with>
                </and>
@@ -298,7 +298,7 @@
                   <with
                         variable="activeEditor">
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                           value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                      </instanceof>
                   </with>
                </and>
@@ -339,7 +339,7 @@
                <with
                      variable="activeEditor">
                   <instanceof
-                        value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                        value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                   </instanceof>
                </with>
             </visibleWhen>
@@ -749,7 +749,7 @@
             <with
                   variable="activeEditor">
                <instanceof
-                     value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                     value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                </instanceof>
             </with>
             <with
@@ -770,7 +770,7 @@
             <with
                   variable="activeEditor">
                <instanceof
-                     value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                     value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                </instanceof>
             </with>
             <with
@@ -783,22 +783,22 @@
                   </instanceof>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.Lane2EditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.Lane2EditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneEditPart">
                      </instanceof>
                   </not>
                   <not>
@@ -808,17 +808,17 @@
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart">
                      </instanceof>
                   </not>
                </iterate>
@@ -831,7 +831,7 @@
             <with
                   variable="activeEditor">
                <instanceof
-                     value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                     value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                </instanceof>
             </with>
             <with
@@ -841,22 +841,22 @@
                      operator="and">
                   <or>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneEditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.SubProcessEvent2EditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
                      </instanceof>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.Lane2EditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.Lane2EditPart">
                      </instanceof>
                      <instanceof
                            value="org.kireibpm.studio.diagram.custom.parts.CustomSubprocessEventCompartmentEditPart">
@@ -872,7 +872,7 @@
             <with
                   variable="activeEditor">
                <instanceof
-                     value="org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor">
+                     value="org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor">
                </instanceof>
             </with>
             <with
@@ -885,32 +885,32 @@
                   </instanceof>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.Lane2EditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.Lane2EditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.LaneLaneCompartmentEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.PoolPoolCompartmentEditPart">
                      </instanceof>
                   </not>
                   <not>
                      <instanceof
-                           value="org.bonitasoft.studio.model.process.diagram.edit.parts.MainProcessEditPart">
+                           value="org.kireibpm.studio.model.process.diagram.edit.parts.MainProcessEditPart">
                      </instanceof>
                   </not>
                </iterate>
@@ -999,7 +999,7 @@
          default="true"
          extensions="proc"
          id="org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID"
-         matchingStrategy="org.bonitasoft.studio.model.process.diagram.part.ProcessMatchingStrategy"
+         matchingStrategy="org.kireibpm.studio.model.process.diagram.part.ProcessMatchingStrategy"
          name="Process Diagram Editor">
    </editor>
 </extension>

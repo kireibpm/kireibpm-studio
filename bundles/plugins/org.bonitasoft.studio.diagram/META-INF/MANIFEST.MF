@@ -4,14 +4,14 @@ Bundle-Name: %pluginName
 Bundle-SymbolicName: org.bonitasoft.studio.diagram; singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
-Bundle-Activator: org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorPlugin
+Bundle-Activator: org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin
 Bundle-Vendor: %providerName
 Bundle-Localization: plugin
-Export-Package: org.bonitasoft.studio.model.process.diagram.edit.parts, 
- org.bonitasoft.studio.model.process.diagram.part,
- org.bonitasoft.studio.model.process.diagram.providers,
- org.bonitasoft.studio.model.process.diagram.edit.commands,
- org.bonitasoft.studio.model.process.diagram.edit.policies
+Export-Package: org.kireibpm.studio.model.process.diagram.edit.parts, 
+ org.kireibpm.studio.model.process.diagram.part,
+ org.kireibpm.studio.model.process.diagram.providers,
+ org.kireibpm.studio.model.process.diagram.edit.commands,
+ org.kireibpm.studio.model.process.diagram.edit.policies
 Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.core.resources,
  org.eclipse.jface,

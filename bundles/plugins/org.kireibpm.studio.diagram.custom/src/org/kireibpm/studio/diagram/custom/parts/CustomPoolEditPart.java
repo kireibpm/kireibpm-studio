@@ -18,7 +18,7 @@ import org.kireibpm.studio.diagram.custom.editPolicies.CustomDragDropEditPolicy;
 import org.kireibpm.studio.diagram.custom.figures.VerticalLabel;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Element;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.PoolEditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.PoolEditPart;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.GridData;
 import org.eclipse.draw2d.GridLayout;

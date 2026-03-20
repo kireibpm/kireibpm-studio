@@ -27,8 +27,8 @@ Bundle-Localization: plugin
 Export-Package: «editorGen.diagram.editPartsPackageName», 
  «editorGen.editor.packageName»,
  «editorGen.diagram.providersPackageName»,
- org.bonitasoft.studio.model.process.diagram.edit.commands,
- org.bonitasoft.studio.model.process.diagram.edit.policies
+ org.kireibpm.studio.model.process.diagram.edit.commands,
+ org.kireibpm.studio.model.process.diagram.edit.policies
 Require-Bundle: org.eclipse.core.runtime,
 «IF editorGen.application = null-»
  org.eclipse.core.resources,

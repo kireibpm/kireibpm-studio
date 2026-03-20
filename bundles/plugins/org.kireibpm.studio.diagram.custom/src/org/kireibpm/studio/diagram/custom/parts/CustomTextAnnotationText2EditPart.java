@@ -16,8 +16,8 @@ package org.kireibpm.studio.diagram.custom.parts;
 
 import org.kireibpm.studio.common.diagram.tools.CustomTextDirectEditManager;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.TextAnnotationText2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.ProcessEditPartFactory;
+import org.kireibpm.studio.model.process.diagram.edit.parts.TextAnnotationText2EditPart;
 import org.eclipse.gef.tools.DirectEditManager;
 import org.eclipse.gmf.runtime.draw2d.ui.figures.WrappingLabel;
 import org.eclipse.gmf.runtime.notation.View;
@@ -45,7 +45,7 @@ public class CustomTextAnnotationText2EditPart extends
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#getManager()
      */
     @Override
     protected DirectEditManager getManager() {
@@ -61,7 +61,7 @@ public class CustomTextAnnotationText2EditPart extends
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
+     * @see org.kireibpm.studio.model.process.diagram.edit.parts.ActivityName2EditPart#setManager(org.eclipse.gef.tools.
      * DirectEditManager)
      */
     @Override

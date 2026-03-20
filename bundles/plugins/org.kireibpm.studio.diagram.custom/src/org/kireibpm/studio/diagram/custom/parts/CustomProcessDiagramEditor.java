@@ -17,7 +17,7 @@ import org.kireibpm.studio.designer.ui.property.section.control.WebPageNameResou
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.repository.DiagramFileStore;
 import org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.pics.Pics;
 import org.kireibpm.studio.pics.PicsConstants;
 import org.eclipse.core.runtime.IStatus;
@@ -33,7 +33,7 @@ import org.eclipse.ui.PartInitException;
 
 public class CustomProcessDiagramEditor extends ProcessDiagramEditor {
 
-    public static final String ID = "org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID";
+    public static final String ID = "org.kireibpm.studio.model.process.diagram.part.CustomProcessDiagramEditorID";
 
     private RepositoryAccessor repositoryAccessor;
     private WebPageNameResourceChangeListener webPageNameResourceChangeListener;

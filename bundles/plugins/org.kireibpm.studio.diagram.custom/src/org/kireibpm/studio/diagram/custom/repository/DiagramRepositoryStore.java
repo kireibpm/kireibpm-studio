@@ -50,7 +50,7 @@ import org.kireibpm.studio.common.repository.model.ReadFileStoreException;
 import org.kireibpm.studio.common.repository.store.AbstractEMFRepositoryStore;
 import org.kireibpm.studio.diagram.custom.Activator;
 import org.kireibpm.studio.diagram.custom.i18n.Messages;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorUtil;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.core.resources.IFolder;
 import org.eclipse.core.resources.IResource;

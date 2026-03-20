@@ -33,7 +33,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
-import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditor;
 import org.kireibpm.studio.tests.util.InitialProjectRule;
 import org.kireibpm.studio.validation.TokenDispatcher;
 import org.eclipse.core.runtime.FileLocator;

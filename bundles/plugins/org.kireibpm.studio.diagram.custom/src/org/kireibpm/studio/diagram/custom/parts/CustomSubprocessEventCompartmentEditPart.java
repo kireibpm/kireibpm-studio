@@ -29,7 +29,7 @@ import org.kireibpm.studio.diagram.custom.editPolicies.CustomSubProcessResizable
 import org.kireibpm.studio.diagram.custom.figures.CustomSubprocessShapeCompartmentFigure;
 import org.kireibpm.studio.diagram.custom.providers.DiagramColorProvider;
 import org.bonitasoft.bpm.model.process.Container;
-import org.bonitasoft.studio.model.process.diagram.edit.parts.SubProcessEventSubProcessCompartment2EditPart;
+import org.kireibpm.studio.model.process.diagram.edit.parts.SubProcessEventSubProcessCompartment2EditPart;
 import org.eclipse.draw2d.ColorConstants;
 import org.eclipse.draw2d.GridData;
 import org.eclipse.draw2d.IFigure;

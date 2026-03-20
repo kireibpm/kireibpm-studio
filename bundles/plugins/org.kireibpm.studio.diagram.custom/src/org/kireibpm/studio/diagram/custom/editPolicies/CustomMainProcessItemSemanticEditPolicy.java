@@ -18,9 +18,9 @@
  
 package org.kireibpm.studio.diagram.custom.editPolicies;
 
-import org.bonitasoft.studio.model.process.diagram.edit.commands.PoolCreateCommand;
-import org.bonitasoft.studio.model.process.diagram.edit.policies.MainProcessItemSemanticEditPolicy;
-import org.bonitasoft.studio.model.process.diagram.providers.ProcessElementTypes;
+import org.kireibpm.studio.model.process.diagram.edit.commands.PoolCreateCommand;
+import org.kireibpm.studio.model.process.diagram.edit.policies.MainProcessItemSemanticEditPolicy;
+import org.kireibpm.studio.model.process.diagram.providers.ProcessElementTypes;
 import org.eclipse.gef.commands.Command;
 import org.eclipse.gef.commands.UnexecutableCommand;
 import org.eclipse.gmf.runtime.emf.type.core.IElementType;
@@ -34,7 +34,7 @@ public class CustomMainProcessItemSemanticEditPolicy extends
 		MainProcessItemSemanticEditPolicy {
 
 	/* (non-Javadoc)
-	 * @see org.bonitasoft.studio.model.process.diagram.edit.policies.MainProcessItemSemanticEditPolicy#getCreateCommand(org.eclipse.gmf.runtime.emf.type.core.requests.CreateElementRequest)
+	 * @see org.kireibpm.studio.model.process.diagram.edit.policies.MainProcessItemSemanticEditPolicy#getCreateCommand(org.eclipse.gmf.runtime.emf.type.core.requests.CreateElementRequest)
 	 */
 	@Override
 	protected Command getCreateCommand(CreateElementRequest req) {
