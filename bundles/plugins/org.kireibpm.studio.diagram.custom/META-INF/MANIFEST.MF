@@ -10,7 +10,7 @@ Export-Package: org.kireibpm.studio.diagram.custom;
   x-friends:="org.bonitasoft.studio.properties.test,
    org.bonitasoft.studio.tests,
    org.bonitasoft.studio.diagram.test,
-   org.bonitasoft.studio.tests.ex",
+   org.kireibpm.studio.tests.ex",
  org.kireibpm.studio.diagram.custom.actions,
  org.kireibpm.studio.diagram.custom.clipboard,
  org.kireibpm.studio.diagram.custom.commands,

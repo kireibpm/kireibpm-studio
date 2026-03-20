@@ -166,7 +166,7 @@ public class SWTBotTestUtil implements SWTBotConstants {
                 try {
                     status = (IStatus) cmd.execute(null);
                 } catch (final ExecutionException e) {
-                    status = new Status(IStatus.ERROR, "org.bonitasoft.studio.tests.ex", "Error during execution", e);
+                    status = new Status(IStatus.ERROR, "org.kireibpm.studio.tests.ex", "Error during execution", e);
                 }
             }
         };

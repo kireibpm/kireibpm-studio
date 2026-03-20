@@ -28,4 +28,4 @@ Import-Package: org.kireibpm.engine.bdm.model,
  org.kireibpm.engine.bdm.model.field,
  org.kireibpm.engine.expression,
  org.kireibpm.engine.operation
-Automatic-Module-Name: org.bonitasoft.studio.tests.utils
+Automatic-Module-Name: org.kireibpm.studio.tests.utils

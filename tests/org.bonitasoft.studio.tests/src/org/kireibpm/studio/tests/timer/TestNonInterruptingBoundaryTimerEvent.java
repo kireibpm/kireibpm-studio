@@ -1,0 +1,119 @@
+/**
+ * Copyright (C) 2012 BonitaSoft S.A.
+ * BonitaSoft, 31 rue Gustave Eiffel - 38000 Grenoble
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 2.0 of the License, or
+ * (at your option) any later version.
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.kireibpm.studio.tests.timer;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+
+import java.net.URL;
+
+import org.bonitasoft.bpm.model.process.MainProcess;
+import org.bonitasoft.bpm.model.process.Pool;
+import org.kireibpm.engine.api.ProcessAPI;
+import org.kireibpm.engine.bpm.flownode.HumanTaskInstance;
+import org.kireibpm.engine.exception.BonitaHomeNotSetException;
+import org.kireibpm.engine.exception.SearchException;
+import org.kireibpm.engine.exception.ServerAPIException;
+import org.kireibpm.engine.exception.UnknownAPITypeException;
+import org.kireibpm.engine.identity.UserNotFoundException;
+import org.kireibpm.engine.platform.LoginException;
+import org.kireibpm.engine.search.SearchOptions;
+import org.kireibpm.engine.search.SearchOptionsBuilder;
+import org.kireibpm.engine.session.APISession;
+import org.kireibpm.studio.common.repository.AbstractRepository;
+import org.kireibpm.studio.common.repository.RepositoryAccessor;
+import org.kireibpm.studio.common.repository.RepositoryManager;
+import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.engine.BOSEngineManager;
+import org.kireibpm.studio.engine.command.RunProcessCommand;
+import org.kireibpm.studio.engine.operation.ProcessSelector;
+import org.kireibpm.studio.importer.bos.operation.ImportBosArchiveOperation;
+import org.bonitasoft.studio.model.process.diagram.part.ProcessDiagramEditor;
+import org.kireibpm.studio.tests.util.Await;
+import org.kireibpm.studio.tests.util.InitialProjectRule;
+import org.eclipse.core.runtime.FileLocator;
+import org.eclipse.ui.PlatformUI;
+import org.junit.After;
+import org.junit.Before;
+import org.junit.Rule;
+import org.junit.Test;
+
+/**
+ * @author Romain Bioteau
+ */
+public class TestNonInterruptingBoundaryTimerEvent {
+
+    @Rule
+    public InitialProjectRule projectRule = InitialProjectRule.INSTANCE;
+    
+    private APISession session;
+    private RepositoryAccessor repositoryAccessor;
+
+    @Before
+    public void setUp() throws LoginException, BonitaHomeNotSetException, ServerAPIException, UnknownAPITypeException {
+        session = BOSEngineManager.getInstance().loginDefaultTenant(AbstractRepository.NULL_PROGRESS_MONITOR);
+        repositoryAccessor = RepositoryManager.getInstance().getAccessor();
+    }
+
+    @After
+    public void tearDown() {
+        BOSEngineManager.getInstance().logoutDefaultTenant(session);
+    }
+
+    @Test
+    public void testNonInterruptingBoundaryEvent() throws Exception {
+        final ProcessAPI processApi = BOSEngineManager.getInstance().getProcessAPI(session);
+        final ImportBosArchiveOperation op = new ImportBosArchiveOperation(repositoryAccessor);
+        final URL fileURL1 = FileLocator
+                .toFileURL(TestNonInterruptingBoundaryTimerEvent.class
+                        .getResource("TestNonInterruptingTimerEvent-1.0.bos")); //$NON-NLS-1$
+        op.setArchiveFile(FileLocator.toFileURL(fileURL1).getFile());
+        op.setCurrentRepository(repositoryAccessor.getCurrentRepository());
+        PlatformUI.getWorkbench().getProgressService().run(true, false, op);
+        for (final IRepositoryFileStore f : op.getFileStoresToOpen()) {
+            f.open();
+        }
+
+        final ProcessDiagramEditor processEditor = (ProcessDiagramEditor) PlatformUI.getWorkbench()
+                .getActiveWorkbenchWindow().getActivePage().getActiveEditor();
+        final MainProcess mainProcess = (MainProcess) processEditor.getDiagramEditPart().resolveSemanticElement();
+        assertEquals("TestNonInterruptingTimerEvent", mainProcess.getName());
+        final SearchOptions searchOptions = new SearchOptionsBuilder(0, 10).done();
+
+        final RunProcessCommand runProcessCommand = new RunProcessCommand(true);
+        runProcessCommand
+                .execute(ProcessSelector.createExecutionEvent((Pool) mainProcess.getElements().get(0)));
+        final String urlGivenToBrowser = runProcessCommand.getUrl().toString();
+        assertFalse("The url contains null:" + urlGivenToBrowser, urlGivenToBrowser.contains("null"));
+        final long processId = processApi.getProcessDefinitionId("TestNonInterruptingTimerEvent", "1.0");
+        processApi.startProcess(processId);
+        var identityAPI = BOSEngineManager.getInstance().getIdentityAPI(session);
+        Await.waitUntil(() -> {
+            try {
+                return processApi.searchPendingTasksForUser(
+                        identityAPI.getUserByUserName("walter.bates").getId(),
+                        searchOptions)
+                        .getResult()
+                        .stream()
+                        .map(HumanTaskInstance::getProcessDefinitionId)
+                        .filter(id -> id.equals(processId))
+                        .count() == 2;
+            } catch (UserNotFoundException | SearchException e) {
+                throw new RuntimeException(e);
+            }
+        }, 30000, 200);
+    }
+
+}

@@ -26,5 +26,5 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.kireibpm.studio.scripting,org.bonitasoft.studio.
  scripting.extensions,org.kireibpm.studio.scripting.i18n;x-friends:=
- "org.bonitasoft.studio.tests.ex",org.kireibpm.studio.scripting.prov
+ "org.kireibpm.studio.tests.ex",org.kireibpm.studio.scripting.prov
  ider
