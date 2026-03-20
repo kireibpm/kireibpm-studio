@@ -122,7 +122,7 @@ public class BonitaStudioApplication extends IDEApplication implements IApplicat
     private static final String PRIORITY = "priority"; //$NON-NLS-1$
 
     /** Use the plugin associated to Studio product for checking and storing the version */
-    protected static final String WORKSPACE_CHECK_STUDIO_BUNDLE_NAME = "org.bonitasoft.studio";//$NON-NLS-1$
+    protected static final String WORKSPACE_CHECK_STUDIO_BUNDLE_NAME = "org.kireibpm.studio";//$NON-NLS-1$
     /** The version of the Studio */
     protected static final Version WORKSPACE_CHECK_STUDIO_BUNDLE_VERSION;
     static {

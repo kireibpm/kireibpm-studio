@@ -9,7 +9,7 @@
     </parent>
 
     <groupId>org.kireibpm.studio.bundles.plugins</groupId>
-    <artifactId>org.bonitasoft.studio</artifactId>
+    <artifactId>org.kireibpm.studio</artifactId>
     <packaging>eclipse-plugin</packaging>
 
     <build>

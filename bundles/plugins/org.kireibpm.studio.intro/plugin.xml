@@ -11,7 +11,7 @@
       </intro>
       <introProductBinding
             introId="org.kireibpm.studio.application.intro"
-            productId="org.bonitasoft.studio.product">
+            productId="org.kireibpm.studio.product">
       </introProductBinding>
    </extension>
    <extension

@@ -83,7 +83,7 @@
         <module>org.bonitasoft.studio.validation</module>
         <module>org.kireibpm.studio.validation.common</module>
         <module>org.kireibpm.studio.xml</module>
-        <module>org.bonitasoft.studio-product</module>
+        <module>org.kireibpm.studio-product</module>
         
         <!-- Test fragments -->
         <module>org.kireibpm.studio.application.tests</module>

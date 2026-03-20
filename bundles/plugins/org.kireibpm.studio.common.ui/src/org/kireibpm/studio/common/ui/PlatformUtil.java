@@ -474,7 +474,7 @@ public class PlatformUtil {
 
     public static boolean isABonitaProduct(final String id) {
         if (id != null) {
-            return id.equals("org.bonitasoft.studio.product") || id.equals("org.bonitasoft.studioEx.product")
+            return id.equals("org.kireibpm.studio.product") || id.equals("org.bonitasoft.studioEx.product")
                     || id.equals("org.bonitasoft.talendBPM.product");
         }
         return false;
@@ -482,7 +482,7 @@ public class PlatformUtil {
 
     public static boolean isACommunityBonitaProduct() {
         if (Platform.getProduct() != null) {
-            return Platform.getProduct().getId().equals("org.bonitasoft.studio.product");
+            return Platform.getProduct().getId().equals("org.kireibpm.studio.product");
         }
         return false;
     }

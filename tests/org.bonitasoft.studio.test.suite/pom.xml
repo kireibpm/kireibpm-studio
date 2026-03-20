@@ -77,7 +77,7 @@
                     <useUIThread>true</useUIThread>
                     <useUIHarness>true</useUIHarness>
                     <application>org.bonitasoft.studio.application.application</application>
-                    <product>org.bonitasoft.studio.product</product>
+                    <product>org.kireibpm.studio.product</product>
                     <includes>
                         <include>**/*TestSuite.java</include>
                     </includes>

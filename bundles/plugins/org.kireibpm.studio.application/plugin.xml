@@ -955,7 +955,7 @@
                   variable="org.eclipse.core.runtime.Platform">
                <test
                      property="org.eclipse.core.runtime.product"
-                     value="org.bonitasoft.studio.product">
+                     value="org.kireibpm.studio.product">
                </test>
 			 </with>
          </or>

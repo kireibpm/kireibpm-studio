@@ -10,7 +10,7 @@
       </statusHandler>
       <statusHandlerProductBinding
             handlerId="org.kireibpm.studio.ui.statusHandler"
-            productId="org.bonitasoft.studio.product">
+            productId="org.kireibpm.studio.product">
       </statusHandlerProductBinding>
       <statusHandlerProductBinding
             handlerId="org.kireibpm.studio.ui.statusHandler"

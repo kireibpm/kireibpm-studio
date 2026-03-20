@@ -43,7 +43,7 @@ public class TestMenus {
         if (Platform.getProduct().getId().equals("org.bonitasoft.studioEx.product")) {
             assertEquals(String.format("Menu bar polluted by third-party menus.\n available menu:\n%s\n", menuItems), 4,
                     menuItems.size());
-        } else if (Platform.getProduct().getId().equals("org.bonitasoft.studio.product")) {
+        } else if (Platform.getProduct().getId().equals("org.kireibpm.studio.product")) {
             assertEquals(String.format("Menu bar polluted by third-party menus.\n available menu:\n%s\n", menuItems), 3,
                     menuItems.size());
         }
