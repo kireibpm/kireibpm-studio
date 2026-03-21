@@ -52,7 +52,7 @@
         <module>org.bonitasoft.studio.designer</module>
         <module>org.kireibpm.studio.designer.linux</module>
         <module>org.kireibpm.studio.designer.macosx</module>
-        <module>org.bonitasoft.studio.designer.war</module>
+        <module>org.kireibpm.studio.designer.war</module>
         <module>org.kireibpm.studio.designer.win32</module>
         <module>org.kireibpm.studio.diagram.custom</module>
         <module>org.kireibpm.studio.document</module>

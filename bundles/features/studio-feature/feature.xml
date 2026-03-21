@@ -423,7 +423,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.designer.war"
+         id="org.kireibpm.studio.designer.war"
          version="0.0.0"/>
 
    <plugin
