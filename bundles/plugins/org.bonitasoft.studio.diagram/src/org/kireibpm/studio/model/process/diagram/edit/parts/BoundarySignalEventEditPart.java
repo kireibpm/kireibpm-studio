@@ -280,7 +280,7 @@ public class BoundarySignalEventEditPart extends BorderedBorderItemEditPart {
 			layoutThis.makeColumnsEqualWidth = true;
 			this.setLayoutManager(layoutThis);
 
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/BoundarySignalEvent.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/BoundarySignalEvent.svgz");
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(25), getMapMode().DPtoLP(25)));
 			this.setMaximumSize(new Dimension(getMapMode().DPtoLP(25), getMapMode().DPtoLP(25)));
 			createContents();

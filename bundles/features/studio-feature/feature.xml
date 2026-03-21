@@ -223,7 +223,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.pics"
+         id="org.kireibpm.studio.pics"
          version="0.0.0"/>
 
    <plugin

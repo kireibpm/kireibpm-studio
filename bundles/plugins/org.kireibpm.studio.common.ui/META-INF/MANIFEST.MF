@@ -6,7 +6,7 @@ Bundle-Version: 10.1.0
 Automatic-Module-Name: org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.kireibpm.studio.common;visibility:=reexport,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.eclipse.swt;visibility:=reexport,
  org.eclipse.jface;visibility:=reexport,
  org.eclipse.core.runtime;visibility:=reexport,

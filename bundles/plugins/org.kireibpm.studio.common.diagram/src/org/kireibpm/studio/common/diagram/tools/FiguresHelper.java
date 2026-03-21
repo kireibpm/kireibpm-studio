@@ -122,7 +122,7 @@ public class FiguresHelper {
 
         final String eclassName = eClass.getName();
         final CustomSVGFigure svgFigure = new CustomSVGFigure();
-        svgFigure.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/" + eclassName + "_selected.svgz"); //$NON-NLS-1$ //$NON-NLS-2$
+        svgFigure.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/" + eclassName + "_selected.svgz"); //$NON-NLS-1$ //$NON-NLS-2$
 
         if (ProcessPackage.Literals.ACTIVITY.isSuperTypeOf(eClass)
                 || ProcessPackage.Literals.SUB_PROCESS_EVENT.equals(eClass)) {
@@ -457,7 +457,7 @@ public class FiguresHelper {
 
     public static DecoratorSVGFigure getDecoratorFigure(final String figurePath) {
         final DecoratorSVGFigure svgFigure = new DecoratorSVGFigure();
-        svgFigure.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/decoration/svg/" + figurePath);
+        svgFigure.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/decoration/svg/" + figurePath);
         svgFigure.setSize(16, 16);
         return svgFigure;
     }

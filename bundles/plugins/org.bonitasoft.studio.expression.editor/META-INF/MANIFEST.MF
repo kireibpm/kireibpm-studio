@@ -28,7 +28,7 @@ Export-Package: org.kireibpm.studio.expression.editor,
  org.kireibpm.studio.expression.editor.widget
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.bonitasoft.bpm.model.edit,
  org.eclipse.emf.edit.ui,
  org.kireibpm.studio.common,

@@ -8,7 +8,7 @@ Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.bonitasoft.studio.diagram,
  org.eclipse.gmf.runtime.diagram.ui.properties,
  org.kireibpm.studio.engine,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.eclipse.jdt.ui,
  org.eclipse.jdt.core,
  org.eclipse.ui.ide,

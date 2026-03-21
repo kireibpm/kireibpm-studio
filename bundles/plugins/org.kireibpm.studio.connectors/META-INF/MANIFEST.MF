@@ -25,7 +25,7 @@ Export-Package: org.kireibpm.studio.connectors,
  org.kireibpm.studio.connectors.util
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.kireibpm.studio.common,
  org.kireibpm.studio.common.repository,
  org.bonitasoft.bpm.connector.model,

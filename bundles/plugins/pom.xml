@@ -69,7 +69,7 @@
         <module>org.kireibpm.studio.local.repository</module>
         <module>org.bonitasoft.studio.refactoring</module>
         <module>org.kireibpm.studio.parameters</module>
-        <module>org.bonitasoft.studio.pics</module>
+        <module>org.kireibpm.studio.pics</module>
         <module>org.kireibpm.studio.pics.bonitasoft</module>
         <module>org.kireibpm.studio.preferences</module>
         <module>org.bonitasoft.studio.properties</module>

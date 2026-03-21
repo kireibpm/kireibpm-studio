@@ -47,7 +47,7 @@ Export-Package: org.apache.maven.io.util,
  org.kireibpm.studio.common.repository.ui.viewer,
  org.kireibpm.studio.common.repository.ui.wizard
 Require-Bundle: org.kireibpm.studio.common,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.eclipse.gmf.runtime.diagram.ui,
  org.eclipse.jdt.launching,
  org.eclipse.jdt.core,

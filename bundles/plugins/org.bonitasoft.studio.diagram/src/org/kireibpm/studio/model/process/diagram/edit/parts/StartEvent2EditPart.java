@@ -261,7 +261,7 @@ public class StartEvent2EditPart extends AbstractBorderedShapeEditPart {
 			layoutThis.makeColumnsEqualWidth = true;
 			this.setLayoutManager(layoutThis);
 
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/StartEvent.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/StartEvent.svgz");
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(30), getMapMode().DPtoLP(30)));
 			this.setMaximumSize(new Dimension(getMapMode().DPtoLP(30), getMapMode().DPtoLP(30)));
 			createContents();

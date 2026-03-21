@@ -3,6 +3,6 @@ Bundle-ManifestVersion: 2
 Bundle-Name: Pics for Bonitasoft
 Bundle-SymbolicName: org.kireibpm.studio.pics.bonitasoft
 Bundle-Version: 10.1.0
-Fragment-Host: org.bonitasoft.studio.pics
+Fragment-Host: org.kireibpm.studio.pics
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-Vendor: BonitaSoft S.A.

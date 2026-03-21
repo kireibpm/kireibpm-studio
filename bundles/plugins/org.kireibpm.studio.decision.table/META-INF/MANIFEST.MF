@@ -10,7 +10,7 @@ Require-Bundle: org.bonitasoft.bpm.model,
  org.kireibpm.studio.common,
  org.eclipse.core.runtime,
  org.eclipse.ui;bundle-version="3.106.0",
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.kireibpm.studio.preferences,
  org.kireibpm.studio.common.ui
 Export-Package: org.kireibpm.studio.decision.i18n,

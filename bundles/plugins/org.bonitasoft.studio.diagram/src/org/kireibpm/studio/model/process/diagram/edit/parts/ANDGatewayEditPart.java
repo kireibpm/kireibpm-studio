@@ -252,7 +252,7 @@ public class ANDGatewayEditPart extends AbstractBorderedShapeEditPart {
 		 * @generated
 		 */
 		public ANDGatewayFigure() {
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/ANDGateway.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/ANDGateway.svgz");
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(30), getMapMode().DPtoLP(30)));
 			this.setMaximumSize(new Dimension(getMapMode().DPtoLP(43), getMapMode().DPtoLP(43)));
 		}

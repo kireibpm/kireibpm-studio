@@ -36,7 +36,7 @@ Export-Package: org.kireibpm.studio.businessobject,
  org.kireibpm.studio.businessobject.ui.wizard.validator
 Require-Bundle: org.bonitasoft.bpm.model,
  org.kireibpm.studio.common,
- org.bonitasoft.studio.pics,
+ org.kireibpm.studio.pics,
  org.eclipse.ui.ide,
  org.eclipse.jdt.core,
  org.eclipse.swt,

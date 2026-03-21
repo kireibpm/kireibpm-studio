@@ -260,7 +260,7 @@ public class IntermediateCatchSignalEvent2EditPart extends AbstractBorderedShape
 			layoutThis.makeColumnsEqualWidth = true;
 			this.setLayoutManager(layoutThis);
 
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/CatchSignalEvent.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/CatchSignalEvent.svgz");
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(30), getMapMode().DPtoLP(30)));
 			this.setMaximumSize(new Dimension(getMapMode().DPtoLP(30), getMapMode().DPtoLP(30)));
 		}

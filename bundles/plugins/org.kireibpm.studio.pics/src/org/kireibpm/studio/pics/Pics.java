@@ -40,7 +40,7 @@ import org.osgi.framework.BundleContext;
 public class Pics extends AbstractUIPlugin {
 
     // The plug-in ID
-    public static final String PLUGIN_ID = "org.bonitasoft.studio.pics"; //$NON-NLS-1$
+    public static final String PLUGIN_ID = "org.kireibpm.studio.pics"; //$NON-NLS-1$
 
     // The shared instance
     private static Pics plugin;

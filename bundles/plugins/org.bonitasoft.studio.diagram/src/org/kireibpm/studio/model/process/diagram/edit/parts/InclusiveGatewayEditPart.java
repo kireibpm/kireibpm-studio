@@ -252,7 +252,7 @@ public class InclusiveGatewayEditPart extends AbstractBorderedShapeEditPart {
 		 * @generated
 		 */
 		public InclusiveGatewayFigure() {
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/InclusiveGateway.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/InclusiveGateway.svgz");
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(43), getMapMode().DPtoLP(43)));
 			this.setMaximumSize(new Dimension(getMapMode().DPtoLP(43), getMapMode().DPtoLP(43)));
 		}

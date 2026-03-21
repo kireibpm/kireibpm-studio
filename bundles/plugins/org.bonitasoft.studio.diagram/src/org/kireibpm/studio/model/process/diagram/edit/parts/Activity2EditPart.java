@@ -340,7 +340,7 @@ public class Activity2EditPart extends AbstractBorderedShapeEditPart {
 
 			this.setPreferredSize(new Dimension(getMapMode().DPtoLP(100), getMapMode().DPtoLP(50)));
 			this.setMinimumSize(new Dimension(getMapMode().DPtoLP(100), getMapMode().DPtoLP(50)));
-			this.setURI("platform:/plugin/org.bonitasoft.studio.pics/icons/figures/Activity.svgz");
+			this.setURI("platform:/plugin/org.kireibpm.studio.pics/icons/figures/Activity.svgz");
 			createContents();
 		}
 
