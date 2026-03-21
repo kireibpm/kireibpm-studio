@@ -56,7 +56,7 @@
         <module>org.kireibpm.studio.designer.win32</module>
         <module>org.kireibpm.studio.diagram.custom</module>
         <module>org.kireibpm.studio.document</module>
-        <module>org.bonitasoft.studio.engine</module>
+        <module>org.kireibpm.studio.engine</module>
         <module>org.kireibpm.studio.exporter</module>
         <module>org.bonitasoft.studio.expression.editor</module>
         <module>org.bonitasoft.studio.groovy</module>
