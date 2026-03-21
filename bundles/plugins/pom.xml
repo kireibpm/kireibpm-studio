@@ -104,7 +104,7 @@
         <module>org.kireibpm.studio.document.tests</module>
         <module>org.kireibpm.studio.engine.tests</module>
         <module>org.kireibpm.studio.expression.editor.tests</module>
-        <module>org.bonitasoft.studio.groovy.tests</module>
+        <module>org.kireibpm.studio.groovy.tests</module>
         <module>org.kireibpm.studio.groovy.ui.tests</module>
         <module>org.kireibpm.studio.identity.tests</module>
         <module>org.kireibpm.studio.importer.tests</module>
