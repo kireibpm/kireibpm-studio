@@ -4,7 +4,7 @@ Bundle-Name: UI Designer macosx fragment
 Bundle-SymbolicName: org.kireibpm.studio.designer.macosx
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.designer
+Fragment-Host: org.kireibpm.studio.designer
 Automatic-Module-Name: org.kireibpm.studio.designer.macosx
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Eclipse-PlatformFilter: (&(osgi.os=macosx))

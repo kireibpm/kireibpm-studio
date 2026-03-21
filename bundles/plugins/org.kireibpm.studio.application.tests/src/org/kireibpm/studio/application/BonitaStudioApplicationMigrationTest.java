@@ -97,8 +97,8 @@ class BonitaStudioApplicationMigrationTest {
          * - .metadata/plugins/org.eclipse.jdt.core
          * - .metadata/.plugins/org.kireibpm.studio.common.repository
          * and these files have been replaced by 0-bytes files:
-         * - .metadata/plugins/org.bonitasoft.studio.designer/ui-designer-backend-webapp.jar
-         * - .metadata/plugins/org.bonitasoft.studio.designer/bonita-data-repository-win.exe
+         * - .metadata/plugins/org.kireibpm.studio.designer/ui-designer-backend-webapp.jar
+         * - .metadata/plugins/org.kireibpm.studio.designer/bonita-data-repository-win.exe
          */
         executeTestInNewWorkspace(() -> {
             // unzip a 7.14.0 workspace to open the application on it

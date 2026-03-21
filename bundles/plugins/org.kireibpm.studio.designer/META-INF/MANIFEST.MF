@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: UI Designer Plugin
-Bundle-SymbolicName: org.bonitasoft.studio.designer;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.designer;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .,
  lib/ui-designer-backend-contract.jar
@@ -68,4 +68,4 @@ Import-Package: jakarta.annotation;version="2.1.1",
  org.kireibpm.engine.bpm.bar.form.model,
  org.kireibpm.engine.form,
  org.kireibpm.engine.session
-Automatic-Module-Name: org.bonitasoft.studio.designer
+Automatic-Module-Name: org.kireibpm.studio.designer

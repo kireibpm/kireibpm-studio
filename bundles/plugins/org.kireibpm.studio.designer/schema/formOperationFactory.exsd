@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.designer" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.designer" id="formOperationFactory" name="Form Operation Factory"/>
+         <meta.schema plugin="org.kireibpm.studio.designer" id="formOperationFactory" name="Form Operation Factory"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]

@@ -4,7 +4,7 @@ Bundle-Name: UI Designer linux fragment
 Bundle-SymbolicName: org.kireibpm.studio.designer.linux
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.designer
+Fragment-Host: org.kireibpm.studio.designer
 Automatic-Module-Name: org.kireibpm.studio.designer.linux
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Eclipse-PlatformFilter: (&(osgi.os=linux))
