@@ -1,12 +1,12 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: UI Desginer Tests Fragment
-Bundle-SymbolicName: org.bonitasoft.studio.designer.tests
+Bundle-SymbolicName: org.kireibpm.studio.designer.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
 Fragment-Host: org.kireibpm.studio.designer;bundle-version="7.16.0"
 Import-Package: org.junit.jupiter.api
-Automatic-Module-Name: org.bonitasoft.studio.designer.tests
+Automatic-Module-Name: org.kireibpm.studio.designer.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,
  assertj-core,

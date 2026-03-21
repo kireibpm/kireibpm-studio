@@ -87,7 +87,7 @@
         
         <!-- Test fragments -->
         <module>org.kireibpm.studio.application.tests</module>
-        <module>org.bonitasoft.studio.businessobject.tests</module>
+        <module>org.kireibpm.studio.businessobject.tests</module>
         <module>org.kireibpm.studio.common.tests</module>
         <module>org.kireibpm.studio.common.ui.tests</module>
         <module>org.kireibpm.studio.common.diagram.tests</module>
@@ -99,7 +99,7 @@
         <module>org.kireibpm.studio.contract.tests</module>
         <module>org.kireibpm.studio.data.tests</module>
         <module>org.kireibpm.studio.dependencies.tests</module>
-        <module>org.bonitasoft.studio.designer.tests</module>
+        <module>org.kireibpm.studio.designer.tests</module>
         <module>org.kireibpm.studio.diagram.custom.tests</module>
         <module>org.kireibpm.studio.document.tests</module>
         <module>org.kireibpm.studio.engine.tests</module>
@@ -114,9 +114,9 @@
         <module>org.kireibpm.studio.parameters.tests</module>
         <module>org.kireibpm.studio.preferences.tests</module>
         <module>org.kireibpm.studio.properties.tests</module>
-        <module>org.bonitasoft.studio.rest.api.extension.tests</module>
+        <module>org.kireibpm.studio.rest.api.extension.tests</module>
         <module>org.kireibpm.studio.ui.tests</module>
-        <module>org.bonitasoft.studio.validation.tests</module>
+        <module>org.kireibpm.studio.validation.tests</module>
         
     </modules>
     
