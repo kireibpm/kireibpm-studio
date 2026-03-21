@@ -4,7 +4,7 @@ Bundle-Name: Properties Tests
 Bundle-SymbolicName: org.kireibpm.studio.properties.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.properties;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.properties;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.properties.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

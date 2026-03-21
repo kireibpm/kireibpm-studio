@@ -72,7 +72,7 @@
         <module>org.kireibpm.studio.pics</module>
         <module>org.kireibpm.studio.pics.bonitasoft</module>
         <module>org.kireibpm.studio.preferences</module>
-        <module>org.bonitasoft.studio.properties</module>
+        <module>org.kireibpm.studio.properties</module>
         <module>org.bonitasoft.studio.rest.api.extension</module>
         <module>org.kireibpm.studio.sap.dependency</module>
         <module>org.kireibpm.studio.sap.mock</module>

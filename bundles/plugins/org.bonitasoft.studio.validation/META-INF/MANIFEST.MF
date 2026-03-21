@@ -35,7 +35,7 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.ui,
  org.bonitasoft.studio.groovy.ui,
  org.bonitasoft.studio.identity,
- org.bonitasoft.studio.properties,
+ org.kireibpm.studio.properties,
  org.eclipse.m2e.maven.runtime,
  org.kireibpm.engine.bonita-common
 Bundle-ActivationPolicy: lazy
