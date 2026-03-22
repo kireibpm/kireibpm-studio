@@ -6,7 +6,7 @@ Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.team.git.TeamGitPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
-Export-Package: org.kireibpm.studio.team.git.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework.ex"
+Export-Package: org.kireibpm.studio.team.git.i18n
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
  org.eclipse.egit.ui,

@@ -50,16 +50,10 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-Localization: plugin
 Export-Package: org.kireibpm.studio.properties.filters,
  org.kireibpm.studio.properties.i18n;
-  x-friends:="org.bonitasoft.studio.diagram.test,
-  org.kireibpm.studio.groovy.ui,
+  x-friends:="org.kireibpm.studio.groovy.ui,
   org.kireibpm.studio.properties.tests,
-   org.bonitasoft.studio.test.swtbot.util,
   org.kireibpm.studio.tests,
-   org.bonitasoft.studio.themes.tests,
-   org.kireibpm.studio.tests.ex,
-   org.bonitasoft.studio.properties.ex,
-  org.kireibpm.studio.swtbot.framework,
-   org.bonitasoft.studio.swtbot.framework.ex",
+  org.kireibpm.studio.swtbot.framework",
  org.kireibpm.studio.properties.operation,
  org.kireibpm.studio.properties.sections,
  org.kireibpm.studio.properties.sections.callActivity,

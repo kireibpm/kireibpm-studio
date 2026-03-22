@@ -26,5 +26,5 @@ Bundle-ClassPath: .,
  lib/commons-beanutils.jar,
  lib/ST4.jar
 Export-Package: com.sforce.ws,
- org.kireibpm.studio.connector.wizard.sforce.i18n;x-friends:="org.kireibpm.studio.connector.wizard.sforce.test",
+ org.kireibpm.studio.connector.wizard.sforce.i18n,
  org.kireibpm.studio.connector.wizard.sforce.tooling

@@ -9,8 +9,7 @@ Bundle-Localization: plugin
 Export-Package: org.kireibpm.studio.diagram.custom;
   x-friends:="org.kireibpm.studio.properties.tests,
   org.kireibpm.studio.tests,
-   org.bonitasoft.studio.diagram.test,
-   org.kireibpm.studio.tests.ex",
+   org.kireibpm.studio.tests",
  org.kireibpm.studio.diagram.custom.actions,
  org.kireibpm.studio.diagram.custom.clipboard,
  org.kireibpm.studio.diagram.custom.commands,
