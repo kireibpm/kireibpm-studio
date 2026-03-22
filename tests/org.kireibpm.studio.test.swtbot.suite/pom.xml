@@ -6,16 +6,15 @@
         <artifactId>tests</artifactId>
         <version>10.1.0</version>
     </parent>
+
     <groupId>org.kireibpm.studio.tests</groupId>
-    <artifactId>org.bonitasoft.studio.test.suite</artifactId>
+    <artifactId>org.kireibpm.studio.test.swtbot.suite</artifactId>
     <packaging>eclipse-test-plugin</packaging>
 
     <properties>
-        <javaOPTS>-Xmx1g</javaOPTS>
-        <additionalArgs>-Dbonita.noregister=1 -Dbonita.studio.skipReleaseNote -Declipse.log.level=${tests.log.level}</additionalArgs>
-        <target.test.dir>${test.workspace.dir}/community/junit/lé test</target.test.dir>
         <testMavenUserSettingsFile>${project.basedir}/tests-settings.xml</testMavenUserSettingsFile>
         <m2eSettingsCustomizationFile>${project.build.directory}/classes/m2e_settings_customization.ini</m2eSettingsCustomizationFile>
+        <target.test.dir>${test.workspace.dir}/community/swtbot/lé test</target.test.dir>
     </properties>
 
     <build>
@@ -26,30 +25,6 @@
             </resource>
         </resources>
         <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-clean-plugin</artifactId>
-                <configuration>
-                    <filesets>
-                        <fileset>
-                            <directory>${basedir}</directory>
-                            <includes>
-                                <include>*.log</include>
-                                <include>*.hprof</include>
-                                <include>*.proc</include>
-                            </includes>
-                            <followSymlinks>false</followSymlinks>
-                        </fileset>
-                        <fileset>
-                            <directory>${target.test.dir}</directory>
-                            <includes>
-                                <include>**</include>
-                            </includes>
-                            <followSymlinks>false</followSymlinks>
-                        </fileset>
-                    </filesets>
-                </configuration>
-            </plugin>
             <plugin>
                 <groupId>org.eclipse.tycho</groupId>
                 <artifactId>target-platform-configuration</artifactId>
@@ -74,17 +49,36 @@
                 <groupId>org.eclipse.tycho</groupId>
                 <artifactId>tycho-surefire-plugin</artifactId>
                 <configuration>
-                    <useUIThread>true</useUIThread>
+                    <useUIThread>false</useUIThread>
                     <useUIHarness>true</useUIHarness>
-                    <application>org.bonitasoft.studio.application.application</application>
+                    <application>org.kireibpm.studio.application.application</application>
                     <product>org.kireibpm.studio.product</product>
                     <includes>
                         <include>**/*TestSuite.java</include>
                     </includes>
-                    
-                    <argLine>${jvm.modules.arg} ${javaOPTS} ${jacocoAgentArgs} ${additionalArgs}</argLine>
+                    <showEclipseLog>true</showEclipseLog>
+                    <argLine>${jvm.modules.arg} -Xmx1g ${jacocoAgentArgs} -DLAZYLOAD_ENGINE -Dbonita.studio.skipReleaseNote -Ddisable.notifications -Dbonita.noregister=1 -Declipse.log.level=${tests.log.level}</argLine>
                     <appArgLine>-pluginCustomization ${m2eSettingsCustomizationFile} -nl en -clean</appArgLine>
                     <osgiDataDirectory>${target.test.dir}</osgiDataDirectory>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-clean-plugin</artifactId>
+                <configuration>
+                    <filesets>
+                        <fileset>
+                            <directory>screenshots</directory>
+                            <followSymlinks>false</followSymlinks>
+                        </fileset>
+                        <fileset>
+                            <directory>${target.test.dir}</directory>
+                            <includes>
+                                <include>**</include>
+                            </includes>
+                            <followSymlinks>false</followSymlinks>
+                        </fileset>
+                    </filesets>
                 </configuration>
             </plugin>
         </plugins>
@@ -167,5 +161,4 @@
             </build>
         </profile>
     </profiles>
-
 </project>

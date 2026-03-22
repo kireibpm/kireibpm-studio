@@ -1,10 +1,10 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Test Suite Plugin-in
-Bundle-SymbolicName: org.bonitasoft.studio.test.suite
+Bundle-SymbolicName: org.kireibpm.studio.test.suite
 Bundle-Version: 10.1.0
 Require-Bundle: org.eclipse.core.runtime,
- org.bonitasoft.studio.tests,
+ org.kireibpm.studio.tests,
  org.kireibpm.studio.common,
  org.kireibpm.studio.preferences,
  org.eclipse.ui,

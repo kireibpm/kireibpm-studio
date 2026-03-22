@@ -33,7 +33,7 @@ public class ProductVersionIT {
     }
 
     private Version loadBundleVersion() {
-        return Platform.getBundle("org.bonitasoft.studio.tests").getVersion();
+        return Platform.getBundle("org.kireibpm.studio.tests").getVersion();
     }
 
     @Test

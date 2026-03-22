@@ -16,7 +16,7 @@ Export-Package: org.kireibpm.studio.designer,
  org.kireibpm.studio.designer.core.operation,
  org.kireibpm.studio.designer.core.preference,
  org.kireibpm.studio.designer.core.repository,
- org.kireibpm.studio.designer.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework",
+ org.kireibpm.studio.designer.i18n;x-friends:="org.kireibpm.studio.swtbot.framework",
  org.kireibpm.studio.designer.ui.contribution,
  org.kireibpm.studio.designer.ui.property.section.control,
  org.kireibpm.web.designer.model.contract

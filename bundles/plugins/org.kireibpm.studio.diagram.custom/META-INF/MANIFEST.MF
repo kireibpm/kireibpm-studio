@@ -8,7 +8,7 @@ Bundle-Vendor: BonitaSoft S.A.
 Bundle-Localization: plugin
 Export-Package: org.kireibpm.studio.diagram.custom;
   x-friends:="org.bonitasoft.studio.properties.test,
-   org.bonitasoft.studio.tests,
+  org.kireibpm.studio.tests,
    org.bonitasoft.studio.diagram.test,
    org.kireibpm.studio.tests.ex",
  org.kireibpm.studio.diagram.custom.actions,

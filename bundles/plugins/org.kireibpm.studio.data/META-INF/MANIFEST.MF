@@ -47,10 +47,10 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.kireibpm.studio.data.i18n;
   x-friends:="org.bonitasoft.studio.diagram.test,
-   org.bonitasoft.studio.tests,
+  org.kireibpm.studio.tests,
    org.bonitasoft.studio.properties.test,
    org.bonitasoft.studio.test.swtbot.util,
-   org.bonitasoft.studio.swtbot.framework",
+  org.kireibpm.studio.swtbot.framework",
  org.kireibpm.studio.data.provider,
  org.kireibpm.studio.data.ui.property.section,
  org.kireibpm.studio.data.util

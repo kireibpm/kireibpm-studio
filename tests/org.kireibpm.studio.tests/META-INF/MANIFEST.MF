@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: General and master tests for BonitaStudio
-Bundle-SymbolicName: org.bonitasoft.studio.tests;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.tests;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.
 Eclipse-BundleShape: dir
@@ -29,11 +29,11 @@ Require-Bundle: org.eclipse.ui.workbench,
  org.eclipse.swtbot.junit4_x,
  org.kireibpm.studio.identity,
  org.kireibpm.studio.preferences,
- org.bonitasoft.studio.swtbot.framework,
+ org.kireibpm.studio.swtbot.framework,
  org.kireibpm.studio.tests-utils,
  org.eclipse.emf.common.ui,
  org.kireibpm.studio.refactoring,
- org.bonitasoft.studio.swtbot.framework,
+ org.kireibpm.studio.swtbot.framework,
  org.kireibpm.studio.tests-utils,
  org.eclipse.core.databinding,
  org.kireibpm.studio.document,
@@ -121,4 +121,4 @@ Export-Package: org.kireibpm.studio.tests,
  org.kireibpm.studio.tests.timer,
  org.kireibpm.studio.tests.util,
  org.kireibpm.studio.tests.validation
-Automatic-Module-Name: org.bonitasoft.studio.tests
+Automatic-Module-Name: org.kireibpm.studio.tests

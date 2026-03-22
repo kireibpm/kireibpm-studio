@@ -55,7 +55,7 @@ public class BonitaProjectIT {
 
         IMarker[] markers = project.findMarkers(IMarker.PROBLEM, true, IResource.DEPTH_INFINITE);
         for (IMarker m : markers) {
-            BonitaStudioLog.warning(m.toString(), "org.bonitasoft.studio.tests");
+            BonitaStudioLog.warning(m.toString(), "org.kireibpm.studio.tests");
         }
 
         ProjectMetadata defaultMetadata = ProjectMetadata.defaultMetadata();

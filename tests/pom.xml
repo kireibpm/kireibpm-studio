@@ -18,8 +18,8 @@
     </properties>
 
     <modules>
-        <module>org.bonitasoft.studio.swtbot.framework</module>
-        <module>org.bonitasoft.studio.tests</module>
+        <module>org.kireibpm.studio.swtbot.framework</module>
+        <module>org.kireibpm.studio.tests</module>
         <module>tests-common-feature</module>
         <module>tests-feature</module>
     </modules>
@@ -62,14 +62,14 @@
                 <activeByDefault>true</activeByDefault>
             </activation>
             <modules>
-                <module>org.bonitasoft.studio.test.suite</module>
-                <module>org.bonitasoft.studio.test.swtbot.suite</module>
+                <module>org.kireibpm.studio.test.suite</module>
+                <module>org.kireibpm.studio.test.swtbot.suite</module>
             </modules>
         </profile>
         <profile>
             <id>swtbot-tests</id>
             <modules>
-                <module>org.bonitasoft.studio.test.swtbot.suite</module>
+                <module>org.kireibpm.studio.test.swtbot.suite</module>
             </modules>
         </profile>
     </profiles>

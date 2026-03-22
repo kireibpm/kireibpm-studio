@@ -9,7 +9,7 @@
         <version>10.1.0</version>
 	</parent>
 	<groupId>org.kireibpm.studio.tests</groupId>
-	<artifactId>org.bonitasoft.studio.tests</artifactId>
+	<artifactId>org.kireibpm.studio.tests</artifactId>
 	<packaging>eclipse-plugin</packaging>
 
 </project>

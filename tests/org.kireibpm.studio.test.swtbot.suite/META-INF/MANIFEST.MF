@@ -1,11 +1,11 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: SWTBot Test Suite
-Bundle-SymbolicName: org.bonitasoft.studio.test.swtbot.suite
+Bundle-SymbolicName: org.kireibpm.studio.test.swtbot.suite
 Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.core.runtime,
- org.bonitasoft.studio.tests,
+ org.kireibpm.studio.tests,
  org.kireibpm.studio.common,
  org.kireibpm.studio.preferences,
  org.eclipse.ui,
@@ -18,4 +18,4 @@ Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Export-Package: org.kireibpm.studio.test.swtbot.suite
 Import-Package: org.junit.jupiter.api
-Automatic-Module-Name: org.bonitasoft.studio.test.swtbot.suite
+Automatic-Module-Name: org.kireibpm.studio.test.swtbot.suite
