@@ -4,7 +4,7 @@ Bundle-Name: Identitty Tests Fragment
 Bundle-SymbolicName: org.kireibpm.studio.identity.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.identity;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.identity;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.identity.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

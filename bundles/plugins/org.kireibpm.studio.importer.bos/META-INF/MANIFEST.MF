@@ -48,7 +48,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.core.databinding.beans,
  org.eclipse.m2e.core,
  org.eclipse.e4.core.contexts,
- org.bonitasoft.studio.identity,
+ org.kireibpm.studio.identity,
  com.fasterxml.jackson.core.jackson-core,
  org.apache.commons.commons-io
 Bundle-RequiredExecutionEnvironment: JavaSE-17

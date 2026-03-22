@@ -61,7 +61,7 @@ Require-Bundle: org.eclipse.core.runtime,
 Bundle-Activator: org.kireibpm.studio.contract.ContractPlugin
 Bundle-ActivationPolicy: lazy
 Export-Package: org.kireibpm.studio.contract.core.validation,
- org.kireibpm.studio.contract.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework,org.bonitasoft.studio.tests,org.bonitasoft.studio.validation"
+ org.kireibpm.studio.contract.i18n;x-friends:="org.bonitasoft.studio.swtbot.framework,org.bonitasoft.studio.tests,org.kireibpm.studio.validation"
 Import-Package: jakarta.annotation;version="2.1.1",
  jakarta.inject;version="2.0.1",
  org.kireibpm.engine.bdm,

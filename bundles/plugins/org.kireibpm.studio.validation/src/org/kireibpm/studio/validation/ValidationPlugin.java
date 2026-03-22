@@ -26,7 +26,7 @@ import org.osgi.framework.BundleContext;
 public class ValidationPlugin extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.validation";
+	public static final String PLUGIN_ID = "org.kireibpm.studio.validation";
 
 	// The shared instance
 	private static ValidationPlugin plugin;

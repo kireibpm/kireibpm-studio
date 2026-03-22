@@ -18,7 +18,7 @@ Require-Bundle: org.eclipse.ui,
  org.bonitasoft.studio.businessobject,
  org.eclipse.ui.forms,
  org.kireibpm.studio.preferences,
- org.bonitasoft.studio.validation,
+ org.kireibpm.studio.validation,
  org.eclipse.emf.validation,
  org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17

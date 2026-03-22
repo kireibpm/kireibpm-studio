@@ -239,7 +239,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.validation"
+         id="org.kireibpm.studio.validation"
          version="0.0.0"/>
 
    <plugin
@@ -427,7 +427,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.identity"
+         id="org.kireibpm.studio.identity"
          version="0.0.0"/>
 
    <plugin

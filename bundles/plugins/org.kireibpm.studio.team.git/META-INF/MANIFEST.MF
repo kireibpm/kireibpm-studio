@@ -37,7 +37,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.e4.core.di.extensions,
  org.eclipse.osgi.services,
  org.eclipse.ui.forms,
- org.bonitasoft.studio.validation,
+ org.kireibpm.studio.validation,
  org.eclipse.jsch.core;bundle-version="1.3.900",
  org.kireibpm.studio.pics,
  org.eclipse.m2e.maven.runtime

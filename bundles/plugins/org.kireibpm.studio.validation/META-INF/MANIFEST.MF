@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: org.bonitasoft.studio.validation
-Bundle-SymbolicName: org.bonitasoft.studio.validation;singleton:=true
+Bundle-Name: org.kireibpm.studio.validation
+Bundle-SymbolicName: org.kireibpm.studio.validation;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.validation.ValidationPlugin
 Require-Bundle: org.eclipse.ui,
@@ -34,7 +34,7 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.preferences,
  org.kireibpm.studio.ui,
  org.bonitasoft.studio.groovy.ui,
- org.bonitasoft.studio.identity,
+ org.kireibpm.studio.identity,
  org.kireibpm.studio.properties,
  org.eclipse.m2e.maven.runtime,
  org.kireibpm.engine.bonita-common

@@ -61,7 +61,7 @@
         <module>org.bonitasoft.studio.expression.editor</module>
         <module>org.kireibpm.studio.groovy</module>
         <module>org.bonitasoft.studio.groovy.ui</module>
-        <module>org.bonitasoft.studio.identity</module>
+        <module>org.kireibpm.studio.identity</module>
         <module>org.kireibpm.studio.importer</module>
         <module>org.kireibpm.studio.importer.bos</module>
         <module>org.kireibpm.studio.intro</module>
@@ -80,7 +80,7 @@
         <module>org.kireibpm.studio.sqlbuilder.ex</module>
         <module>org.kireibpm.studio.team.git</module>
         <module>org.kireibpm.studio.ui</module>
-        <module>org.bonitasoft.studio.validation</module>
+        <module>org.kireibpm.studio.validation</module>
         <module>org.kireibpm.studio.validation.common</module>
         <module>org.kireibpm.studio.xml</module>
         <module>org.kireibpm.studio-product</module>
