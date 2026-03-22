@@ -23,7 +23,7 @@ import org.osgi.framework.BundleContext;
 public class BusinessObjectPlugin extends AbstractUIPlugin {
 
     // The plug-in ID
-    public static final String PLUGIN_ID = "org.bonitasoft.studio.businessobject"; //$NON-NLS-1$
+    public static final String PLUGIN_ID = "org.kireibpm.studio.businessobject"; //$NON-NLS-1$
 
     // The shared instance
     private static BusinessObjectPlugin plugin;

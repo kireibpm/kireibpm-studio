@@ -32,12 +32,12 @@
         <module>org.kireibpm.studio.runtime-bundle</module>
         <module>org.kireibpm.studio.tests-utils</module>
         <module>org.bonitasoft.studio.diagram</module>
-        <module>org.bonitasoft.studio.businessobject</module>
+        <module>org.kireibpm.studio.businessobject</module>
         <module>org.kireibpm.studio.common</module>
         <module>org.kireibpm.studio.common.ui</module>
         <module>org.kireibpm.studio.common.diagram</module>
         <module>org.kireibpm.studio.common.repository</module>
-        <module>org.bonitasoft.studio.configuration</module>
+        <module>org.kireibpm.studio.configuration</module>
         <module>org.kireibpm.studio.connector.wizard.office</module>
         <module>org.kireibpm.studio.connector.wizard.sapjco3</module>
         <module>org.kireibpm.studio.connector.wizard.sforce</module>

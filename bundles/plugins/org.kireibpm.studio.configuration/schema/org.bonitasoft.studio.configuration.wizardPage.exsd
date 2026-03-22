@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.configuration" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.configuration" id="exportConfigurationAction" name="exportConfigurationAction"/>
+         <meta.schema plugin="org.kireibpm.studio.configuration" id="wizardPage" name="wizardPage"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
@@ -17,8 +17,8 @@
          </appinfo>
       </annotation>
       <complexType>
-         <sequence minOccurs="1" maxOccurs="unbounded">
-            <element ref="exportConfigurationAction"/>
+         <sequence>
+            <element ref="configurationWizardPage" minOccurs="1" maxOccurs="unbounded"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -47,7 +47,7 @@
       </complexType>
    </element>
 
-   <element name="exportConfigurationAction">
+   <element name="configurationWizardPage">
       <complexType>
          <attribute name="class" type="string" use="required">
             <annotation>
@@ -55,8 +55,15 @@
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.configuration.extension.IConfigurationExportAction"/>
+                  <meta.attribute kind="java" basedOn="org.eclipse.jface.wizard.WizardPage:org.kireibpm.studio.configuration.ui.wizard.page.IProcessConfigurationWizardPage"/>
                </appinfo>
+            </annotation>
+         </attribute>
+         <attribute name="priority" type="string">
+            <annotation>
+               <documentation>
+                  
+               </documentation>
             </annotation>
          </attribute>
       </complexType>

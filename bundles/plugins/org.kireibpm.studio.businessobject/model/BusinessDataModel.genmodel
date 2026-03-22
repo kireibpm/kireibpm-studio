@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
-    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/org.bonitasoft.studio.businessobject/src" modelPluginID="org.bonitasoft.studio.businessobject"
+  xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/org.kireibpm.studio.businessobject/src" modelPluginID="org.kireibpm.studio.businessobject"
     modelName="BusinessDataModel" editPluginClass="org.kireibpm.studio.businessobject.editor.model.provider.BusinessDataModelEditPlugin"
     editorPluginClass="org.kireibpm.studio.businessobject.editor.model.presentation.BusinessDataModelEditorPlugin"
     rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container" testSuiteClass="org.kireibpm.studio.businessobject.editor.model.tests.BusinessDataModelAllTests"

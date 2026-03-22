@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Business Object Plugin
-Bundle-SymbolicName: org.bonitasoft.studio.businessobject;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.businessobject;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .,
  lib/h2.jar
@@ -50,7 +50,7 @@ Require-Bundle: org.bonitasoft.bpm.model,
  org.eclipse.core.databinding.beans,
  org.kireibpm.studio.common.repository,
  org.kireibpm.studio.dependencies,
- org.bonitasoft.studio.configuration,
+ org.kireibpm.studio.configuration,
  org.kireibpm.studio.expression.editor,
  org.kireibpm.studio.preferences,
  org.kireibpm.studio.refactoring,

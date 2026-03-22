@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Configuration Plugin
-Bundle-SymbolicName: org.bonitasoft.studio.configuration;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.configuration;singleton:=true
 Bundle-Localization: plugin
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.configuration.ConfigurationPlugin

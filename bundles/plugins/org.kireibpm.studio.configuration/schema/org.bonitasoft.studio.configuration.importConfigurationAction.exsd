@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.configuration" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.configuration" id="environmentProvider" name="environmentProvider"/>
+         <meta.schema plugin="org.kireibpm.studio.configuration" id="importConfigurationAction" name="importConfigurationAction"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
@@ -18,7 +18,7 @@
       </annotation>
       <complexType>
          <sequence>
-            <element ref="environmentProvider"/>
+            <element ref="importConfigurationAction"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -47,15 +47,15 @@
       </complexType>
    </element>
 
-   <element name="environmentProvider">
+   <element name="importConfigurationAction">
       <complexType>
-         <attribute name="provider" type="string" use="required">
+         <attribute name="class" type="string" use="required">
             <annotation>
                <documentation>
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.configuration.extension.IEnvironmentProvider"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.configuration.extension.IConfigurationImportAction"/>
                </appinfo>
             </annotation>
          </attribute>

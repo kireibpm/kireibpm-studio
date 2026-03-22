@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.configuration" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.configuration" id="org.bonitasoft.studio.configuration.synchronizer" name="org.bonitasoft.studio.configuration.synchronizer"/>
+         <meta.schema plugin="org.kireibpm.studio.configuration" id="org.bonitasoft.studio.configuration.synchronizer" name="org.bonitasoft.studio.configuration.synchronizer"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]

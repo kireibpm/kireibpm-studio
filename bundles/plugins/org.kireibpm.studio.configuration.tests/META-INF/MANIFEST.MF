@@ -4,7 +4,7 @@ Bundle-Name: Configuration Tests Fragment
 Bundle-SymbolicName: org.kireibpm.studio.configuration.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.configuration;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.configuration;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.configuration.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

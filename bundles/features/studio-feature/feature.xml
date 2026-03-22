@@ -307,7 +307,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.configuration"
+         id="org.kireibpm.studio.configuration"
          version="0.0.0"/>
 
    <plugin
@@ -355,7 +355,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="1.6.2.v201012040545"/>
 
    <plugin
-         id="org.bonitasoft.studio.businessobject"
+         id="org.kireibpm.studio.businessobject"
          version="0.0.0"/>
 
    <plugin
