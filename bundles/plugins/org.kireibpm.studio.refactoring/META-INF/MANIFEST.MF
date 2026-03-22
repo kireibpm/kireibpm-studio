@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Refactoring lugin
-Bundle-SymbolicName: org.bonitasoft.studio.refactoring
+Bundle-SymbolicName: org.kireibpm.studio.refactoring
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.refactoring.RefactoringPlugin
 Bundle-Vendor: BonitaSoft S.A.

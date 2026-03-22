@@ -295,7 +295,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.groovy.ui"
+         id="org.kireibpm.studio.groovy.ui"
          version="0.0.0"/>
 
    <plugin
@@ -343,7 +343,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.refactoring"
+         id="org.kireibpm.studio.refactoring"
          version="0.0.0"/>
 
    <plugin
@@ -407,7 +407,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.rest.api.extension"
+         id="org.kireibpm.studio.rest.api.extension"
          version="0.0.0"/>
 
    <plugin

@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Localization: plugin
 Bundle-Name: Rest API Extension Plug-in
-Bundle-SymbolicName: org.bonitasoft.studio.rest.api.extension;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.rest.api.extension;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.rest.api.extension.RestAPIExtensionActivator
 Bundle-Vendor: Bonitasoft S.A.

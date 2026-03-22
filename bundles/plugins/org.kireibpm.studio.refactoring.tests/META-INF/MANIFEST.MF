@@ -4,7 +4,7 @@ Bundle-Name: Refactoring Tests
 Bundle-SymbolicName: org.kireibpm.studio.refactoring.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.refactoring;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.refactoring;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.refactoring.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

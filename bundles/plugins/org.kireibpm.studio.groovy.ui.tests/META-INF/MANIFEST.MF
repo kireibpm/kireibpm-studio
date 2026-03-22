@@ -4,7 +4,7 @@ Bundle-Name: Groovy UI Tests Fragments
 Bundle-SymbolicName: org.kireibpm.studio.groovy.ui.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.groovy.ui;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.groovy.ui;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.groovy.ui.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

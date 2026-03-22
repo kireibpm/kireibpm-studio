@@ -32,7 +32,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.gmf.runtime.diagram.ui.properties,
  org.eclipse.wst.xml.ui,
  org.eclipse.wst.xml.core,
- org.bonitasoft.studio.refactoring,
+ org.kireibpm.studio.refactoring,
  org.bonitasoft.bpm.model.edit,
  org.bonitasoft.studio.businessobject,
  org.eclipse.jdt.groovy.core,
@@ -41,7 +41,7 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.diagram.custom,
  org.eclipse.e4.core.di,
  org.kireibpm.studio.ui,
- org.bonitasoft.studio.groovy.ui,
+ org.kireibpm.studio.groovy.ui,
  org.kireibpm.studio.common.ui
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy

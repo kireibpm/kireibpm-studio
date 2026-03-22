@@ -30,7 +30,7 @@ import com.google.common.io.Files;
 public class RestAPIExtensionActivator extends AbstractUIPlugin {
 
     // The plug-in ID
-    public static final String PLUGIN_ID = "org.bonitasoft.studio.rest.api.extension"; //$NON-NLS-1$
+    public static final String PLUGIN_ID = "org.kireibpm.studio.rest.api.extension"; //$NON-NLS-1$
 
     // The shared instance
     private static RestAPIExtensionActivator plugin;

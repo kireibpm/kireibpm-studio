@@ -60,20 +60,20 @@
         <module>org.kireibpm.studio.exporter</module>
         <module>org.bonitasoft.studio.expression.editor</module>
         <module>org.kireibpm.studio.groovy</module>
-        <module>org.bonitasoft.studio.groovy.ui</module>
+        <module>org.kireibpm.studio.groovy.ui</module>
         <module>org.kireibpm.studio.identity</module>
         <module>org.kireibpm.studio.importer</module>
         <module>org.kireibpm.studio.importer.bos</module>
         <module>org.kireibpm.studio.intro</module>
         <module>org.kireibpm.studio.la</module>
         <module>org.kireibpm.studio.local.repository</module>
-        <module>org.bonitasoft.studio.refactoring</module>
+        <module>org.kireibpm.studio.refactoring</module>
         <module>org.kireibpm.studio.parameters</module>
         <module>org.kireibpm.studio.pics</module>
         <module>org.kireibpm.studio.pics.bonitasoft</module>
         <module>org.kireibpm.studio.preferences</module>
         <module>org.kireibpm.studio.properties</module>
-        <module>org.bonitasoft.studio.rest.api.extension</module>
+        <module>org.kireibpm.studio.rest.api.extension</module>
         <module>org.kireibpm.studio.sap.dependency</module>
         <module>org.kireibpm.studio.sap.mock</module>
         <module>org.kireibpm.studio.scripting</module>
