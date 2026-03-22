@@ -31,7 +31,7 @@
         <module>org.kireibpm.studio.application</module>
         <module>org.kireibpm.studio.runtime-bundle</module>
         <module>org.kireibpm.studio.tests-utils</module>
-        <module>org.bonitasoft.studio.diagram</module>
+        <module>org.kireibpm.studio.diagram</module>
         <module>org.kireibpm.studio.businessobject</module>
         <module>org.kireibpm.studio.common</module>
         <module>org.kireibpm.studio.common.ui</module>

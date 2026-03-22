@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
-Bundle-SymbolicName: org.bonitasoft.studio.diagram; singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.diagram; singleton:=true
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
 Bundle-Activator: org.kireibpm.studio.model.process.diagram.part.ProcessDiagramEditorPlugin
@@ -48,4 +48,4 @@ Require-Bundle: org.eclipse.core.runtime,
 Bundle-ActivationPolicy: lazy
 Import-Package: org.kireibpm.studio.common
 Bundle-RequiredExecutionEnvironment: JavaSE-1.6
-Automatic-Module-Name: org.bonitasoft.studio.diagram
+Automatic-Module-Name: org.kireibpm.studio.diagram

@@ -29,7 +29,7 @@ Export-Package: org.kireibpm.studio.application,
  org.kireibpm.studio.application.views.overview,
  org.kireibpm.studio.application.views.process,
  org.kireibpm.studio.application.views.provider
-Require-Bundle: org.bonitasoft.studio.diagram,
+Require-Bundle: org.kireibpm.studio.diagram,
  org.eclipse.ui.ide,
  org.eclipse.core.filesystem,
  org.eclipse.jdt.ui,

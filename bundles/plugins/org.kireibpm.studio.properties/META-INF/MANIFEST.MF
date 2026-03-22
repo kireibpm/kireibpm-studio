@@ -5,7 +5,7 @@ Bundle-SymbolicName: org.kireibpm.studio.properties;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.properties.Activator
 Bundle-Vendor: BonitaSoft S.A.
-Require-Bundle: org.bonitasoft.studio.diagram,
+Require-Bundle: org.kireibpm.studio.diagram,
  org.eclipse.gmf.runtime.diagram.ui.properties,
  org.kireibpm.studio.engine,
  org.kireibpm.studio.pics,

@@ -227,7 +227,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.diagram"
+         id="org.kireibpm.studio.diagram"
          version="0.0.0"/>
 
    <plugin

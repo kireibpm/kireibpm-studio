@@ -58,7 +58,7 @@ public class ProcessDiagramEditorPlugin extends AbstractUIPlugin {
 	/**
 	* @generated
 	*/
-	public static final String ID = "org.bonitasoft.studio.diagram"; //$NON-NLS-1$
+	public static final String ID = "org.kireibpm.studio.diagram"; //$NON-NLS-1$
 
 	/**
 	* @generated
