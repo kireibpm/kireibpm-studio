@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.expression.editor" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.expression.editor" id="org.bonitasoft.studio.expression.editor.expressionViewerToolbar" name="org.bonitasoft.studio.expression.editor.expressionViewerToolbar"/>
+         <meta.schema plugin="org.kireibpm.studio.expression.editor" id="org.bonitasoft.studio.expression.expressionProvider" name="org.bonitasoft.studio.expression.expressionProvider"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
@@ -17,8 +17,8 @@
          </appinfo>
       </annotation>
       <complexType>
-         <sequence>
-            <element ref="ExpressionViewerToolbarItem"/>
+         <sequence minOccurs="1" maxOccurs="unbounded">
+            <element ref="expressionProvider"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -47,15 +47,15 @@
       </complexType>
    </element>
 
-   <element name="ExpressionViewerToolbarItem">
+   <element name="expressionProvider">
       <complexType>
-         <attribute name="class" type="string">
+         <attribute name="providerClass" type="string">
             <annotation>
                <documentation>
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.expression.editor.provider.IExpressionToolbarContribution"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.expression.editor.provider.IExpressionProvider"/>
                </appinfo>
             </annotation>
          </attribute>

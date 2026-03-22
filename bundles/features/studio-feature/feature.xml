@@ -299,7 +299,7 @@ along with this program. If not, see &lt;http://www.gnu.org/licenses/&gt;.
          version="0.0.0"/>
 
    <plugin
-         id="org.bonitasoft.studio.expression.editor"
+         id="org.kireibpm.studio.expression.editor"
          version="0.0.0"/>
 
    <plugin

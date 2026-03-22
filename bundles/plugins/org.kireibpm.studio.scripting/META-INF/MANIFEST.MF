@@ -7,7 +7,7 @@ Bundle-Activator: org.kireibpm.studio.scripting.ScriptingPlugin
 Bundle-Vendor: BonitaSoft S.A.
 Require-Bundle: org.eclipse.ui,
  org.eclipse.core.runtime,
- org.bonitasoft.studio.expression.editor,
+ org.kireibpm.studio.expression.editor,
  org.bonitasoft.bpm.model,
  org.kireibpm.studio.common,
  org.kireibpm.studio.pics,

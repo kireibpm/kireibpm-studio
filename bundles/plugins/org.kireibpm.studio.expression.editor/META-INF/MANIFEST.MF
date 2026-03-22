@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: Expression Editor Plugin
-Bundle-SymbolicName: org.bonitasoft.studio.expression.editor;singleton:=true
+Bundle-SymbolicName: org.kireibpm.studio.expression.editor;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Activator: org.kireibpm.studio.expression.editor.ExpressionEditorPlugin
 Bundle-Vendor: BonitaSoft S.A.

@@ -3,7 +3,7 @@
 <schema targetNamespace="org.bonitasoft.studio.expression.editor" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.bonitasoft.studio.expression.editor" id="org.bonitasoft.studio.expression.proposalListener" name="org.bonitasoft.studio.expression.proposalListener"/>
+         <meta.schema plugin="org.kireibpm.studio.expression.editor" id="org.bonitasoft.studio.expression.editor.expressionViewerToolbar" name="org.bonitasoft.studio.expression.editor.expressionViewerToolbar"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
@@ -17,8 +17,8 @@
          </appinfo>
       </annotation>
       <complexType>
-         <sequence minOccurs="1" maxOccurs="unbounded">
-            <element ref="proposalListner" minOccurs="1" maxOccurs="unbounded"/>
+         <sequence>
+            <element ref="ExpressionViewerToolbarItem"/>
          </sequence>
          <attribute name="point" type="string" use="required">
             <annotation>
@@ -47,30 +47,16 @@
       </complexType>
    </element>
 
-   <element name="proposalListner">
+   <element name="ExpressionViewerToolbarItem">
       <complexType>
-         <attribute name="name" type="string" use="required">
-            <annotation>
-               <documentation>
-                  
-               </documentation>
-            </annotation>
-         </attribute>
-         <attribute name="providerClass" type="string">
+         <attribute name="class" type="string">
             <annotation>
                <documentation>
                   
                </documentation>
                <appinfo>
-                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.expression.editor.provider.IProposalListener"/>
+                  <meta.attribute kind="java" basedOn=":org.kireibpm.studio.expression.editor.provider.IExpressionToolbarContribution"/>
                </appinfo>
-            </annotation>
-         </attribute>
-         <attribute name="type" type="string" use="required">
-            <annotation>
-               <documentation>
-                  
-               </documentation>
             </annotation>
          </attribute>
       </complexType>

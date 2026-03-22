@@ -9,7 +9,7 @@ import org.osgi.framework.BundleContext;
 public class ExpressionEditorPlugin extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.expression.editor"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "org.kireibpm.studio.expression.editor"; //$NON-NLS-1$
 
 	// The shared instance
 	private static ExpressionEditorPlugin plugin;

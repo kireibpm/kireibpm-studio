@@ -14,7 +14,7 @@ Require-Bundle: org.eclipse.ui,
  org.bonitasoft.bpm.model,
  org.eclipse.ui.forms,
  org.eclipse.jface.databinding,
- org.bonitasoft.studio.expression.editor,
+ org.kireibpm.studio.expression.editor,
  org.kireibpm.studio.common,
  org.kireibpm.studio.common.repository,
  org.kireibpm.studio.common.ui

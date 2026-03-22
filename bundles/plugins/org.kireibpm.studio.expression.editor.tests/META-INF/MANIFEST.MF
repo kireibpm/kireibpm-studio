@@ -4,7 +4,7 @@ Bundle-Name: Expression Editor Tests Fragment
 Bundle-SymbolicName: org.kireibpm.studio.expression.editor.tests
 Bundle-Version: 10.1.0
 Bundle-Vendor: Bonitasoft S.A.
-Fragment-Host: org.bonitasoft.studio.expression.editor;bundle-version="7.16.0"
+Fragment-Host: org.kireibpm.studio.expression.editor;bundle-version="7.16.0"
 Automatic-Module-Name: org.kireibpm.studio.expression.editor.tests
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,

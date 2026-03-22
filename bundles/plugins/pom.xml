@@ -58,7 +58,7 @@
         <module>org.kireibpm.studio.document</module>
         <module>org.kireibpm.studio.engine</module>
         <module>org.kireibpm.studio.exporter</module>
-        <module>org.bonitasoft.studio.expression.editor</module>
+        <module>org.kireibpm.studio.expression.editor</module>
         <module>org.kireibpm.studio.groovy</module>
         <module>org.kireibpm.studio.groovy.ui</module>
         <module>org.kireibpm.studio.identity</module>

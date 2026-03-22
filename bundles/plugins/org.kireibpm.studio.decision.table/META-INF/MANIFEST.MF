@@ -6,7 +6,7 @@ Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.bonitasoft.bpm.model,
- org.bonitasoft.studio.expression.editor,
+ org.kireibpm.studio.expression.editor,
  org.kireibpm.studio.common,
  org.eclipse.core.runtime,
  org.eclipse.ui;bundle-version="3.106.0",

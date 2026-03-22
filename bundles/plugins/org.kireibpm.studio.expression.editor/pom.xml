@@ -8,6 +8,6 @@
         <version>10.1.0</version>
     </parent>
     <groupId>org.kireibpm.studio.bundles.plugins</groupId>
-    <artifactId>org.bonitasoft.studio.expression.editor</artifactId>
+    <artifactId>org.kireibpm.studio.expression.editor</artifactId>
     <packaging>eclipse-plugin</packaging>
 </project>
