@@ -14,7 +14,7 @@ import org.osgi.framework.BundleContext;
 public class GroovyPlugin extends Plugin  {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.groovy"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "org.kireibpm.studio.groovy"; //$NON-NLS-1$
 
 	// The shared instance
 	private static GroovyPlugin plugin;
