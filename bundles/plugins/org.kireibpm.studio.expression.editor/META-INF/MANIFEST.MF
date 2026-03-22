@@ -10,7 +10,7 @@ Export-Package: org.kireibpm.studio.expression.editor,
  org.kireibpm.studio.expression.editor.constant,
  org.kireibpm.studio.expression.editor.filter,
  org.kireibpm.studio.expression.editor.i18n;
-  x-friends:="org.bonitasoft.studio.properties.test,
+    x-friends:="org.kireibpm.studio.properties.tests,
    org.bonitasoft.studio.test.swtbot.util,
    org.kireibpm.studio.tests.ex,
    org.bonitasoft.studio.expressions.test,

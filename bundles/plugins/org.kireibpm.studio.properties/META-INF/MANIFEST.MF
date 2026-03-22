@@ -52,7 +52,7 @@ Export-Package: org.kireibpm.studio.properties.filters,
  org.kireibpm.studio.properties.i18n;
   x-friends:="org.bonitasoft.studio.diagram.test,
   org.kireibpm.studio.groovy.ui,
-   org.bonitasoft.studio.properties.test,
+  org.kireibpm.studio.properties.tests,
    org.bonitasoft.studio.test.swtbot.util,
   org.kireibpm.studio.tests,
    org.bonitasoft.studio.themes.tests,
