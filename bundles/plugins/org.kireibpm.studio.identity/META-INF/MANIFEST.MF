@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: %pluginName
 Bundle-SymbolicName: org.kireibpm.studio.identity;singleton:=true
-Automatic-Module-Name: org.bonitasoft.studio.actors
+Automatic-Module-Name: org.kireibpm.studio.identity
 Bundle-Version: 10.1.0
 Bundle-ClassPath: .
 Bundle-Activator: org.kireibpm.studio.identity.IdentityPlugin

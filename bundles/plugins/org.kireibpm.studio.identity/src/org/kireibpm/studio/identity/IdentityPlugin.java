@@ -9,7 +9,7 @@ import org.osgi.framework.BundleContext;
 public class IdentityPlugin extends AbstractUIPlugin {
 
 	// The plug-in ID
-	public static final String PLUGIN_ID = "org.bonitasoft.studio.actors"; //$NON-NLS-1$
+	public static final String PLUGIN_ID = "org.kireibpm.studio.identity"; //$NON-NLS-1$
 
 	// The shared instance
 	private static IdentityPlugin plugin;
