@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.designer" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.designer" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
          <meta.schema plugin="org.kireibpm.studio.designer" id="formOperationFactory" name="Form Operation Factory"/>

@@ -30,7 +30,7 @@ public class PageFlowAdaptableSelectionProvider extends EObjectAdaptableSelectio
 
     /*
      * (non-Javadoc)
-     * @see org.bonitasoft.studio.pagedesigner.ui.part.AdaptableSelectionProvider#getAdapter(java.lang.Class)
+        * @see org.kireibpm.studio.pagedesigner.ui.part.AdaptableSelectionProvider#getAdapter(java.lang.Class)
      */
     @SuppressWarnings("rawtypes")
     @Override

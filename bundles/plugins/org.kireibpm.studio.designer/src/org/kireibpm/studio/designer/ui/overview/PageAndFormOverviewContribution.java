@@ -29,7 +29,7 @@ import org.eclipse.swt.widgets.Composite;
 
 public class PageAndFormOverviewContribution implements OverviewContribution {
 
-    private static final String OPEN_UID_COMMAND = "org.bonitasoft.studio.pagedesigner.open.command";
+    private static final String OPEN_UID_COMMAND = "org.kireibpm.studio.pagedesigner.open.command";
     private static final String UID_OVERVIEW_REDIRECT_ID = "729";
 
     @Override

@@ -57,7 +57,7 @@
       </expressionProvider>
    </extension>
    <extension
-         point="org.bonitasoft.studio.designer.formOperationFactory">
+         point="org.kireibpm.studio.designer.formOperationFactory">
       <factory
             class="org.kireibpm.studio.contract.core.operation.NewFormFromContractOperationFactory"></factory>
    </extension>

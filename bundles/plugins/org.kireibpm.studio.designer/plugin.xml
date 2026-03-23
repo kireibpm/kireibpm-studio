@@ -10,7 +10,7 @@
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.application">
          <dynamic
                class="org.kireibpm.studio.designer.menu.NewPageMenuContribution"
-               id="org.bonitasoft.studio.designer.pop.menu.page.new">
+               id="org.kireibpm.studio.designer.pop.menu.page.new">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -33,7 +33,7 @@
          </dynamic>
          <dynamic
                class="org.kireibpm.studio.designer.menu.NewLayoutMenuContribution"
-               id="org.bonitasoft.studio.designer.popup.menu.layout.new">
+               id="org.kireibpm.studio.designer.popup.menu.layout.new">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -56,7 +56,7 @@
          </dynamic>
          <dynamic
                class="org.kireibpm.studio.designer.menu.NewFragmentMenuContribution"
-               id="org.bonitasoft.studio.designer.popup.menu.fragment.new">
+               id="org.kireibpm.studio.designer.popup.menu.fragment.new">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -79,7 +79,7 @@
          </dynamic>
          <dynamic
                class="org.kireibpm.studio.designer.menu.NewWidgetMenuContribution"
-               id="org.bonitasoft.studio.designer.popup.menu.widget.new">
+               id="org.kireibpm.studio.designer.popup.menu.widget.new">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -105,7 +105,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=additions">
          <command
-               commandId="org.bonitasoft.studio.designer.command.create.page"
+               commandId="org.kireibpm.studio.designer.command.create.page"
                label="%newApplicationPage"
                style="push">
             <visibleWhen
@@ -118,7 +118,7 @@
 	                  </count>
 	                  <iterate>
 	                     <test
-	                           property="org.bonitasoft.studio.designer.isWebPageFolder">
+                                 property="org.kireibpm.studio.designer.isWebPageFolder">
 	                     </test>
 	                  </iterate>
 	               </and>
@@ -126,7 +126,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.designer.command.create.layout"
+               commandId="org.kireibpm.studio.designer.command.create.layout"
                label="%newLayout"
                style="push">
             <visibleWhen
@@ -139,7 +139,7 @@
 	                  </count>
 	                  <iterate>
 	                     <test
-	                           property="org.bonitasoft.studio.designer.isWebPageFolder">
+                                 property="org.kireibpm.studio.designer.isWebPageFolder">
 	                     </test>
 	                  </iterate>
 	               </and>
@@ -152,7 +152,7 @@
       point="org.eclipse.ui.commands">
    <command
          defaultHandler="org.kireibpm.studio.designer.ui.handler.OpenUIDesignerHandler"
-         id="org.bonitasoft.studio.pagedesigner.open.command"
+         id="org.kireibpm.studio.pagedesigner.open.command"
          name="%OpenPageDesigner">
    </command>
 </extension>
@@ -171,7 +171,7 @@
 <extension
       point="org.eclipse.ui.propertiesView">
    <excludeSources
-         id="org.bonitasoft.studio.pagedesigner.formMapping">
+         id="org.kireibpm.studio.pagedesigner.formMapping">
    </excludeSources>
 </extension>
 <extension
@@ -276,7 +276,7 @@
                </count>
                <iterate>
                   <test
-                        property="org.bonitasoft.studio.designer.isWebWidgetFolder">
+                        property="org.kireibpm.studio.designer.isWebWidgetFolder">
                   </test>
                </iterate>
             </and>
@@ -288,8 +288,8 @@
       point="org.eclipse.core.expressions.propertyTesters">
    <propertyTester
          class="org.kireibpm.studio.designer.core.propertytester.WebArtifactPropertyTester"
-         id="org.bonitasoft.studio.designer.propertyTester"
-         namespace="org.bonitasoft.studio.designer"
+         id="org.kireibpm.studio.designer.propertyTester"
+         namespace="org.kireibpm.studio.designer"
          properties="isWebPageFolder,isWebWidgetFolder,isWebFragmentFolder"
          type="org.eclipse.core.runtime.IAdaptable">
    </propertyTester>
