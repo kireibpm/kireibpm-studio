@@ -213,7 +213,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.organization.isOrganizationFolder">
+                                                      property="org.kireibpm.studio.identity.organization.isOrganizationFolder">
                      </test>
                   </iterate>
                </and>
@@ -233,10 +233,10 @@
                   <iterate>
                      <or>
                         <test
-                              property="org.bonitasoft.studio.organization.isOrganizationFolder">
+                              property="org.kireibpm.studio.identity.organization.isOrganizationFolder">
                         </test>
                         <test
-                              property="org.bonitasoft.studio.organization.isOrganizationFile">
+                              property="org.kireibpm.studio.identity.organization.isOrganizationFile">
                         </test>
                      </or>
                   </iterate>
@@ -256,7 +256,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.organization.isOrganizationFolder">
+                                                      property="org.kireibpm.studio.identity.organization.isOrganizationFolder">
                      </test>
                   </iterate>
                </and>
@@ -276,7 +276,7 @@
       <propertyTester
             class="org.kireibpm.studio.identity.organization.propertyTester.OrganizationPropertyTester"
             id="org.kireibpm.studio.identity.organization.organizationTester"
-            namespace="org.bonitasoft.studio.organization"
+            namespace="org.kireibpm.studio.identity.organization"
             properties="isOrganizationFolder,isOrganizationFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
