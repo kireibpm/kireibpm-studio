@@ -43,10 +43,10 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl#getMixed <em>Mixed</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl#getXSISchemaLocation <em>XSI Schema Location</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl#getOrganization <em>Organization</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl#getMixed <em>Mixed</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl#getXSISchemaLocation <em>XSI Schema Location</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl#getOrganization <em>Organization</em>}</li>
  * </ul>
  *
  * @generated

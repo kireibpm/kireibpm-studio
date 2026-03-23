@@ -188,7 +188,7 @@ public class OrganizationPackageImpl extends EPackageImpl implements Organizatio
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @see org.eclipse.emf.ecore.EPackage.Registry
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#eNS_URI
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#eNS_URI
      * @see #init()
      * @generated
      */

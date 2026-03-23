@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinitions()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinitions()
  * @model extendedMetaData="name='CustomUserInfoDefinitions' kind='elementOnly'"
  * @generated
  */
 public interface CustomUserInfoDefinitions extends EObject {
 	/**
      * Returns the value of the '<em><b>Custom User Info Definition</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Custom User Info Definition</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface CustomUserInfoDefinitions extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Custom User Info Definition</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinitions_CustomUserInfoDefinition()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinitions_CustomUserInfoDefinition()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='customUserInfoDefinition'"
      * @generated

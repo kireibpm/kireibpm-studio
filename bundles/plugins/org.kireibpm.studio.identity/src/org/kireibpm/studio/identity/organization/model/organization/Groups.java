@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Groups#getGroup <em>Group</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Groups#getGroup <em>Group</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroups()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroups()
  * @model extendedMetaData="name='Groups' kind='elementOnly'"
  * @generated
  */
 public interface Groups extends EObject {
 	/**
      * Returns the value of the '<em><b>Group</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.Group}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.Group}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Group</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface Groups extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Group</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroups_Group()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroups_Group()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='group'"
      * @generated

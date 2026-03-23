@@ -28,11 +28,11 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition()
  * @model extendedMetaData="name='CustomUserInfoDefinition' kind='elementOnly'"
  * @generated
  */
@@ -47,7 +47,7 @@ public interface CustomUserInfoDefinition extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Name</em>' attribute.
      * @see #setName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition_Name()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition_Name()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='element' name='name'"
      * @generated
@@ -55,7 +55,7 @@ public interface CustomUserInfoDefinition extends EObject {
 	String getName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Name</em>' attribute.
@@ -74,7 +74,7 @@ public interface CustomUserInfoDefinition extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Description</em>' attribute.
      * @see #setDescription(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition_Description()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoDefinition_Description()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='description'"
      * @generated
@@ -82,7 +82,7 @@ public interface CustomUserInfoDefinition extends EObject {
 	String getDescription();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Description</em>' attribute.

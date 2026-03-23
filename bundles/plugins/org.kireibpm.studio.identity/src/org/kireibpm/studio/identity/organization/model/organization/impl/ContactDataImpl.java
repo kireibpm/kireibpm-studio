@@ -32,18 +32,18 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getEmail <em>Email</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getPhoneNumber <em>Phone Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getMobileNumber <em>Mobile Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getFaxNumber <em>Fax Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getBuilding <em>Building</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getRoom <em>Room</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getAddress <em>Address</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getZipCode <em>Zip Code</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getCity <em>City</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getState <em>State</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getCountry <em>Country</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl#getWebsite <em>Website</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getEmail <em>Email</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getPhoneNumber <em>Phone Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getMobileNumber <em>Mobile Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getFaxNumber <em>Fax Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getBuilding <em>Building</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getRoom <em>Room</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getAddress <em>Address</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getZipCode <em>Zip Code</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getCity <em>City</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getState <em>State</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getCountry <em>Country</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl#getWebsite <em>Website</em>}</li>
  * </ul>
  *
  * @generated

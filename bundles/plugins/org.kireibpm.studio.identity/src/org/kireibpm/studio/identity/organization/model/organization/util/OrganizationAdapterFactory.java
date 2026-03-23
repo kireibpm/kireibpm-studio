@@ -46,7 +46,7 @@ import org.eclipse.emf.ecore.EObject;
  * The <b>Adapter Factory</b> for the model.
  * It provides an adapter <code>createXXX</code> method for each class of the model.
  * <!-- end-user-doc -->
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage
  * @generated
  */
 public class OrganizationAdapterFactory extends AdapterFactoryImpl {
@@ -190,13 +190,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
 
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.ContactData <em>Contact Data</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData <em>Contact Data</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData
      * @generated
      */
 	public Adapter createContactDataAdapter() {
@@ -204,13 +204,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition
      * @generated
      */
 	public Adapter createCustomUserInfoDefinitionAdapter() {
@@ -218,13 +218,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions
      * @generated
      */
 	public Adapter createCustomUserInfoDefinitionsAdapter() {
@@ -232,13 +232,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue <em>Custom User Info Value</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue <em>Custom User Info Value</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue
      * @generated
      */
 	public Adapter createCustomUserInfoValueAdapter() {
@@ -246,13 +246,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType <em>Custom User Info Values Type</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType <em>Custom User Info Values Type</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType
      * @generated
      */
 	public Adapter createCustomUserInfoValuesTypeAdapter() {
@@ -260,13 +260,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot <em>Document Root</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot <em>Document Root</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot
      * @generated
      */
 	public Adapter createDocumentRootAdapter() {
@@ -274,13 +274,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Group <em>Group</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Group <em>Group</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Group
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group
      * @generated
      */
 	public Adapter createGroupAdapter() {
@@ -288,13 +288,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Groups <em>Groups</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Groups <em>Groups</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Groups
+     * @see org.kireibpm.studio.identity.organization.model.organization.Groups
      * @generated
      */
 	public Adapter createGroupsAdapter() {
@@ -302,13 +302,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Membership <em>Membership</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Membership <em>Membership</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership
      * @generated
      */
 	public Adapter createMembershipAdapter() {
@@ -316,13 +316,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Memberships <em>Memberships</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Memberships <em>Memberships</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Memberships
+     * @see org.kireibpm.studio.identity.organization.model.organization.Memberships
      * @generated
      */
 	public Adapter createMembershipsAdapter() {
@@ -330,13 +330,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Metadata <em>Metadata</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Metadata <em>Metadata</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Metadata
+     * @see org.kireibpm.studio.identity.organization.model.organization.Metadata
      * @generated
      */
 	public Adapter createMetadataAdapter() {
@@ -344,13 +344,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.MetaDatasType <em>Meta Datas Type</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.MetaDatasType <em>Meta Datas Type</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.MetaDatasType
+     * @see org.kireibpm.studio.identity.organization.model.organization.MetaDatasType
      * @generated
      */
 	public Adapter createMetaDatasTypeAdapter() {
@@ -358,13 +358,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Organization <em>Organization</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Organization <em>Organization</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization
      * @generated
      */
 	public Adapter createOrganizationAdapter() {
@@ -372,13 +372,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Role <em>Role</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Role <em>Role</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Role
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role
      * @generated
      */
 	public Adapter createRoleAdapter() {
@@ -386,13 +386,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Roles <em>Roles</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Roles <em>Roles</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Roles
+     * @see org.kireibpm.studio.identity.organization.model.organization.Roles
      * @generated
      */
 	public Adapter createRolesAdapter() {
@@ -400,13 +400,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.User <em>User</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.User <em>User</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.User
+     * @see org.kireibpm.studio.identity.organization.model.organization.User
      * @generated
      */
 	public Adapter createUserAdapter() {
@@ -414,13 +414,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.Users <em>Users</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.Users <em>Users</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.Users
+     * @see org.kireibpm.studio.identity.organization.model.organization.Users
      * @generated
      */
 	public Adapter createUsersAdapter() {
@@ -428,13 +428,13 @@ public class OrganizationAdapterFactory extends AdapterFactoryImpl {
     }
 
 	/**
-     * Creates a new adapter for an object of class '{@link org.bonitasoft.studio.organization.model.organization.PasswordType <em>Password Type</em>}'.
+     * Creates a new adapter for an object of class '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType <em>Password Type</em>}'.
      * <!-- begin-user-doc -->
 	 * This default implementation returns null so that we can easily ignore cases;
 	 * it's useful to ignore a case when inheritance will catch all the cases anyway.
 	 * <!-- end-user-doc -->
      * @return the new adapter.
-     * @see org.bonitasoft.studio.organization.model.organization.PasswordType
+     * @see org.kireibpm.studio.identity.organization.model.organization.PasswordType
      * @generated
      */
 	public Adapter createPasswordTypeAdapter() {

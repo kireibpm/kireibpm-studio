@@ -28,17 +28,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getUsers <em>Users</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getRoles <em>Roles</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getGroups <em>Groups</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getMemberships <em>Memberships</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getUsers <em>Users</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getRoles <em>Roles</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getGroups <em>Groups</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getMemberships <em>Memberships</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization()
  * @model extendedMetaData="name='Organization' kind='elementOnly'"
  * @generated
  */
@@ -53,7 +53,7 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Custom User Info Definitions</em>' containment reference.
      * @see #setCustomUserInfoDefinitions(CustomUserInfoDefinitions)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_CustomUserInfoDefinitions()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_CustomUserInfoDefinitions()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='customUserInfoDefinitions'"
      * @generated
@@ -61,7 +61,7 @@ public interface Organization extends EObject {
 	CustomUserInfoDefinitions getCustomUserInfoDefinitions();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Custom User Info Definitions</em>' containment reference.
@@ -80,7 +80,7 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Users</em>' containment reference.
      * @see #setUsers(Users)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Users()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Users()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='users'"
      * @generated
@@ -88,7 +88,7 @@ public interface Organization extends EObject {
 	Users getUsers();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getUsers <em>Users</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getUsers <em>Users</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Users</em>' containment reference.
@@ -107,7 +107,7 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Roles</em>' containment reference.
      * @see #setRoles(Roles)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Roles()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Roles()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='roles'"
      * @generated
@@ -115,7 +115,7 @@ public interface Organization extends EObject {
 	Roles getRoles();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getRoles <em>Roles</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getRoles <em>Roles</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Roles</em>' containment reference.
@@ -134,7 +134,7 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Groups</em>' containment reference.
      * @see #setGroups(Groups)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Groups()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Groups()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='groups'"
      * @generated
@@ -142,7 +142,7 @@ public interface Organization extends EObject {
 	Groups getGroups();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getGroups <em>Groups</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getGroups <em>Groups</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Groups</em>' containment reference.
@@ -161,7 +161,7 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Memberships</em>' containment reference.
      * @see #setMemberships(Memberships)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Memberships()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Memberships()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='memberships'"
      * @generated
@@ -169,7 +169,7 @@ public interface Organization extends EObject {
 	Memberships getMemberships();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getMemberships <em>Memberships</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getMemberships <em>Memberships</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Memberships</em>' containment reference.
@@ -188,14 +188,14 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Name</em>' attribute.
      * @see #setName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Name()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Name()
      * @model
      * @generated
      */
 	String getName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getName <em>Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getName <em>Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Name</em>' attribute.
@@ -214,14 +214,14 @@ public interface Organization extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Description</em>' attribute.
      * @see #setDescription(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_Description()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_Description()
      * @model
      * @generated
      */
 	String getDescription();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getDescription <em>Description</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getDescription <em>Description</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Description</em>' attribute.
@@ -240,14 +240,14 @@ public interface Organization extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Model Version</em>' attribute.
      * @see #setModelVersion(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getOrganization_ModelVersion()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getOrganization_ModelVersion()
      * @model
      * @generated
      */
     String getModelVersion();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Model Version</em>' attribute.

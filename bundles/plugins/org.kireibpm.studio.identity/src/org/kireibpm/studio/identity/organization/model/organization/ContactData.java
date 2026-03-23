@@ -28,21 +28,21 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getEmail <em>Email</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getBuilding <em>Building</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getRoom <em>Room</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getAddress <em>Address</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCity <em>City</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getState <em>State</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCountry <em>Country</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.ContactData#getWebsite <em>Website</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getEmail <em>Email</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getBuilding <em>Building</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getRoom <em>Room</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getAddress <em>Address</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCity <em>City</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getState <em>State</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCountry <em>Country</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getWebsite <em>Website</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData()
  * @model extendedMetaData="name='ContactData' kind='elementOnly'"
  * @generated
  */
@@ -57,7 +57,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Email</em>' attribute.
      * @see #setEmail(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Email()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Email()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='email'"
      * @generated
@@ -65,7 +65,7 @@ public interface ContactData extends EObject {
 	String getEmail();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getEmail <em>Email</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getEmail <em>Email</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Email</em>' attribute.
@@ -84,7 +84,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Phone Number</em>' attribute.
      * @see #setPhoneNumber(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_PhoneNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_PhoneNumber()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='phoneNumber'"
      * @generated
@@ -92,7 +92,7 @@ public interface ContactData extends EObject {
 	String getPhoneNumber();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Phone Number</em>' attribute.
@@ -111,7 +111,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Mobile Number</em>' attribute.
      * @see #setMobileNumber(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_MobileNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_MobileNumber()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='mobileNumber'"
      * @generated
@@ -119,7 +119,7 @@ public interface ContactData extends EObject {
 	String getMobileNumber();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Mobile Number</em>' attribute.
@@ -138,7 +138,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Fax Number</em>' attribute.
      * @see #setFaxNumber(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_FaxNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_FaxNumber()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='faxNumber'"
      * @generated
@@ -146,7 +146,7 @@ public interface ContactData extends EObject {
 	String getFaxNumber();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Fax Number</em>' attribute.
@@ -165,7 +165,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Building</em>' attribute.
      * @see #setBuilding(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Building()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Building()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='building'"
      * @generated
@@ -173,7 +173,7 @@ public interface ContactData extends EObject {
 	String getBuilding();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getBuilding <em>Building</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getBuilding <em>Building</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Building</em>' attribute.
@@ -192,7 +192,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Room</em>' attribute.
      * @see #setRoom(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Room()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Room()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='room'"
      * @generated
@@ -200,7 +200,7 @@ public interface ContactData extends EObject {
 	String getRoom();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getRoom <em>Room</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getRoom <em>Room</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Room</em>' attribute.
@@ -219,7 +219,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Address</em>' attribute.
      * @see #setAddress(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Address()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Address()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='address'"
      * @generated
@@ -227,7 +227,7 @@ public interface ContactData extends EObject {
 	String getAddress();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getAddress <em>Address</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getAddress <em>Address</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Address</em>' attribute.
@@ -246,7 +246,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Zip Code</em>' attribute.
      * @see #setZipCode(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_ZipCode()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_ZipCode()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='zipCode'"
      * @generated
@@ -254,7 +254,7 @@ public interface ContactData extends EObject {
 	String getZipCode();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Zip Code</em>' attribute.
@@ -273,7 +273,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>City</em>' attribute.
      * @see #setCity(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_City()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_City()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='city'"
      * @generated
@@ -281,7 +281,7 @@ public interface ContactData extends EObject {
 	String getCity();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCity <em>City</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCity <em>City</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>City</em>' attribute.
@@ -300,7 +300,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>State</em>' attribute.
      * @see #setState(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_State()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_State()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='state'"
      * @generated
@@ -308,7 +308,7 @@ public interface ContactData extends EObject {
 	String getState();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getState <em>State</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getState <em>State</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>State</em>' attribute.
@@ -327,7 +327,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Country</em>' attribute.
      * @see #setCountry(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Country()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Country()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='country'"
      * @generated
@@ -335,7 +335,7 @@ public interface ContactData extends EObject {
 	String getCountry();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCountry <em>Country</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCountry <em>Country</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Country</em>' attribute.
@@ -354,7 +354,7 @@ public interface ContactData extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Website</em>' attribute.
      * @see #setWebsite(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getContactData_Website()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getContactData_Website()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='website'"
      * @generated
@@ -362,7 +362,7 @@ public interface ContactData extends EObject {
 	String getWebsite();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getWebsite <em>Website</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getWebsite <em>Website</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Website</em>' attribute.

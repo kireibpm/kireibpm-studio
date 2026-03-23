@@ -24,7 +24,7 @@ import org.eclipse.emf.ecore.xmi.impl.XMLResourceImpl;
  * <!-- begin-user-doc -->
  * The <b>Resource </b> associated with the package.
  * <!-- end-user-doc -->
- * @see org.bonitasoft.studio.organization.model.organization.util.OrganizationResourceFactoryImpl
+ * @see org.kireibpm.studio.identity.organization.model.organization.util.OrganizationResourceFactoryImpl
  * @generated
  */
 public class OrganizationResourceImpl extends XMLResourceImpl {

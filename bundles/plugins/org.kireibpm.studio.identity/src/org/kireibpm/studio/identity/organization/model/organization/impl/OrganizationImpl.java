@@ -39,14 +39,14 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getUsers <em>Users</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getRoles <em>Roles</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getGroups <em>Groups</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getMemberships <em>Memberships</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl#getModelVersion <em>Model Version</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getUsers <em>Users</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getRoles <em>Roles</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getGroups <em>Groups</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getMemberships <em>Memberships</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl#getModelVersion <em>Model Version</em>}</li>
  * </ul>
  *
  * @generated

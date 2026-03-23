@@ -32,8 +32,8 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl#getValue <em>Value</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl#isEncrypted <em>Encrypted</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl#getValue <em>Value</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl#isEncrypted <em>Encrypted</em>}</li>
  * </ul>
  *
  * @generated

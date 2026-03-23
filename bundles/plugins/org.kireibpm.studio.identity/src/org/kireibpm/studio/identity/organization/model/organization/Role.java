@@ -28,14 +28,14 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Role#getDisplayName <em>Display Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Role#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Role#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Role#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Role#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDisplayName <em>Display Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Role#getName <em>Name</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole()
  * @model extendedMetaData="name='Role' kind='elementOnly'"
  * @generated
  */
@@ -50,7 +50,7 @@ public interface Role extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Display Name</em>' attribute.
      * @see #setDisplayName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole_DisplayName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole_DisplayName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='displayName'"
      * @generated
@@ -58,7 +58,7 @@ public interface Role extends EObject {
 	String getDisplayName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Role#getDisplayName <em>Display Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDisplayName <em>Display Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Display Name</em>' attribute.
@@ -77,7 +77,7 @@ public interface Role extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Description</em>' attribute.
      * @see #setDescription(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole_Description()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole_Description()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='description'"
      * @generated
@@ -85,7 +85,7 @@ public interface Role extends EObject {
 	String getDescription();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Role#getDescription <em>Description</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDescription <em>Description</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Description</em>' attribute.
@@ -104,7 +104,7 @@ public interface Role extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Name</em>' attribute.
      * @see #setIconName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole_IconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole_IconName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconName'"
      * @generated
@@ -112,7 +112,7 @@ public interface Role extends EObject {
 	String getIconName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Role#getIconName <em>Icon Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconName <em>Icon Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Name</em>' attribute.
@@ -131,7 +131,7 @@ public interface Role extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Path</em>' attribute.
      * @see #setIconPath(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole_IconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole_IconPath()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconPath'"
      * @generated
@@ -139,7 +139,7 @@ public interface Role extends EObject {
 	String getIconPath();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Role#getIconPath <em>Icon Path</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconPath <em>Icon Path</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Path</em>' attribute.
@@ -158,7 +158,7 @@ public interface Role extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Name</em>' attribute.
      * @see #setName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRole_Name()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRole_Name()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='attribute' name='name'"
      * @generated
@@ -166,7 +166,7 @@ public interface Role extends EObject {
 	String getName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Role#getName <em>Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getName <em>Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Name</em>' attribute.

@@ -39,7 +39,7 @@ import org.eclipse.emf.ecore.EReference;
  * 			Copyright (C) 2012, 2013 BonitaSoft S.A.
  * 		
  * <!-- end-model-doc -->
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationFactory
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationFactory
  * @model kind="package"
  * @generated
  */
@@ -77,11 +77,11 @@ public interface OrganizationPackage extends EPackage {
 	OrganizationPackage eINSTANCE = org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl.init();
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl <em>Contact Data</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl <em>Contact Data</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getContactData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getContactData()
      * @generated
      */
 	int CONTACT_DATA = 0;
@@ -204,11 +204,11 @@ public interface OrganizationPackage extends EPackage {
 	int CONTACT_DATA_FEATURE_COUNT = 12;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionImpl <em>Custom User Info Definition</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionImpl <em>Custom User Info Definition</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinition()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinition()
      * @generated
      */
 	int CUSTOM_USER_INFO_DEFINITION = 1;
@@ -241,11 +241,11 @@ public interface OrganizationPackage extends EPackage {
 	int CUSTOM_USER_INFO_DEFINITION_FEATURE_COUNT = 2;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionsImpl <em>Custom User Info Definitions</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionsImpl <em>Custom User Info Definitions</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionsImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinitions()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionsImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinitions()
      * @generated
      */
 	int CUSTOM_USER_INFO_DEFINITIONS = 2;
@@ -269,11 +269,11 @@ public interface OrganizationPackage extends EPackage {
 	int CUSTOM_USER_INFO_DEFINITIONS_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValueImpl <em>Custom User Info Value</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValueImpl <em>Custom User Info Value</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValueImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValue()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValueImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValue()
      * @generated
      */
 	int CUSTOM_USER_INFO_VALUE = 3;
@@ -306,11 +306,11 @@ public interface OrganizationPackage extends EPackage {
 	int CUSTOM_USER_INFO_VALUE_FEATURE_COUNT = 2;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValuesTypeImpl <em>Custom User Info Values Type</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValuesTypeImpl <em>Custom User Info Values Type</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValuesTypeImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValuesType()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValuesTypeImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValuesType()
      * @generated
      */
 	int CUSTOM_USER_INFO_VALUES_TYPE = 4;
@@ -334,11 +334,11 @@ public interface OrganizationPackage extends EPackage {
 	int CUSTOM_USER_INFO_VALUES_TYPE_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl <em>Document Root</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl <em>Document Root</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getDocumentRoot()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getDocumentRoot()
      * @generated
      */
 	int DOCUMENT_ROOT = 5;
@@ -389,11 +389,11 @@ public interface OrganizationPackage extends EPackage {
 	int DOCUMENT_ROOT_FEATURE_COUNT = 4;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl <em>Group</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl <em>Group</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.GroupImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getGroup()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getGroup()
      * @generated
      */
 	int GROUP = 6;
@@ -462,11 +462,11 @@ public interface OrganizationPackage extends EPackage {
 	int GROUP_FEATURE_COUNT = 6;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.GroupsImpl <em>Groups</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupsImpl <em>Groups</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.GroupsImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getGroups()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.GroupsImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getGroups()
      * @generated
      */
 	int GROUPS = 7;
@@ -490,11 +490,11 @@ public interface OrganizationPackage extends EPackage {
 	int GROUPS_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl <em>Membership</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl <em>Membership</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMembership()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMembership()
      * @generated
      */
 	int MEMBERSHIP = 8;
@@ -563,11 +563,11 @@ public interface OrganizationPackage extends EPackage {
 	int MEMBERSHIP_FEATURE_COUNT = 6;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipsImpl <em>Memberships</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipsImpl <em>Memberships</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.MembershipsImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMemberships()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.MembershipsImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMemberships()
      * @generated
      */
 	int MEMBERSHIPS = 9;
@@ -591,11 +591,11 @@ public interface OrganizationPackage extends EPackage {
 	int MEMBERSHIPS_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl <em>Metadata</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl <em>Metadata</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMetadata()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMetadata()
      * @generated
      */
 	int METADATA = 10;
@@ -628,11 +628,11 @@ public interface OrganizationPackage extends EPackage {
 	int METADATA_FEATURE_COUNT = 2;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MetaDatasTypeImpl <em>Meta Datas Type</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetaDatasTypeImpl <em>Meta Datas Type</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.MetaDatasTypeImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMetaDatasType()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.MetaDatasTypeImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMetaDatasType()
      * @generated
      */
 	int META_DATAS_TYPE = 11;
@@ -656,11 +656,11 @@ public interface OrganizationPackage extends EPackage {
 	int META_DATAS_TYPE_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl <em>Organization</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl <em>Organization</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getOrganization()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getOrganization()
      * @generated
      */
 	int ORGANIZATION = 12;
@@ -747,11 +747,11 @@ public interface OrganizationPackage extends EPackage {
 	int ORGANIZATION_FEATURE_COUNT = 8;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl <em>Role</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl <em>Role</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.RoleImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getRole()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getRole()
      * @generated
      */
 	int ROLE = 13;
@@ -811,11 +811,11 @@ public interface OrganizationPackage extends EPackage {
 	int ROLE_FEATURE_COUNT = 5;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.RolesImpl <em>Roles</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.RolesImpl <em>Roles</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.RolesImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getRoles()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.RolesImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getRoles()
      * @generated
      */
 	int ROLES = 14;
@@ -839,11 +839,11 @@ public interface OrganizationPackage extends EPackage {
 	int ROLES_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl <em>User</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl <em>User</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.UserImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getUser()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getUser()
      * @generated
      */
 	int USER = 15;
@@ -984,11 +984,11 @@ public interface OrganizationPackage extends EPackage {
 	int USER_FEATURE_COUNT = 14;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.UsersImpl <em>Users</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.UsersImpl <em>Users</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.UsersImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getUsers()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.UsersImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getUsers()
      * @generated
      */
 	int USERS = 16;
@@ -1012,11 +1012,11 @@ public interface OrganizationPackage extends EPackage {
 	int USERS_FEATURE_COUNT = 1;
 
 	/**
-     * The meta object id for the '{@link org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl <em>Password Type</em>}' class.
+     * The meta object id for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl <em>Password Type</em>}' class.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
-     * @see org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl
-     * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getPasswordType()
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl
+     * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getPasswordType()
      * @generated
      */
 	int PASSWORD_TYPE = 17;
@@ -1050,950 +1050,950 @@ public interface OrganizationPackage extends EPackage {
 
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.ContactData <em>Contact Data</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData <em>Contact Data</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Contact Data</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData
      * @generated
      */
 	EClass getContactData();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getEmail <em>Email</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getEmail <em>Email</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Email</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getEmail()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getEmail()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Email();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getPhoneNumber <em>Phone Number</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Phone Number</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getPhoneNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getPhoneNumber()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_PhoneNumber();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getMobileNumber <em>Mobile Number</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Mobile Number</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getMobileNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getMobileNumber()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_MobileNumber();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getFaxNumber <em>Fax Number</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Fax Number</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getFaxNumber()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getFaxNumber()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_FaxNumber();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getBuilding <em>Building</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getBuilding <em>Building</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Building</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getBuilding()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getBuilding()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Building();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getRoom <em>Room</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getRoom <em>Room</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Room</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getRoom()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getRoom()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Room();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getAddress <em>Address</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getAddress <em>Address</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Address</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getAddress()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getAddress()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Address();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getZipCode <em>Zip Code</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Zip Code</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getZipCode()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getZipCode()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_ZipCode();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCity <em>City</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCity <em>City</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>City</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getCity()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getCity()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_City();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getState <em>State</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getState <em>State</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>State</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getState()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getState()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_State();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getCountry <em>Country</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getCountry <em>Country</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Country</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getCountry()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getCountry()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Country();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.ContactData#getWebsite <em>Website</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.ContactData#getWebsite <em>Website</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Website</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.ContactData#getWebsite()
+     * @see org.kireibpm.studio.identity.organization.model.organization.ContactData#getWebsite()
      * @see #getContactData()
      * @generated
      */
 	EAttribute getContactData_Website();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Custom User Info Definition</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition
      * @generated
      */
 	EClass getCustomUserInfoDefinition();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getName()
      * @see #getCustomUserInfoDefinition()
      * @generated
      */
 	EAttribute getCustomUserInfoDefinition_Name();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getDescription <em>Description</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Description</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinition#getDescription()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinition#getDescription()
      * @see #getCustomUserInfoDefinition()
      * @generated
      */
 	EAttribute getCustomUserInfoDefinition_Description();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Custom User Info Definitions</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions
      * @generated
      */
 	EClass getCustomUserInfoDefinitions();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Custom User Info Definition</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoDefinitions#getCustomUserInfoDefinition()
      * @see #getCustomUserInfoDefinitions()
      * @generated
      */
 	EReference getCustomUserInfoDefinitions_CustomUserInfoDefinition();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue <em>Custom User Info Value</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue <em>Custom User Info Value</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Custom User Info Value</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue
      * @generated
      */
 	EClass getCustomUserInfoValue();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getName()
      * @see #getCustomUserInfoValue()
      * @generated
      */
 	EAttribute getCustomUserInfoValue_Name();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Value</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getValue()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getValue()
      * @see #getCustomUserInfoValue()
      * @generated
      */
 	EAttribute getCustomUserInfoValue_Value();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType <em>Custom User Info Values Type</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType <em>Custom User Info Values Type</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Custom User Info Values Type</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType
      * @generated
      */
 	EClass getCustomUserInfoValuesType();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType#getCustomUserInfoValue <em>Custom User Info Value</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType#getCustomUserInfoValue <em>Custom User Info Value</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Custom User Info Value</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.CustomUserInfoValuesType#getCustomUserInfoValue()
+     * @see org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValuesType#getCustomUserInfoValue()
      * @see #getCustomUserInfoValuesType()
      * @generated
      */
 	EReference getCustomUserInfoValuesType_CustomUserInfoValue();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot <em>Document Root</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot <em>Document Root</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Document Root</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot
      * @generated
      */
 	EClass getDocumentRoot();
 
 	/**
-     * Returns the meta object for the attribute list '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getMixed <em>Mixed</em>}'.
+     * Returns the meta object for the attribute list '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getMixed <em>Mixed</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute list '<em>Mixed</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot#getMixed()
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getMixed()
      * @see #getDocumentRoot()
      * @generated
      */
 	EAttribute getDocumentRoot_Mixed();
 
 	/**
-     * Returns the meta object for the map '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}'.
+     * Returns the meta object for the map '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the map '<em>XMLNS Prefix Map</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXMLNSPrefixMap()
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXMLNSPrefixMap()
      * @see #getDocumentRoot()
      * @generated
      */
 	EReference getDocumentRoot_XMLNSPrefixMap();
 
 	/**
-     * Returns the meta object for the map '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXSISchemaLocation <em>XSI Schema Location</em>}'.
+     * Returns the meta object for the map '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXSISchemaLocation <em>XSI Schema Location</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the map '<em>XSI Schema Location</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXSISchemaLocation()
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXSISchemaLocation()
      * @see #getDocumentRoot()
      * @generated
      */
 	EReference getDocumentRoot_XSISchemaLocation();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Organization</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.DocumentRoot#getOrganization()
+     * @see org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getOrganization()
      * @see #getDocumentRoot()
      * @generated
      */
 	EReference getDocumentRoot_Organization();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Group <em>Group</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Group <em>Group</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Group</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group
      * @generated
      */
 	EClass getGroup();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getDisplayName <em>Display Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDisplayName <em>Display Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Display Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getDisplayName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getDisplayName()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_DisplayName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getDescription <em>Description</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDescription <em>Description</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Description</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getDescription()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getDescription()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_Description();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getIconName <em>Icon Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconName <em>Icon Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getIconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getIconName()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_IconName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getIconPath <em>Icon Path</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconPath <em>Icon Path</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Path</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getIconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getIconPath()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_IconPath();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getName()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_Name();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Group#getParentPath <em>Parent Path</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getParentPath <em>Parent Path</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Parent Path</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Group#getParentPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Group#getParentPath()
      * @see #getGroup()
      * @generated
      */
 	EAttribute getGroup_ParentPath();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Groups <em>Groups</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Groups <em>Groups</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Groups</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Groups
+     * @see org.kireibpm.studio.identity.organization.model.organization.Groups
      * @generated
      */
 	EClass getGroups();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.Groups#getGroup <em>Group</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.Groups#getGroup <em>Group</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Group</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Groups#getGroup()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Groups#getGroup()
      * @see #getGroups()
      * @generated
      */
 	EReference getGroups_Group();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Membership <em>Membership</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Membership <em>Membership</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Membership</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership
      * @generated
      */
 	EClass getMembership();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getUserName <em>User Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getUserName <em>User Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>User Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getUserName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getUserName()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_UserName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getRoleName <em>Role Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getRoleName <em>Role Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Role Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getRoleName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getRoleName()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_RoleName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupName <em>Group Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupName <em>Group Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Group Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getGroupName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupName()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_GroupName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Group Parent Path</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getGroupParentPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupParentPath()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_GroupParentPath();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Assigned By</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getAssignedBy()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedBy()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_AssignedBy();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Assigned Date</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate()
      * @see #getMembership()
      * @generated
      */
 	EAttribute getMembership_AssignedDate();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Memberships <em>Memberships</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Memberships <em>Memberships</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Memberships</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Memberships
+     * @see org.kireibpm.studio.identity.organization.model.organization.Memberships
      * @generated
      */
 	EClass getMemberships();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.Memberships#getMembership <em>Membership</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.Memberships#getMembership <em>Membership</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Membership</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Memberships#getMembership()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Memberships#getMembership()
      * @see #getMemberships()
      * @generated
      */
 	EReference getMemberships_Membership();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Metadata <em>Metadata</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Metadata <em>Metadata</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Metadata</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Metadata
+     * @see org.kireibpm.studio.identity.organization.model.organization.Metadata
      * @generated
      */
 	EClass getMetadata();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Metadata#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Metadata#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Metadata#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Metadata#getName()
      * @see #getMetadata()
      * @generated
      */
 	EAttribute getMetadata_Name();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Metadata#getValue <em>Value</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Metadata#getValue <em>Value</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Value</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Metadata#getValue()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Metadata#getValue()
      * @see #getMetadata()
      * @generated
      */
 	EAttribute getMetadata_Value();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.MetaDatasType <em>Meta Datas Type</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.MetaDatasType <em>Meta Datas Type</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Meta Datas Type</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.MetaDatasType
+     * @see org.kireibpm.studio.identity.organization.model.organization.MetaDatasType
      * @generated
      */
 	EClass getMetaDatasType();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.MetaDatasType#getMetaData <em>Meta Data</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.MetaDatasType#getMetaData <em>Meta Data</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Meta Data</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.MetaDatasType#getMetaData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.MetaDatasType#getMetaData()
      * @see #getMetaDatasType()
      * @generated
      */
 	EReference getMetaDatasType_MetaData();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Organization <em>Organization</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Organization <em>Organization</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Organization</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization
      * @generated
      */
 	EClass getOrganization();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getCustomUserInfoDefinitions <em>Custom User Info Definitions</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Custom User Info Definitions</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getCustomUserInfoDefinitions()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getCustomUserInfoDefinitions()
      * @see #getOrganization()
      * @generated
      */
 	EReference getOrganization_CustomUserInfoDefinitions();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.Organization#getUsers <em>Users</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getUsers <em>Users</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Users</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getUsers()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getUsers()
      * @see #getOrganization()
      * @generated
      */
 	EReference getOrganization_Users();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.Organization#getRoles <em>Roles</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getRoles <em>Roles</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Roles</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getRoles()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getRoles()
      * @see #getOrganization()
      * @generated
      */
 	EReference getOrganization_Roles();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.Organization#getGroups <em>Groups</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getGroups <em>Groups</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Groups</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getGroups()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getGroups()
      * @see #getOrganization()
      * @generated
      */
 	EReference getOrganization_Groups();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.Organization#getMemberships <em>Memberships</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getMemberships <em>Memberships</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Memberships</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getMemberships()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getMemberships()
      * @see #getOrganization()
      * @generated
      */
 	EReference getOrganization_Memberships();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Organization#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getName()
      * @see #getOrganization()
      * @generated
      */
 	EAttribute getOrganization_Name();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Organization#getDescription <em>Description</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getDescription <em>Description</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Description</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getDescription()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getDescription()
      * @see #getOrganization()
      * @generated
      */
 	EAttribute getOrganization_Description();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Organization#getModelVersion <em>Model Version</em>}'.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Model Version</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Organization#getModelVersion()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Organization#getModelVersion()
      * @see #getOrganization()
      * @generated
      */
     EAttribute getOrganization_ModelVersion();
 
     /**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Role <em>Role</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Role <em>Role</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Role</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role
      * @generated
      */
 	EClass getRole();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Role#getDisplayName <em>Display Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDisplayName <em>Display Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Display Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role#getDisplayName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role#getDisplayName()
      * @see #getRole()
      * @generated
      */
 	EAttribute getRole_DisplayName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Role#getDescription <em>Description</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getDescription <em>Description</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Description</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role#getDescription()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role#getDescription()
      * @see #getRole()
      * @generated
      */
 	EAttribute getRole_Description();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Role#getIconName <em>Icon Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconName <em>Icon Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role#getIconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role#getIconName()
      * @see #getRole()
      * @generated
      */
 	EAttribute getRole_IconName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Role#getIconPath <em>Icon Path</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getIconPath <em>Icon Path</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Path</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role#getIconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role#getIconPath()
      * @see #getRole()
      * @generated
      */
 	EAttribute getRole_IconPath();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.Role#getName <em>Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.Role#getName <em>Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Role#getName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Role#getName()
      * @see #getRole()
      * @generated
      */
 	EAttribute getRole_Name();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Roles <em>Roles</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Roles <em>Roles</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Roles</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Roles
+     * @see org.kireibpm.studio.identity.organization.model.organization.Roles
      * @generated
      */
 	EClass getRoles();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.Roles#getRole <em>Role</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.Roles#getRole <em>Role</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>Role</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Roles#getRole()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Roles#getRole()
      * @see #getRoles()
      * @generated
      */
 	EReference getRoles_Role();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.User <em>User</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.User <em>User</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>User</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User
+     * @see org.kireibpm.studio.identity.organization.model.organization.User
      * @generated
      */
 	EClass getUser();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getFirstName <em>First Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getFirstName <em>First Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>First Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getFirstName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getFirstName()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_FirstName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getLastName <em>Last Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getLastName <em>Last Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Last Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getLastName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getLastName()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_LastName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getIconName <em>Icon Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconName <em>Icon Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getIconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getIconName()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_IconName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getIconPath <em>Icon Path</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconPath <em>Icon Path</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Icon Path</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getIconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getIconPath()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_IconPath();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getTitle <em>Title</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getTitle <em>Title</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Title</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getTitle()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getTitle()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_Title();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getJobTitle <em>Job Title</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getJobTitle <em>Job Title</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Job Title</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getJobTitle()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getJobTitle()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_JobTitle();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getManager <em>Manager</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getManager <em>Manager</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Manager</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getManager()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getManager()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_Manager();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.User#getPersonalData <em>Personal Data</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.User#getPersonalData <em>Personal Data</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Personal Data</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getPersonalData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getPersonalData()
      * @see #getUser()
      * @generated
      */
 	EReference getUser_PersonalData();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Professional Data</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getProfessionalData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getProfessionalData()
      * @see #getUser()
      * @generated
      */
 	EReference getUser_ProfessionalData();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Meta Datas</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getMetaDatas()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getMetaDatas()
      * @see #getUser()
      * @generated
      */
 	EReference getUser_MetaDatas();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#getUserName <em>User Name</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#getUserName <em>User Name</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>User Name</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getUserName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getUserName()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_UserName();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.User#isEnabled <em>Enabled</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.User#isEnabled <em>Enabled</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Enabled</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#isEnabled()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#isEnabled()
      * @see #getUser()
      * @generated
      */
 	EAttribute getUser_Enabled();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Custom User Info Values</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getCustomUserInfoValues()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getCustomUserInfoValues()
      * @see #getUser()
      * @generated
      */
 	EReference getUser_CustomUserInfoValues();
 
 	/**
-     * Returns the meta object for the containment reference '{@link org.bonitasoft.studio.organization.model.organization.User#getPassword <em>Password</em>}'.
+     * Returns the meta object for the containment reference '{@link org.kireibpm.studio.identity.organization.model.organization.User#getPassword <em>Password</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference '<em>Password</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.User#getPassword()
+     * @see org.kireibpm.studio.identity.organization.model.organization.User#getPassword()
      * @see #getUser()
      * @generated
      */
 	EReference getUser_Password();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.Users <em>Users</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.Users <em>Users</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Users</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Users
+     * @see org.kireibpm.studio.identity.organization.model.organization.Users
      * @generated
      */
 	EClass getUsers();
 
 	/**
-     * Returns the meta object for the containment reference list '{@link org.bonitasoft.studio.organization.model.organization.Users#getUser <em>User</em>}'.
+     * Returns the meta object for the containment reference list '{@link org.kireibpm.studio.identity.organization.model.organization.Users#getUser <em>User</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the containment reference list '<em>User</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.Users#getUser()
+     * @see org.kireibpm.studio.identity.organization.model.organization.Users#getUser()
      * @see #getUsers()
      * @generated
      */
 	EReference getUsers_User();
 
 	/**
-     * Returns the meta object for class '{@link org.bonitasoft.studio.organization.model.organization.PasswordType <em>Password Type</em>}'.
+     * Returns the meta object for class '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType <em>Password Type</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for class '<em>Password Type</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.PasswordType
+     * @see org.kireibpm.studio.identity.organization.model.organization.PasswordType
      * @generated
      */
 	EClass getPasswordType();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#getValue <em>Value</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#getValue <em>Value</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Value</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.PasswordType#getValue()
+     * @see org.kireibpm.studio.identity.organization.model.organization.PasswordType#getValue()
      * @see #getPasswordType()
      * @generated
      */
 	EAttribute getPasswordType_Value();
 
 	/**
-     * Returns the meta object for the attribute '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}'.
+     * Returns the meta object for the attribute '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}'.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return the meta object for the attribute '<em>Encrypted</em>'.
-     * @see org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted()
+     * @see org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted()
      * @see #getPasswordType()
      * @generated
      */
@@ -2022,11 +2022,11 @@ public interface OrganizationPackage extends EPackage {
      */
 	interface Literals {
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl <em>Contact Data</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl <em>Contact Data</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.ContactDataImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getContactData()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.ContactDataImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getContactData()
          * @generated
          */
 		EClass CONTACT_DATA = eINSTANCE.getContactData();
@@ -2128,11 +2128,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute CONTACT_DATA__WEBSITE = eINSTANCE.getContactData_Website();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionImpl <em>Custom User Info Definition</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionImpl <em>Custom User Info Definition</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinition()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinition()
          * @generated
          */
 		EClass CUSTOM_USER_INFO_DEFINITION = eINSTANCE.getCustomUserInfoDefinition();
@@ -2154,11 +2154,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute CUSTOM_USER_INFO_DEFINITION__DESCRIPTION = eINSTANCE.getCustomUserInfoDefinition_Description();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionsImpl <em>Custom User Info Definitions</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionsImpl <em>Custom User Info Definitions</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionsImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinitions()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionsImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoDefinitions()
          * @generated
          */
 		EClass CUSTOM_USER_INFO_DEFINITIONS = eINSTANCE.getCustomUserInfoDefinitions();
@@ -2172,11 +2172,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference CUSTOM_USER_INFO_DEFINITIONS__CUSTOM_USER_INFO_DEFINITION = eINSTANCE.getCustomUserInfoDefinitions_CustomUserInfoDefinition();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValueImpl <em>Custom User Info Value</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValueImpl <em>Custom User Info Value</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValueImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValue()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValueImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValue()
          * @generated
          */
 		EClass CUSTOM_USER_INFO_VALUE = eINSTANCE.getCustomUserInfoValue();
@@ -2198,11 +2198,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute CUSTOM_USER_INFO_VALUE__VALUE = eINSTANCE.getCustomUserInfoValue_Value();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValuesTypeImpl <em>Custom User Info Values Type</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValuesTypeImpl <em>Custom User Info Values Type</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoValuesTypeImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValuesType()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoValuesTypeImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getCustomUserInfoValuesType()
          * @generated
          */
 		EClass CUSTOM_USER_INFO_VALUES_TYPE = eINSTANCE.getCustomUserInfoValuesType();
@@ -2216,11 +2216,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference CUSTOM_USER_INFO_VALUES_TYPE__CUSTOM_USER_INFO_VALUE = eINSTANCE.getCustomUserInfoValuesType_CustomUserInfoValue();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl <em>Document Root</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl <em>Document Root</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.DocumentRootImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getDocumentRoot()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.DocumentRootImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getDocumentRoot()
          * @generated
          */
 		EClass DOCUMENT_ROOT = eINSTANCE.getDocumentRoot();
@@ -2258,11 +2258,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference DOCUMENT_ROOT__ORGANIZATION = eINSTANCE.getDocumentRoot_Organization();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl <em>Group</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl <em>Group</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.GroupImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getGroup()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getGroup()
          * @generated
          */
 		EClass GROUP = eINSTANCE.getGroup();
@@ -2316,11 +2316,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute GROUP__PARENT_PATH = eINSTANCE.getGroup_ParentPath();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.GroupsImpl <em>Groups</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupsImpl <em>Groups</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.GroupsImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getGroups()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.GroupsImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getGroups()
          * @generated
          */
 		EClass GROUPS = eINSTANCE.getGroups();
@@ -2334,11 +2334,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference GROUPS__GROUP = eINSTANCE.getGroups_Group();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl <em>Membership</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl <em>Membership</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMembership()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMembership()
          * @generated
          */
 		EClass MEMBERSHIP = eINSTANCE.getMembership();
@@ -2392,11 +2392,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute MEMBERSHIP__ASSIGNED_DATE = eINSTANCE.getMembership_AssignedDate();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipsImpl <em>Memberships</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipsImpl <em>Memberships</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.MembershipsImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMemberships()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.MembershipsImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMemberships()
          * @generated
          */
 		EClass MEMBERSHIPS = eINSTANCE.getMemberships();
@@ -2410,11 +2410,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference MEMBERSHIPS__MEMBERSHIP = eINSTANCE.getMemberships_Membership();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl <em>Metadata</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl <em>Metadata</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMetadata()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMetadata()
          * @generated
          */
 		EClass METADATA = eINSTANCE.getMetadata();
@@ -2436,11 +2436,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute METADATA__VALUE = eINSTANCE.getMetadata_Value();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.MetaDatasTypeImpl <em>Meta Datas Type</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetaDatasTypeImpl <em>Meta Datas Type</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.MetaDatasTypeImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getMetaDatasType()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.MetaDatasTypeImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getMetaDatasType()
          * @generated
          */
 		EClass META_DATAS_TYPE = eINSTANCE.getMetaDatasType();
@@ -2454,11 +2454,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference META_DATAS_TYPE__META_DATA = eINSTANCE.getMetaDatasType_MetaData();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl <em>Organization</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl <em>Organization</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getOrganization()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getOrganization()
          * @generated
          */
 		EClass ORGANIZATION = eINSTANCE.getOrganization();
@@ -2528,11 +2528,11 @@ public interface OrganizationPackage extends EPackage {
         EAttribute ORGANIZATION__MODEL_VERSION = eINSTANCE.getOrganization_ModelVersion();
 
         /**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl <em>Role</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl <em>Role</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.RoleImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getRole()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getRole()
          * @generated
          */
 		EClass ROLE = eINSTANCE.getRole();
@@ -2578,11 +2578,11 @@ public interface OrganizationPackage extends EPackage {
 		EAttribute ROLE__NAME = eINSTANCE.getRole_Name();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.RolesImpl <em>Roles</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.RolesImpl <em>Roles</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.RolesImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getRoles()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.RolesImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getRoles()
          * @generated
          */
 		EClass ROLES = eINSTANCE.getRoles();
@@ -2596,11 +2596,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference ROLES__ROLE = eINSTANCE.getRoles_Role();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl <em>User</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl <em>User</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.UserImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getUser()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getUser()
          * @generated
          */
 		EClass USER = eINSTANCE.getUser();
@@ -2718,11 +2718,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference USER__PASSWORD = eINSTANCE.getUser_Password();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.UsersImpl <em>Users</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.UsersImpl <em>Users</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.UsersImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getUsers()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.UsersImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getUsers()
          * @generated
          */
 		EClass USERS = eINSTANCE.getUsers();
@@ -2736,11 +2736,11 @@ public interface OrganizationPackage extends EPackage {
 		EReference USERS__USER = eINSTANCE.getUsers_User();
 
 		/**
-         * The meta object literal for the '{@link org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl <em>Password Type</em>}' class.
+         * The meta object literal for the '{@link org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl <em>Password Type</em>}' class.
          * <!-- begin-user-doc -->
 		 * <!-- end-user-doc -->
-         * @see org.bonitasoft.studio.organization.model.organization.impl.PasswordTypeImpl
-         * @see org.bonitasoft.studio.organization.model.organization.impl.OrganizationPackageImpl#getPasswordType()
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.PasswordTypeImpl
+         * @see org.kireibpm.studio.identity.organization.model.organization.impl.OrganizationPackageImpl#getPasswordType()
          * @generated
          */
 		EClass PASSWORD_TYPE = eINSTANCE.getPasswordType();

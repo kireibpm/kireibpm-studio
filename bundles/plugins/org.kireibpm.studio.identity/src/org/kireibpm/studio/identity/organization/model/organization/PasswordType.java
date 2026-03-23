@@ -28,11 +28,11 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.PasswordType#getValue <em>Value</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#getValue <em>Value</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getPasswordType()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getPasswordType()
  * @model extendedMetaData="name='password_._type' kind='simple'"
  * @generated
  */
@@ -47,7 +47,7 @@ public interface PasswordType extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Value</em>' attribute.
      * @see #setValue(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getPasswordType_Value()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getPasswordType_Value()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='simple' name=':0'"
      * @generated
@@ -55,7 +55,7 @@ public interface PasswordType extends EObject {
 	String getValue();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#getValue <em>Value</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#getValue <em>Value</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Value</em>' attribute.
@@ -77,7 +77,7 @@ public interface PasswordType extends EObject {
      * @see #isSetEncrypted()
      * @see #unsetEncrypted()
      * @see #setEncrypted(boolean)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getPasswordType_Encrypted()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getPasswordType_Encrypted()
      * @model default="true" unsettable="true" dataType="org.eclipse.emf.ecore.xml.type.Boolean" required="true"
      *        extendedMetaData="kind='attribute' name='encrypted'"
      * @generated
@@ -85,7 +85,7 @@ public interface PasswordType extends EObject {
 	boolean isEncrypted();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Encrypted</em>' attribute.
@@ -97,7 +97,7 @@ public interface PasswordType extends EObject {
 	void setEncrypted(boolean value);
 
     /**
-     * Unsets the value of the '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute.
+     * Unsets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @see #isSetEncrypted()
@@ -108,7 +108,7 @@ public interface PasswordType extends EObject {
     void unsetEncrypted();
 
     /**
-     * Returns whether the value of the '{@link org.bonitasoft.studio.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute is set.
+     * Returns whether the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.PasswordType#isEncrypted <em>Encrypted</em>}' attribute is set.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @return whether the value of the '<em>Encrypted</em>' attribute is set.

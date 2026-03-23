@@ -24,7 +24,7 @@ import org.eclipse.emf.ecore.EFactory;
  * The <b>Factory</b> for the model.
  * It provides a create method for each non-abstract class of the model.
  * <!-- end-user-doc -->
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage
  * @generated
  */
 public interface OrganizationFactory extends EFactory {

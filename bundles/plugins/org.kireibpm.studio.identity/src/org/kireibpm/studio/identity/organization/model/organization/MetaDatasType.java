@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.MetaDatasType#getMetaData <em>Meta Data</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.MetaDatasType#getMetaData <em>Meta Data</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMetaDatasType()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMetaDatasType()
  * @model extendedMetaData="name='metaDatas_._type' kind='elementOnly'"
  * @generated
  */
 public interface MetaDatasType extends EObject {
 	/**
      * Returns the value of the '<em><b>Meta Data</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.Metadata}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.Metadata}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Meta Data</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface MetaDatasType extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Meta Data</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMetaDatasType_MetaData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMetaDatasType_MetaData()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='metaData'"
      * @generated

@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Users#getUser <em>User</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Users#getUser <em>User</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUsers()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUsers()
  * @model extendedMetaData="name='Users' kind='elementOnly'"
  * @generated
  */
 public interface Users extends EObject {
 	/**
      * Returns the value of the '<em><b>User</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.User}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.User}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>User</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface Users extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>User</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUsers_User()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUsers_User()
      * @model containment="true" required="true"
      *        extendedMetaData="kind='element' name='user'"
      * @generated

@@ -28,15 +28,15 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getDisplayName <em>Display Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Group#getParentPath <em>Parent Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDisplayName <em>Display Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Group#getParentPath <em>Parent Path</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup()
  * @model extendedMetaData="name='Group' kind='elementOnly'"
  * @generated
  */
@@ -47,7 +47,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Display Name</em>' attribute.
      * @see #setDisplayName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_DisplayName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_DisplayName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='displayName'"
      * @generated
@@ -55,7 +55,7 @@ public interface Group extends EObject {
     String getDisplayName();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getDisplayName <em>Display Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDisplayName <em>Display Name</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Display Name</em>' attribute.
@@ -70,7 +70,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Description</em>' attribute.
      * @see #setDescription(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_Description()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_Description()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='description'"
      * @generated
@@ -78,7 +78,7 @@ public interface Group extends EObject {
     String getDescription();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getDescription <em>Description</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getDescription <em>Description</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Description</em>' attribute.
@@ -93,7 +93,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Name</em>' attribute.
      * @see #setIconName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_IconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_IconName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconName'"
      * @generated
@@ -101,7 +101,7 @@ public interface Group extends EObject {
     String getIconName();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getIconName <em>Icon Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconName <em>Icon Name</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Name</em>' attribute.
@@ -116,7 +116,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Path</em>' attribute.
      * @see #setIconPath(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_IconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_IconPath()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconPath'"
      * @generated
@@ -124,7 +124,7 @@ public interface Group extends EObject {
     String getIconPath();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getIconPath <em>Icon Path</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getIconPath <em>Icon Path</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Path</em>' attribute.
@@ -139,7 +139,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Name</em>' attribute.
      * @see #setName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_Name()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_Name()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='attribute' name='name'"
      * @generated
@@ -147,7 +147,7 @@ public interface Group extends EObject {
     String getName();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getName <em>Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getName <em>Name</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Name</em>' attribute.
@@ -162,7 +162,7 @@ public interface Group extends EObject {
      * <!-- end-user-doc -->
      * @return the value of the '<em>Parent Path</em>' attribute.
      * @see #setParentPath(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getGroup_ParentPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getGroup_ParentPath()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='attribute' name='parentPath'"
      * @generated
@@ -170,7 +170,7 @@ public interface Group extends EObject {
     String getParentPath();
 
     /**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Group#getParentPath <em>Parent Path</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Group#getParentPath <em>Parent Path</em>}' attribute.
      * <!-- begin-user-doc -->
      * <!-- end-user-doc -->
      * @param value the new value of the '<em>Parent Path</em>' attribute.

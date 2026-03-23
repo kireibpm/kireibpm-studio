@@ -32,12 +32,12 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getDisplayName <em>Display Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.GroupImpl#getParentPath <em>Parent Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getDisplayName <em>Display Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.GroupImpl#getParentPath <em>Parent Path</em>}</li>
  * </ul>
  *
  * @generated

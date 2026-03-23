@@ -32,12 +32,12 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getUserName <em>User Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getRoleName <em>Role Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getGroupName <em>Group Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getGroupParentPath <em>Group Parent Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getAssignedBy <em>Assigned By</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MembershipImpl#getAssignedDate <em>Assigned Date</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getUserName <em>User Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getRoleName <em>Role Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getGroupName <em>Group Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getGroupParentPath <em>Group Parent Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getAssignedBy <em>Assigned By</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MembershipImpl#getAssignedDate <em>Assigned Date</em>}</li>
  * </ul>
  *
  * @generated

@@ -28,11 +28,11 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoValue()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoValue()
  * @model extendedMetaData="name='CustomUserInfoValue' kind='elementOnly'"
  * @generated
  */
@@ -47,7 +47,7 @@ public interface CustomUserInfoValue extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Name</em>' attribute.
      * @see #setName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoValue_Name()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoValue_Name()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='element' name='name'"
      * @generated
@@ -55,7 +55,7 @@ public interface CustomUserInfoValue extends EObject {
 	String getName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getName <em>Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Name</em>' attribute.
@@ -74,7 +74,7 @@ public interface CustomUserInfoValue extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Value</em>' attribute.
      * @see #setValue(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getCustomUserInfoValue_Value()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getCustomUserInfoValue_Value()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='element' name='value'"
      * @generated
@@ -82,7 +82,7 @@ public interface CustomUserInfoValue extends EObject {
 	String getValue();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.CustomUserInfoValue#getValue <em>Value</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Value</em>' attribute.

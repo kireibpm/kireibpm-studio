@@ -32,11 +32,11 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl#getDisplayName <em>Display Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl#getDescription <em>Description</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.RoleImpl#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl#getDisplayName <em>Display Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl#getDescription <em>Description</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.RoleImpl#getName <em>Name</em>}</li>
  * </ul>
  *
  * @generated

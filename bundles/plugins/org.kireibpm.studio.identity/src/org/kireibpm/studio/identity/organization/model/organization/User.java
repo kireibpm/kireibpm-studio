@@ -28,23 +28,23 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getFirstName <em>First Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getLastName <em>Last Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getTitle <em>Title</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getJobTitle <em>Job Title</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getManager <em>Manager</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getPersonalData <em>Personal Data</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getUserName <em>User Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#isEnabled <em>Enabled</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getPassword <em>Password</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getFirstName <em>First Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getLastName <em>Last Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getTitle <em>Title</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getJobTitle <em>Job Title</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getManager <em>Manager</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getPersonalData <em>Personal Data</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getUserName <em>User Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#isEnabled <em>Enabled</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getPassword <em>Password</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser()
  * @model extendedMetaData="name='User' kind='elementOnly'"
  * @generated
  */
@@ -59,7 +59,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>First Name</em>' attribute.
      * @see #setFirstName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_FirstName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_FirstName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='firstName'"
      * @generated
@@ -67,7 +67,7 @@ public interface User extends EObject {
 	String getFirstName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getFirstName <em>First Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getFirstName <em>First Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>First Name</em>' attribute.
@@ -86,7 +86,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Last Name</em>' attribute.
      * @see #setLastName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_LastName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_LastName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='lastName'"
      * @generated
@@ -94,7 +94,7 @@ public interface User extends EObject {
 	String getLastName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getLastName <em>Last Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getLastName <em>Last Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Last Name</em>' attribute.
@@ -113,7 +113,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Name</em>' attribute.
      * @see #setIconName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_IconName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_IconName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconName'"
      * @generated
@@ -121,7 +121,7 @@ public interface User extends EObject {
 	String getIconName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getIconName <em>Icon Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconName <em>Icon Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Name</em>' attribute.
@@ -140,7 +140,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Icon Path</em>' attribute.
      * @see #setIconPath(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_IconPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_IconPath()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='iconPath'"
      * @generated
@@ -148,7 +148,7 @@ public interface User extends EObject {
 	String getIconPath();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getIconPath <em>Icon Path</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getIconPath <em>Icon Path</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Icon Path</em>' attribute.
@@ -167,7 +167,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Title</em>' attribute.
      * @see #setTitle(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_Title()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_Title()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='title'"
      * @generated
@@ -175,7 +175,7 @@ public interface User extends EObject {
 	String getTitle();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getTitle <em>Title</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getTitle <em>Title</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Title</em>' attribute.
@@ -194,7 +194,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Job Title</em>' attribute.
      * @see #setJobTitle(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_JobTitle()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_JobTitle()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='jobTitle'"
      * @generated
@@ -202,7 +202,7 @@ public interface User extends EObject {
 	String getJobTitle();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getJobTitle <em>Job Title</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getJobTitle <em>Job Title</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Job Title</em>' attribute.
@@ -221,7 +221,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Manager</em>' attribute.
      * @see #setManager(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_Manager()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_Manager()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='manager'"
      * @generated
@@ -229,7 +229,7 @@ public interface User extends EObject {
 	String getManager();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getManager <em>Manager</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getManager <em>Manager</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Manager</em>' attribute.
@@ -248,7 +248,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Personal Data</em>' containment reference.
      * @see #setPersonalData(ContactData)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_PersonalData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_PersonalData()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='personalData'"
      * @generated
@@ -256,7 +256,7 @@ public interface User extends EObject {
 	ContactData getPersonalData();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getPersonalData <em>Personal Data</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getPersonalData <em>Personal Data</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Personal Data</em>' containment reference.
@@ -275,7 +275,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Professional Data</em>' containment reference.
      * @see #setProfessionalData(ContactData)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_ProfessionalData()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_ProfessionalData()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='professionalData'"
      * @generated
@@ -283,7 +283,7 @@ public interface User extends EObject {
 	ContactData getProfessionalData();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getProfessionalData <em>Professional Data</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Professional Data</em>' containment reference.
@@ -302,7 +302,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Meta Datas</em>' containment reference.
      * @see #setMetaDatas(MetaDatasType)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_MetaDatas()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_MetaDatas()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='metaDatas'"
      * @generated
@@ -310,7 +310,7 @@ public interface User extends EObject {
 	MetaDatasType getMetaDatas();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getMetaDatas <em>Meta Datas</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Meta Datas</em>' containment reference.
@@ -329,7 +329,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>User Name</em>' attribute.
      * @see #setUserName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_UserName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_UserName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='attribute' name='userName'"
      * @generated
@@ -337,7 +337,7 @@ public interface User extends EObject {
 	String getUserName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getUserName <em>User Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getUserName <em>User Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>User Name</em>' attribute.
@@ -358,7 +358,7 @@ public interface User extends EObject {
      * @see #isSetEnabled()
      * @see #unsetEnabled()
      * @see #setEnabled(boolean)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_Enabled()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_Enabled()
      * @model unsettable="true" dataType="org.eclipse.emf.ecore.xml.type.Boolean"
      *        extendedMetaData="kind='element' name='enabled'"
      * @generated
@@ -366,7 +366,7 @@ public interface User extends EObject {
 	boolean isEnabled();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Enabled</em>' attribute.
@@ -378,7 +378,7 @@ public interface User extends EObject {
 	void setEnabled(boolean value);
 
 	/**
-     * Unsets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute.
+     * Unsets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @see #isSetEnabled()
@@ -389,7 +389,7 @@ public interface User extends EObject {
 	void unsetEnabled();
 
 	/**
-     * Returns whether the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute is set.
+     * Returns whether the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#isEnabled <em>Enabled</em>}' attribute is set.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return whether the value of the '<em>Enabled</em>' attribute is set.
@@ -410,7 +410,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Custom User Info Values</em>' containment reference.
      * @see #setCustomUserInfoValues(CustomUserInfoValuesType)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_CustomUserInfoValues()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_CustomUserInfoValues()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='customUserInfoValues'"
      * @generated
@@ -418,7 +418,7 @@ public interface User extends EObject {
 	CustomUserInfoValuesType getCustomUserInfoValues();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getCustomUserInfoValues <em>Custom User Info Values</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Custom User Info Values</em>' containment reference.
@@ -437,7 +437,7 @@ public interface User extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Password</em>' containment reference.
      * @see #setPassword(PasswordType)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getUser_Password()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getUser_Password()
      * @model containment="true" required="true"
      *        extendedMetaData="kind='element' name='password'"
      * @generated
@@ -445,7 +445,7 @@ public interface User extends EObject {
 	PasswordType getPassword();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.User#getPassword <em>Password</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.User#getPassword <em>Password</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Password</em>' containment reference.

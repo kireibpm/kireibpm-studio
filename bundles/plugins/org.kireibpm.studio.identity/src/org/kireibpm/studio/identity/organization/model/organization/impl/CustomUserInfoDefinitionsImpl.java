@@ -38,7 +38,7 @@ import org.eclipse.emf.ecore.util.InternalEList;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.CustomUserInfoDefinitionsImpl#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.CustomUserInfoDefinitionsImpl#getCustomUserInfoDefinition <em>Custom User Info Definition</em>}</li>
  * </ul>
  *
  * @generated

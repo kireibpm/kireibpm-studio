@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Memberships#getMembership <em>Membership</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Memberships#getMembership <em>Membership</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMemberships()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMemberships()
  * @model extendedMetaData="name='Memberships' kind='elementOnly'"
  * @generated
  */
 public interface Memberships extends EObject {
 	/**
      * Returns the value of the '<em><b>Membership</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.Membership}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.Membership}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Membership</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface Memberships extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Membership</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMemberships_Membership()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMemberships_Membership()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='membership'"
      * @generated

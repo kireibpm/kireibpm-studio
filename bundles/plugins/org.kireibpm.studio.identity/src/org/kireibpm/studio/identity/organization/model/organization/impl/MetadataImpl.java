@@ -32,8 +32,8 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl#getName <em>Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.MetadataImpl#getValue <em>Value</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl#getName <em>Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.MetadataImpl#getValue <em>Value</em>}</li>
  * </ul>
  *
  * @generated

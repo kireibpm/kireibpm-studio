@@ -38,20 +38,20 @@ import org.eclipse.emf.ecore.impl.EObjectImpl;
  * The following features are implemented:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getFirstName <em>First Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getLastName <em>Last Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getIconName <em>Icon Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getIconPath <em>Icon Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getTitle <em>Title</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getJobTitle <em>Job Title</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getManager <em>Manager</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getPersonalData <em>Personal Data</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getProfessionalData <em>Professional Data</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getMetaDatas <em>Meta Datas</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getUserName <em>User Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#isEnabled <em>Enabled</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getPassword <em>Password</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.impl.UserImpl#getCustomUserInfoValues <em>Custom User Info Values</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getFirstName <em>First Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getLastName <em>Last Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getIconName <em>Icon Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getIconPath <em>Icon Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getTitle <em>Title</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getJobTitle <em>Job Title</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getManager <em>Manager</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getPersonalData <em>Personal Data</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getProfessionalData <em>Professional Data</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getMetaDatas <em>Meta Datas</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getUserName <em>User Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#isEnabled <em>Enabled</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getPassword <em>Password</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.impl.UserImpl#getCustomUserInfoValues <em>Custom User Info Values</em>}</li>
  * </ul>
  *
  * @generated

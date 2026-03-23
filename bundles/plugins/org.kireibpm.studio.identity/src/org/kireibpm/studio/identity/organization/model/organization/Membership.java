@@ -28,15 +28,15 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getUserName <em>User Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getRoleName <em>Role Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupName <em>Group Name</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getUserName <em>User Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getRoleName <em>Role Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupName <em>Group Name</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership()
  * @model extendedMetaData="name='Membership' kind='elementOnly'"
  * @generated
  */
@@ -51,7 +51,7 @@ public interface Membership extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>User Name</em>' attribute.
      * @see #setUserName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_UserName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_UserName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='userName'"
      * @generated
@@ -59,7 +59,7 @@ public interface Membership extends EObject {
 	String getUserName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getUserName <em>User Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getUserName <em>User Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>User Name</em>' attribute.
@@ -78,7 +78,7 @@ public interface Membership extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Role Name</em>' attribute.
      * @see #setRoleName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_RoleName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_RoleName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='element' name='roleName'"
      * @generated
@@ -86,7 +86,7 @@ public interface Membership extends EObject {
 	String getRoleName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getRoleName <em>Role Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getRoleName <em>Role Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Role Name</em>' attribute.
@@ -105,7 +105,7 @@ public interface Membership extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Group Name</em>' attribute.
      * @see #setGroupName(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_GroupName()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_GroupName()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String" required="true"
      *        extendedMetaData="kind='element' name='groupName'"
      * @generated
@@ -113,7 +113,7 @@ public interface Membership extends EObject {
 	String getGroupName();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupName <em>Group Name</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupName <em>Group Name</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Group Name</em>' attribute.
@@ -132,7 +132,7 @@ public interface Membership extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Group Parent Path</em>' attribute.
      * @see #setGroupParentPath(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_GroupParentPath()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_GroupParentPath()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='groupParentPath'"
      * @generated
@@ -140,7 +140,7 @@ public interface Membership extends EObject {
 	String getGroupParentPath();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getGroupParentPath <em>Group Parent Path</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Group Parent Path</em>' attribute.
@@ -159,7 +159,7 @@ public interface Membership extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Assigned By</em>' attribute.
      * @see #setAssignedBy(String)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_AssignedBy()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_AssignedBy()
      * @model dataType="org.eclipse.emf.ecore.xml.type.String"
      *        extendedMetaData="kind='element' name='assignedBy'"
      * @generated
@@ -167,7 +167,7 @@ public interface Membership extends EObject {
 	String getAssignedBy();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedBy <em>Assigned By</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Assigned By</em>' attribute.
@@ -188,7 +188,7 @@ public interface Membership extends EObject {
      * @see #isSetAssignedDate()
      * @see #unsetAssignedDate()
      * @see #setAssignedDate(long)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getMembership_AssignedDate()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getMembership_AssignedDate()
      * @model unsettable="true" dataType="org.eclipse.emf.ecore.xml.type.Long"
      *        extendedMetaData="kind='element' name='assignedDate'"
      * @generated
@@ -196,7 +196,7 @@ public interface Membership extends EObject {
 	long getAssignedDate();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Assigned Date</em>' attribute.
@@ -208,7 +208,7 @@ public interface Membership extends EObject {
 	void setAssignedDate(long value);
 
 	/**
-     * Unsets the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute.
+     * Unsets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @see #isSetAssignedDate()
@@ -219,7 +219,7 @@ public interface Membership extends EObject {
 	void unsetAssignedDate();
 
 	/**
-     * Returns whether the value of the '{@link org.bonitasoft.studio.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute is set.
+     * Returns whether the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.Membership#getAssignedDate <em>Assigned Date</em>}' attribute is set.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @return whether the value of the '<em>Assigned Date</em>' attribute is set.

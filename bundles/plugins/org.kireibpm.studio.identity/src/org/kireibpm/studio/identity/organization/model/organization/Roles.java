@@ -29,17 +29,17 @@ import org.eclipse.emf.ecore.EObject;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.Roles#getRole <em>Role</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.Roles#getRole <em>Role</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRoles()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRoles()
  * @model extendedMetaData="name='Roles' kind='elementOnly'"
  * @generated
  */
 public interface Roles extends EObject {
 	/**
      * Returns the value of the '<em><b>Role</b></em>' containment reference list.
-     * The list contents are of type {@link org.bonitasoft.studio.organization.model.organization.Role}.
+     * The list contents are of type {@link org.kireibpm.studio.identity.organization.model.organization.Role}.
      * <!-- begin-user-doc -->
 	 * <p>
 	 * If the meaning of the '<em>Role</em>' containment reference list isn't clear,
@@ -47,7 +47,7 @@ public interface Roles extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Role</em>' containment reference list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getRoles_Role()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getRoles_Role()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='role'"
      * @generated

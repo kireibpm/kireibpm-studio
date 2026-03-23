@@ -30,13 +30,13 @@ import org.eclipse.emf.ecore.util.FeatureMap;
  * The following features are supported:
  * </p>
  * <ul>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getMixed <em>Mixed</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getXSISchemaLocation <em>XSI Schema Location</em>}</li>
- *   <li>{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getMixed <em>Mixed</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXMLNSPrefixMap <em>XMLNS Prefix Map</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getXSISchemaLocation <em>XSI Schema Location</em>}</li>
+ *   <li>{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}</li>
  * </ul>
  *
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getDocumentRoot()
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getDocumentRoot()
  * @model extendedMetaData="name='' kind='mixed'"
  * @generated
  */
@@ -51,7 +51,7 @@ public interface DocumentRoot extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Mixed</em>' attribute list.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getDocumentRoot_Mixed()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getDocumentRoot_Mixed()
      * @model unique="false" dataType="org.eclipse.emf.ecore.EFeatureMapEntry" many="true"
      *        extendedMetaData="kind='elementWildcard' name=':mixed'"
      * @generated
@@ -69,7 +69,7 @@ public interface DocumentRoot extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>XMLNS Prefix Map</em>' map.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getDocumentRoot_XMLNSPrefixMap()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getDocumentRoot_XMLNSPrefixMap()
      * @model mapType="org.eclipse.emf.ecore.EStringToStringMapEntry&lt;org.eclipse.emf.ecore.EString, org.eclipse.emf.ecore.EString&gt;" transient="true"
      *        extendedMetaData="kind='attribute' name='xmlns:prefix'"
      * @generated
@@ -87,7 +87,7 @@ public interface DocumentRoot extends EObject {
 	 * </p>
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>XSI Schema Location</em>' map.
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getDocumentRoot_XSISchemaLocation()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getDocumentRoot_XSISchemaLocation()
      * @model mapType="org.eclipse.emf.ecore.EStringToStringMapEntry&lt;org.eclipse.emf.ecore.EString, org.eclipse.emf.ecore.EString&gt;" transient="true"
      *        extendedMetaData="kind='attribute' name='xsi:schemaLocation'"
      * @generated
@@ -104,7 +104,7 @@ public interface DocumentRoot extends EObject {
 	 * <!-- end-user-doc -->
      * @return the value of the '<em>Organization</em>' containment reference.
      * @see #setOrganization(Organization)
-     * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage#getDocumentRoot_Organization()
+     * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage#getDocumentRoot_Organization()
      * @model containment="true"
      *        extendedMetaData="kind='element' name='Organization' namespace='##targetNamespace'"
      * @generated
@@ -112,7 +112,7 @@ public interface DocumentRoot extends EObject {
 	Organization getOrganization();
 
 	/**
-     * Sets the value of the '{@link org.bonitasoft.studio.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}' containment reference.
+     * Sets the value of the '{@link org.kireibpm.studio.identity.organization.model.organization.DocumentRoot#getOrganization <em>Organization</em>}' containment reference.
      * <!-- begin-user-doc -->
 	 * <!-- end-user-doc -->
      * @param value the new value of the '<em>Organization</em>' containment reference.

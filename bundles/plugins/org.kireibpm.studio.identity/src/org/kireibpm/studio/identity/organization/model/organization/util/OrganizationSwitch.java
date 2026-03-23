@@ -50,7 +50,7 @@ import org.eclipse.emf.ecore.util.Switch;
  * until a non-null result is returned,
  * which is the result of the switch.
  * <!-- end-user-doc -->
- * @see org.bonitasoft.studio.organization.model.organization.OrganizationPackage
+ * @see org.kireibpm.studio.identity.organization.model.organization.OrganizationPackage
  * @generated
  */
 public class OrganizationSwitch<T> extends Switch<T> {
