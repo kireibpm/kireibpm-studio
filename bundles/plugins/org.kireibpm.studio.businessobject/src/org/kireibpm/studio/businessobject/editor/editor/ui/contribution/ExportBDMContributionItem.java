@@ -15,7 +15,7 @@ import org.eclipse.swt.widgets.Shell;
 
 public class ExportBDMContributionItem extends AbstractExportContributionItem<AbstractBdmFormPage> {
 
-    private static final String ID = "org.bonitasoft.studio.bdm.ui.editor.export";
+    private static final String ID = "org.kireibpm.studio.businessobject.ui.editor.export";
     private static final String EXPORT_COMMAND = "org.kireibpm.studio.businessobject.exportCommand";
     private CommandExecutor commandExecutor;
 

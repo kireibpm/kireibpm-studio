@@ -14,7 +14,7 @@
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.bdm">
          <dynamic
                class="org.kireibpm.studio.businessobject.menu.NewBdmContributionItem"
-               id="org.bonitasoft.studio.businessobject.manage.popup.menu">
+            id="org.kireibpm.studio.businessobject.manage.popup.menu">
             <visibleWhen
                   checkEnabled="false">
                <with
@@ -31,7 +31,7 @@
                               property="org.kireibpm.studio.application.isBonitaProject">
                         </test>
                         <test
-                              property="org.bonitasoft.studio.businessobject.bdmExists">
+                           property="org.kireibpm.studio.businessobject.bdmExists">
                         </test>
                      </iterate>
                   </and>
@@ -43,7 +43,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
-               commandId="org.bonitasoft.studio.businessobject.openH2Console"
+            commandId="org.kireibpm.studio.businessobject.openH2Console"
                mnemonic="h"
                style="push">
             <visibleWhen
@@ -56,7 +56,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.businessobject.isBDMFile">
+                           property="org.kireibpm.studio.businessobject.isBDMFile">
                      </test>
                   </iterate>
                </and>
@@ -64,7 +64,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.businessobject.explore.command"
+               commandId="org.kireibpm.studio.businessobject.explore.command"
                style="push">
             <visibleWhen
                   checkEnabled="false">
@@ -76,7 +76,7 @@
                      </count>
                      <iterate>
                         <test
-                              property="org.bonitasoft.studio.businessobject.isBDMFile">
+                              property="org.kireibpm.studio.businessobject.isBDMFile">
                         </test>
                      </iterate>
                   </and>
@@ -88,7 +88,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.deploy">
          <command
-               commandId="org.bonitasoft.studio.businessobject.cleanDeployCommand"
+            commandId="org.kireibpm.studio.businessobject.cleanDeployCommand"
                style="push">
             <visibleWhen
                   checkEnabled="false">
@@ -100,7 +100,7 @@
                      </count>
                      <iterate>
                         <test
-                              property="org.bonitasoft.studio.businessobject.isBDMFile">
+                              property="org.kireibpm.studio.businessobject.isBDMFile">
                         </test>
                      </iterate>
                   </and>
@@ -112,7 +112,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.import">
          <command
-               commandId="org.bonitasoft.studio.businessobject.command.import"
+            commandId="org.kireibpm.studio.businessobject.command.import"
                style="push">
             <visibleWhen
                   checkEnabled="false">
@@ -124,7 +124,7 @@
                      </count>
                      <iterate>
                         <test
-                              property="org.bonitasoft.studio.businessobject.isBDMFile">
+                              property="org.kireibpm.studio.businessobject.isBDMFile">
                         </test>
                      </iterate>
                   </and>
@@ -163,7 +163,7 @@
       </proposalListner>
    </extension>
    <extension
-         id="org.bonitasoft.studio.businessobject.fragment"
+         id="org.kireibpm.studio.businessobject.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi">
@@ -173,8 +173,8 @@
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
             class="org.kireibpm.studio.businessobject.ui.BDMPropertyTester"
-            id="org.bonitasoft.studio.businessobject.BDMPropertyTester"
-            namespace="org.bonitasoft.studio.businessobject"
+         id="org.kireibpm.studio.businessobject.BDMPropertyTester"
+         namespace="org.kireibpm.studio.businessobject"
             properties="bdmExists,isBDMFolder,isBDMFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
@@ -193,7 +193,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.businessobject.isBDMFolder">
+                        property="org.kireibpm.studio.businessobject.isBDMFolder">
                      </test>
                   </iterate>
                   <or>
@@ -220,7 +220,7 @@
                </count>
                <iterate>
                   <test
-                        property="org.bonitasoft.studio.businessobject.isBDMFile">
+                     property="org.kireibpm.studio.businessobject.isBDMFile">
                   </test>
                </iterate>
             </and>
@@ -233,7 +233,7 @@
       <perspective
             class="org.kireibpm.studio.businessobject.editor.BdmPerspectiveFactory"
             icon="icons/manage-bdm.png"
-            id="org.bonitasoft.studio.businessobject.perspective"
+         id="org.kireibpm.studio.businessobject.perspective"
             name="%bdmPerspective">
       </perspective>
    </extension>
@@ -241,7 +241,7 @@
          point="org.eclipse.core.contenttype.contentTypes">
       <content-type
             base-type="org.eclipse.core.runtime.xml"
-            id="org.bonitasoft.studio.businessobject.contentType"
+         id="org.kireibpm.studio.businessobject.contentType"
             name="Business Data Model content type"
             priority="normal">
          <describer
@@ -255,10 +255,10 @@
             class="org.kireibpm.studio.businessobject.editor.editor.BusinessDataModelEditor"
             default="false"
             extensions="xml"
-            id="org.bonitasoft.studio.businessobject.editor"
+         id="org.kireibpm.studio.businessobject.editor"
             name="%bdmEditor">
          <contentTypeBinding
-               contentTypeId="org.bonitasoft.studio.businessobject.contentType">
+            contentTypeId="org.kireibpm.studio.businessobject.contentType">
          </contentTypeBinding>
          <contentTypeBinding
                contentTypeId="org.bonitasoft.studio.bdm.access.control.contentType">
@@ -295,7 +295,7 @@
       <decorator
             adaptable="true"
             class="org.kireibpm.studio.businessobject.ui.decorator.BdmLightweightDecorator"
-            id="org.bonitasoft.studio.businessobject.decorator"
+         id="org.kireibpm.studio.businessobject.decorator"
             label="BDM decorator"
             lightweight="true"
             state="true">

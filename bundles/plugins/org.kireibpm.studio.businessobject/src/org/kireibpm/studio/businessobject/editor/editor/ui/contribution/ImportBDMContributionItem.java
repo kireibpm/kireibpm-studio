@@ -20,7 +20,7 @@ import org.eclipse.swt.widgets.ToolItem;
 
 public class ImportBDMContributionItem extends ContributionItem {
 
-    public static final String ID = "org.bonitasoft.studio.bdm.editor.import";
+    public static final String ID = "org.kireibpm.studio.businessobject.editor.import";
     private static final String IMPORT_COMMAND = "org.kireibpm.studio.businessobject.command.import";
 
     protected AbstractBdmFormPage formPage;

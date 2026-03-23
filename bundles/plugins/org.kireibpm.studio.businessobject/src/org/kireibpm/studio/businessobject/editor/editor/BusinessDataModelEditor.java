@@ -21,7 +21,7 @@ import org.eclipse.swt.graphics.Image;
 
 public class BusinessDataModelEditor extends AbstractMultiSourceFormEditor {
 
-    public static final String EDITOR_ID = "org.bonitasoft.studio.bdm.editor";
+    public static final String EDITOR_ID = "org.kireibpm.studio.businessobject.editor";
 
     @Override
     public String getEditorId() {

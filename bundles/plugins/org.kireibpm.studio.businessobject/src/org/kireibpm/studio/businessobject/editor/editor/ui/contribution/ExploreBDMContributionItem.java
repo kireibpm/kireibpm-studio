@@ -28,7 +28,7 @@ import org.eclipse.swt.widgets.ToolItem;
 
 public class ExploreBDMContributionItem extends ContributionItem {
 
-    public static final String ID = "org.bonitasoft.studio.bdm.editor.explore";
+    public static final String ID = "org.kireibpm.studio.businessobject.editor.explore";
     public static final String EXPLORE_BDM_COMMAND = "org.kireibpm.studio.businessobject.explore.command";
 
     protected ToolItem item;

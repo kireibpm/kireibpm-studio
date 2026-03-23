@@ -35,7 +35,7 @@ import org.eclipse.swt.widgets.ToolItem;
 
 public class DeployContributionItem extends ContributionItem {
 
-    public static final String ID = "org.bonitasoft.studio.bdm.editor.deploy";
+    public static final String ID = "org.kireibpm.studio.businessobject.editor.deploy";
     private final AbstractBdmFormPage formPage;
     protected ToolItem item;
 

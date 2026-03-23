@@ -37,7 +37,7 @@ import org.eclipse.swt.widgets.ToolItem;
 
 public class ValidateContributionItem extends ContributionItem {
 
-    public static final String ID = "org.bonitasoft.studio.bdm.editor.validate";
+    public static final String ID = "org.kireibpm.studio.businessobject.editor.validate";
     private final AbstractBdmFormPage formPage;
     protected ToolItem item;
 
