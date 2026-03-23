@@ -46,7 +46,7 @@ import org.eclipse.swt.widgets.Label;
  */
 public class RunConfigurationWizardPage extends WizardPage implements IProcessConfigurationWizardPage {
 
-    private static String GET_USERS_COMMAND = "org.bonitasoft.studio.actors.command.getUsers";
+    private static String GET_USERS_COMMAND = "org.kireibpm.studio.identity.actors.command.getUsers";
 
     private EMFDataBindingContext context;
     private WizardPageSupport pageSupport;

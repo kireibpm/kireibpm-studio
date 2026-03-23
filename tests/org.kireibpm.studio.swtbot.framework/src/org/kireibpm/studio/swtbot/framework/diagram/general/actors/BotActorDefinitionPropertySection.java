@@ -65,7 +65,7 @@ public class BotActorDefinitionPropertySection extends BotBase {
     }
 
     public BotActorDefinitionPropertySection setSetAsInitiator() {
-        if (Objects.equals(bot.buttonWithId("org.bonitasoft.studio.actors.ui.section.initiatorButton").getText(),
+        if (Objects.equals(bot.buttonWithId("org.kireibpm.studio.identity.actors.ui.section.initiatorButton").getText(),
                 Messages.setAsProcessInitiator)) {
             bot.button(Messages.setAsProcessInitiator).click();
         }

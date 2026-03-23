@@ -25,7 +25,7 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class NewOrganizationContributionItem extends ContributionItem {
 
-    private static final String NEW_COMMAND = "org.bonitasoft.studio.identity.organization.create.command";
+    private static final String NEW_COMMAND = "org.kireibpm.studio.identity.organization.create.command";
 
     private CommandExecutor commandExecutor;
 

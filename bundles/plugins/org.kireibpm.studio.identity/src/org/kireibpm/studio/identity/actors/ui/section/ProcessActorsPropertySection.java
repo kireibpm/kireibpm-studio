@@ -259,7 +259,7 @@ public class ProcessActorsPropertySection extends AbstractBonitaDescriptionSecti
             final TabbedPropertySheetWidgetFactory widgetFactory) {
         final Button addButton = widgetFactory.createButton(buttonsComposite, Messages.setAsProcessInitiator, SWT.PUSH);
         addButton.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY,
-                "org.bonitasoft.studio.actors.ui.section.initiatorButton");
+            "org.kireibpm.studio.identity.actors.ui.section.initiatorButton");
         addButton.setLayoutData(GridDataFactory.fillDefaults().grab(true, false).create());
         setAsInitiatorListener = createSetAsInitatiorListener();
         removeInitiatorListener = createUnsetAsInitiatorListener();

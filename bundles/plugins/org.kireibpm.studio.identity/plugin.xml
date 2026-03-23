@@ -45,7 +45,7 @@
       <command
             defaultHandler="org.kireibpm.studio.identity.organization.handler.ExportOrganizationHandler"
             name="%export_Label"
-            id="org.bonitasoft.studio.actors.export">
+                 id="org.kireibpm.studio.identity.actors.export">
          <commandParameter
                id="organizationToExport"
                name="Organization to export"
@@ -265,7 +265,7 @@
       </handler>
    </extension>
    <extension
-         id="org.bonitasoft.studio.actors.fragment"
+         id="org.kireibpm.studio.identity.actors.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi">
@@ -275,15 +275,15 @@
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
             class="org.kireibpm.studio.identity.organization.propertyTester.OrganizationPropertyTester"
-            id="org.bonitasoft.studio.actors.organizationTester"
+            id="org.kireibpm.studio.identity.organization.organizationTester"
             namespace="org.bonitasoft.studio.organization"
             properties="isOrganizationFolder,isOrganizationFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
       <propertyTester
             class="org.kireibpm.studio.identity.actors.propertyTester.ActorPropertyTester"
-            id="org.bonitasoft.studio.actors.actorTester"
-            namespace="org.bonitasoft.studio.actors"
+            id="org.kireibpm.studio.identity.actors.actorTester"
+            namespace="org.kireibpm.studio.identity.actors"
             properties="isActorFilterDefFolder,isActorFilterDefFile,isActorFilterImplFolder,isActorFilterImplFile"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
@@ -292,7 +292,7 @@
          point="org.eclipse.ui.perspectives">
       <perspective
             class="org.kireibpm.studio.identity.organization.editor.OrganizationPerspectiveFactory"
-            id="org.bonitasoft.studio.identity.organization.perspective"
+            id="org.kireibpm.studio.identity.organization.perspective"
             name="%organizationPerspective">
       </perspective>
    </extension>
@@ -302,10 +302,10 @@
             class="org.kireibpm.studio.identity.organization.editor.OrganizationEditor"
             default="false"
             extensions="organization"
-            id="org.bonitasoft.studio.identity.organization.editor"
+            id="org.kireibpm.studio.identity.organization.editor"
             name="%organizationEditor">
          <contentTypeBinding
-               contentTypeId="org.bonitasoft.studio.identity.organization.contentType">
+               contentTypeId="org.kireibpm.studio.identity.organization.contentType">
          </contentTypeBinding>
       </editor>
    </extension>
@@ -316,7 +316,7 @@
             default-charset="UTF-8"
             describer="org.kireibpm.studio.identity.organization.editor.OrganizationContentDescriber"
             file-extensions="xml"
-            id="org.bonitasoft.studio.identity.organization.contentType"
+            id="org.kireibpm.studio.identity.organization.contentType"
             name="Organization"
             priority="normal">
          <describer

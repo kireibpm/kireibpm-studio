@@ -94,7 +94,7 @@ public class BOSEngineManager {
 
 	public static final String SECURITY_CONFIG_PROPERTIES = "security-config.properties";
 
-	private static final String FIND_USER_PASSWORD_COMMAND = "org.bonitasoft.studio.actors.command.userPassword";
+	private static final String FIND_USER_PASSWORD_COMMAND = "org.kireibpm.studio.identity.actors.command.userPassword";
 
 	private static BOSEngineManager INSTANCE;
 

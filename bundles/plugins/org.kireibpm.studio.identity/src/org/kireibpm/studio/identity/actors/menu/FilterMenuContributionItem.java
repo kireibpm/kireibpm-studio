@@ -31,9 +31,9 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class FilterMenuContributionItem extends ContributionItem {
 
-    private static final String EDIT_DEF_COMMAND = "org.bonitasoft.studio.actors.editFilterDef";
-    private static final String EDIT_IMPL_COMMAND = "org.bonitasoft.studio.actors.editFilterImpl";
-    private static final String EXPORT_COMMAND = "org.bonitasoft.studio.actors.filter.export";
+    private static final String EDIT_DEF_COMMAND = "org.kireibpm.studio.identity.actors.editFilterDef";
+    private static final String EDIT_IMPL_COMMAND = "org.kireibpm.studio.identity.actors.editFilterImpl";
+    private static final String EXPORT_COMMAND = "org.kireibpm.studio.identity.actors.filter.export";
 
     private CommandExecutor commandExecutor;
     private Map<String, MenuItem> items = new HashMap<>();

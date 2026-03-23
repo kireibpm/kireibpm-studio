@@ -74,7 +74,7 @@ public class OrganizationFileStore extends EMFFileStore<Organization>
         implements IDeployable, IRenamable, ITenantResource {
 
     private static final String ORGANIZATION_CONTENT_TYPE = "Organization";
-	private static final String DEPLOY_ORGA_CMD = "org.bonitasoft.studio.organization.publish";
+	private static final String DEPLOY_ORGA_CMD = "org.kireibpm.studio.identity.organization.publish";
     public static final String ORGANIZATION_EXT = ".xml";
     private ActiveOrganizationProvider activeOrganizationProvider;
 

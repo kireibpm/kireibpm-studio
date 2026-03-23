@@ -145,7 +145,7 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
                     }
                     listener.addSeparator();
                     
-                    listener.add("org.bonitasoft.studio.identity.organization.create.command", Messages.organization,
+                        listener.add("org.kireibpm.studio.identity.organization.create.command", Messages.organization,
                             Pics.getImage(PicsConstants.organization));
                     listener.addSeparator();
                     

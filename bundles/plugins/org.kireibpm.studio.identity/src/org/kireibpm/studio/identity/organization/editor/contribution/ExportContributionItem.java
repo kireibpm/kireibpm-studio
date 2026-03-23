@@ -24,8 +24,8 @@ import org.eclipse.swt.widgets.Shell;
 
 public class ExportContributionItem extends AbstractExportContributionItem<AbstractOrganizationFormPage> {
 
-    private static final String ID = "org.bonitasoft.studio.identity.organization.editor.export";
-    private static final String EXPORT_COMMAND = "org.bonitasoft.studio.actors.export";
+    private static final String ID = "org.kireibpm.studio.identity.organization.editor.export";
+    private static final String EXPORT_COMMAND = "org.kireibpm.studio.identity.actors.export";
     private static final String ORGANIZATION_TO_EXPORT_PARAMETER = "organizationToExport";
     private CommandExecutor commandExecutor;
 

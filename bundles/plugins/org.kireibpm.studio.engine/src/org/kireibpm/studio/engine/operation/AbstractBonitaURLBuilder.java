@@ -36,7 +36,7 @@ import org.eclipse.jface.preference.IPreferenceStore;
 
 public abstract class AbstractBonitaURLBuilder {
 
-    private static final String FIND_USER_PASSWORD_COMMAND = "org.bonitasoft.studio.actors.command.userPassword";
+    private static final String FIND_USER_PASSWORD_COMMAND = "org.kireibpm.studio.identity.actors.command.userPassword";
     protected static final String ENCODING_UTF8 = "UTF-8";
     
     private CommandExecutor commandExecutor = new CommandExecutor();

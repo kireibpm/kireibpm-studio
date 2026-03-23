@@ -41,7 +41,7 @@ import org.eclipse.swt.widgets.Display;
 public class OrganizationOverviewContribution implements OverviewContribution {
 
     private static final String ORGANIZATION_OVERVIEW_REDIRECT_ID = "732";
-    private static final String NEW_ORGA_COMMAND = "org.bonitasoft.studio.identity.organization.create.command";
+    private static final String NEW_ORGA_COMMAND = "org.kireibpm.studio.identity.organization.create.command";
 
     private ActiveOrganizationProvider activeOrganizationProvider;
     private OrganizationRepositoryStore repositoryStore;

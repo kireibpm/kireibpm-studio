@@ -33,9 +33,9 @@ import org.eclipse.swt.widgets.ToolItem;
 
 public class DeployContributionItem extends ContributionItem {
 
-    public static final String ID = "org.bonitasoft.studio.identity.organization.editor.deploy";
+    public static final String ID = "org.kireibpm.studio.identity.organization.editor.deploy";
 
-    private static final String DEPLOY_COMMAND = "org.bonitasoft.studio.organization.publish";
+    private static final String DEPLOY_COMMAND = "org.kireibpm.studio.identity.organization.publish";
     private static final String DEPLOY_ORGA_PARAMETER = "organization";
 
     private AbstractOrganizationFormPage formPage;

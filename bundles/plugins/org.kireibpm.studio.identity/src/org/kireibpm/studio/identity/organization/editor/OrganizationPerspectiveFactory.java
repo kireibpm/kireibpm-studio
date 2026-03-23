@@ -22,7 +22,7 @@ import org.eclipse.ui.IPageLayout;
 
 public class OrganizationPerspectiveFactory extends AbstractPerspectiveFactory {
 
-    public static final String ORGANIZATION_PERSPECTIVE_ID = "org.bonitasoft.studio.identity.organization.perspective";
+    public static final String ORGANIZATION_PERSPECTIVE_ID = "org.kireibpm.studio.identity.organization.perspective";
 
     @Override
     public void createInitialLayout(final IPageLayout layout) {
