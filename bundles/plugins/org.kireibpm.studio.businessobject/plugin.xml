@@ -261,7 +261,7 @@
             contentTypeId="org.kireibpm.studio.businessobject.contentType">
          </contentTypeBinding>
          <contentTypeBinding
-               contentTypeId="org.bonitasoft.studio.bdm.access.control.contentType">
+               contentTypeId="org.kireibpm.studio.businessobject.access.control.contentType">
          </contentTypeBinding>
       </editor>
    </extension>

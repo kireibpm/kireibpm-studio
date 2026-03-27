@@ -96,7 +96,7 @@ public class BusinessObjectModelFileStore extends AbstractBDMFileStore<BusinessO
     public static final String ZIP_FILENAME = "bdm.zip";
     public static final String BOM_FILENAME = "bom.xml";
     public static final String BDM_DEPLOY_REQUIRED_PROPERTY = "bdmDeployRequired";
-    private static final String CLEAN_ACCESS_CONTROL_CMD = "org.bonitasoft.studio.bdm.access.control.command.clean";
+    private static final String CLEAN_ACCESS_CONTROL_CMD = "org.kireibpm.studio.businessobject.access.control.command.clean";
 
     private final Map<Long, BusinessObjectModel> cachedBusinessObjectModel = new HashMap<>();
     private CommandExecutor commandExecutor;

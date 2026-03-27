@@ -1020,7 +1020,7 @@
          <with
                variable="activeWorkbenchWindow.activePerspective">
            <equals
-                  value="org.bonitasoft.studio.bdm.access.control.perspective">
+                  value="org.kireibpm.studio.businessobject.access.control.perspective">
             </equals>
          </with>
          <with

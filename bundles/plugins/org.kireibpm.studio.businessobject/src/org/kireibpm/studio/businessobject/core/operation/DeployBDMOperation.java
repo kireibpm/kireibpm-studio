@@ -53,7 +53,7 @@ import org.eclipse.ui.internal.Workbench;
 
 public class DeployBDMOperation implements IRunnableWithProgress {
 
-    private static final String UNINSTALL_BDM_AC_CMD = "org.bonitasoft.studio.bdm.access.control.command.uninstall.headless";
+    private static final String UNINSTALL_BDM_AC_CMD = "org.kireibpm.studio.businessobject.access.control.command.uninstall.headless";
 
     private final BusinessObjectModelFileStore fileStore;
     private APISession session;

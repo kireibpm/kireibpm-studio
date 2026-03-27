@@ -175,7 +175,7 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
                             .getChild("bdm_access_control.xml", true) == null;
                     if (hasNewBDMAccess) {
                         hasNewBDMAccess = listener.add(
-                                "org.bonitasoft.studio.bdm.access.control.command.definebdmaccesscontrol",
+                                "org.kireibpm.studio.businessobject.access.control.command.definebdmaccesscontrol",
                                 Messages.bdmAccessControl, Pics.getImage(PicsConstants.accessControl));
                     }
 

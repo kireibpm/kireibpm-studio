@@ -45,7 +45,7 @@ import org.xml.sax.SAXException;
 
 public abstract class AbstractBdmFormPage extends AbstractFormPage<BusinessObjectModel> {
 
-    private static final String REFACTOR_ACCESS_CTRL_COMMAND = "org.bonitasoft.studio.bdm.access.control.refactor.command";
+    private static final String REFACTOR_ACCESS_CTRL_COMMAND = "org.kireibpm.studio.businessobject.access.control.refactor.command";
 
     protected IObservableValue<BusinessObjectModel> workingCopyObservable;
     protected IObservableValue<BusinessObject> boSelectedObservable;
