@@ -20,7 +20,7 @@
       <extension-point id="org.bonitasoft.studio.properties.widget" name="Widget Contribution" schema="schema/org.bonitasoft.studio.properties.widget.exsd"/>
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
-      <propertyTabs contributorId="org.bonitasoft.studio.diagram">
+      <propertyTabs contributorId="org.kireibpm.studio.diagram">
          <propertyTab
                afterTab="top"
                category="domain"
@@ -139,7 +139,7 @@
    </extension>
    
    <extension point="org.eclipse.ui.views.properties.tabbed.propertySections">
-      <propertySections contributorId="org.bonitasoft.studio.diagram">
+      <propertySections contributorId="org.kireibpm.studio.diagram">
          <propertySection
                class="org.kireibpm.studio.properties.sections.diagram.DiagramSection"
                enablesFor="1"

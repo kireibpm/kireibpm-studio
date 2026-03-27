@@ -1081,9 +1081,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 	   <extension point="org.eclipse.core.expressions.propertyTesters" id="navigator-proptest.isURIEditorInput">
       <?gmfgen generated="true"?>
        <propertyTester
-           id="org.bonitasoft.studio.diagram.URIEditorInputPropertyTester"
+            id="org.kireibpm.studio.diagram.URIEditorInputPropertyTester"
            type="org.eclipse.emf.common.ui.URIEditorInput"
-           namespace="org.bonitasoft.studio.diagram"
+            namespace="org.kireibpm.studio.diagram"
            properties="isURIEditorInput"
            class="org.kireibpm.studio.model.process.diagram.part.ProcessUriEditorInputTester">
        </propertyTester>
@@ -1093,13 +1093,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       <?gmfgen generated="true"?>
       <viewerContentBinding viewerId="org.eclipse.ui.navigator.ProjectExplorer">
          <includes>
-            <contentExtension pattern="org.bonitasoft.studio.diagram.resourceContent"/>
-            <contentExtension pattern="org.bonitasoft.studio.diagram.navigatorLinkHelper"/>
+            <contentExtension pattern="org.kireibpm.studio.diagram.resourceContent"/>
+            <contentExtension pattern="org.kireibpm.studio.diagram.navigatorLinkHelper"/>
          </includes>
       </viewerContentBinding>
       <viewerActionBinding viewerId="org.eclipse.ui.navigator.ProjectExplorer">
          <includes>
-            <actionExtension pattern="org.bonitasoft.studio.diagram.navigatorActionProvider"/>
+            <actionExtension pattern="org.kireibpm.studio.diagram.navigatorActionProvider"/>
          </includes>
       </viewerActionBinding>
    </extension>
@@ -1107,7 +1107,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
    <extension point="org.eclipse.ui.navigator.navigatorContent" id="navigator-content">
       <?gmfgen generated="true"?>
       <navigatorContent
-            id="org.bonitasoft.studio.diagram.resourceContent" 
+         id="org.kireibpm.studio.diagram.resourceContent" 
             name="%navigatorContentName" 
             priority="normal" 
             contentProvider="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorContentProvider" 
@@ -1129,7 +1129,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
             </or>
          </possibleChildren>
          <commonSorter 
-               id="org.bonitasoft.studio.diagram.navigatorSorter" 
+               id="org.kireibpm.studio.diagram.navigatorSorter" 
                class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorSorter">
             <parentExpression>
                <or>
@@ -1143,7 +1143,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
          </commonSorter>
       </navigatorContent>
       <actionProvider
-            id="org.bonitasoft.studio.diagram.navigatorActionProvider"
+         id="org.kireibpm.studio.diagram.navigatorActionProvider"
             class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorActionProvider">
          <enablement>
             <or>
@@ -1156,12 +1156,12 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 	   <extension point="org.eclipse.ui.navigator.linkHelper" id="navigator-linkhelper">
       <?gmfgen generated="true"?>
       <linkHelper
-            id="org.bonitasoft.studio.diagram.navigatorLinkHelper"
+         id="org.kireibpm.studio.diagram.navigatorLinkHelper"
             class="org.kireibpm.studio.model.process.diagram.navigator.ProcessNavigatorLinkHelper">
          <editorInputEnablement>
             <and>
                <instanceof value="org.eclipse.emf.common.ui.URIEditorInput"/>
-               <test property="org.bonitasoft.studio.diagram.isURIEditorInput"/>
+               <test property="org.kireibpm.studio.diagram.isURIEditorInput"/>
             </and>
          </editorInputEnablement>
          <selectionEnablement>

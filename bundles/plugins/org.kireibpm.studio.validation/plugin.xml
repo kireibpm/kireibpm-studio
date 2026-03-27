@@ -1325,7 +1325,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.diagram.isDiagramFile">
+                        property="org.kireibpm.studio.diagram.isDiagramFile">
                      </test>
                   </iterate>
                </and>

@@ -25,7 +25,7 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class NewDiagramContributionItem extends ContributionItem {
 
-    private final static String NEW_COMMAND = "org.bonitasoft.studio.diagram.command.newDiagram";
+    private final static String NEW_COMMAND = "org.kireibpm.studio.diagram.command.newDiagram";
     private CommandExecutor commandExecutor;
 
     public NewDiagramContributionItem() {

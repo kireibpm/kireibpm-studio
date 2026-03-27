@@ -65,7 +65,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertyTab
                label="%actor_tab_label"
                category="domain"
@@ -77,7 +77,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertySections">
       <propertySections
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertySection
                filter="org.kireibpm.studio.identity.actors.ui.section.filter.AssignableActorsFilter"
                tab="tab.actors"

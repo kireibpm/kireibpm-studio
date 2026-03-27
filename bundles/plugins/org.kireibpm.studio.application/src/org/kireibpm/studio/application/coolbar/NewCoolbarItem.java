@@ -43,7 +43,7 @@ import org.eclipse.ui.handlers.IHandlerService;
 
 public class NewCoolbarItem extends ContributionItem implements IBonitaContributionItem {
 
-    protected static final String NEW_DIAGRAM_CMD_ID = "org.bonitasoft.studio.diagram.command.newDiagram";
+    protected static final String NEW_DIAGRAM_CMD_ID = "org.kireibpm.studio.diagram.command.newDiagram";
     private ICommandService commandService;
     private IHandlerService handlerService;
     private Label label;

@@ -35,7 +35,7 @@ import org.eclipse.swt.widgets.Listener;
 public class DiagramOverviewContribution implements OverviewContribution, Zoomable {
 
     private static final String DIAGRAM_OVERVIEW_REDIRECT_ID = "731";
-    static final String NEW_DIAGRAM_COMMAND = "org.bonitasoft.studio.diagram.command.newDiagram";
+    static final String NEW_DIAGRAM_COMMAND = "org.kireibpm.studio.diagram.command.newDiagram";
    
     private ZoomListener zoomListener;
     private Listener computeScrollListener;

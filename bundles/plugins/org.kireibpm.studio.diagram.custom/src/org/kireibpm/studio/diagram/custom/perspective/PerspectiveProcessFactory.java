@@ -24,7 +24,7 @@ import org.eclipse.ui.IPageLayout;
 
 public class PerspectiveProcessFactory extends AbstractPerspectiveFactory {
 
-    public static final String PROCESS_PERSPECTIVE_ID = "org.bonitasoft.studio.perspective.process";
+    public static final String PROCESS_PERSPECTIVE_ID = "org.kireibpm.studio.perspective.process";
 
     @Override
     public void createInitialLayout(final IPageLayout layout) {

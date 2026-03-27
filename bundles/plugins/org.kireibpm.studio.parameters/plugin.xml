@@ -4,7 +4,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertyTab
                afterTab="tab.document"
                category="domain"
@@ -16,7 +16,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertySections">
       <propertySections
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertySection
                class="org.kireibpm.studio.parameters.property.section.ParameterPropertySection"
                enablesFor="1"

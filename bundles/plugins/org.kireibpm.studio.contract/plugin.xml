@@ -4,7 +4,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertyTab
                category="domain"
                id="tab.contract"
@@ -15,7 +15,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertySections">
       <propertySections
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertySection
                class="org.kireibpm.studio.contract.ui.property.ContractPropertySection"
                enablesFor="1"

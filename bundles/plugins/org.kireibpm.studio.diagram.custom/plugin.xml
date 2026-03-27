@@ -27,7 +27,7 @@
                name="Medium">
          </Priority>
          <ViewId
-               id="org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID">
+               id="org.kireibpm.studio.model.process.diagram.part.CustomProcessDiagramEditorID">
             <ElementType
                   class="org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart">
                <GlobalActionId
@@ -68,7 +68,7 @@
          point="org.eclipse.ui.views.properties.tabbed.propertyContributor">
       <propertyContributor
             overridableTabListContentProvider="false"
-            contributorId="org.bonitasoft.studio.diagram"
+            contributorId="org.kireibpm.studio.diagram"
             labelProvider="org.kireibpm.studio.diagram.custom.ProcessElementLabelProvider">
          <propertyCategory
                category="domain">
@@ -84,7 +84,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertyTab
                label="%tab.Process"
                category="extra"
@@ -95,7 +95,7 @@
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertySections">
       <propertySections
-            contributorId="org.bonitasoft.studio.diagram">
+            contributorId="org.kireibpm.studio.diagram">
          <propertySection
                tab="property.tab.Process"
                class="org.kireibpm.studio.model.process.diagram.sheet.ProcessPropertySection"
@@ -420,7 +420,7 @@
          <menu
                label="%run"
                icon="icons/run.png"
-               id="org.bonitasoft.studio.diagram.run">
+               id="org.kireibpm.studio.diagram.run">
             <dynamic
                   class="org.kireibpm.studio.diagram.custom.contributionItem.RunProcessContributionItem"
                   id="org.kireibpm.studio.diagram.custom.runContributionItem">
@@ -435,7 +435,7 @@
 	                  </count>
 	                  <iterate>
 	                     <test
-	                           property="org.bonitasoft.studio.diagram.isDiagramFile">
+                                 property="org.kireibpm.studio.diagram.isDiagramFile">
 	                     </test>
 	                  </iterate>
 	               </and>
@@ -460,7 +460,7 @@
 	                  </count>
 	                  <iterate>
 	                     <test
-	                           property="org.bonitasoft.studio.diagram.isSelectedDiagramActive">
+                                 property="org.kireibpm.studio.diagram.isSelectedDiagramActive">
 	                           </test>
 	                  </iterate>
 	               </and>
@@ -484,7 +484,7 @@
 	                  </count>
 	                  <iterate>
 	                     <test
-	                           property="org.bonitasoft.studio.diagram.isDiagramFile">
+                                 property="org.kireibpm.studio.diagram.isDiagramFile">
 	                     </test>
 	                  </iterate>
 	               </and>
@@ -505,7 +505,7 @@
                      <iterate>
                         <and>
                            <test
-                                 property="org.bonitasoft.studio.diagram.isDiagramFile">
+                                       property="org.kireibpm.studio.diagram.isDiagramFile">
                            </test>
                            <reference
                                  definitionId="isActiveEditorAnInstanceOfProcessEditor">
@@ -534,7 +534,7 @@
                <iterate>
                   <and>
                      <test
-                           property="org.bonitasoft.studio.diagram.isDiagramFile">
+                                 property="org.kireibpm.studio.diagram.isDiagramFile">
                      </test>
                   </and>
                </iterate>
@@ -556,7 +556,7 @@
                <iterate>
                   <and>
                      <test
-                           property="org.bonitasoft.studio.diagram.isDiagramFile">
+                                 property="org.kireibpm.studio.diagram.isDiagramFile">
                      </test>
                   </and>
                </iterate>
@@ -582,7 +582,7 @@
                <iterate>
                   <or>
                      <test
-                           property="org.bonitasoft.studio.diagram.isDiagramFolder">
+                                 property="org.kireibpm.studio.diagram.isDiagramFolder">
                      </test>
                      <and>
                         <instanceof
@@ -638,17 +638,17 @@
       <command
             defaultHandler="org.kireibpm.studio.diagram.custom.commands.NewDiagramCommandHandler"
             name="%newDiagram"
-            id="org.bonitasoft.studio.diagram.command.newDiagram">
+            id="org.kireibpm.studio.diagram.command.newDiagram">
       </command>
       <command
             defaultHandler="org.kireibpm.studio.diagram.custom.commands.OpenDiagramCommandHandler"
             name="Open diagram"
-            id="org.bonitasoft.studio.diagram.command.openDiagram">
+            id="org.kireibpm.studio.diagram.command.openDiagram">
       </command>
       <command
             defaultHandler="org.kireibpm.studio.diagram.custom.commands.DeleteDiagramCommandHandler"
             name="Delete diagram"
-            id="org.bonitasoft.studio.diagram.command.deleteDiagram">
+            id="org.kireibpm.studio.diagram.command.deleteDiagram">
       </command>
    </extension>
    <extension
@@ -733,7 +733,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.diagram.isDiagramFolder">
+                           property="org.kireibpm.studio.diagram.isDiagramFolder">
                      </test>
                   </iterate>
                </and>
@@ -962,7 +962,7 @@
       <perspective
             name="%processPerspective"
             class="org.kireibpm.studio.diagram.custom.perspective.PerspectiveProcessFactory"
-            id="org.bonitasoft.studio.perspective.process">
+            id="org.kireibpm.studio.perspective.process">
       </perspective>
       </extension>
 <extension
@@ -979,7 +979,7 @@
    <propertyTester
          class="org.kireibpm.studio.diagram.custom.DiagramPropertyTester"
          id="org.kireibpm.studio.diagram.custom.propertyTester"
-         namespace="org.bonitasoft.studio.diagram"
+         namespace="org.kireibpm.studio.diagram"
          properties="isDiagramFolder,isDiagramFile,isSelectedDiagramActive"
          type="org.eclipse.core.runtime.IAdaptable">
    </propertyTester>
@@ -998,7 +998,7 @@
          contributorClass="org.kireibpm.studio.diagram.custom.parts.CustomProcessDiagramActionBarContributor"
          default="true"
          extensions="proc"
-         id="org.bonitasoft.studio.model.process.diagram.part.CustomProcessDiagramEditorID"
+         id="org.kireibpm.studio.model.process.diagram.part.CustomProcessDiagramEditorID"
          matchingStrategy="org.kireibpm.studio.model.process.diagram.part.ProcessMatchingStrategy"
          name="Process Diagram Editor">
    </editor>
