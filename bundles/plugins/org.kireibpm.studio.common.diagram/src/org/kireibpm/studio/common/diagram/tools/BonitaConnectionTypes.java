@@ -34,9 +34,9 @@ public class BonitaConnectionTypes {
 
 	private static List<IElementType> relationTypes = new ArrayList<IElementType>() ;
 	static {
-		relationTypes.add(getElementType("org.bonitasoft.studio.diagram.SequenceFlow_4001")) ; //$NON-NLS-1$
-		relationTypes.add(getElementType("org.bonitasoft.studio.diagram.MessageFlow_4002")) ; //$NON-NLS-1$
-		relationTypes.add(getElementType("org.bonitasoft.studio.diagram.TextAnnotationAttachment_4003")) ; //$NON-NLS-1$
+		relationTypes.add(getElementType("org.kireibpm.studio.diagram.SequenceFlow_4001")) ; //$NON-NLS-1$
+		relationTypes.add(getElementType("org.kireibpm.studio.diagram.MessageFlow_4002")) ; //$NON-NLS-1$
+		relationTypes.add(getElementType("org.kireibpm.studio.diagram.TextAnnotationAttachment_4003")) ; //$NON-NLS-1$
 	}
 	//all type allowed when using the generic event
 	private static List<IElementType> eventTypes = new ArrayList<IElementType>() ;

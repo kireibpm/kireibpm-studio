@@ -256,7 +256,7 @@ public class ConvertBPMNTypeCommand extends AbstractTransactionalCommand {
                             protected IStatus doExecute(final IProgressMonitor monitor, final IAdaptable info)
                                     throws ExecutionException {
                                 final IElementType elementType = ElementTypeRegistry.getInstance()
-                                        .getType("org.bonitasoft.studio.diagram.SequenceFlow_4001");
+                										.getType("org.kireibpm.studio.diagram.SequenceFlow_4001");
                                 final Edge edge = ViewService.getInstance().createEdge(elementType,
                                         GMFTools.getDiagramFor(ModelHelper.getMainProcess(targetElement),
                                                 editingDomain),

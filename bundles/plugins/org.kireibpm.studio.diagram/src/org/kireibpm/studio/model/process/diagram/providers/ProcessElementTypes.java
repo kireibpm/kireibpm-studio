@@ -509,17 +509,17 @@ public class ProcessElementTypes {
 	* @generated
 	*/
 	public static final IElementType SequenceFlow_4001 = getElementType(
-			"org.bonitasoft.studio.diagram.SequenceFlow_4001"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.SequenceFlow_4001"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType MessageFlow_4002 = getElementType(
-			"org.bonitasoft.studio.diagram.MessageFlow_4002"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.MessageFlow_4002"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType TextAnnotationAttachment_4003 = getElementType(
-			"org.bonitasoft.studio.diagram.TextAnnotationAttachment_4003"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.TextAnnotationAttachment_4003"); //$NON-NLS-1$
 
 	/**
 	* @generated

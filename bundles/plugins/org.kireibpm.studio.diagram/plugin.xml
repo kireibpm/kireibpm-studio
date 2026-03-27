@@ -58,7 +58,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
    <extension point="org.eclipse.ui.popupMenus" id="init-diagram-action">
       <?gmfgen generated="true"?>
       <objectContribution
-            id="org.bonitasoft.studio.diagram.InitDiagram"
+               id="org.kireibpm.studio.diagram.InitDiagram"
             nameFilter="*.proc"
             objectClass="org.eclipse.core.resources.IFile">
          <action
@@ -66,7 +66,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                class="org.kireibpm.studio.model.process.diagram.part.ProcessInitDiagramFileAction"
                menubarPath="additions"
                enablesFor="1"
-               id="org.bonitasoft.studio.diagram.InitDiagramAction">
+                  id="org.kireibpm.studio.diagram.InitDiagramAction">
          </action>
       </objectContribution>
    </extension>
@@ -103,7 +103,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
    <extension point="org.eclipse.gmf.runtime.common.ui.services.markerNavigationProviders" id="markers-navigation">
       <?gmfgen generated="true"?>
       <MarkerNavigationProvider class="org.kireibpm.studio.model.process.diagram.providers.ProcessMarkerNavigationProvider">
-         <MarkerType name="org.bonitasoft.studio.diagram.diagnostic"/>
+         <MarkerType name="org.kireibpm.studio.diagram.diagnostic"/>
          <Priority name="Lowest"/>
       </MarkerNavigationProvider>
    </extension>
@@ -955,7 +955,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.SequenceFlow_4001"
+            id="org.kireibpm.studio.diagram.SequenceFlow_4001"
                name="%metatype.name.SequenceFlow_4001"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="SequenceFlow"
@@ -965,7 +965,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.MessageFlow_4002"
+            id="org.kireibpm.studio.diagram.MessageFlow_4002"
                name="%metatype.name.MessageFlow_4002"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="MessageFlow"
@@ -975,7 +975,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.TextAnnotationAttachment_4003"
+            id="org.kireibpm.studio.diagram.TextAnnotationAttachment_4003"
                name="%metatype.name.TextAnnotationAttachment_4003"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="TextAnnotationAttachment"
@@ -1072,9 +1072,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
          <elementType ref="org.bonitasoft.studio.diagram.SubProcessEvent_3058"/>
          <elementType ref="org.bonitasoft.studio.diagram.ThrowLinkEvent_3018"/>
          <elementType ref="org.bonitasoft.studio.diagram.CatchLinkEvent_3019"/>
-         <elementType ref="org.bonitasoft.studio.diagram.SequenceFlow_4001"/>
-         <elementType ref="org.bonitasoft.studio.diagram.MessageFlow_4002"/>
-         <elementType ref="org.bonitasoft.studio.diagram.TextAnnotationAttachment_4003"/>
+         <elementType ref="org.kireibpm.studio.diagram.SequenceFlow_4001"/>
+         <elementType ref="org.kireibpm.studio.diagram.MessageFlow_4002"/>
+         <elementType ref="org.kireibpm.studio.diagram.TextAnnotationAttachment_4003"/>
          <advice ref="org.eclipse.gmf.runtime.diagram.core.advice.notationDepdendents"/>
       </binding>
    </extension>

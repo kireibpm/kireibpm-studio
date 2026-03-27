@@ -110,9 +110,9 @@ public class InsertElementOnSequenceFlowCommand extends AbstractCommand {
                     final CompoundCommand reconnectCommand = (CompoundCommand) editPart.getCommand(reconnect);
 
                     final CreateConnectionViewAndElementRequest connectionRequest = new CreateConnectionViewAndElementRequest(
-                            BonitaConnectionTypes.getElementType("org.bonitasoft.studio.diagram.SequenceFlow_4001"),
+							BonitaConnectionTypes.getElementType("org.kireibpm.studio.diagram.SequenceFlow_4001"),
                             ((IHintedType) BonitaConnectionTypes
-                                    .getElementType("org.bonitasoft.studio.diagram.SequenceFlow_4001"))
+									.getElementType("org.kireibpm.studio.diagram.SequenceFlow_4001"))
                                             .getSemanticHint(),
                             new PreferencesHint("org.bonitasoft.studio.diagram"));
                     originalTargetEditPart = targetConnectionEditPart.getTarget();
