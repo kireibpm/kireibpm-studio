@@ -155,7 +155,7 @@ public class NewCustomPageArtifactConfigurationPage extends WizardPage {
         widgetFactory.newLabel(mainComposite, Messages.name);
         final Text nameText = widgetFactory.newText(mainComposite);
         nameText.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY,
-                "org.bonitasoft.studio.rest.api.extension.ui.wizard.nameText");
+                "org.kireibpm.studio.rest.api.extension.ui.wizard.nameText");
         context.bindValue(WidgetProperties.text(SWT.Modify).observe(nameText),
                 PojoProperties.value("pageDisplayName").observe(configuration),
                 updateValueStrategy().withValidator(new EmptyInputValidator(Messages.name)).create(),
@@ -169,7 +169,7 @@ public class NewCustomPageArtifactConfigurationPage extends WizardPage {
         widgetFactory.newLabel(mainComposite, Messages.projectName);
         final Text nameText = widgetFactory.newText(mainComposite);
         nameText.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY,
-                "org.bonitasoft.studio.rest.api.extension.ui.wizard.artifactIdText");
+                "org.kireibpm.studio.rest.api.extension.ui.wizard.artifactIdText");
         widgetFactory.createHintDecorator(nameText, SWT.LEFT, Messages.projectNameHint);
 
         final IObservableValue apiNameObservable = PojoProperties.value("pageName").observe(configuration);
@@ -184,7 +184,7 @@ public class NewCustomPageArtifactConfigurationPage extends WizardPage {
         widgetFactory.newLabel(mainComposite, Messages.packageLabel);
         final Text groupIdText = widgetFactory.newText(mainComposite);
         groupIdText.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY,
-                "org.bonitasoft.studio.rest.api.extension.ui.wizard.packageText");
+                "org.kireibpm.studio.rest.api.extension.ui.wizard.packageText");
 
         final IObservableValue packageObservable = PojoProperties.value("javaPackage").observe(configuration);
         context.bindValue(WidgetProperties.text(SWT.Modify).observe(groupIdText),

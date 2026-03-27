@@ -40,7 +40,7 @@ public class PomFileValidator extends AbstractCustomPageValidator {
     public static final String VERSION_MIN_PROPERTY = "versionMin";
     public static final String TAG_PROPERTY = "tagToUseForQuickfix";
 
-    private static final String POM_VALIDATION_MARKER = "org.bonitasoft.studio.rest.api.extension.validation.pomMarker";
+    private static final String POM_VALIDATION_MARKER = "org.kireibpm.studio.rest.api.extension.validation.pomMarker";
 
     private ProjectRegistryManager projectManager = MavenPluginActivator.getDefault().getMavenProjectManagerImpl();
     private IProjectConfigurationManager configurationManager = MavenPlugin.getProjectConfigurationManager();

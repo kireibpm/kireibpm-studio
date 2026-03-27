@@ -26,22 +26,22 @@ public class RestAPIExtensionCreationWizardBot extends BotWizardDialog {
     }
 
     public RestAPIExtensionCreationWizardBot withName(String name) {
-        bot.textWithId("org.bonitasoft.studio.rest.api.extension.ui.wizard.nameText").setText(name);
+        bot.textWithId("org.kireibpm.studio.rest.api.extension.ui.wizard.nameText").setText(name);
         return this;
     }
 
     public RestAPIExtensionCreationWizardBot withPackage(String packageName) {
-        bot.textWithId("org.bonitasoft.studio.rest.api.extension.ui.wizard.groupIdText").setText(packageName);
+        bot.textWithId("org.kireibpm.studio.rest.api.extension.ui.wizard.packageText").setText(packageName);
         return this;
     }
 
     public RestAPIExtensionCreationWizardBot withProjectName(String projectName) {
-        bot.textWithId("org.bonitasoft.studio.rest.api.extension.ui.wizard.artifactIdText").setText(projectName);
+        bot.textWithId("org.kireibpm.studio.rest.api.extension.ui.wizard.artifactIdText").setText(projectName);
         return this;
     }
 
     public RestAPIExtensionCreationWizardBot withPathTemplate(String pathTemplate) {
-        bot.textWithId("org.bonitasoft.studio.rest.api.extension.ui.wizard.pathTemplateText").setText(pathTemplate);
+        bot.textWithId("org.kireibpm.studio.rest.api.extension.ui.wizard.pathTemplateText").setText(pathTemplate);
         return this;
     }
 

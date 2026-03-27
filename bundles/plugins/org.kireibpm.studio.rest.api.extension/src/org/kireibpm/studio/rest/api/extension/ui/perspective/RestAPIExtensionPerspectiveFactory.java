@@ -19,7 +19,7 @@ import org.eclipse.ui.IPageLayout;
 
 public class RestAPIExtensionPerspectiveFactory extends AbstractPerspectiveFactory {
 
-    public static final String REST_API_EXTENSION_PERSPECTIVE_ID = "org.bonitasoft.studio.rest.api.extension.perspective";
+    public static final String REST_API_EXTENSION_PERSPECTIVE_ID = "org.kireibpm.studio.rest.api.extension.perspective";
 
     @Override
     public void createInitialLayout(final IPageLayout layout) {

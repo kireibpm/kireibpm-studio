@@ -55,8 +55,8 @@ public class RestAPIExtensionActivator extends AbstractUIPlugin {
     private void initializeProblemViewFilters() {
         IPreferenceStore preferenceStore = IDEWorkbenchPlugin.getDefault().getPreferenceStore();
         try {
-            preferenceStore.setDefault(
-                    "org.eclipse.ui.internal.views.markers.CachedMarkerBuilderorg.bonitasoft.studio.rest.api.extension.problemView",
+                preferenceStore.setDefault(
+                    "org.eclipse.ui.internal.views.markers.CachedMarkerBuilderorg.kireibpm.studio.rest.api.extension.problemView",
                     Files.toString(
                             new File(FileLocator.toFileURL(RestAPIExtensionActivator.class.getResource("problemView.xml"))
                                     .getFile()),

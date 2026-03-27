@@ -990,7 +990,7 @@
          <with
                variable="activeWorkbenchWindow.activePerspective">
             <equals
-                  value="org.bonitasoft.studio.rest.api.extension.perspective">
+                  value="org.kireibpm.studio.rest.api.extension.perspective">
             </equals>
          </with>
          <with

@@ -25,7 +25,7 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class NewRestApiExtensionMenuContribution extends ContributionItem {
 
-    private static final String NEW_COMMAND = "org.bonitasoft.studio.rest.api.extension.newCommand";
+    private static final String NEW_COMMAND = "org.kireibpm.studio.rest.api.extension.newCommand";
 
     private CommandExecutor commandExecutor;
 

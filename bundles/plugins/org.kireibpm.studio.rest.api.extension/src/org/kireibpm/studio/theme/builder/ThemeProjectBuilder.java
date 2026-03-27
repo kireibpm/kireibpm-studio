@@ -22,7 +22,7 @@ import org.eclipse.core.runtime.IProgressMonitor;
 
 public class ThemeProjectBuilder extends CustomPageProjectBuilder {
 
-    public static final String BUILDER_ID = "org.bonitasoft.studio.rest.api.extension.themePagePropertyBuilder";
+    public static final String BUILDER_ID = "org.kireibpm.studio.rest.api.extension.themePagePropertyBuilder";
 
     public List<AbstractCustomPageValidator> createValidators(IProject project, IProgressMonitor monitor) {
         List<AbstractCustomPageValidator> validators = new ArrayList<>();

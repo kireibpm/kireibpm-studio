@@ -33,7 +33,7 @@ import org.eclipse.swt.widgets.Composite;
 
 public class RestApiActionExtension implements ExtensionAction {
 
-    private static final String EDIT_PERMISSION_COMMAND = "org.bonitasoft.studio.rest.api.extension.editPermissionCommand";
+    private static final String EDIT_PERMISSION_COMMAND = "org.kireibpm.studio.rest.api.extension.editPermissionCommand";
     private CommandExecutor commandExecutor = new CommandExecutor();
 
     @PostConstruct

@@ -17,6 +17,6 @@ package org.kireibpm.studio.common.ui.perspectives;
 
 public interface ViewIds {
     
-    public static final String PROBLEM_VIEW_ID = "org.bonitasoft.studio.rest.api.extension.problemView"; 
+    public static final String PROBLEM_VIEW_ID = "org.kireibpm.studio.rest.api.extension.problemView"; 
 
 }

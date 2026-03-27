@@ -28,14 +28,14 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class RestApiExtensionMenuContribution extends ContributionItem {
 
-    private static final String NEW_COMMAND = "org.bonitasoft.studio.rest.api.extension.newCommand";
-    private static final String OPEN_COMMAND = "org.bonitasoft.studio.rest.api.extension.openCommand";
-    private static final String DELETE_COMMAND = "org.bonitasoft.studio.rest.api.extension.deleteCommand";
+    private static final String NEW_COMMAND = "org.kireibpm.studio.rest.api.extension.newCommand";
+    private static final String OPEN_COMMAND = "org.kireibpm.studio.rest.api.extension.openCommand";
+    private static final String DELETE_COMMAND = "org.kireibpm.studio.rest.api.extension.deleteCommand";
 
-    private static final String EDIT_PERMISSIONS_COMMAND = "org.bonitasoft.studio.rest.api.extension.editPermissionCommand";
+    private static final String EDIT_PERMISSIONS_COMMAND = "org.kireibpm.studio.rest.api.extension.editPermissionCommand";
 
-    private static final String BUILD_COMMAND = "org.bonitasoft.studio.rest.api.extension.buildCommand";
-    private static final String DEPLOY_COMMAND = "org.bonitasoft.studio.rest.api.extension.deployCommand";
+    private static final String BUILD_COMMAND = "org.kireibpm.studio.maven.extension.buildCommand";
+    private static final String DEPLOY_COMMAND = "org.kireibpm.studio.maven.extension.deployCommand";
 
     private CommandExecutor commandExecutor;
 

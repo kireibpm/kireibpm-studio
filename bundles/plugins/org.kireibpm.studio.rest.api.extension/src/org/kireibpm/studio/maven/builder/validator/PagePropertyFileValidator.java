@@ -27,7 +27,7 @@ import org.eclipse.core.runtime.Status;
 
 public abstract class PagePropertyFileValidator extends AbstractCustomPageValidator {
 
-    public static final String PAGE_PROPERTY_VALIDATION_MARKER = "org.bonitasoft.studio.rest.api.extension.validation.pagePropertyMarker";
+    public static final String PAGE_PROPERTY_VALIDATION_MARKER = "org.kireibpm.studio.rest.api.extension.validation.pagePropertyMarker";
     public static final String PAGE_PROPERTIES_PATH = "src/main/resources/page.properties";
     private List<PagePropertyValidator> validators;
 

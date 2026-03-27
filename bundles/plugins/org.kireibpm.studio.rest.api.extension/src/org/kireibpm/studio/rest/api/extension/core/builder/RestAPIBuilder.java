@@ -24,7 +24,7 @@ import org.eclipse.core.runtime.IProgressMonitor;
 
 public class RestAPIBuilder extends CustomPageProjectBuilder {
 
-    public static final String BUILDER_ID = "org.bonitasoft.studio.rest.api.extension.pagePropertyBuilder";
+    public static final String BUILDER_ID = "org.kireibpm.studio.rest.api.extension.pagePropertyBuilder";
 
     protected CustomPageDeltaVisitor createDeltaVisitor(IProgressMonitor monitor, IProject project) {
         return new RestAPIDeltaVisitor(createValidators(project, monitor));

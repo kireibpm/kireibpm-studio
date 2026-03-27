@@ -165,7 +165,7 @@ public class NewRestAPIProjectAdvancedConfigurationPage extends WizardPage {
         widgetFactory.newLabel(mainComposite, Messages.pathTemplate);
         final Text pathTemplateText = widgetFactory.newText(mainComposite);
         pathTemplateText.setData(SWTBotConstants.SWTBOT_WIDGET_ID_KEY,
-                "org.bonitasoft.studio.rest.api.extension.ui.wizard.pathTemplateText");
+                "org.kireibpm.studio.rest.api.extension.ui.wizard.pathTemplateText");
         widgetFactory.createHintDecorator(pathTemplateText, SWT.LEFT, Messages.pathTemplateHint);
 
         widgetFactory.newLabel(mainComposite, Messages.address);

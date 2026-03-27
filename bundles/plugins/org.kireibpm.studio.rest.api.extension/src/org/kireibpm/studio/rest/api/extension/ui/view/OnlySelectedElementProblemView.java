@@ -12,6 +12,6 @@ import org.eclipse.ui.internal.views.markers.ProblemsView;
 
 public class OnlySelectedElementProblemView extends ProblemsView {
 
-    public static final String VIEW_ID = "org.bonitasoft.studio.rest.api.extension.problemView";
+    public static final String VIEW_ID = "org.kireibpm.studio.rest.api.extension.problemView";
 
 }

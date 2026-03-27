@@ -28,7 +28,7 @@ import org.eclipse.ui.internal.console.ConsoleView;
 
 public class MavenConsoleView extends ConsoleView {
 
-    public static final String VIEW_ID = "org.bonitasoft.studio.rest.api.extension.mavenConsole";
+    public static final String VIEW_ID = "org.kireibpm.studio.rest.api.extension.mavenConsole";
 
     /*
      * (non-Javadoc)

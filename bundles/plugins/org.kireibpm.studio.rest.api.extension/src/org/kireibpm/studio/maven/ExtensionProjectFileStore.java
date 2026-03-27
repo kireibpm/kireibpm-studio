@@ -88,7 +88,7 @@ import org.eclipse.ui.internal.wizards.datatransfer.ArchiveFileExportOperation;
 public class ExtensionProjectFileStore<T extends ExtensionProjectDescriptor> extends AbstractFileStore<T>
         implements IDeployable, IBuildable, IRenamable {
 
-    public static final String QUICK_DEPLOY_COMMAND = "org.bonitasoft.studio.maven.extension.quickDeployCommand";
+    public static final String QUICK_DEPLOY_COMMAND = "org.kireibpm.studio.maven.extension.quickDeployCommand";
 
     public ExtensionProjectFileStore(String fileName, ExtensionRepositoryStore parentStore) {
         super(fileName, (IRepositoryStore<? extends IRepositoryFileStore<T>>) parentStore);

@@ -7,7 +7,7 @@
           name="Rest API Extension"
          point="org.eclipse.core.resources.natures">
       <builder
-            id="org.bonitasoft.studio.rest.api.extension.pagePropertyBuilder">
+            id="org.kireibpm.studio.rest.api.extension.pagePropertyBuilder">
       </builder>
       <runtime>
          <run
@@ -15,7 +15,7 @@
          </run>
       </runtime>
       <builder
-            id="org.bonitasoft.studio.rest.api.extension.themePagePropertyBuilder">
+            id="org.kireibpm.studio.rest.api.extension.themePagePropertyBuilder">
       </builder>
    </extension>
    <extension
