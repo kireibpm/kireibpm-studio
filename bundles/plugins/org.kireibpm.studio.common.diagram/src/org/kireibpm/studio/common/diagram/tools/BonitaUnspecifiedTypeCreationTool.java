@@ -90,7 +90,7 @@ public class BonitaUnspecifiedTypeCreationTool extends UnspecifiedTypeCreationTo
     public BonitaUnspecifiedTypeCreationTool(List<?> elementTypes) {
         super(elementTypes);
         if (!elementTypes.get(0)
-                .equals(BonitaConnectionTypes.getElementType("org.bonitasoft.studio.diagram.Event_3024"))) { //$NON-NLS-1$
+				.equals(BonitaConnectionTypes.getElementType("org.kireibpm.studio.diagram.Event_3024"))) { //$NON-NLS-1$
             eClass = ((IElementType) elementTypes.get(0)).getEClass();
         }
     }

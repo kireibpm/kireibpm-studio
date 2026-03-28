@@ -41,59 +41,59 @@ public class BonitaConnectionTypes {
 	//all type allowed when using the generic event
 	private static List<IElementType> eventTypes = new ArrayList<IElementType>() ;
 	static {
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.Event_3024")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.Event_3024")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartEvent_2002")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.StartEvent_3002")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartEvent_3002")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndEvent_2003")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.EndEvent_3003")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndEvent_3003")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_2017")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.IntermediateCatchTimerEvent_3017")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_3017")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartMessageEvent_2010")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.StartMessageEvent_3012")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartMessageEvent_3012")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_2013")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.IntermediateCatchMessageEvent_3013")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_3013")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndMessageEvent_2011")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.EndMessageEvent_3011")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndMessageEvent_3011")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_2014")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.IntermediateThrowMessageEvent_3014")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_3014")) ; //$NON-NLS-1$
 		
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_2020")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.IntermediateThrowSignalEvent_3022")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_3022")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_2021")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.IntermediateCatchSignalEvent_3021")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_3021")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndSignalEvent_2023")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.EndSignalEvent_3020")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndSignalEvent_3020")) ; //$NON-NLS-1$
 		
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.CatchLinkEvent_3019")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.CatchLinkEvent_3019")) ; //$NON-NLS-1$
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.CatchLinkEvent_2018")) ; //$NON-NLS-1$
 		
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.ThrowLinkEvent_3018")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.ThrowLinkEvent_3018")) ; //$NON-NLS-1$
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.ThrowLinkEvent_2019")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndErrorEvent_2029")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.EndErrorEvent_3050")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndErrorEvent_3050")) ; //$NON-NLS-1$
 
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartTimerEvent_2016")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.StartTimerEvent_3016")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartTimerEvent_3016")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartSignalEvent_2022")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.StartSignalEvent_3023")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartSignalEvent_3023")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndTerminatedEvent_2035")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.EndTerminatedEvent_3062")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.EndTerminatedEvent_3062")) ; //$NON-NLS-1$
 		
 		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartErrorEvent_2033")) ; //$NON-NLS-1$
-		eventTypes.add(getElementType("org.bonitasoft.studio.diagram.StartErrorEvent_3060")) ; //$NON-NLS-1$
+		eventTypes.add(getElementType("org.kireibpm.studio.diagram.StartErrorEvent_3060")) ; //$NON-NLS-1$
 	
 	}
 	
@@ -102,7 +102,7 @@ public class BonitaConnectionTypes {
 	}
 	
 	public static List<IElementType> getTypesFor(List<IElementType> type) {
-		if(type.get(0).equals(getElementType("org.bonitasoft.studio.diagram.Event_3024"))){ //$NON-NLS-1$
+		if(type.get(0).equals(getElementType("org.kireibpm.studio.diagram.Event_3024"))){ //$NON-NLS-1$
 			return eventTypes;
 		}else{
 			return type;

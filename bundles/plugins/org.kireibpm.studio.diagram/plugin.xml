@@ -297,7 +297,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.ReceiveTask_2025"
                name="%metatype.name.ReceiveTask_2025"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.ReceiveTask_3026"/>
+            <specializes id="org.kireibpm.studio.diagram.ReceiveTask_3026"/>
             <param name="semanticHint" value="2025"/>
          </specializationType>
       </metamodel>
@@ -306,7 +306,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.SendTask_2026"
                name="%metatype.name.SendTask_2026"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.SendTask_3025"/>
+            <specializes id="org.kireibpm.studio.diagram.SendTask_3025"/>
             <param name="semanticHint" value="2026"/>
          </specializationType>
       </metamodel>
@@ -315,7 +315,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.ServiceTask_2027"
                name="%metatype.name.ServiceTask_2027"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.ServiceTask_3027"/>
+            <specializes id="org.kireibpm.studio.diagram.ServiceTask_3027"/>
             <param name="semanticHint" value="2027"/>
          </specializationType>
       </metamodel>
@@ -324,7 +324,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.ScriptTask_2028"
                name="%metatype.name.ScriptTask_2028"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.ScriptTask_3028"/>
+            <specializes id="org.kireibpm.studio.diagram.ScriptTask_3028"/>
             <param name="semanticHint" value="2028"/>
          </specializationType>
       </metamodel>
@@ -333,7 +333,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.XORGateway_2008"
                name="%metatype.name.XORGateway_2008"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.XORGateway_3008"/>
+            <specializes id="org.kireibpm.studio.diagram.XORGateway_3008"/>
             <param name="semanticHint" value="2008"/>
          </specializationType>
       </metamodel>
@@ -342,7 +342,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.InclusiveGateway_2030"
                name="%metatype.name.InclusiveGateway_2030"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.InclusiveGateway_3051"/>
+            <specializes id="org.kireibpm.studio.diagram.InclusiveGateway_3051"/>
             <param name="semanticHint" value="2030"/>
          </specializationType>
       </metamodel>
@@ -351,7 +351,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.Activity_2006"
                name="%metatype.name.Activity_2006"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.Activity_3006"/>
+            <specializes id="org.kireibpm.studio.diagram.Activity_3006"/>
             <param name="semanticHint" value="2006"/>
          </specializationType>
       </metamodel>
@@ -370,7 +370,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.StartMessageEvent_2010"
                name="%metatype.name.StartMessageEvent_2010"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.StartMessageEvent_3012"/>
+            <specializes id="org.kireibpm.studio.diagram.StartMessageEvent_3012"/>
             <param name="semanticHint" value="2010"/>
          </specializationType>
       </metamodel>
@@ -379,7 +379,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.EndMessageEvent_2011"
                name="%metatype.name.EndMessageEvent_2011"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.EndMessageEvent_3011"/>
+            <specializes id="org.kireibpm.studio.diagram.EndMessageEvent_3011"/>
             <param name="semanticHint" value="2011"/>
          </specializationType>
       </metamodel>
@@ -388,7 +388,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_2013"
                name="%metatype.name.IntermediateCatchMessageEvent_2013"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateCatchMessageEvent_3013"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_3013"/>
             <param name="semanticHint" value="2013"/>
          </specializationType>
       </metamodel>
@@ -397,7 +397,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_2014"
                name="%metatype.name.IntermediateThrowMessageEvent_2014"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateThrowMessageEvent_3014"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_3014"/>
             <param name="semanticHint" value="2014"/>
          </specializationType>
       </metamodel>
@@ -406,7 +406,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.TextAnnotation_2015"
                name="%metatype.name.TextAnnotation_2015"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.TextAnnotation_3015"/>
+            <specializes id="org.kireibpm.studio.diagram.TextAnnotation_3015"/>
             <param name="semanticHint" value="2015"/>
          </specializationType>
       </metamodel>
@@ -415,7 +415,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_2017"
                name="%metatype.name.IntermediateCatchTimerEvent_2017"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateCatchTimerEvent_3017"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_3017"/>
             <param name="semanticHint" value="2017"/>
          </specializationType>
       </metamodel>
@@ -424,7 +424,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.StartTimerEvent_2016"
                name="%metatype.name.StartTimerEvent_2016"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.StartTimerEvent_3016"/>
+            <specializes id="org.kireibpm.studio.diagram.StartTimerEvent_3016"/>
             <param name="semanticHint" value="2016"/>
          </specializationType>
       </metamodel>
@@ -433,7 +433,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.CatchLinkEvent_2018"
                name="%metatype.name.CatchLinkEvent_2018"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.CatchLinkEvent_3019"/>
+            <specializes id="org.kireibpm.studio.diagram.CatchLinkEvent_3019"/>
             <param name="semanticHint" value="2018"/>
          </specializationType>
       </metamodel>
@@ -442,7 +442,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.ThrowLinkEvent_2019"
                name="%metatype.name.ThrowLinkEvent_2019"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.ThrowLinkEvent_3018"/>
+            <specializes id="org.kireibpm.studio.diagram.ThrowLinkEvent_3018"/>
             <param name="semanticHint" value="2019"/>
          </specializationType>
       </metamodel>
@@ -451,7 +451,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_2020"
                name="%metatype.name.IntermediateThrowSignalEvent_2020"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateThrowSignalEvent_3022"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_3022"/>
             <param name="semanticHint" value="2020"/>
          </specializationType>
       </metamodel>
@@ -460,7 +460,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_2021"
                name="%metatype.name.IntermediateCatchSignalEvent_2021"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateCatchSignalEvent_3021"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_3021"/>
             <param name="semanticHint" value="2021"/>
          </specializationType>
       </metamodel>
@@ -469,7 +469,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.StartSignalEvent_2022"
                name="%metatype.name.StartSignalEvent_2022"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.StartSignalEvent_3023"/>
+            <specializes id="org.kireibpm.studio.diagram.StartSignalEvent_3023"/>
             <param name="semanticHint" value="2022"/>
          </specializationType>
       </metamodel>
@@ -478,7 +478,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.EndSignalEvent_2023"
                name="%metatype.name.EndSignalEvent_2023"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.EndSignalEvent_3020"/>
+            <specializes id="org.kireibpm.studio.diagram.EndSignalEvent_3020"/>
             <param name="semanticHint" value="2023"/>
          </specializationType>
       </metamodel>
@@ -487,7 +487,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.Event_2024"
                name="%metatype.name.Event_2024"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.Event_3024"/>
+            <specializes id="org.kireibpm.studio.diagram.Event_3024"/>
             <param name="semanticHint" value="2024"/>
          </specializationType>
       </metamodel>
@@ -496,7 +496,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.EndErrorEvent_2029"
                name="%metatype.name.EndErrorEvent_2029"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.EndErrorEvent_3050"/>
+            <specializes id="org.kireibpm.studio.diagram.EndErrorEvent_3050"/>
             <param name="semanticHint" value="2029"/>
          </specializationType>
       </metamodel>
@@ -505,7 +505,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.StartErrorEvent_2033"
                name="%metatype.name.StartErrorEvent_2033"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.StartErrorEvent_3060"/>
+            <specializes id="org.kireibpm.studio.diagram.StartErrorEvent_3060"/>
             <param name="semanticHint" value="2033"/>
          </specializationType>
       </metamodel>
@@ -514,13 +514,13 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
                id="org.kireibpm.studio.diagram.EndTerminatedEvent_2035"
                name="%metatype.name.EndTerminatedEvent_2035"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.EndTerminatedEvent_3062"/>
+            <specializes id="org.kireibpm.studio.diagram.EndTerminatedEvent_3062"/>
             <param name="semanticHint" value="2035"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"
+            id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"
                name="%metatype.name.IntermediateErrorCatchEvent_3029"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateErrorCatchEvent"
@@ -530,7 +530,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.BoundaryMessageEvent_3035"
+            id="org.kireibpm.studio.diagram.BoundaryMessageEvent_3035"
                name="%metatype.name.BoundaryMessageEvent_3035"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundaryMessageEvent"
@@ -540,7 +540,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"
+            id="org.kireibpm.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"
                name="%metatype.name.NonInterruptingBoundaryTimerEvent_3064"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="NonInterruptingBoundaryTimerEvent"
@@ -550,7 +550,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.BoundaryTimerEvent_3043"
+            id="org.kireibpm.studio.diagram.BoundaryTimerEvent_3043"
                name="%metatype.name.BoundaryTimerEvent_3043"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundaryTimerEvent"
@@ -560,7 +560,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.BoundarySignalEvent_3052"
+            id="org.kireibpm.studio.diagram.BoundarySignalEvent_3052"
                name="%metatype.name.BoundarySignalEvent_3052"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="BoundarySignalEvent"
@@ -570,52 +570,52 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3030"
+               id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3030"
                name="%metatype.name.IntermediateErrorCatchEvent_3030"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
             <param name="semanticHint" value="3030"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.BoundaryMessageEvent_3036"
+               id="org.kireibpm.studio.diagram.BoundaryMessageEvent_3036"
                name="%metatype.name.BoundaryMessageEvent_3036"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.BoundaryMessageEvent_3035"/>
+            <specializes id="org.kireibpm.studio.diagram.BoundaryMessageEvent_3035"/>
             <param name="semanticHint" value="3036"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.NonInterruptingBoundaryTimerEvent_3065"
+               id="org.kireibpm.studio.diagram.NonInterruptingBoundaryTimerEvent_3065"
                name="%metatype.name.NonInterruptingBoundaryTimerEvent_3065"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"/>
+            <specializes id="org.kireibpm.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"/>
             <param name="semanticHint" value="3065"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.BoundaryTimerEvent_3044"
+               id="org.kireibpm.studio.diagram.BoundaryTimerEvent_3044"
                name="%metatype.name.BoundaryTimerEvent_3044"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.BoundaryTimerEvent_3043"/>
+            <specializes id="org.kireibpm.studio.diagram.BoundaryTimerEvent_3043"/>
             <param name="semanticHint" value="3044"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.BoundarySignalEvent_3053"
+               id="org.kireibpm.studio.diagram.BoundarySignalEvent_3053"
                name="%metatype.name.BoundarySignalEvent_3053"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.BoundarySignalEvent_3052"/>
+            <specializes id="org.kireibpm.studio.diagram.BoundarySignalEvent_3052"/>
             <param name="semanticHint" value="3053"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.ANDGateway_3009"
+               id="org.kireibpm.studio.diagram.ANDGateway_3009"
                name="%metatype.name.ANDGateway_3009"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.ANDGateway_2009"/>
@@ -624,7 +624,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.EndEvent_3003"
+               id="org.kireibpm.studio.diagram.EndEvent_3003"
                name="%metatype.name.EndEvent_3003"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.EndEvent_2003"/>
@@ -633,7 +633,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.CallActivity_3063"
+               id="org.kireibpm.studio.diagram.CallActivity_3063"
                name="%metatype.name.CallActivity_3063"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.CallActivity_2036"/>
@@ -642,7 +642,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.Task_3005"
+               id="org.kireibpm.studio.diagram.Task_3005"
                name="%metatype.name.Task_3005"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.Task_2004"/>
@@ -651,7 +651,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.ReceiveTask_3026"
+            id="org.kireibpm.studio.diagram.ReceiveTask_3026"
                name="%metatype.name.ReceiveTask_3026"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ReceiveTask"
@@ -661,16 +661,16 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3031"
+               id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3031"
                name="%metatype.name.IntermediateErrorCatchEvent_3031"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
             <param name="semanticHint" value="3031"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.SendTask_3025"
+            id="org.kireibpm.studio.diagram.SendTask_3025"
                name="%metatype.name.SendTask_3025"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="SendTask"
@@ -680,7 +680,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.ServiceTask_3027"
+            id="org.kireibpm.studio.diagram.ServiceTask_3027"
                name="%metatype.name.ServiceTask_3027"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ServiceTask"
@@ -690,16 +690,16 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3032"
+               id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3032"
                name="%metatype.name.IntermediateErrorCatchEvent_3032"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
             <param name="semanticHint" value="3032"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.ScriptTask_3028"
+            id="org.kireibpm.studio.diagram.ScriptTask_3028"
                name="%metatype.name.ScriptTask_3028"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ScriptTask"
@@ -709,16 +709,16 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3033"
+               id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3033"
                name="%metatype.name.IntermediateErrorCatchEvent_3033"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
             <param name="semanticHint" value="3033"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.XORGateway_3008"
+            id="org.kireibpm.studio.diagram.XORGateway_3008"
                name="%metatype.name.XORGateway_3008"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="XORGateway"
@@ -728,7 +728,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.Activity_3006"
+            id="org.kireibpm.studio.diagram.Activity_3006"
                name="%metatype.name.Activity_3006"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Activity"
@@ -738,16 +738,16 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3034"
+               id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3034"
                name="%metatype.name.IntermediateErrorCatchEvent_3034"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
-            <specializes id="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+            <specializes id="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
             <param name="semanticHint" value="3034"/>
          </specializationType>
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateCatchMessageEvent_3013"
+            id="org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_3013"
                name="%metatype.name.IntermediateCatchMessageEvent_3013"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchMessageEvent"
@@ -757,7 +757,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.StartMessageEvent_3012"
+            id="org.kireibpm.studio.diagram.StartMessageEvent_3012"
                name="%metatype.name.StartMessageEvent_3012"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartMessageEvent"
@@ -767,7 +767,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.EndMessageEvent_3011"
+            id="org.kireibpm.studio.diagram.EndMessageEvent_3011"
                name="%metatype.name.EndMessageEvent_3011"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndMessageEvent"
@@ -777,7 +777,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateThrowMessageEvent_3014"
+            id="org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_3014"
                name="%metatype.name.IntermediateThrowMessageEvent_3014"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateThrowMessageEvent"
@@ -787,7 +787,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.TextAnnotation_3015"
+            id="org.kireibpm.studio.diagram.TextAnnotation_3015"
                name="%metatype.name.TextAnnotation_3015"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="TextAnnotation"
@@ -797,7 +797,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.StartTimerEvent_3016"
+            id="org.kireibpm.studio.diagram.StartTimerEvent_3016"
                name="%metatype.name.StartTimerEvent_3016"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartTimerEvent"
@@ -807,7 +807,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateCatchTimerEvent_3017"
+            id="org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_3017"
                name="%metatype.name.IntermediateCatchTimerEvent_3017"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchTimerEvent"
@@ -817,7 +817,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.StartSignalEvent_3023"
+            id="org.kireibpm.studio.diagram.StartSignalEvent_3023"
                name="%metatype.name.StartSignalEvent_3023"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartSignalEvent"
@@ -827,7 +827,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateThrowSignalEvent_3022"
+            id="org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_3022"
                name="%metatype.name.IntermediateThrowSignalEvent_3022"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateThrowSignalEvent"
@@ -837,7 +837,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.IntermediateCatchSignalEvent_3021"
+            id="org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_3021"
                name="%metatype.name.IntermediateCatchSignalEvent_3021"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="IntermediateCatchSignalEvent"
@@ -847,7 +847,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.EndSignalEvent_3020"
+            id="org.kireibpm.studio.diagram.EndSignalEvent_3020"
                name="%metatype.name.EndSignalEvent_3020"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndSignalEvent"
@@ -857,7 +857,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.EndErrorEvent_3050"
+            id="org.kireibpm.studio.diagram.EndErrorEvent_3050"
                name="%metatype.name.EndErrorEvent_3050"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndErrorEvent"
@@ -867,7 +867,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.EndTerminatedEvent_3062"
+            id="org.kireibpm.studio.diagram.EndTerminatedEvent_3062"
                name="%metatype.name.EndTerminatedEvent_3062"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="EndTerminatedEvent"
@@ -877,7 +877,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.StartErrorEvent_3060"
+            id="org.kireibpm.studio.diagram.StartErrorEvent_3060"
                name="%metatype.name.StartErrorEvent_3060"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="StartErrorEvent"
@@ -887,7 +887,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.Event_3024"
+            id="org.kireibpm.studio.diagram.Event_3024"
                name="%metatype.name.Event_3024"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Event"
@@ -897,7 +897,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.InclusiveGateway_3051"
+            id="org.kireibpm.studio.diagram.InclusiveGateway_3051"
                name="%metatype.name.InclusiveGateway_3051"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="InclusiveGateway"
@@ -907,7 +907,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.Lane_3007"
+            id="org.kireibpm.studio.diagram.Lane_3007"
                name="%metatype.name.Lane_3007"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="Lane"
@@ -917,7 +917,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.StartEvent_3002"
+               id="org.kireibpm.studio.diagram.StartEvent_3002"
                name="%metatype.name.StartEvent_3002"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.StartEvent_2002"/>
@@ -926,7 +926,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <specializationType
-               id="org.bonitasoft.studio.diagram.SubProcessEvent_3058"
+               id="org.kireibpm.studio.diagram.SubProcessEvent_3058"
                name="%metatype.name.SubProcessEvent_3058"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType">
             <specializes id="org.kireibpm.studio.diagram.SubProcessEvent_2031"/>
@@ -935,7 +935,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.ThrowLinkEvent_3018"
+            id="org.kireibpm.studio.diagram.ThrowLinkEvent_3018"
                name="%metatype.name.ThrowLinkEvent_3018"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="ThrowLinkEvent"
@@ -945,7 +945,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       </metamodel>
       <metamodel nsURI="http://www.bonitasoft.org/ns/bpm/process">
          <metamodelType
-               id="org.bonitasoft.studio.diagram.CatchLinkEvent_3019"
+            id="org.kireibpm.studio.diagram.CatchLinkEvent_3019"
                name="%metatype.name.CatchLinkEvent_3019"
                kind="org.eclipse.gmf.runtime.emf.type.core.IHintedType"
                eclass="CatchLinkEvent"
@@ -1027,51 +1027,51 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
          <elementType ref="org.kireibpm.studio.diagram.EndErrorEvent_2029"/>
          <elementType ref="org.kireibpm.studio.diagram.StartErrorEvent_2033"/>
          <elementType ref="org.kireibpm.studio.diagram.EndTerminatedEvent_2035"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3029"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundaryMessageEvent_3035"/>
-         <elementType ref="org.bonitasoft.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundaryTimerEvent_3043"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundarySignalEvent_3052"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3030"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundaryMessageEvent_3036"/>
-         <elementType ref="org.bonitasoft.studio.diagram.NonInterruptingBoundaryTimerEvent_3065"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundaryTimerEvent_3044"/>
-         <elementType ref="org.bonitasoft.studio.diagram.BoundarySignalEvent_3053"/>
-         <elementType ref="org.bonitasoft.studio.diagram.ANDGateway_3009"/>
-         <elementType ref="org.bonitasoft.studio.diagram.EndEvent_3003"/>
-         <elementType ref="org.bonitasoft.studio.diagram.CallActivity_3063"/>
-         <elementType ref="org.bonitasoft.studio.diagram.Task_3005"/>
-         <elementType ref="org.bonitasoft.studio.diagram.ReceiveTask_3026"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3031"/>
-         <elementType ref="org.bonitasoft.studio.diagram.SendTask_3025"/>
-         <elementType ref="org.bonitasoft.studio.diagram.ServiceTask_3027"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3032"/>
-         <elementType ref="org.bonitasoft.studio.diagram.ScriptTask_3028"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3033"/>
-         <elementType ref="org.bonitasoft.studio.diagram.XORGateway_3008"/>
-         <elementType ref="org.bonitasoft.studio.diagram.Activity_3006"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateErrorCatchEvent_3034"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateCatchMessageEvent_3013"/>
-         <elementType ref="org.bonitasoft.studio.diagram.StartMessageEvent_3012"/>
-         <elementType ref="org.bonitasoft.studio.diagram.EndMessageEvent_3011"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateThrowMessageEvent_3014"/>
-         <elementType ref="org.bonitasoft.studio.diagram.TextAnnotation_3015"/>
-         <elementType ref="org.bonitasoft.studio.diagram.StartTimerEvent_3016"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateCatchTimerEvent_3017"/>
-         <elementType ref="org.bonitasoft.studio.diagram.StartSignalEvent_3023"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateThrowSignalEvent_3022"/>
-         <elementType ref="org.bonitasoft.studio.diagram.IntermediateCatchSignalEvent_3021"/>
-         <elementType ref="org.bonitasoft.studio.diagram.EndSignalEvent_3020"/>
-         <elementType ref="org.bonitasoft.studio.diagram.EndErrorEvent_3050"/>
-         <elementType ref="org.bonitasoft.studio.diagram.EndTerminatedEvent_3062"/>
-         <elementType ref="org.bonitasoft.studio.diagram.StartErrorEvent_3060"/>
-         <elementType ref="org.bonitasoft.studio.diagram.Event_3024"/>
-         <elementType ref="org.bonitasoft.studio.diagram.InclusiveGateway_3051"/>
-         <elementType ref="org.bonitasoft.studio.diagram.Lane_3007"/>
-         <elementType ref="org.bonitasoft.studio.diagram.StartEvent_3002"/>
-         <elementType ref="org.bonitasoft.studio.diagram.SubProcessEvent_3058"/>
-         <elementType ref="org.bonitasoft.studio.diagram.ThrowLinkEvent_3018"/>
-         <elementType ref="org.bonitasoft.studio.diagram.CatchLinkEvent_3019"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3029"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundaryMessageEvent_3035"/>
+         <elementType ref="org.kireibpm.studio.diagram.NonInterruptingBoundaryTimerEvent_3064"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundaryTimerEvent_3043"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundarySignalEvent_3052"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3030"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundaryMessageEvent_3036"/>
+         <elementType ref="org.kireibpm.studio.diagram.NonInterruptingBoundaryTimerEvent_3065"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundaryTimerEvent_3044"/>
+         <elementType ref="org.kireibpm.studio.diagram.BoundarySignalEvent_3053"/>
+         <elementType ref="org.kireibpm.studio.diagram.ANDGateway_3009"/>
+         <elementType ref="org.kireibpm.studio.diagram.EndEvent_3003"/>
+         <elementType ref="org.kireibpm.studio.diagram.CallActivity_3063"/>
+         <elementType ref="org.kireibpm.studio.diagram.Task_3005"/>
+         <elementType ref="org.kireibpm.studio.diagram.ReceiveTask_3026"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3031"/>
+         <elementType ref="org.kireibpm.studio.diagram.SendTask_3025"/>
+         <elementType ref="org.kireibpm.studio.diagram.ServiceTask_3027"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3032"/>
+         <elementType ref="org.kireibpm.studio.diagram.ScriptTask_3028"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3033"/>
+         <elementType ref="org.kireibpm.studio.diagram.XORGateway_3008"/>
+         <elementType ref="org.kireibpm.studio.diagram.Activity_3006"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateErrorCatchEvent_3034"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_3013"/>
+         <elementType ref="org.kireibpm.studio.diagram.StartMessageEvent_3012"/>
+         <elementType ref="org.kireibpm.studio.diagram.EndMessageEvent_3011"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_3014"/>
+         <elementType ref="org.kireibpm.studio.diagram.TextAnnotation_3015"/>
+         <elementType ref="org.kireibpm.studio.diagram.StartTimerEvent_3016"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_3017"/>
+         <elementType ref="org.kireibpm.studio.diagram.StartSignalEvent_3023"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_3022"/>
+         <elementType ref="org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_3021"/>
+         <elementType ref="org.kireibpm.studio.diagram.EndSignalEvent_3020"/>
+         <elementType ref="org.kireibpm.studio.diagram.EndErrorEvent_3050"/>
+         <elementType ref="org.kireibpm.studio.diagram.EndTerminatedEvent_3062"/>
+         <elementType ref="org.kireibpm.studio.diagram.StartErrorEvent_3060"/>
+         <elementType ref="org.kireibpm.studio.diagram.Event_3024"/>
+         <elementType ref="org.kireibpm.studio.diagram.InclusiveGateway_3051"/>
+         <elementType ref="org.kireibpm.studio.diagram.Lane_3007"/>
+         <elementType ref="org.kireibpm.studio.diagram.StartEvent_3002"/>
+         <elementType ref="org.kireibpm.studio.diagram.SubProcessEvent_3058"/>
+         <elementType ref="org.kireibpm.studio.diagram.ThrowLinkEvent_3018"/>
+         <elementType ref="org.kireibpm.studio.diagram.CatchLinkEvent_3019"/>
          <elementType ref="org.kireibpm.studio.diagram.SequenceFlow_4001"/>
          <elementType ref="org.kireibpm.studio.diagram.MessageFlow_4002"/>
          <elementType ref="org.kireibpm.studio.diagram.TextAnnotationAttachment_4003"/>
