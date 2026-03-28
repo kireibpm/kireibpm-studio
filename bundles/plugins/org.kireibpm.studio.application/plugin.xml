@@ -1127,16 +1127,6 @@
       </key>
       <key
             commandId="org.eclipse.ui.views.showView"
-            contextId="org.bonitasoft.studio.model.process.diagram.form.ui.diagramContext"
-            schemeId="org.kireibpm.studio.application.scheme"
-            sequence="M1+F">
-         <parameter
-               id="org.eclipse.ui.views.showView.viewId"
-               value="org.bonitasoft.studio.views.overview.tree">
-         </parameter>
-      </key>
-      <key
-            commandId="org.eclipse.ui.views.showView"
             contextId="org.kireibpm.studio.model.process.diagram.ui.diagramContext"
             schemeId="org.kireibpm.studio.application.scheme"
             sequence="M1+F">

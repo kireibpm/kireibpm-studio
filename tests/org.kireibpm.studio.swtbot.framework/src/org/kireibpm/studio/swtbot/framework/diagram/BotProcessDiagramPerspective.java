@@ -21,8 +21,6 @@ import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
  */
 public class BotProcessDiagramPerspective extends BotBase {
 
-    public static String FORM_ID = "org.bonitasoft.studio.diagram.form.custom.part.CustomFormDiagram";
-
     public BotProcessDiagramPerspective(final SWTGefBot bot) {
         super(bot);
     }
