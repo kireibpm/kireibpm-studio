@@ -148,148 +148,148 @@ public class ProcessElementTypes {
 	/**
 	* @generated
 	*/
-	public static final IElementType ANDGateway_2009 = getElementType("org.bonitasoft.studio.diagram.ANDGateway_2009"); //$NON-NLS-1$
+	public static final IElementType ANDGateway_2009 = getElementType("org.kireibpm.studio.diagram.ANDGateway_2009"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType StartEvent_2002 = getElementType("org.bonitasoft.studio.diagram.StartEvent_2002"); //$NON-NLS-1$
+	public static final IElementType StartEvent_2002 = getElementType("org.kireibpm.studio.diagram.StartEvent_2002"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType EndEvent_2003 = getElementType("org.bonitasoft.studio.diagram.EndEvent_2003"); //$NON-NLS-1$
+	public static final IElementType EndEvent_2003 = getElementType("org.kireibpm.studio.diagram.EndEvent_2003"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType Task_2004 = getElementType("org.bonitasoft.studio.diagram.Task_2004"); //$NON-NLS-1$
+	public static final IElementType Task_2004 = getElementType("org.kireibpm.studio.diagram.Task_2004"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType CallActivity_2036 = getElementType(
-			"org.bonitasoft.studio.diagram.CallActivity_2036"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.CallActivity_2036"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType SubProcessEvent_2031 = getElementType(
-			"org.bonitasoft.studio.diagram.SubProcessEvent_2031"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.SubProcessEvent_2031"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType ReceiveTask_2025 = getElementType(
-			"org.bonitasoft.studio.diagram.ReceiveTask_2025"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.ReceiveTask_2025"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType SendTask_2026 = getElementType("org.bonitasoft.studio.diagram.SendTask_2026"); //$NON-NLS-1$
+	public static final IElementType SendTask_2026 = getElementType("org.kireibpm.studio.diagram.SendTask_2026"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType ServiceTask_2027 = getElementType(
-			"org.bonitasoft.studio.diagram.ServiceTask_2027"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.ServiceTask_2027"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType ScriptTask_2028 = getElementType("org.bonitasoft.studio.diagram.ScriptTask_2028"); //$NON-NLS-1$
+	public static final IElementType ScriptTask_2028 = getElementType("org.kireibpm.studio.diagram.ScriptTask_2028"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType XORGateway_2008 = getElementType("org.bonitasoft.studio.diagram.XORGateway_2008"); //$NON-NLS-1$
+	public static final IElementType XORGateway_2008 = getElementType("org.kireibpm.studio.diagram.XORGateway_2008"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType InclusiveGateway_2030 = getElementType(
-			"org.bonitasoft.studio.diagram.InclusiveGateway_2030"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.InclusiveGateway_2030"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType Activity_2006 = getElementType("org.bonitasoft.studio.diagram.Activity_2006"); //$NON-NLS-1$
+	public static final IElementType Activity_2006 = getElementType("org.kireibpm.studio.diagram.Activity_2006"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType Pool_2007 = getElementType("org.bonitasoft.studio.diagram.Pool_2007"); //$NON-NLS-1$
+	public static final IElementType Pool_2007 = getElementType("org.kireibpm.studio.diagram.Pool_2007"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType StartMessageEvent_2010 = getElementType(
-			"org.bonitasoft.studio.diagram.StartMessageEvent_2010"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.StartMessageEvent_2010"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType EndMessageEvent_2011 = getElementType(
-			"org.bonitasoft.studio.diagram.EndMessageEvent_2011"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.EndMessageEvent_2011"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType IntermediateCatchMessageEvent_2013 = getElementType(
-			"org.bonitasoft.studio.diagram.IntermediateCatchMessageEvent_2013"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.IntermediateCatchMessageEvent_2013"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType IntermediateThrowMessageEvent_2014 = getElementType(
-			"org.bonitasoft.studio.diagram.IntermediateThrowMessageEvent_2014"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.IntermediateThrowMessageEvent_2014"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType TextAnnotation_2015 = getElementType(
-			"org.bonitasoft.studio.diagram.TextAnnotation_2015"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.TextAnnotation_2015"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType IntermediateCatchTimerEvent_2017 = getElementType(
-			"org.bonitasoft.studio.diagram.IntermediateCatchTimerEvent_2017"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.IntermediateCatchTimerEvent_2017"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType StartTimerEvent_2016 = getElementType(
-			"org.bonitasoft.studio.diagram.StartTimerEvent_2016"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.StartTimerEvent_2016"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType CatchLinkEvent_2018 = getElementType(
-			"org.bonitasoft.studio.diagram.CatchLinkEvent_2018"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.CatchLinkEvent_2018"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType ThrowLinkEvent_2019 = getElementType(
-			"org.bonitasoft.studio.diagram.ThrowLinkEvent_2019"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.ThrowLinkEvent_2019"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType IntermediateThrowSignalEvent_2020 = getElementType(
-			"org.bonitasoft.studio.diagram.IntermediateThrowSignalEvent_2020"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.IntermediateThrowSignalEvent_2020"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType IntermediateCatchSignalEvent_2021 = getElementType(
-			"org.bonitasoft.studio.diagram.IntermediateCatchSignalEvent_2021"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.IntermediateCatchSignalEvent_2021"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType StartSignalEvent_2022 = getElementType(
-			"org.bonitasoft.studio.diagram.StartSignalEvent_2022"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.StartSignalEvent_2022"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType EndSignalEvent_2023 = getElementType(
-			"org.bonitasoft.studio.diagram.EndSignalEvent_2023"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.EndSignalEvent_2023"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
-	public static final IElementType Event_2024 = getElementType("org.bonitasoft.studio.diagram.Event_2024"); //$NON-NLS-1$
+	public static final IElementType Event_2024 = getElementType("org.kireibpm.studio.diagram.Event_2024"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType EndErrorEvent_2029 = getElementType(
-			"org.bonitasoft.studio.diagram.EndErrorEvent_2029"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.EndErrorEvent_2029"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType StartErrorEvent_2033 = getElementType(
-			"org.bonitasoft.studio.diagram.StartErrorEvent_2033"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.StartErrorEvent_2033"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
 	public static final IElementType EndTerminatedEvent_2035 = getElementType(
-			"org.bonitasoft.studio.diagram.EndTerminatedEvent_2035"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.EndTerminatedEvent_2035"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/
