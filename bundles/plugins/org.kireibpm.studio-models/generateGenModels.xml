@@ -37,9 +37,9 @@
 		<refreshWorkspace project="org.kireibpm.studio-models" />
 		
 		<gmfAnt:GenerateDiagramCode gmfgenPath="org.kireibpm.studio-models/process.gmfgen" />
-		<delete dir="${workspacePath}/org.bonitasoft.studio.diagram/icons/obj16"/>
-		<copy todir="${basedir}/../org.bonitasoft.studio.diagram">
-			<fileset dir="${workspacePath}/org.bonitasoft.studio.diagram" />
+		<delete dir="${workspacePath}/org.kireibpm.studio.diagram/icons/obj16"/>
+		<copy todir="${basedir}/../org.kireibpm.studio.diagram">
+			<fileset dir="${workspacePath}/org.kireibpm.studio.diagram" />
 		</copy>
 	</target>
 </project>

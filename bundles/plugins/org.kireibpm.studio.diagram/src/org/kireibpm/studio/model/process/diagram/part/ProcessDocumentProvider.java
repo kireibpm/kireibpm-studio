@@ -179,11 +179,11 @@ public class ProcessDocumentProvider extends AbstractDocumentProvider implements
     private TransactionalEditingDomain createEditingDomain(String id) {
         // Bonitasoft: use a shared editing domain
         TransactionalEditingDomain editingDomain = BonitaEditingDomainUtil
-                .getSharedEditingDomain("org.bonitasoft.studio.diagram.EditingDomain" + (id != null ? "." + id : ""));
+            .getSharedEditingDomain("org.kireibpm.studio.diagram.EditingDomain" + (id != null ? "." + id : ""));
         /*
          * org.eclipse.emf.transaction.TransactionalEditingDomain editingDomain =
          * org.eclipse.gmf.runtime.diagram.core.DiagramEditingDomainFactory.getInstance().createEditingDomain();
-         * editingDomain.setID("org.bonitasoft.studio.diagram.EditingDomain"); //$NON-NLS-1$
+         * editingDomain.setID("org.kireibpm.studio.diagram.EditingDomain"); //$NON-NLS-1$
          * final org.eclipse.emf.transaction.NotificationFilter diagramResourceModifiedFilter =
          * org.eclipse.emf.transaction.NotificationFilter.createNotifierFilter(editingDomain.getResourceSet()).and(org.eclipse.emf.transaction.
          * NotificationFilter.createEventTypeFilter(org.eclipse.emf.common.notify.Notification.ADD)).and(org.eclipse.emf.transaction.NotificationFilter.

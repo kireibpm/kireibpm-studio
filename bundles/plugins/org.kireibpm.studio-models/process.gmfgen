@@ -6718,26 +6718,26 @@
     </palette>
     <preferencePages
         xsi:type="gmfgen:GenStandardPreferencePage"
-        iD="org.bonitasoft.studio.diagram.general"
+        iD="org.kireibpm.studio.diagram.general"
         name="Process Diagram">
       <children
           xsi:type="gmfgen:GenStandardPreferencePage"
-          iD="org.bonitasoft.studio.diagram.appearance"
+          iD="org.kireibpm.studio.diagram.appearance"
           name="Appearance"
           kind="Appearance"/>
       <children
           xsi:type="gmfgen:GenStandardPreferencePage"
-          iD="org.bonitasoft.studio.diagram.connections"
+          iD="org.kireibpm.studio.diagram.connections"
           name="Connections"
           kind="Connections"/>
       <children
           xsi:type="gmfgen:GenStandardPreferencePage"
-          iD="org.bonitasoft.studio.diagram.printing"
+          iD="org.kireibpm.studio.diagram.printing"
           name="Printing"
           kind="Printing"/>
       <children
           xsi:type="gmfgen:GenStandardPreferencePage"
-          iD="org.bonitasoft.studio.diagram.rulersAndGrid"
+          iD="org.kireibpm.studio.diagram.rulersAndGrid"
           name="Rulers And Grid"
           kind="RulersAndGrid"/>
     </preferencePages>

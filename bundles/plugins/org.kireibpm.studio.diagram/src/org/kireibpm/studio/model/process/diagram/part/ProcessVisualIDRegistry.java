@@ -39,7 +39,7 @@ public class ProcessVisualIDRegistry {
 	/**
 	* @generated
 	*/
-	private static final String DEBUG_KEY = "org.bonitasoft.studio.diagram/debug/visualID"; //$NON-NLS-1$
+	private static final String DEBUG_KEY = "org.kireibpm.studio.diagram/debug/visualID"; //$NON-NLS-1$
 
 	/**
 	* @generated

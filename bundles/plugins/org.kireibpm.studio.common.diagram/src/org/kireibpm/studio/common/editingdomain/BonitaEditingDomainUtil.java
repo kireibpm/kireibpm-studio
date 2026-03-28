@@ -30,7 +30,7 @@ import org.eclipse.emf.transaction.TransactionalEditingDomain;
 
 public class BonitaEditingDomainUtil {
 
-    private static final String BASE_ID = "org.bonitasoft.studio.diagram.EditingDomain";
+	private static final String BASE_ID = "org.kireibpm.studio.diagram.EditingDomain";
 
 	private static final class ModificationAdapter implements Adapter {
 		private final NotificationFilter notifactionFilter;

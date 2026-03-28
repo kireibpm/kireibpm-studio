@@ -114,7 +114,7 @@ public class InsertElementOnSequenceFlowCommand extends AbstractCommand {
                             ((IHintedType) BonitaConnectionTypes
 									.getElementType("org.kireibpm.studio.diagram.SequenceFlow_4001"))
                                             .getSemanticHint(),
-                            new PreferencesHint("org.bonitasoft.studio.diagram"));
+                            new PreferencesHint("org.kireibpm.studio.diagram"));
                     originalTargetEditPart = targetConnectionEditPart.getTarget();
                     createConnectionCommand = new DeferredCreateConnectionViewAndElementCommand(connectionRequest,
                             descriptor, originalTargetEditPart,

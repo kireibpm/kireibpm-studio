@@ -144,7 +144,7 @@ public class ProcessElementTypes {
 	* @generated
 	*/
 	public static final IElementType MainProcess_1000 = getElementType(
-			"org.bonitasoft.studio.diagram.MainProcess_1000"); //$NON-NLS-1$
+			"org.kireibpm.studio.diagram.MainProcess_1000"); //$NON-NLS-1$
 	/**
 	* @generated
 	*/

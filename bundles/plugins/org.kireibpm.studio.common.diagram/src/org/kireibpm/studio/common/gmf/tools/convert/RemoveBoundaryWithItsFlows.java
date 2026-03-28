@@ -53,7 +53,7 @@ public final class RemoveBoundaryWithItsFlows extends AbstractEMFOperation {
         cleanExceptionFlow();
         cleanMessageFlow();
 
-        return new Status(IStatus.OK, "org.bonitasoft.studio.diagram.common", "Remove boundary child succeeded");
+        return new Status(IStatus.OK, "org.kireibpm.studio.common.diagram", "Remove boundary child succeeded");
     }
 
     private void cleanMessageFlow() {

@@ -1,7 +1,7 @@
-# Tracing options for the org.bonitasoft.studio.diagram plug-in
+# Tracing options for the org.kireibpm.studio.diagram plug-in
 
 # Common issues
-org.bonitasoft.studio.diagram/debug=false
+org.kireibpm.studio.diagram/debug=false
 
 # Visual IDs
-org.bonitasoft.studio.diagram/debug/visualID=false
+org.kireibpm.studio.diagram/debug/visualID=false

@@ -268,7 +268,7 @@ public class ConvertBPMNTypeCommand extends AbstractTransactionalCommand {
 
                                 edge.setVisible(true);
 
-                                return new Status(IStatus.OK, "org.bonitasoft.studio.diagram.common",
+                                return new Status(IStatus.OK, "org.kireibpm.studio.common.diagram",
                                         "Recreate Exception flow succeeded");
                             }
                         };
