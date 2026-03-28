@@ -1397,7 +1397,7 @@
                category="org.kireibpm.studio.application.bonita"
                class="org.kireibpm.studio.validation.ui.view.ValidationViewPart"
                icon="icons/validate.png"
-               id="org.bonitasoft.studio.validation.view"
+               id="org.kireibpm.studio.validation.view"
                name="%ValidationView"
                restorable="true">
          </view>

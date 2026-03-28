@@ -25,7 +25,7 @@ import org.eclipse.ui.internal.browser.WebBrowserEditor;
 
 public class TextEditorPerspectiveFactory extends AbstractPerspectiveFactory {
 
-    public static final String PERSPECTIVE_ID = "org.bonitasoft.studio.perspective.textEditor";
+    public static final String PERSPECTIVE_ID = "org.kireibpm.studio.perspective.textEditor";
 
     @Override
     public void createInitialLayout(final IPageLayout layout) {

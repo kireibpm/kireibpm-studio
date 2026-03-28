@@ -22,7 +22,7 @@ import org.eclipse.ui.internal.intro.IIntroConstants;
 
 public class WelcomePagePerspectiveFactory extends AbstractPerspectiveFactory {
 
-    public static final String ID = "org.bonitasoft.studio.perspective.welcomePage";
+    public static final String ID = "org.kireibpm.studio.perspective.welcomePage";
 
     @Override
     public void createInitialLayout(final IPageLayout layout) {

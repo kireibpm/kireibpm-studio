@@ -6,7 +6,7 @@ import org.eclipse.ui.views.properties.tabbed.ITabbedPropertySheetPageContributo
 public class BonitaExecutionPropertiesBrowserPage extends
 		BonitaPropertiesBrowserPage {
 
-    public static final String VIEW_ID = "org.bonitasoft.studio.views.properties.process.execution";
+    public static final String VIEW_ID = "org.kireibpm.studio.views.properties.process.execution";
 
     public BonitaExecutionPropertiesBrowserPage(
 			ITabbedPropertySheetPageContributor contributor) {

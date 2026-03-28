@@ -181,7 +181,7 @@ public class BonitaStudioWorkbenchAdvisor extends WorkbenchAdvisor implements IS
         super.initialize(configurer);
         configurer.setSaveAndRestore(true);
         final IContextService contextService = PlatformUI.getWorkbench().getService(IContextService.class);
-        contextService.activateContext("org.bonitasoft.studio.context.id");
+        contextService.activateContext("org.kireibpm.studio.context.id");
         initializeIDEImages(configurer);
     }
 

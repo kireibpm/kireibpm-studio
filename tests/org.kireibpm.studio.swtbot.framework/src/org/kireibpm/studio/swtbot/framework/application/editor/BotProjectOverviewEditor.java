@@ -21,8 +21,8 @@ import static org.eclipse.swtbot.swt.finder.matchers.WidgetMatcherFactory.withSt
 
 import java.util.concurrent.atomic.AtomicReference;
 
-import org.bonitasoft.studio.application.i18n.Messages;
-import org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorPart;
+import org.kireibpm.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
 import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelFileStore;
 import org.kireibpm.studio.common.repository.core.ActiveOrganizationProvider;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;

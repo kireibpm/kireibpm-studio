@@ -26,7 +26,7 @@ public class ActorTabbedPropertyProviderTest {
     public void should_return_general_viewId() throws Exception {
         final ActorTabbedPropertyProvider provider = new ActorTabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.general");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.general");
     }
 
     @Test

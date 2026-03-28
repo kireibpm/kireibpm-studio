@@ -21,7 +21,7 @@ import java.util.List;
 import java.util.concurrent.TimeoutException;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-import org.bonitasoft.studio.application.actions.coolbar.NormalCoolBarHandler;
+import org.kireibpm.studio.application.actions.coolbar.NormalCoolBarHandler;
 import org.kireibpm.studio.common.ConsoleColors;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.RepositoryManager;

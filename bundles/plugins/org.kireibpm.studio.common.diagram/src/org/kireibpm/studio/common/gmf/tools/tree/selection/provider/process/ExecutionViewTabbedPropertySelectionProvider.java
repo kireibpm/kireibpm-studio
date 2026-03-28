@@ -20,6 +20,6 @@ public abstract class ExecutionViewTabbedPropertySelectionProvider implements IT
 
     @Override
     public String viewId() {
-        return "org.bonitasoft.studio.views.properties.process.execution";
+        return "org.kireibpm.studio.views.properties.process.execution";
     }
 }

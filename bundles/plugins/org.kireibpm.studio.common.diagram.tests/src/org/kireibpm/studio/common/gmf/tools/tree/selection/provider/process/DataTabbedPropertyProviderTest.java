@@ -28,7 +28,7 @@ public class DataTabbedPropertyProviderTest {
     public void should_return_data_viewId() throws Exception {
         final DataTabbedPropertyProvider provider = new DataTabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.data");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.data");
     }
 
     @Test

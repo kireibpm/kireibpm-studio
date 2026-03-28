@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.swtbot.framework.preferences.maven;
 
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotBase;
 import org.kireibpm.studio.swtbot.framework.preferences.BotPreferencesDialog;
 import org.kireibpm.studio.ui.widget.NativeTabFolderWidget;

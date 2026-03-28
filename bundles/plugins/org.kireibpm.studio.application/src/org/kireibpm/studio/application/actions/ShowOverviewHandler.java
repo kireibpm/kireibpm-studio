@@ -19,7 +19,7 @@ public class ShowOverviewHandler extends AbstractHandler {
     public Object execute(ExecutionEvent event) throws ExecutionException {
         try {
             PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage()
-                    .showView("org.bonitasoft.studio.views.overview");
+                    .showView("org.kireibpm.studio.views.overview");
         } catch (Exception ex) {
             BonitaStudioLog.error(ex);
         }

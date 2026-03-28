@@ -26,7 +26,7 @@ public class ContractTabbedPropertyProviderTest {
     public void should_return_execution_viewId() throws Exception {
         final ContractTabbedPropertyProvider provider = new ContractTabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.execution");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.execution");
     }
 
     @Test

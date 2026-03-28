@@ -48,7 +48,7 @@ public class ProjectExplorerBot extends BotBase {
     }
 
     public void showExplorerView() {
-        SWTBotView explorerView = bot.viewById("org.bonitasoft.studio.application.project.explorer");
+        SWTBotView explorerView = bot.viewById("org.kireibpm.studio.application.project.explorer");
         if (explorerView == null) {
             throw new IllegalStateException("Project explorer view is not present");
         }
@@ -66,7 +66,7 @@ public class ProjectExplorerBot extends BotBase {
         SWTBotTreeItem projectTreeItem = getProjectTreeItem();
         bot.waitUntil(contextMenuAvailable(projectTreeItem, "New"));
         projectTreeItem.contextMenu().menu("New")
-                .menu(org.bonitasoft.studio.application.i18n.Messages.businessDataModel)
+                .menu(org.kireibpm.studio.application.i18n.Messages.businessDataModel)
                 .click();
         return new BotBdmEditor(bot);
     }
@@ -80,7 +80,7 @@ public class ProjectExplorerBot extends BotBase {
     public BotProcessDiagramPerspective newDiagram() {
         SWTBotTreeItem projectTreeItem = getProjectTreeItem();
         bot.waitUntil(contextMenuAvailable(projectTreeItem, "New"));
-        projectTreeItem.contextMenu().menu("New").menu(org.bonitasoft.studio.application.i18n.Messages.processDiagram).click();
+        projectTreeItem.contextMenu().menu("New").menu(org.kireibpm.studio.application.i18n.Messages.processDiagram).click();
         return new BotProcessDiagramPerspective(bot);
     }
     
@@ -131,9 +131,9 @@ public class ProjectExplorerBot extends BotBase {
         bot.waitUntil(
                 Conditions.waitForWidget(
                         allOf(widgetOfType(Tree.class),
-                                withId("org.bonitasoft.studio.application.projectExplorerTree"))),
+                                withId("org.kireibpm.studio.application.projectExplorerTree"))),
                 120000);
-        return bot.treeWithId("org.bonitasoft.studio.application.projectExplorerTree");
+        return bot.treeWithId("org.kireibpm.studio.application.projectExplorerTree");
     }
 
     public ICondition nodeAvailable(SWTBotTreeItem item, String node) {

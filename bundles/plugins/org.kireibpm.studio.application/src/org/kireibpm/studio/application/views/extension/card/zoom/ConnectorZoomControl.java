@@ -223,7 +223,7 @@ public class ConnectorZoomControl extends AbstractZoomControl {
         if (findEditPart != null) {
             Display.getDefault().syncExec(() -> editor.getDiagramGraphicalViewer().select(findEditPart));
             IWorkbenchPage page = editor.getEditorSite().getPage();
-            String executionViewId = "org.bonitasoft.studio.views.properties.process.execution";
+            String executionViewId = "org.kireibpm.studio.views.properties.process.execution";
             BonitaPropertiesView executionView = (BonitaPropertiesView) page.findView(executionViewId);
             if (executionView != null) {
                 try {

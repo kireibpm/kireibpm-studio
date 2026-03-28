@@ -28,7 +28,7 @@ public class KPITabbedPropertyProviderTest {
     public void should_return_execution_view_id() throws Exception {
         final KPITabbedPropertyProvider provider = new KPITabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.execution");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.execution");
     }
 
     @Test

@@ -49,14 +49,14 @@
               filter="org.kireibpm.studio.data.ui.property.section.LocalDataFilter"
               id="DataSection"
               tab="tab.data"
-              viewID="org.bonitasoft.studio.views.properties.process.data">
+              viewID="org.kireibpm.studio.views.properties.process.data">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.data.ui.property.section.PoolDataSection"
               filter="org.kireibpm.studio.data.ui.property.section.HasDataFilter"
               id="PoolDataSection"
               tab="tab.poolData"
-              viewID="org.bonitasoft.studio.views.properties.process.data">
+              viewID="org.kireibpm.studio.views.properties.process.data">
         </propertySection>
       </propertySections>
    </extension>

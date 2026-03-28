@@ -18,7 +18,7 @@ import org.eclipse.ui.IPageLayout;
 
 public class ComparePerspectiveFactory extends AbstractPerspectiveFactory {
 
-    private static final String COMPARE_PERSPECTIVE_ID = "org.bonitasoft.studio.perspective.compare";
+    private static final String COMPARE_PERSPECTIVE_ID = "org.kireibpm.studio.perspective.compare";
 
     @Override
     public void createInitialLayout(IPageLayout layout) {

@@ -20,6 +20,6 @@ public abstract class DataViewTabbedPropertySelectionProvider implements ITabbed
 
     @Override
     public String viewId() {
-        return "org.bonitasoft.studio.views.properties.process.data";
+        return "org.kireibpm.studio.views.properties.process.data";
     }
 }

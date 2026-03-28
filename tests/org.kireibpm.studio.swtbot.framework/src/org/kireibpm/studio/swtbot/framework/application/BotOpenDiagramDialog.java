@@ -14,7 +14,7 @@
  */
 package org.kireibpm.studio.swtbot.framework.application;
 
-import static org.bonitasoft.studio.application.i18n.Messages.OpenProcessButtonLabel;
+import static org.kireibpm.studio.application.i18n.Messages.OpenProcessButtonLabel;
 import static org.kireibpm.studio.diagram.custom.i18n.Messages.openProcessWizardPage_title;
 
 import org.kireibpm.studio.swtbot.framework.BotDialog;

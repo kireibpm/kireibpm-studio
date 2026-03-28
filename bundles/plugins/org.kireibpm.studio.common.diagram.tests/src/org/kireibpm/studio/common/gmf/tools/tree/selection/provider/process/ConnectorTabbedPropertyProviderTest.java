@@ -28,7 +28,7 @@ public class ConnectorTabbedPropertyProviderTest {
     public void should_return_execution_viewId() throws Exception {
         final ConnectorTabbedPropertyProvider provider = new ConnectorTabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.execution");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.execution");
     }
 
     @Test

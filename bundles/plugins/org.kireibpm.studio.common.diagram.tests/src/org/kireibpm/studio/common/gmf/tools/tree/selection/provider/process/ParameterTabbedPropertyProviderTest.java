@@ -26,7 +26,7 @@ public class ParameterTabbedPropertyProviderTest {
     public void should_return_data_viewId() throws Exception {
         final ParameterTabbedPropertyProvider provider = new ParameterTabbedPropertyProvider();
 
-        assertThat(provider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.data");
+        assertThat(provider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.data");
     }
 
     @Test

@@ -16,7 +16,7 @@ package org.kireibpm.studio.tests.util;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.application.maven.handler.TestMavenRepositoriesConnectionHandler;
+import org.kireibpm.studio.application.maven.handler.TestMavenRepositoriesConnectionHandler;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.kireibpm.studio.common.ui.jface.FileActionDialog;

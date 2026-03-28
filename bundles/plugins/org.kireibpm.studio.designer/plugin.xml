@@ -222,7 +222,7 @@
             filter="org.kireibpm.studio.designer.ui.property.filter.TaskFilter"
             id="TaskEntryFormMapping"
             tab="tab.form.mapping.entry"
-            viewID="org.bonitasoft.studio.views.properties.process.execution">
+            viewID="org.kireibpm.studio.views.properties.process.execution">
       </propertySection>
       <propertySection
             class="org.kireibpm.studio.designer.ui.property.section.CaseStartFormMappingPropertySection"
@@ -230,14 +230,14 @@
             filter="org.kireibpm.studio.designer.ui.property.filter.PoolOrLaneFilter"
             id="PoolEntryFormMapping"
             tab="tab.form.mapping.caseStart"
-            viewID="org.bonitasoft.studio.views.properties.process.execution">
+            viewID="org.kireibpm.studio.views.properties.process.execution">
       </propertySection>
       <propertySection
             class="org.kireibpm.studio.designer.ui.property.section.CaseOverviewFormMappingPropertySection"
             filter="org.kireibpm.studio.designer.ui.property.filter.PoolOrLaneFilter"
             id="PoolOverviewFormMapping"
             tab="tab.form.mapping.overview"
-            viewID="org.bonitasoft.studio.views.properties.process.execution">
+            viewID="org.kireibpm.studio.views.properties.process.execution">
       </propertySection>
    </propertySections>
 </extension>

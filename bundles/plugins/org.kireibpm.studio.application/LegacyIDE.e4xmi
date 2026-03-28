@@ -21,26 +21,26 @@
     </children>
     <children xmi:id="_SeXUEO8EEd6FC9cDb6iV7x" elementId="org.eclipse.ui.contexts.dialog" name="%bindingcontext.name.dialogs"/>
   </rootContext>
-  <descriptors xmi:id="_7zkswPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview" label="%overviewViewName" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
-    <menus xmi:id="_7zkswfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview">
+  <descriptors xmi:id="_7zkswPgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.overview" label="%overviewViewName" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <menus xmi:id="_7zkswfgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.overview">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70D08PgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.general" label="%General_process" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/details.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
-    <menus xmi:id="_70D08fgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.general">
+  <descriptors xmi:id="_70D08PgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.properties.process.general" label="%General_process" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/details.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <menus xmi:id="_70D08fgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.properties.process.general">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70LwwPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.appearance" label="%Appearance" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/appearanceView.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
-    <menus xmi:id="_70LwwfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.properties.process.appearance">
+  <descriptors xmi:id="_70LwwPgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.properties.process.appearance" label="%Appearance" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/appearanceView.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <menus xmi:id="_70LwwfgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.properties.process.appearance">
       <tags>ViewMenu</tags>
     </menus>
   </descriptors>
-  <descriptors xmi:id="_70O0EPgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree" label="%TreeOverView" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
-    <menus xmi:id="_70O0EfgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree">
+  <descriptors xmi:id="_70O0EPgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.overview.tree" label="%TreeOverView" iconURI="platform:/plugin/org.kireibpm.studio.application/icons/overview.png" closeable="true" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
+    <menus xmi:id="_70O0EfgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.overview.tree">
       <tags>ViewMenu</tags>
     </menus>
-    <toolbar xmi:id="_70O0EvgrEeKQjpqZyIOY1Q" elementId="org.bonitasoft.studio.views.overview.tree"/>
+    <toolbar xmi:id="_70O0EvgrEeKQjpqZyIOY1Q" elementId="org.kireibpm.studio.views.overview.tree"/>
   </descriptors>
   <descriptors xmi:id="_UH4tcKvdEequIa8fowuzrQ" elementId="org.eclipse.ui.views.ProblemView" contributionURI="bundleclass://org.eclipse.ui.workbench/org.eclipse.ui.internal.e4.compatibility.CompatibilityView">
     <persistedState key="memento" value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&lt;view PRIMARY_SORT_FIELD=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot; categoryGroup=&quot;none&quot; markerContentGenerator=&quot;org.eclipse.ui.ide.problemsGenerator&quot;>&lt;columnWidths org.eclipse.ui.ide.resourceField=&quot;120&quot; org.eclipse.ui.ide.severityAndDescriptionField=&quot;450&quot;/>&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.severityAndDescriptionField&quot;/>&lt;visible IMemento.internal.id=&quot;org.eclipse.ui.ide.resourceField&quot;/>&lt;/view>"/>

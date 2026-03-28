@@ -33,7 +33,7 @@ public class BonitaAppearancePropertiesBrowserPage extends
 
 	@Override
 	protected String getViewID() {
-		return "org.bonitasoft.studio.views.properties.process.appearance";
+		return "org.kireibpm.studio.views.properties.process.appearance";
 	}
 
 }

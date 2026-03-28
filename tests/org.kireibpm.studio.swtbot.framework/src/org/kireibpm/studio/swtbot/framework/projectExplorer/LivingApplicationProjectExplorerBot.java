@@ -57,10 +57,10 @@ public class LivingApplicationProjectExplorerBot extends ProjectExplorerBot {
 
     public void deployApplication(String application) {
         clickOnContextualMenu(getApplicationTreeItem(application), "Deploy");
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.application.i18n.Messages.selectArtifactToDeployTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.application.i18n.Messages.selectArtifactToDeployTitle));
         SWTBotShell activeShell = bot.activeShell();
-        bot.button(org.bonitasoft.studio.application.i18n.Messages.deploy).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.application.i18n.Messages.deployStatus));
+        bot.button(org.kireibpm.studio.application.i18n.Messages.deploy).click();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.application.i18n.Messages.deployStatus));
         activeShell = bot.activeShell();
         bot.button(IDialogConstants.CLOSE_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));

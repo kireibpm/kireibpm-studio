@@ -69,8 +69,8 @@ public class DefaultTabbedPropertyProvider implements ITabbedPropertySelectionPr
 
     public static ITabbedPropertySelectionProvider defaultProvider(final IEditorReference activeEditor) {
         return isProcessDiagramEditor(activeEditor)
-                ? new DefaultTabbedPropertyProvider("org.bonitasoft.studio.views.properties.process.general", new GeneralTabResolver()) :
-                new DefaultTabbedPropertyProvider("org.bonitasoft.studio.views.properties.form.general", "Form.GeneralTab");
+                ? new DefaultTabbedPropertyProvider("org.kireibpm.studio.views.properties.process.general", new GeneralTabResolver()) :
+                new DefaultTabbedPropertyProvider("org.kireibpm.studio.views.properties.form.general", "Form.GeneralTab");
     }
 
     public static boolean isProcessDiagramEditor(final IEditorReference activeEditor) {

@@ -143,7 +143,7 @@ public class CallActivitySection extends AbstractBonitaDescriptionSection {
              */
             @Override
             public void linkActivated(HyperlinkEvent e) {
-                final MPart dataPart = partService.showPart("org.bonitasoft.studio.views.properties.process.execution", PartState.ACTIVATE);
+                final MPart dataPart = partService.showPart("org.kireibpm.studio.views.properties.process.execution", PartState.ACTIVATE);
                 final TabbedPropertySheetPage page = (TabbedPropertySheetPage) ((CompatibilityView) dataPart.getObject()).getPart()
                         .getAdapter(TabbedPropertySheetPage.class);
                 if (page != null) {

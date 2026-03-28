@@ -9,7 +9,7 @@ import static org.eclipse.swtbot.swt.finder.waits.Conditions.shellIsActive;
 
 import java.util.Objects;
 
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepository;
 import org.kireibpm.studio.engine.BOSEngineManager;
@@ -94,7 +94,7 @@ public class TestSeveralLocalRepositories {
                 .create();
         bot.waitUntil(menuAvailable, 120000);
         bot.menu("File").menu("New project...").click();
-        bot.waitUntil(shellIsActive(org.bonitasoft.studio.application.i18n.Messages.newProjectWizardTitle));
+        bot.waitUntil(shellIsActive(org.kireibpm.studio.application.i18n.Messages.newProjectWizardTitle));
     }
 
 }

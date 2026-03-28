@@ -1,6 +1,6 @@
 package org.kireibpm.studio.swtbot.framework.rule;
 
-import org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorInput;
+import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorInput;
 import org.eclipse.swtbot.swt.finder.matchers.AbstractMatcher;
 import org.eclipse.ui.IEditorReference;
 import org.eclipse.ui.PartInitException;

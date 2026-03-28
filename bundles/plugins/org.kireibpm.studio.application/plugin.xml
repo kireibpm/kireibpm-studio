@@ -50,7 +50,7 @@
                   style="push">
             </command>
             <command
-                  commandId="org.bonitasoft.studio.repository.switch"
+                  commandId="org.kireibpm.studio.repository.switch"
                   style="push">
             </command>
             <command
@@ -395,7 +395,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.edit">
          <command
-               commandId="org.bonitasoft.studio.renameCommand"
+               commandId="org.kireibpm.studio.renameCommand"
                style="push">
             <visibleWhen
                   checkEnabled="true">
@@ -440,7 +440,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=group.deploy">
          <command
-               commandId="org.bonitasoft.studio.deployCommand"
+               commandId="org.kireibpm.studio.deployCommand"
                label="%deploy"
                style="push">
                <visibleWhen
@@ -562,7 +562,7 @@
          allPopups="false"
          locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
       <command
-            commandId="org.bonitasoft.studio.repository.switch"
+            commandId="org.kireibpm.studio.repository.switch"
             style="push">
          <visibleWhen
                checkEnabled="false">
@@ -700,7 +700,7 @@
             name="%Open">
       </command>
       <command
-            id="org.bonitasoft.studio.deployCommand"
+            id="org.kireibpm.studio.deployCommand"
             name="%deploy">
       </command>
       <command
@@ -712,7 +712,7 @@
             name="%export">
             </command>
 	  <command
-            id="org.bonitasoft.studio.renameCommand"
+            id="org.kireibpm.studio.renameCommand"
             name="%rename">
       </command>
    <command
@@ -735,12 +735,12 @@
    </command>
    <command
          defaultHandler="org.kireibpm.studio.application.handler.SwitchRepositoriesWorkspaceHandler"
-         id="org.bonitasoft.studio.repository.switch"
+         id="org.kireibpm.studio.repository.switch"
          name="%Change_Repository">
    </command>
    <command
          defaultHandler="org.eclipse.ui.internal.ide.handlers.ShowInSystemExplorerHandler"
-         id="org.bonitasoft.studio.team.command.showinexplorer"
+         id="org.kireibpm.studio.team.command.showinexplorer"
          name="%showInExplorer">
    </command>
    </extension>
@@ -750,7 +750,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.BonitaContentOutlineView"
             icon="icons/overview.png"
-            id="org.bonitasoft.studio.views.overview"
+            id="org.kireibpm.studio.views.overview"
             name="%overviewViewName"
             restorable="true">
       </view>
@@ -758,7 +758,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.process.BonitaGeneralProcessPropertiesView"
             icon="icons/details.png"
-            id="org.bonitasoft.studio.views.properties.process.general"
+            id="org.kireibpm.studio.views.properties.process.general"
             name="%General_process"
             restorable="true">
       </view>
@@ -770,7 +770,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.process.BonitaAppearencePropertiesView"
             icon="icons/appearanceView.png"
-            id="org.bonitasoft.studio.views.properties.process.appearance"
+            id="org.kireibpm.studio.views.properties.process.appearance"
             name="%Appearance"
             restorable="true">
       </view>
@@ -778,7 +778,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.BonitaContentOutlineTreeView"
             icon="icons/overview.png"
-            id="org.bonitasoft.studio.views.overview.tree"
+            id="org.kireibpm.studio.views.overview.tree"
             name="%TreeOverView"
             restorable="true">
       </view>
@@ -786,7 +786,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.process.BonitaDataPropertiesView"
             icon="icons/Picto_Studio_Data_16x16.png"
-            id="org.bonitasoft.studio.views.properties.process.data"
+            id="org.kireibpm.studio.views.properties.process.data"
             name="%Data"
             restorable="true">
       </view>
@@ -794,7 +794,7 @@
             category="org.kireibpm.studio.application.bonita"
             class="org.kireibpm.studio.application.views.process.BonitaExecutionPropertiesView"
             icon="icons/Execution-D.png"
-            id="org.bonitasoft.studio.views.properties.process.execution"
+            id="org.kireibpm.studio.views.properties.process.execution"
             name="%Execution"
             restorable="true">
       </view>
@@ -928,11 +928,11 @@
 	  </handler>
 	  <handler
             class="org.kireibpm.studio.application.handler.DeployHandler"
-            commandId="org.bonitasoft.studio.deployCommand">
+            commandId="org.kireibpm.studio.deployCommand">
       </handler>
    <handler
          class="org.kireibpm.studio.application.handler.RenameHandler"
-         commandId="org.bonitasoft.studio.renameCommand">
+         commandId="org.kireibpm.studio.renameCommand">
    </handler>
    </extension>
    <extension
@@ -972,19 +972,19 @@
          <with
                variable="activeWorkbenchWindow.activePerspective">
             <equals
-                  value="org.bonitasoft.studio.perspective.java">
+                  value="org.kireibpm.studio.perspective.java">
             </equals>
          </with>
          <with
                variable="activeWorkbenchWindow.activePerspective">
             <equals
-                  value="org.bonitasoft.studio.perspective.textEditor">
+                  value="org.kireibpm.studio.perspective.textEditor">
             </equals>
          </with>
          <with
                variable="activeWorkbenchWindow.activePerspective">
             <equals
-                  value="org.bonitasoft.studio.perspective.welcomePage">
+                  value="org.kireibpm.studio.perspective.welcomePage">
             </equals>
          </with>
          <with
@@ -1075,16 +1075,16 @@
    <extension
          point="org.eclipse.ui.propertiesView">
       <excludeSources
-            id="org.bonitasoft.studio.views.properties.application">
+            id="org.kireibpm.studio.views.properties.application">
       </excludeSources>
       <excludeSources
-            id="org.bonitasoft.studio.views.properties.form.general">
+            id="org.kireibpm.studio.views.properties.form.general">
       </excludeSources>
       <excludeSources
-            id="org.bonitasoft.studio.views.properties.appearance">
+            id="org.kireibpm.studio.views.properties.appearance">
       </excludeSources>
       <excludeSources
-            id="org.bonitasoft.studio.views.overview">
+            id="org.kireibpm.studio.views.overview">
       </excludeSources>
    </extension>
    <extension
@@ -1132,7 +1132,7 @@
             sequence="M1+F">
          <parameter
                id="org.eclipse.ui.views.showView.viewId"
-               value="org.bonitasoft.studio.views.overview.tree">
+               value="org.kireibpm.studio.views.overview.tree">
          </parameter>
       </key>
       <key
@@ -1142,7 +1142,7 @@
             sequence="M1+M3+O">
          <parameter
                id="org.eclipse.ui.views.showView.viewId"
-               value="org.bonitasoft.studio.views.overview">
+               value="org.kireibpm.studio.views.overview">
          </parameter>
       </key>
       <key
@@ -1157,13 +1157,13 @@
             parentId="org.eclipse.ui.defaultAcceleratorConfiguration">
       </scheme>
       <key
-            commandId="org.bonitasoft.studio.deployCommand"
+            commandId="org.kireibpm.studio.deployCommand"
             contextId="org.eclipse.ui.contexts.window"
             schemeId="org.kireibpm.studio.application.scheme"
             sequence="M1+M2+D">
       </key>
       <key
-            commandId="org.bonitasoft.studio.renameCommand"
+            commandId="org.kireibpm.studio.renameCommand"
             contextId="org.eclipse.ui.contexts.window"
             schemeId="org.kireibpm.studio.application.scheme"
             sequence="M1+R">
@@ -1243,7 +1243,7 @@
          point="org.eclipse.ui.contexts">
       <context
             description="Bonita context"
-            id="org.bonitasoft.studio.context.id"
+            id="org.kireibpm.studio.context.id"
             name="Bonita"
             parentId="org.eclipse.ui.contexts.window">
       </context>
@@ -1350,7 +1350,7 @@
                   pattern="org.kireibpm.studio.application.hideClasspathContainers">
             </contentExtension>
             <actionExtension
-                  pattern="org.bonitasoft.studio.team.actionProvider">
+                  pattern="org.kireibpm.studio.team.actionProvider">
             </actionExtension>
          </includes>
          <excludes>
@@ -1478,7 +1478,7 @@
       </commonFilter>
       <actionProvider
             class="org.kireibpm.studio.application.actions.ProjectActionProvider"
-            id="org.bonitasoft.studio.team.actionProvider">
+            id="org.kireibpm.studio.team.actionProvider">
          <enablement></enablement>
       </actionProvider>
    </extension>
@@ -1519,17 +1519,17 @@
          point="org.eclipse.ui.perspectives">
       <perspective
             class="org.kireibpm.studio.application.perspective.PerspectiveJavaFactory"
-            id="org.bonitasoft.studio.perspective.java"
+            id="org.kireibpm.studio.perspective.java"
             name="Java Perspective">
       </perspective>
       <perspective
             class="org.kireibpm.studio.application.perspective.WelcomePagePerspectiveFactory"
-            id="org.bonitasoft.studio.perspective.welcomePage"
+            id="org.kireibpm.studio.perspective.welcomePage"
             name="No editor opened perspective">
       </perspective>
       <perspective
             class="org.kireibpm.studio.application.perspective.TextEditorPerspectiveFactory"
-            id="org.bonitasoft.studio.perspective.textEditor"
+            id="org.kireibpm.studio.perspective.textEditor"
             name="Text Perspective">
       </perspective>
       <perspective
@@ -1540,7 +1540,7 @@
       </perspective>
       <perspective
             class="org.kireibpm.studio.application.perspective.ComparePerspectiveFactory"
-            id="org.bonitasoft.studio.perspective.compare"
+            id="org.kireibpm.studio.perspective.compare"
             name="Comapre perspective">
       </perspective>
    </extension>
@@ -1672,7 +1672,7 @@
                icon="icons/menuIcons/project.png">
          </image>
          <image
-               commandId="org.bonitasoft.studio.repository.switch"
+               commandId="org.kireibpm.studio.repository.switch"
                icon="icons/menuIcons/switch.png">
          </image>
          <image

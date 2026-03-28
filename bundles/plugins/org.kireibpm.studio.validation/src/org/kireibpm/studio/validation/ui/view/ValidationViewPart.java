@@ -58,7 +58,7 @@ import org.eclipse.ui.part.ViewPart;
 public class ValidationViewPart extends ViewPart implements ISelectionListener,
         ISelectionChangedListener, ISelectionProvider {
 
-    public static String ID = "org.bonitasoft.studio.validation.view";
+    public static String ID = "org.kireibpm.studio.validation.view";
 
     private TableViewer tableViewer;
     private ISelectionProvider selectionProvider;

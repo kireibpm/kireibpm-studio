@@ -20,7 +20,7 @@ public abstract class ProcessGeneralTabbedPropertySelectionProvider implements I
 
     @Override
     public String viewId() {
-        return "org.bonitasoft.studio.views.properties.process.general";
+        return "org.kireibpm.studio.views.properties.process.general";
     }
 
 }

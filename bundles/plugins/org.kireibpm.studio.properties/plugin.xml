@@ -146,7 +146,7 @@
                filter="org.kireibpm.studio.properties.filters.DiagramFilter"
                id="DiagramSection"
                tab="tab.diagram"
-               viewID="org.bonitasoft.studio.views.properties.process.general">
+               viewID="org.kireibpm.studio.views.properties.process.general">
          </propertySection>
          <propertySection
                class="org.kireibpm.studio.properties.sections.general.GeneralExtensibleGridPropertySection"
@@ -154,7 +154,7 @@
                filter="org.kireibpm.studio.properties.filters.ElementExceptContainersFilter"
                id="GeneralSection"
                tab="tab.general"
-               viewID="org.bonitasoft.studio.views.properties.process.general">
+               viewID="org.kireibpm.studio.views.properties.process.general">
          </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.general.PoolGeneralPropertySection"
@@ -162,7 +162,7 @@
               filter="org.kireibpm.studio.properties.filters.PoolOrLaneFilter"
               id="PoolSection"
               tab="tab.pool"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.lane.LaneSection"
@@ -170,7 +170,7 @@
               filter="org.kireibpm.studio.properties.filters.LaneFilter"
               id="LaneSection"
               tab="tab.lane"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.iteration.IterationPropertySection"
@@ -178,7 +178,7 @@
               filter="org.kireibpm.studio.properties.filters.ActivityFilter"
               id="LoopSection"
               tab="tab.loop"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.callActivity.CallActivitySection"
@@ -186,7 +186,7 @@
               filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="CallActivitySection"
               tab="tab.callActivity"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.callActivity.InputParametersMappingSection"
@@ -194,7 +194,7 @@
               filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="InputMappingSection"
               tab="tab.callActivityMapping.input"
-              viewID="org.bonitasoft.studio.views.properties.process.execution">
+              viewID="org.kireibpm.studio.views.properties.process.execution">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.callActivity.OutputParametersMappingSection"
@@ -202,7 +202,7 @@
               filter="org.kireibpm.studio.properties.filters.SubProcessFilter"
               id="OutputMappingSection"
               tab="tab.callActivityMapping.output"
-              viewID="org.bonitasoft.studio.views.properties.process.execution">
+              viewID="org.kireibpm.studio.views.properties.process.execution">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.userxp.UserXPSection"
@@ -210,42 +210,42 @@
               filter="org.kireibpm.studio.properties.filters.UserXPTabFilter"
               id="UserXPSection"
               tab="tab.userxp"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.appearance.ColorAndFontPropertySection"
               filter="org.kireibpm.studio.properties.filters.FillColorSectionFilter"
               id="section.appearance.color.font"
               tab="tab.color.font"
-              viewID="org.bonitasoft.studio.views.properties.process.appearance">
+              viewID="org.kireibpm.studio.views.properties.process.appearance">
         </propertySection>
         <propertySection
               class="org.kireibpm.studio.properties.sections.appearance.VisibiltyExtensibleGridPropertySection"
               filter="org.kireibpm.studio.properties.filters.VisibilitySectionFilter"
               id="section.appearance.visibility"
               tab="tab.visibility"
-              viewID="org.bonitasoft.studio.views.properties.process.appearance">
+              viewID="org.kireibpm.studio.views.properties.process.appearance">
         </propertySection>
                 <propertySection
               class="org.kireibpm.studio.properties.sections.appearance.BonitaRulerGridPropertySection"
               filter="org.kireibpm.studio.properties.filters.RulerGridFilter"
               id="section.appearance.ruler.grid"
               tab="tab.ruler.grid"
-              viewID="org.bonitasoft.studio.views.properties.process.appearance">
+              viewID="org.kireibpm.studio.views.properties.process.appearance">
         </propertySection>
                 <propertySection
                       class="org.kireibpm.studio.properties.sections.catchmessage.CatchMessageContentEventSection"
                       filter="org.kireibpm.studio.properties.filters.CatchMessageEventFilter"
                       id="section.general.tab.catchMessage.content"
                       tab="tab.catchMessage.content"
-                      viewID="org.bonitasoft.studio.views.properties.process.general">
+                      viewID="org.kireibpm.studio.views.properties.process.general">
                 </propertySection>
                 <propertySection
                       class="org.kireibpm.studio.properties.sections.catchmessage.CatchMessageEventCorrelationSection"
                       filter="org.kireibpm.studio.properties.filters.CatchMessageEventCorrelationFilter"
                       id="section.general.tab.catchMessage.correlation"
                       tab="tab.catchMessage.correlation"
-                      viewID="org.bonitasoft.studio.views.properties.process.general">
+                      viewID="org.kireibpm.studio.views.properties.process.general">
                 </propertySection>
                 <propertySection
                       class="org.kireibpm.studio.properties.sections.operation.OperationsPropertySection"
@@ -253,14 +253,14 @@
                       filter="org.kireibpm.studio.properties.filters.OperationContainerFilter"
                       id="OperationsSection"
                       tab="tab.operations"
-                      viewID="org.bonitasoft.studio.views.properties.process.execution">
+                      viewID="org.kireibpm.studio.views.properties.process.execution">
                 </propertySection>
                 <propertySection
                       class="org.kireibpm.studio.properties.sections.transitionordering.TransitionOrderingPropertySection"
                       filter="org.kireibpm.studio.properties.filters.ExclusiveGatewayFilter"
                       id="section.general.tab.transitionordering"
                       tab="tab.transitionordering"
-                      viewID="org.bonitasoft.studio.views.properties.process.general">
+                      viewID="org.kireibpm.studio.views.properties.process.general">
                 </propertySection>
                  <propertySection
 		              class="org.kireibpm.studio.properties.sections.message.ThrowEventSection"
@@ -268,7 +268,7 @@
 		              filter="org.kireibpm.studio.properties.filters.ThrowMessageEventFilter"
 		              id="ThrowMessageSection"
 		              tab="tab.throwMessage"
-		              viewID="org.bonitasoft.studio.views.properties.process.general">
+		              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
          <propertySection
               class="org.kireibpm.studio.properties.sections.index.IndexSection"
@@ -276,7 +276,7 @@
               filter="org.kireibpm.studio.properties.sections.index.IndexFilter"
               id="IndexSection"
               tab="tab.index"
-              viewID="org.bonitasoft.studio.views.properties.process.general">
+              viewID="org.kireibpm.studio.views.properties.process.general">
         </propertySection>
       </propertySections>
    </extension>

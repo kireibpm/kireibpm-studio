@@ -18,7 +18,7 @@ public class FindHandler extends AbstractHandler {
     public Object execute(ExecutionEvent event) throws ExecutionException {
         try {
             PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage()
-                    .showView("org.bonitasoft.studio.views.overview.tree");
+                    .showView("org.kireibpm.studio.views.overview.tree");
         } catch (Exception ex) {
             BonitaStudioLog.error(ex);
         }

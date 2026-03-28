@@ -80,7 +80,7 @@ public class ActorFilterZoomControl extends ConnectorZoomControl {
         if (findEditPart != null) {
             Display.getDefault().syncExec(() -> editor.getDiagramGraphicalViewer().select(findEditPart));
             IWorkbenchPage page = editor.getEditorSite().getPage();
-            String generalViewId = "org.bonitasoft.studio.views.properties.process.general";
+            String generalViewId = "org.kireibpm.studio.views.properties.process.general";
             BonitaPropertiesView executionView = (BonitaPropertiesView) page.findView(generalViewId);
             if (executionView != null) {
                 try {

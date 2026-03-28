@@ -190,7 +190,7 @@ public class BatchValidationHandler extends AbstractHandler {
         if (PlatformUI.isWorkbenchRunning() && PlatformUI.getWorkbench().getActiveWorkbenchWindow() != null) {
             final IWorkbenchPage activePage = PlatformUI.getWorkbench().getActiveWorkbenchWindow().getActivePage();
             if (activePage != null) {
-                var view = activePage.findView("org.bonitasoft.studio.validation.view");
+                var view = activePage.findView("org.kireibpm.studio.validation.view");
                 if (view instanceof ValidationViewPart validationPart) {
                     validationPart.refreshViewer();
                 }
@@ -303,7 +303,7 @@ public class BatchValidationHandler extends AbstractHandler {
                 activePage.activate(openedEditor);
                 Display.getDefault().asyncExec(() -> {
                     try {
-                        activePage.showView("org.bonitasoft.studio.validation.view");
+                        activePage.showView("org.kireibpm.studio.validation.view");
                     } catch (final PartInitException e) {
                         BonitaStudioLog.error(e);
                     }

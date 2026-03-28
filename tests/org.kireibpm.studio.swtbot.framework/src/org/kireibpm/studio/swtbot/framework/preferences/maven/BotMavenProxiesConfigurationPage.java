@@ -14,8 +14,8 @@
  */
 package org.kireibpm.studio.swtbot.framework.preferences.maven;
 
-import org.bonitasoft.studio.application.i18n.Messages;
-import org.bonitasoft.studio.application.maven.preference.ProxiesComposite;
+import org.kireibpm.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.maven.preference.ProxiesComposite;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.widgets.SWTBotTable;
 

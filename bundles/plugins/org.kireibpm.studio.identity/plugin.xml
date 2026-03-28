@@ -84,7 +84,7 @@
                class="org.kireibpm.studio.identity.actors.ui.section.AssignableActorsPropertySection"
                enablesFor="1"
                id="section.assignable.actors"
-               viewID="org.bonitasoft.studio.views.properties.process.general">
+               viewID="org.kireibpm.studio.views.properties.process.general">
          </propertySection>
          <propertySection
                filter="org.kireibpm.studio.identity.actors.ui.section.filter.ProcessActorsFilter"
@@ -92,7 +92,7 @@
                class="org.kireibpm.studio.identity.actors.ui.section.ProcessActorsPropertySection"
                enablesFor="1"
                id="section.process.actors"
-               viewID="org.bonitasoft.studio.views.properties.process.general">
+               viewID="org.kireibpm.studio.views.properties.process.general">
          </propertySection>
          <propertySection
                filter="org.kireibpm.studio.identity.actors.ui.section.filter.LaneActorFilter"
@@ -100,7 +100,7 @@
                class="org.kireibpm.studio.identity.actors.ui.section.LaneAssignableActorsPropertySection"
                enablesFor="1"
                id="section.lane.actors"
-               viewID="org.bonitasoft.studio.views.properties.process.general">
+               viewID="org.kireibpm.studio.views.properties.process.general">
          </propertySection>
       </propertySections>
    </extension>

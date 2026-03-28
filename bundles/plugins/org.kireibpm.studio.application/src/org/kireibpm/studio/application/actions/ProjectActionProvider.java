@@ -16,7 +16,7 @@ public class ProjectActionProvider extends CommonActionProvider {
     private static final String SWITCH_PROJECT_ACTION_ID = "org.bonitasoft.studio.switchProject";
     private static final String NEW_PROJECT_ACTION_ID = "org.bonitasoft.studio.newProject";
     private static final String NEW_PROJECT_COMMAND_ID = "org.kireibpm.studio.application.newproject.command";
-    protected static final String SWITCH_PROJECT_COMMAND_ID = "org.bonitasoft.studio.repository.switch";
+    protected static final String SWITCH_PROJECT_COMMAND_ID = "org.kireibpm.studio.repository.switch";
     private CommandExecutor commandExecutor = new CommandExecutor();
 
     @Override

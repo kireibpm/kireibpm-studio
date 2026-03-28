@@ -16,8 +16,8 @@ package org.kireibpm.studio.swtbot.framework.rule;
 
 import java.lang.reflect.InvocationTargetException;
 
-import org.bonitasoft.studio.application.actions.coolbar.NormalCoolBarHandler;
-import org.bonitasoft.studio.application.maven.handler.TestMavenRepositoriesConnectionHandler;
+import org.kireibpm.studio.application.actions.coolbar.NormalCoolBarHandler;
+import org.kireibpm.studio.application.maven.handler.TestMavenRepositoriesConnectionHandler;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.BuildScheduler;
 import org.kireibpm.studio.common.repository.RepositoryManager;

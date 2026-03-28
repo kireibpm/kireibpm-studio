@@ -17,8 +17,8 @@ package org.kireibpm.studio.swtbot.framework.application;
 import java.text.MessageFormat;
 
 import org.bonitasoft.bpm.model.process.Pool;
-import org.bonitasoft.studio.application.coolbar.PreferenceCoolbarItem;
-import org.bonitasoft.studio.application.views.overview.ProjectOverviewEditorPart;
+import org.kireibpm.studio.application.coolbar.PreferenceCoolbarItem;
+import org.kireibpm.studio.application.views.overview.ProjectOverviewEditorPart;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.BuildScheduler;
@@ -71,7 +71,7 @@ public class BotApplicationWorkbenchWindow extends AbstractBotMenu {
         bot.waitUntil(Conditions.widgetIsEnabled(bot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")),
                 40000);
         bot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")
-                .menuItem(org.bonitasoft.studio.application.i18n.Messages.processDiagram)
+                .menuItem(org.kireibpm.studio.application.i18n.Messages.processDiagram)
                 .click();
         bot.waitUntil(new ICondition() {
 

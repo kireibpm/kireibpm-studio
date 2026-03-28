@@ -27,7 +27,7 @@ public class FormMappingTabbedPropertyProviderTest {
     public void should_return_execution_view_id() throws Exception {
         final FormMappingTabbedPropertyProvider formMappingPropertyProvider = new FormMappingTabbedPropertyProvider();
 
-        assertThat(formMappingPropertyProvider.viewId()).isEqualTo("org.bonitasoft.studio.views.properties.process.execution");
+        assertThat(formMappingPropertyProvider.viewId()).isEqualTo("org.kireibpm.studio.views.properties.process.execution");
     }
 
     @Test

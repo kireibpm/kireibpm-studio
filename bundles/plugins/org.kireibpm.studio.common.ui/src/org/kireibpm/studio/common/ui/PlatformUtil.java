@@ -211,7 +211,7 @@ public class PlatformUtil {
                 model.getPresentation().navigateHome();
             }
 
-            BonitaPerspectivesUtils.switchToPerspective("org.bonitasoft.studio.perspective.welcomePage");
+            BonitaPerspectivesUtils.switchToPerspective("org.kireibpm.studio.perspective.welcomePage");
             introManager.showIntro(
                     page.getWorkbenchWindow(),
                     false);

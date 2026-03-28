@@ -148,7 +148,7 @@ public class RunProcessesValidationOperation implements IRunnableWithProgress {
             @Override
             public void run() {
                 try {
-                    activePage.showView("org.bonitasoft.studio.validation.view");
+                    activePage.showView("org.kireibpm.studio.validation.view");
                 } catch (final PartInitException e) {
                     BonitaStudioLog.error(e);
                 }

@@ -27,7 +27,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.core.IRunnableWithStatus;
 import org.kireibpm.studio.common.diagram.tools.FiguresHelper;

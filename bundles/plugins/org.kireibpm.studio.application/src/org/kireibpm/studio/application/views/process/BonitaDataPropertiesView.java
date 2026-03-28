@@ -7,7 +7,7 @@ import org.eclipse.ui.views.properties.tabbed.ITabbedPropertySheetPageContributo
 
 public class BonitaDataPropertiesView extends BonitaPropertiesView {
 
-    public static final String VIEW_ID = "org.bonitasoft.studio.views.properties.process.data";
+    public static final String VIEW_ID = "org.kireibpm.studio.views.properties.process.data";
 
     protected String getViewId() {
         return VIEW_ID;

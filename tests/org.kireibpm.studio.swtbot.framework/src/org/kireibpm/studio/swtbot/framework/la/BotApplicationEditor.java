@@ -80,10 +80,10 @@ public class BotApplicationEditor extends BotBase {
     public BotApplicationEditor deploy() {
         editor.save();
         bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.deploy").click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.application.i18n.Messages.selectArtifactToDeployTitle));
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.application.i18n.Messages.selectArtifactToDeployTitle));
         SWTBotShell activeShell = bot.activeShell();
-        bot.button(org.bonitasoft.studio.application.i18n.Messages.deploy).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.application.i18n.Messages.deployStatus));
+        bot.button(org.kireibpm.studio.application.i18n.Messages.deploy).click();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.application.i18n.Messages.deployStatus));
         activeShell = bot.activeShell();
         bot.button(IDialogConstants.CLOSE_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));

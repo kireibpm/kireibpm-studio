@@ -16,7 +16,7 @@ package org.kireibpm.studio.swtbot.framework.application.editor.project;
 
 import static org.eclipse.swtbot.swt.finder.waits.Conditions.shellIsActive;
 
-import org.bonitasoft.studio.application.i18n.Messages;
+import org.kireibpm.studio.application.i18n.Messages;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swt.SWT;

@@ -37,7 +37,7 @@ public class PerspectiveProcessFactory extends AbstractPerspectiveFactory {
                 getExplorerViewRatio(),
                 editorArea);
         left.addView("org.kireibpm.studio.application.project.explorer");
-        left.addView("org.bonitasoft.studio.views.overview.tree");
+        left.addView("org.kireibpm.studio.views.overview.tree");
 
         IFolderLayout bottomLeft = layout.createFolder("bottomLeft", IPageLayout.BOTTOM, 0.7f, "left");
         bottomLeft.addView(PROBLEM_VIEW_ID);
@@ -46,16 +46,16 @@ public class PerspectiveProcessFactory extends AbstractPerspectiveFactory {
         // Bottom right.
         final IFolderLayout bottomRight = layout.createFolder("bottom", IPageLayout.BOTTOM, //$NON-NLS-1$
                 0.7f, editorArea);
-        bottomRight.addView("org.bonitasoft.studio.views.properties.process.general");
-        bottomRight.addView("org.bonitasoft.studio.views.properties.process.data");
-        bottomRight.addView("org.bonitasoft.studio.views.properties.process.execution");
-        bottomRight.addView("org.bonitasoft.studio.views.properties.process.appearance");
+        bottomRight.addView("org.kireibpm.studio.views.properties.process.general");
+        bottomRight.addView("org.kireibpm.studio.views.properties.process.data");
+        bottomRight.addView("org.kireibpm.studio.views.properties.process.execution");
+        bottomRight.addView("org.kireibpm.studio.views.properties.process.appearance");
 
         for (final String viewId : BonitaPerspectivesUtils.getContributedPropertiesViews(PROCESS_PERSPECTIVE_ID)) {
             bottomRight.addView(viewId);
         }
-        bottomRight.addView("org.bonitasoft.studio.validation.view");
-        bottomRight.addView("org.bonitasoft.studio.views.overview");
+        bottomRight.addView("org.kireibpm.studio.validation.view");
+        bottomRight.addView("org.kireibpm.studio.views.overview");
         RepositoryManager.getInstance().getCurrentRepository()
                 .filter(repo -> repo.isShared("org.eclipse.egit.core.GitProvider"))
                 .ifPresent(repo -> {

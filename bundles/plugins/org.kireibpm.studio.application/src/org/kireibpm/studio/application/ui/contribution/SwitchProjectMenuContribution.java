@@ -26,7 +26,7 @@ import org.eclipse.swt.widgets.MenuItem;
 
 public class SwitchProjectMenuContribution extends ContributionItem {
 
-    private static final String SWITCH_COMMAND = "org.bonitasoft.studio.repository.switch";
+    private static final String SWITCH_COMMAND = "org.kireibpm.studio.repository.switch";
 
     private CommandExecutor commandExecutor;
 

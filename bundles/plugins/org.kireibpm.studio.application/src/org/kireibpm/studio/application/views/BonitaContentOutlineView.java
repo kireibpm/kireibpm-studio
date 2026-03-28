@@ -8,7 +8,7 @@ import org.eclipse.ui.views.contentoutline.IContentOutlinePage;
 
 public class BonitaContentOutlineView extends ContentOutline {
 
-    public static final String VIEW_ID = "org.bonitasoft.studio.views.overview"; //$NON-NLS-1$
+    public static final String VIEW_ID = "org.kireibpm.studio.views.overview"; //$NON-NLS-1$
 
     @Override
     protected PageRec doCreatePage(IWorkbenchPart part) {
