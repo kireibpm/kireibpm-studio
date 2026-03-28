@@ -79,8 +79,7 @@ public class TabbedPropertyRegistryFactory {
              * use here custom TabbedPropertyRegistry
              * that are aware of viewID in which they are used
              */
-			if (key.equals("org.kireibpm.studio.diagram") //$NON-NLS-1$
-					|| key.equals("org.bonitasoft.studio.diagram")) { //$NON-NLS-1$
+			if (key.equals("org.kireibpm.studio.diagram")) { //$NON-NLS-1$
                 data.registry = new TabbedPropertyRegistryViewAware(key);
             } else {
                 data.registry = new TabbedPropertyRegistry(key);
