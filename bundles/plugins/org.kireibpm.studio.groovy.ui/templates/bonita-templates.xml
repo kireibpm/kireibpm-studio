@@ -3,28 +3,28 @@
 
 <template name="bar"
 	description="%CodeTemplates.barResources"
-	id="org.bonitasoft.studio.groovy.ui.templates.barResources"
+	id="org.kireibpm.studio.groovy.ui.templates.barResources"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">def additionalResources = apiAccessor.getProcessAPI().getProcessResources(processDefinitionId, 'resources/.*')</template>
 
 <template name="userById"
 	description="%CodeTemplates.userById"
-	id="org.bonitasoft.studio.groovy.ui.templates.userById"
+	id="org.kireibpm.studio.groovy.ui.templates.userById"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">def user = apiAccessor.getIdentityAPI().getUser(${userId:var(long)})</template>
 	
 <template name="userByUserName"
 	description="%CodeTemplates.userByUserName"
-	id="org.bonitasoft.studio.groovy.ui.templates.userByUsername"
+	id="org.kireibpm.studio.groovy.ui.templates.userByUsername"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">def user = apiAccessor.getIdentityAPI().getUserByUserName(${userName:var(String)})</template>
 	
 <template name="processInitiatorUser"
 	description="%CodeTemplates.processInitiatorUser"
-	id="org.bonitasoft.studio.groovy.ui.templates.processInitiatorUser"
+	id="org.kireibpm.studio.groovy.ui.templates.processInitiatorUser"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">try{
@@ -41,7 +41,7 @@ ${cursor}
 
 <template name="userPersonalContact"
 	description="%CodeTemplates.userPersonalContact"
-	id="org.bonitasoft.studio.groovy.ui.templates.userPersonalContact"
+	id="org.kireibpm.studio.groovy.ui.templates.userPersonalContact"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">def personalContactData = apiAccessor.getIdentityAPI().getUserContactData(${userId:var(long)}, true)
@@ -49,7 +49,7 @@ ${cursor}
 
 <template name="userProfessionalContact"
 	description="%CodeTemplates.userProfessionalContact"
-	id="org.bonitasoft.studio.groovy.ui.templates.userProfessionalContact"
+	id="org.kireibpm.studio.groovy.ui.templates.userProfessionalContact"
 	autoinsert="true"
 	context="groovy"
 	enabled="true">def proContactData = apiAccessor.getIdentityAPI().getUserContactData(${userId:var(long)}, false)</template>

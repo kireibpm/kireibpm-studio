@@ -17,7 +17,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */-->
 <plugin>
-      <extension-point id="org.bonitasoft.studio.properties.widget" name="Widget Contribution" schema="schema/org.bonitasoft.studio.properties.widget.exsd"/>
+      <extension-point id="org.kireibpm.studio.properties.widget" name="Widget Contribution" schema="schema/org.bonitasoft.studio.properties.widget.exsd"/>
    <extension
          point="org.eclipse.ui.views.properties.tabbed.propertyTabs">
       <propertyTabs contributorId="org.kireibpm.studio.diagram">

@@ -1156,8 +1156,8 @@ public class DataWizardPage extends WizardPage implements IBonitaVariableContext
 
         if (showAutoGenerateform) {
             final IConfigurationElement[] elements = BonitaStudioExtensionRegistryManager.getInstance()
-                    .getConfigurationElements(
-                            "org.bonitasoft.studio.properties.widget"); //$NON-NLS-1$
+                        .getConfigurationElements(
+                            "org.kireibpm.studio.properties.widget"); //$NON-NLS-1$
             IWidgetContribtution generateDataContribution = null;
             for (final IConfigurationElement elem : elements) {
                 try {

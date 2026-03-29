@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.properties" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.properties" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.kireibpm.studio.properties" id="org.bonitasoft.studio.properties.widget" name="Widget Contribution"/>
+         <meta.schema plugin="org.kireibpm.studio.properties" id="org.kireibpm.studio.properties.widget" name="Widget Contribution"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]
