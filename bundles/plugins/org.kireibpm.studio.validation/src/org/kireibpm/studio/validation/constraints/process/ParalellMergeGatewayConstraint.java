@@ -28,7 +28,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class ParalellMergeGatewayConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.paralellMerge";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.paralellMerge";
 
     @Override
     protected String getConstraintId() {

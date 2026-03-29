@@ -37,7 +37,7 @@ import org.eclipse.osgi.util.NLS;
  */
 public class GroovyCompilationOnScriptExpressionConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    private static final String CONSTRAINT_ID = "org.bonitasoft.studio.validation.constraint.groovyCompilationFailure";
+    private static final String CONSTRAINT_ID = "org.kireibpm.studio.validation.constraint.groovyCompilationFailure";
     private static final String GROOVY_DEF_ID = "scripting-groovy";
     private static final Object SCRIPT_PARAMETER = "script";
     private final ProcessScriptsCompiler scriptCompiler = new ProcessScriptsCompiler();

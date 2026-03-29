@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?eclipse version="3.4"?>
 <plugin>
-   <extension-point id="org.bonitasoft.studio.configuration.wizardPage" name="org.bonitasoft.studio.configuration.wizardPage" schema="schema/org.bonitasoft.studio.configuration.wizardPage.exsd"/>
-   <extension-point id="org.bonitasoft.studio.configuration.exportConfigurationAction" name="org.bonitasoft.studio.configuration.exportConfigurationAction" schema="schema/org.bonitasoft.studio.configuration.exportConfigurationAction.exsd"/>
-   <extension-point id="org.bonitasoft.studio.configuration.importConfigurationAction" name="org.bonitasoft.studio.configuration.importConfigurationAction" schema="schema/org.bonitasoft.studio.configuration.importConfigurationAction.exsd"/>
-   <extension-point id="org.bonitasoft.studio.configuration.synchronizer" name="org.bonitasoft.studio.configuration.synchronizer" schema="schema/org.bonitasoft.studio.configuration.synchronizer.exsd"/>
-   <extension-point id="org.bonitasoft.studio.configuration.environmentProvider" name="org.bonitasoft.studio.configuration.environmentProvider" schema="schema/org.bonitasoft.studio.configuration.environmentProvider.exsd"/>
+   <extension-point id="org.kireibpm.studio.configuration.wizardPage" name="org.kireibpm.studio.configuration.wizardPage" schema="schema/org.kireibpm.studio.configuration.wizardPage.exsd"/>
+   <extension-point id="org.kireibpm.studio.configuration.exportConfigurationAction" name="org.kireibpm.studio.configuration.exportConfigurationAction" schema="schema/org.kireibpm.studio.configuration.exportConfigurationAction.exsd"/>
+   <extension-point id="org.kireibpm.studio.configuration.importConfigurationAction" name="org.kireibpm.studio.configuration.importConfigurationAction" schema="schema/org.kireibpm.studio.configuration.importConfigurationAction.exsd"/>
+   <extension-point id="org.kireibpm.studio.configuration.synchronizer" name="org.kireibpm.studio.configuration.synchronizer" schema="schema/org.kireibpm.studio.configuration.synchronizer.exsd"/>
+   <extension-point id="org.kireibpm.studio.configuration.environmentProvider" name="org.kireibpm.studio.configuration.environmentProvider" schema="schema/org.kireibpm.studio.configuration.environmentProvider.exsd"/>
    <extension
          point="org.eclipse.ui.commands">
       <command
             defaultHandler="org.kireibpm.studio.configuration.ui.handler.ConfigureHandler"
-            id="org.bonitasoft.studio.configuration.configure"
+            id="org.kireibpm.studio.configuration.configure"
             name="%Configure">
          <commandParameter
                id="configuration"
@@ -34,7 +34,7 @@
       </initializer>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.exportConfigurationAction">
+         point="org.kireibpm.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
             class="org.kireibpm.studio.configuration.action.ExportProcessDependenciesAction">
       </exportConfigurationAction>
@@ -45,7 +45,7 @@
             allPopups="false"
             locationURI="menu:org.bonitasoft.studio.menu.run?before=org.kireibpm.studio.engine.runCommand">
          <command
-               commandId="org.bonitasoft.studio.configuration.configure"
+               commandId="org.kireibpm.studio.configuration.configure"
                icon="icons/configure.png"
                style="push">
          </command>
@@ -71,19 +71,19 @@
             allPopups="false"
             locationURI="menu:org.bonitasoft.studio.menu.run?after=org.kireibpm.studio.application.openConsole">
          <separator
-               name="org.bonitasoft.studio.configuration.separator"
+               name="org.kireibpm.studio.configuration.separator"
                visible="true">
          </separator>
          <dynamic
                class="org.kireibpm.studio.configuration.menu.OpenEnvironmentMenuContribution"
-               id="org.bonitasoft.studio.configuration.menu.open">
+               id="org.kireibpm.studio.configuration.menu.open">
          </dynamic>
       </menuContribution>
       <menuContribution
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
-               commandId="org.bonitasoft.studio.configuration.command.setActive"
+               commandId="org.kireibpm.studio.configuration.command.setActive"
                style="push"
                mnemonic="A">
             <visibleWhen
@@ -97,38 +97,38 @@
       <command
             defaultHandler="org.kireibpm.studio.configuration.ui.handler.EnvironmentHandler"
             name="%EnvironmentLabel"
-            id="org.bonitasoft.studio.configuration.command.openEnvironment">
+            id="org.kireibpm.studio.configuration.command.openEnvironment">
       </command>
    </extension>
    <extension
-         point="org.bonitasoft.studio.repository.fileContribution">
+         point="org.kireibpm.studio.repository.fileContribution">
       <fileContribution
             class="org.kireibpm.studio.configuration.repository.DefaultEnvironmentContribution">
       </fileContribution>
    </extension>
    <extension
-         point="org.bonitasoft.studio.repositoryStore">
+         point="org.kireibpm.studio.repositoryStore">
       <repositoryStore
             class="org.kireibpm.studio.configuration.repository.EnvironmentRepositoryStore">
       </repositoryStore>
    </extension>
   
    <extension
-         point="org.bonitasoft.studio.bosArchiveProvider">
+         point="org.kireibpm.studio.bosArchiveProvider">
       <bosArchiveProvider
             providerClass="org.kireibpm.studio.configuration.EnvironmentResourceProvider">
       </bosArchiveProvider>
    </extension>
 
    <extension
-         id="org.bonitasoft.studio.configuration.fragment"
+         id="org.kireibpm.studio.configuration.fragment"
          point="org.eclipse.e4.workbench.model">
       <fragment
             uri="fragment.e4xmi">
       </fragment>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.environmentProvider">
+         point="org.kireibpm.studio.configuration.environmentProvider">
       <environmentProvider
             provider="org.kireibpm.studio.configuration.EnvironmentProvider">
       </environmentProvider>
@@ -147,7 +147,7 @@
                   </count>
                   <iterate>
                      <test
-                           property="org.bonitasoft.studio.configuration.isEnvironmentFolder">
+                           property="org.kireibpm.studio.configuration.isEnvironmentFolder">
                      </test>
                   </iterate>
                </and>
@@ -159,8 +159,8 @@
          point="org.eclipse.core.expressions.propertyTesters">
       <propertyTester
             class="org.kireibpm.studio.configuration.EnvironmentPropertyTester"
-            id="org.bonitasoft.studio.configuration.propertyTester"
-            namespace="org.bonitasoft.studio.configuration"
+            id="org.kireibpm.studio.configuration.propertyTester"
+            namespace="org.kireibpm.studio.configuration"
             properties="isEnvironmentFolder"
             type="org.eclipse.core.runtime.IAdaptable">
       </propertyTester>
@@ -172,7 +172,7 @@
             default-charset="UTF-8"
             describer="org.kireibpm.studio.configuration.environment.util.EnvironmentContentDescriber"
             file-extensions="xml"
-            id="org.bonitasoft.studio.configuration.environment.contentType"
+            id="org.kireibpm.studio.configuration.environment.contentType"
             name="Environment"
             priority="normal">
       </content-type>

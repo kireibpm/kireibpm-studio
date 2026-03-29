@@ -50,7 +50,7 @@ import org.eclipse.core.runtime.MultiStatus;
 
 public class ModelFileCompatibilityValidator implements IRunnableWithStatus {
 
-    public static final String MODEL_VERSION_MARKER_TYPE = "org.bonitasoft.studio.validation.modelVersionMarker";
+    public static final String MODEL_VERSION_MARKER_TYPE = "org.kireibpm.studio.validation.modelVersionMarker";
     private File projectRootFolder;
     private IRepository repository;
     private int fileCount = 0;

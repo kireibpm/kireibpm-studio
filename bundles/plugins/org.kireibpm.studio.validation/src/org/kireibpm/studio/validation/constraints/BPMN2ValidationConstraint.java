@@ -48,7 +48,7 @@ public class BPMN2ValidationConstraint extends AbstractLiveValidationMarkerConst
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.bpmn2";
+        return "org.kireibpm.studio.validation.constraints.bpmn2";
     }
 
 }

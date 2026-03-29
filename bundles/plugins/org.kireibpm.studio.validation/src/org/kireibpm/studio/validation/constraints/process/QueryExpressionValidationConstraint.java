@@ -36,7 +36,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class QueryExpressionValidationConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.ex.constraint.businessobject.checkQueryExpression";
+    public static final String ID = "org.kireibpm.studio.validation.ex.constraint.businessobject.checkQueryExpression";
 
     @Override
     protected IStatus performBatchValidation(final IValidationContext context) {

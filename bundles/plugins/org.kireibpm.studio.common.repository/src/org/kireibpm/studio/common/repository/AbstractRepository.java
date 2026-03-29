@@ -90,7 +90,7 @@ import org.eclipse.ui.preferences.ScopedPreferenceStore;
 
 public abstract class AbstractRepository implements IRepository {
 
-    private static final String REPOSITORY_STORE_EXTENSION_POINT_ID = "org.bonitasoft.studio.repositoryStore";
+    private static final String REPOSITORY_STORE_EXTENSION_POINT_ID = "org.kireibpm.studio.repositoryStore";
 
     public static final IProgressMonitor NULL_PROGRESS_MONITOR = new NullProgressMonitor();
 

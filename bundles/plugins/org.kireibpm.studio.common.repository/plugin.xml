@@ -4,10 +4,10 @@
    <extension-point id="initializer" name="initializer" schema="schema/initializer.exsd"/>
    <extension-point id="repository" name="Repository" schema="schema/repository.exsd"/>
    <extension-point id="repositoryServiceListener" name="Listeners on some global repository events" schema="schema/repositoryListener.exsd"/>
-   <extension-point id="org.bonitasoft.studio.repositoryStore" name="org.bonitasoft.studio.repositoryStore" schema="schema/org.bonitasoft.studio.repositoryStore.exsd"/>
-   <extension-point id="org.bonitasoft.studio.repository.fileContribution" name="org.bonitasoft.studio.repository.fileContribution" schema="schema/org.bonitasoft.studio.repository.fileContribution.exsd"/>
-   <extension-point id="org.bonitasoft.studio.repositoryFactory" name="org.bonitasoft.studio.repositoryFactory" schema="schema/org.bonitasoft.studio.repositoryFactory.exsd"/>
-   <extension-point id="org.bonitasoft.studio.bosArchiveProvider" name="org.bonitasoft.studio.bosArchiveProvider" schema="schema/org.bonitasoft.studio.bosArchiveProvider.exsd"/>
+   <extension-point id="org.kireibpm.studio.repositoryStore" name="org.kireibpm.studio.repositoryStore" schema="schema/org.kireibpm.studio.repositoryStore.exsd"/>
+   <extension-point id="org.kireibpm.studio.repository.fileContribution" name="org.kireibpm.studio.repository.fileContribution" schema="schema/org.kireibpm.studio.repository.fileContribution.exsd"/>
+   <extension-point id="org.kireibpm.studio.repositoryFactory" name="org.kireibpm.studio.repositoryFactory" schema="schema/org.kireibpm.studio.repositoryFactory.exsd"/>
+   <extension-point id="org.kireibpm.studio.bosArchiveProvider" name="org.kireibpm.studio.bosArchiveProvider" schema="schema/org.kireibpm.studio.bosArchiveProvider.exsd"/>
    <extension-point id="postinitrepository" name="Actions to hook at the end of the initialization repository job" schema="schema/postinitrepository.exsd"/>
    <extension-point id="lockStatusProvider" name="lockStatusProvider" schema="schema/lockStatusProvider.exsd"/>
    <extension-point id="projectListenerProvider" name="projectListenerProvider" schema="schema/org.bonitasoft.studio.projectListenerProvider.exsd"/>
@@ -26,13 +26,13 @@
              visible="true">
        </separator>
        <command
-             commandId="org.bonitasoft.studio.repository.importArtifacts"
+             commandId="org.kireibpm.studio.repository.importArtifacts"
              icon="icons/import_repository.png"
              label="%Import_Artifacts"
              style="push">
        </command>
        <command
-             commandId="org.bonitasoft.studio.repository.exportArtifacts"
+             commandId="org.kireibpm.studio.repository.exportArtifacts"
              icon="icons/export_repository.png"
              label="%Export_Artifacts"
              style="push">
@@ -43,7 +43,7 @@
        point="org.eclipse.ui.commands">
     <command
           defaultHandler="org.kireibpm.studio.common.repository.handler.ExportArtifactsToZip"
-          id="org.bonitasoft.studio.repository.exportArtifacts"
+          id="org.kireibpm.studio.repository.exportArtifacts"
           name="export artifacts">
     </command>
        
@@ -127,7 +127,7 @@
        </factory>
     </extension>
     <extension
-         point="org.bonitasoft.studio.repositoryFactory">
+         point="org.kireibpm.studio.repositoryFactory">
       <repositoryFactory
             class="org.kireibpm.studio.common.repository.core.RepositoryFactory"
             priority="0">

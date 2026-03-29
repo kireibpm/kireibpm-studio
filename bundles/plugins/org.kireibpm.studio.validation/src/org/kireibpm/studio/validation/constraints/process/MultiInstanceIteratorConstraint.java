@@ -29,7 +29,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class MultiInstanceIteratorConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    private static final String CONSTRAINT_ID = "org.bonitasoft.studio.validation.multiInstanceIterator";
+    private static final String CONSTRAINT_ID = "org.kireibpm.studio.validation.multiInstanceIterator";
 
     @Override
     protected IStatus performBatchValidation(final IValidationContext context) {

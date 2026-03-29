@@ -78,7 +78,7 @@ public class StartAndEndEventWarningConstraint extends AbstractLiveValidationMar
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.nostartorendevent";
+        return "org.kireibpm.studio.validation.constraints.nostartorendevent";
     }
 
 }

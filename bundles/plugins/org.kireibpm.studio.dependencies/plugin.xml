@@ -2,7 +2,7 @@
 <?eclipse version="3.4"?>
 <plugin>
 <extension
-      point="org.bonitasoft.studio.repositoryStore">
+      point="org.kireibpm.studio.repositoryStore">
    <repositoryStore
          class="org.kireibpm.studio.dependencies.repository.DependencyRepositoryStore">
    </repositoryStore>

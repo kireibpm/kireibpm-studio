@@ -63,7 +63,7 @@ import org.eclipse.ui.progress.UIJob;
 
 public class UpdateExtensionOperationDecorator {
 
-    private static final String BATCH_VALIDATION_COMMAND_ID = "org.bonitasoft.studio.validation.batchValidation";
+    private static final String BATCH_VALIDATION_COMMAND_ID = "org.kireibpm.studio.validation.batchValidation";
     private List<DependencyUpdate> dependenciesUpdates;
     private IRepository currentRepository;
     private List<ExtensionUpdateParticipant> participants = List.of();

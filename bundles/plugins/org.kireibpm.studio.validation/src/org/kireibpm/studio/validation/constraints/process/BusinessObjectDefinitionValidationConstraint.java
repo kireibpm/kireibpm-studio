@@ -24,7 +24,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class BusinessObjectDefinitionValidationConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.ex.constraint.businessobject.checkBusinessObjectExist";
+    public static final String ID = "org.kireibpm.studio.validation.ex.constraint.businessobject.checkBusinessObjectExist";
 
     @Override
     protected IStatus performBatchValidation(final IValidationContext context) {

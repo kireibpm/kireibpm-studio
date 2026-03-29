@@ -32,7 +32,7 @@ import com.google.common.base.Objects;
 
 public class QueryNameValidationConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraint.businessobject.checkQueryName";
+    public static final String ID = "org.kireibpm.studio.validation.constraint.businessobject.checkQueryName";
 
     @Override
     protected IStatus performBatchValidation(final IValidationContext context) {

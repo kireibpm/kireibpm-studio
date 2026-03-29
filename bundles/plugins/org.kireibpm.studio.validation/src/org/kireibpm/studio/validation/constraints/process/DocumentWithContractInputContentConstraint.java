@@ -31,7 +31,7 @@ public class DocumentWithContractInputContentConstraint extends AbstractLiveVali
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.documentWithContract";
+        return "org.kireibpm.studio.validation.constraints.documentWithContract";
     }
 
     @Override

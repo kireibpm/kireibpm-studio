@@ -2,7 +2,7 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="org.bonitasoft.studio.repositoryStore">
+         point="org.kireibpm.studio.repositoryStore">
       <repositoryStore
             class="org.kireibpm.studio.xml.repository.XSDRepositoryStore">
       </repositoryStore>
@@ -14,7 +14,7 @@
       </operatorEditor>
    </extension>
    <extension
-         point="org.bonitasoft.studio.bosArchiveProvider">
+         point="org.kireibpm.studio.bosArchiveProvider">
       <bosArchiveProvider
             providerClass="org.kireibpm.studio.xml.export.XSDResourceProvider">
       </bosArchiveProvider>

@@ -157,7 +157,7 @@
    </command>
 </extension>
 <extension
-      point="org.bonitasoft.studio.repositoryStore">
+      point="org.kireibpm.studio.repositoryStore">
    <repositoryStore
          class="org.kireibpm.studio.designer.core.repository.WebPageRepositoryStore">
    </repositoryStore>
@@ -242,7 +242,7 @@
    </propertySections>
 </extension>
 <extension
-      point="org.bonitasoft.studio.bosArchiveProvider">
+      point="org.kireibpm.studio.bosArchiveProvider">
    <bosArchiveProvider
          providerClass="org.kireibpm.studio.designer.core.bos.WebFormBOSArchiveFileStoreProvider">
    </bosArchiveProvider>

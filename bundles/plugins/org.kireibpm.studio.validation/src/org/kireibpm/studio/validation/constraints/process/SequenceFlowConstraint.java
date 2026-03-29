@@ -50,7 +50,7 @@ public class SequenceFlowConstraint extends AbstractLiveValidationMarkerConstrai
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.sequenceflow";
+        return "org.kireibpm.studio.validation.constraints.sequenceflow";
     }
 
 }

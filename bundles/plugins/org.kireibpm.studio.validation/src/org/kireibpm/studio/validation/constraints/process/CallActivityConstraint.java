@@ -119,7 +119,7 @@ public class CallActivityConstraint extends AbstractLiveValidationMarkerConstrai
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.CallActivity";
+        return "org.kireibpm.studio.validation.constraints.CallActivity";
     }
 
 }

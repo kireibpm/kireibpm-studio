@@ -5,16 +5,16 @@
    <extension
          point="org.eclipse.emf.validation.constraintProviders">
       <category
-            id="org.bonitasoft.studio.validation.constraints"
+            id="org.kireibpm.studio.validation.constraints"
             name="%ProcessConstraintsCategory">
       </category>
       <constraintProvider
             cache="true">
          <constraints
-               categories="org.bonitasoft.studio.validation.constraints">
+               categories="org.kireibpm.studio.validation.constraints">
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.EmptyNameConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.nonemptynames"
+                  id="org.kireibpm.studio.validation.constraints.nonemptynames"
                   lang="Java"
                   mode="Live"
                   name="%NotEmptyNameConstraint"
@@ -44,7 +44,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.AbstractProcessVersionConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.version"
+                  id="org.kireibpm.studio.validation.constraints.version"
                   lang="Java"
                   mode="Live"
                   name="%VersionFormatConstraint"
@@ -74,7 +74,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.AssignableConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.assignable"
+                  id="org.kireibpm.studio.validation.constraints.assignable"
                   lang="Java"
                   mode="Live"
                   name="%ActorsSelector"
@@ -126,7 +126,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.TimerConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.Timer"
+                  id="org.kireibpm.studio.validation.constraint.Timer"
                   lang="Java"
                   mode="Live"
                   name="%Timer"
@@ -162,7 +162,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.CallActivityConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.CallActivity"
+                  id="org.kireibpm.studio.validation.constraints.CallActivity"
                   lang="Java"
                   mode="Batch"
                   name="%CallActivityConstraint"
@@ -177,7 +177,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.CallActivityWarningConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.SubProcessWarning"
+                  id="org.kireibpm.studio.validation.constraints.SubProcessWarning"
                   lang="Java"
                   mode="Batch"
                   name="%SubProcessWarning"
@@ -192,7 +192,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.XORGatewayConstraint"
-                  id="org.bonitasoft.studio.validation.xorGateway"
+                  id="org.kireibpm.studio.validation.xorGateway"
                   lang="java"
                   mode="Live"
                   name="XORGateway"
@@ -228,7 +228,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.EndErrorEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.EndErrorEvent"
+                  id="org.kireibpm.studio.validation.constraints.EndErrorEvent"
                   lang="Java"
                   mode="Live"
                   name="%EndErrorEvent"
@@ -264,7 +264,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.ExceptionTransitionConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.ExceptionTransition"
+                  id="org.kireibpm.studio.validation.constraint.ExceptionTransition"
                   lang="Java"
                   mode="Live"
                   name="%ExceptionTransition"
@@ -300,7 +300,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.SignalEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.SignalEvent"
+                  id="org.kireibpm.studio.validation.constraints.SignalEvent"
                   lang="Java"
                   mode="Live"
                   name="%SignalEvent"
@@ -336,7 +336,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.SubprocessEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.subProcessEvent"
+                  id="org.kireibpm.studio.validation.constraint.subProcessEvent"
                   lang="Java"
                   mode="Batch"
                   name="%SubProcessEventConstraint"
@@ -351,7 +351,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.MessageEventConstraint"
-                  id="org.bonitasoft.studio.validation.messageEventConstraint"
+                  id="org.kireibpm.studio.validation.messageEventConstraint"
                   lang="java"
                   mode="Live"
                   name="%MessageEventConstraint"
@@ -378,7 +378,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.LoopConditionConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.nonemptyloopcondition"
+                  id="org.kireibpm.studio.validation.constraints.nonemptyloopcondition"
                   lang="Java"
                   mode="Live"
                   name="%NonEmptyLoopCondition"
@@ -435,7 +435,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.NoMessageDefinedConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.nomessage"
+                  id="org.kireibpm.studio.validation.constraints.nomessage"
                   lang="Java"
                   mode="Live"
                   name="%MessageDefinition"
@@ -471,7 +471,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.NoIncomingLinkWarningConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.noincomingwarning"
+                  id="org.kireibpm.studio.validation.constraints.noincomingwarning"
                   lang="Java"
                   mode="Batch"
                   name="%NoIncomingWarning"
@@ -508,7 +508,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.StartAndEndEventWarningConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.nostartorendevent"
+                  id="org.kireibpm.studio.validation.constraints.nostartorendevent"
                   lang="Java"
                   mode="Batch"
                   name="%NoStartOrEndEventWarning"
@@ -523,7 +523,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.UniqueFlowElementAndBoundaryIdConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.uniqueid"
+                  id="org.kireibpm.studio.validation.constraints.uniqueid"
                   lang="Java"
                   mode="Batch"
                   name="%UniqueFlowElementIdConstraint"
@@ -544,7 +544,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.CatchMessageEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.nocatchevent"
+                  id="org.kireibpm.studio.validation.constraints.nocatchevent"
                   lang="Java"
                   mode="Live"
                   name="%CatchMessageEventConstaint"
@@ -580,7 +580,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.UniqueContainerIdConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.uniquecontainerid"
+                  id="org.kireibpm.studio.validation.constraints.uniquecontainerid"
                   lang="Java"
                   mode="Batch"
                   name="%UniqueContainerIdConstraint"
@@ -595,7 +595,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.ThrowLinkEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.throwlinkevent"
+                  id="org.kireibpm.studio.validation.constraints.throwlinkevent"
                   lang="Java"
                   mode="Live"
                   name="%ThrowLinkEvent"
@@ -631,7 +631,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.CatchLinkEventConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.catchlinkevent"
+                  id="org.kireibpm.studio.validation.constraints.catchlinkevent"
                   lang="Java"
                   mode="Live"
                   name="%CatchLinkEvent"
@@ -667,7 +667,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.SequenceFlowConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.sequenceflow"
+                  id="org.kireibpm.studio.validation.constraints.sequenceflow"
                   lang="Java"
                   mode="Batch"
                   name="%SequenceFlowConstraint"
@@ -682,7 +682,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.OpeartionReturnTypeWarningConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.operationreturntype"
+                  id="org.kireibpm.studio.validation.constraints.operationreturntype"
                   lang="Java"
                   mode="Batch"
                   name="%IncompatibleReturnTypeInOperation"
@@ -710,7 +710,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.GroovyCompilationOnScriptExpressionConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.groovyCompilationFailure"
+                  id="org.kireibpm.studio.validation.constraint.groovyCompilationFailure"
                   lang="java"
                   mode="Batch"
                   name="Groovy script compilation failures"
@@ -728,7 +728,7 @@
             </constraint>
              <constraint
                   class="org.kireibpm.studio.validation.constraints.ProvidedScriptsDeprecationConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.providedScriptDeprecationConstraint"
+                  id="org.kireibpm.studio.validation.constraint.providedScriptDeprecationConstraint"
                   lang="java"
                   mode="Batch"
                   name="Deprecated provided Groovy script usage"
@@ -746,7 +746,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.BPMN2ValidationConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.bpmn2"
+                  id="org.kireibpm.studio.validation.constraints.bpmn2"
                   lang="java"
                   mode="Batch"
                   name="BPMN2 compliance"
@@ -761,7 +761,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.OutputTransitionConstraint"
-                  id="org.bonitasoft.studio.validation.outputTransitions"
+                  id="org.kireibpm.studio.validation.outputTransitions"
                   lang="java"
                   mode="Batch"
                   name="Output transitions"
@@ -776,7 +776,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.InternalDocumentConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.document"
+                  id="org.kireibpm.studio.validation.constraints.document"
                   lang="java"
                   mode="Batch"
                   name="Document default file"
@@ -791,7 +791,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.MultiInstanceConstraintOutput"
-                  id="org.bonitasoft.studio.validation.constraints.outputIteration"
+                  id="org.kireibpm.studio.validation.constraints.outputIteration"
                   lang="java"
                   mode="Batch"
                   name="outputdataMultiInstanceCollection"
@@ -805,7 +805,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.MultiInstanceConstraintInput"
-                  id="org.bonitasoft.studio.validation.constraints.inputIteration"
+                  id="org.kireibpm.studio.validation.constraints.inputIteration"
                   lang="java"
                   mode="Batch"
                   name="inputdataMultiInstanceCollection"
@@ -820,7 +820,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.OperationNotEmptyConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.non.empty.operation"
+                  id="org.kireibpm.studio.validation.constraint.non.empty.operation"
                   isEnabledByDefault="true"
                   lang="Java"
                   mode="Batch"
@@ -863,7 +863,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.connector.ConnectorExistenceConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.connectorexistence"
+                  id="org.kireibpm.studio.validation.constraints.connectorexistence"
                   isEnabledByDefault="true"
                   lang="Java"
                   mode="Batch"
@@ -879,7 +879,7 @@
              </constraint>
               <constraint
                     class="org.kireibpm.studio.validation.constraints.connector.ConnectorDefinitionAndConfigurationInputConsistencyConstraint"
-                    id="org.bonitasoft.studio.validation.constraints.connectorDefAndConfigInputConsistency"
+                    id="org.kireibpm.studio.validation.constraints.connectorDefAndConfigInputConsistency"
                     isEnabledByDefault="true"
                     lang="Java"
                     mode="Batch"
@@ -895,7 +895,7 @@
               </constraint>
               <constraint
                     class="org.kireibpm.studio.validation.constraints.connector.ConnectorDefinitionAndConfigurationOutputConsistencyConstraint"
-                    id="org.bonitasoft.studio.validation.constraints.connectorDefAndConfigOutputConsistency"
+                    id="org.kireibpm.studio.validation.constraints.connectorDefAndConfigOutputConsistency"
                     isEnabledByDefault="true"
                     lang="Java"
                     mode="Batch"
@@ -911,7 +911,7 @@
               </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.OperationLeftOperandConsistencyConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.operationleftoperandconsistency"
+                  id="org.kireibpm.studio.validation.constraints.operationleftoperandconsistency"
                   isEnabledByDefault="true"
                   lang="java"
                   mode="Batch"
@@ -927,7 +927,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.OperatorConsistencyConstraint"
-                  id="org.bonitasoft.studio.validation.operatorconsistency"
+                  id="org.kireibpm.studio.validation.operatorconsistency"
                   isEnabledByDefault="true"
                   lang="java"
                   mode="Batch"
@@ -943,7 +943,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.connector.CMISConnectorDefinitionConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.cmisConnectorConfigurationConstraint"
+                  id="org.kireibpm.studio.validation.constraints.cmisConnectorConfigurationConstraint"
                   isEnabledByDefault="true"
                   lang="Java"
                   mode="Batch"
@@ -959,7 +959,7 @@
             </constraint>
               <constraint
                   class="org.kireibpm.studio.validation.constraints.ExpressionDependenciesConstraint"
-                  id="org.bonitasoft.studio.validation.constraint.expressionDependencies"
+                  id="org.kireibpm.studio.validation.constraint.expressionDependencies"
                   isEnabledByDefault="true"
                   lang="Java"
                   mode="Batch"
@@ -975,7 +975,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.MultiInstanceIteratorConstraint"
-                  id="org.bonitasoft.studio.validation.multiInstanceIterator"
+                  id="org.kireibpm.studio.validation.multiInstanceIterator"
                   lang="Java"
                   mode="Batch"
                   name="MultiInstance iterator constraint"
@@ -990,7 +990,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.FormMappingConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.formMapping"
+                  id="org.kireibpm.studio.validation.constraints.formMapping"
                   lang="Java"
                   mode="Batch"
                   name="Form Mapping constraint"
@@ -1005,7 +1005,7 @@
              </constraint>
   			 <constraint
                   class="org.kireibpm.studio.validation.constraints.process.ContractConstraint"
-                  id="org.bonitasoft.studio.validation.constraints.contract"
+                  id="org.kireibpm.studio.validation.constraints.contract"
                   isEnabledByDefault="true"
                   lang="java"
                   mode="Batch"
@@ -1021,7 +1021,7 @@
             </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.SequenceFlowContainmentConsitencyConstraint"
-            id="org.bonitasoft.studio.validation.constraints.sequenceflow.consistency"
+            id="org.kireibpm.studio.validation.constraints.sequenceflow.consistency"
             isEnabledByDefault="true"
             lang="Java"
             mode="Batch"
@@ -1037,7 +1037,7 @@
       </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.DocumentWithContractInputContentConstraint"
-            id="org.bonitasoft.studio.validation.constraints.documentWithContract"
+            id="org.kireibpm.studio.validation.constraints.documentWithContract"
             lang="java"
             mode="Batch"
             name="Document default contract input"
@@ -1052,7 +1052,7 @@
       </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.FormMappingContentConstraint"
-            id="org.bonitasoft.studio.validation.constraints.formMappingContent"
+            id="org.kireibpm.studio.validation.constraints.formMappingContent"
             lang="Java"
             mode="Batch"
             name="Form Mapping content constraint"
@@ -1067,7 +1067,7 @@
       </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.StartEventWithContractConstraint"
-            id="org.bonitasoft.studio.validation.constraints.startEventAndContract"
+            id="org.kireibpm.studio.validation.constraints.startEventAndContract"
             lang="Java"
             mode="Batch"
             name="Start event with contract"
@@ -1082,7 +1082,7 @@
       </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.JavaSetterOperatorConstraint"
-            id="org.bonitasoft.studio.validation.constraints.javaSetterOperator"
+            id="org.kireibpm.studio.validation.constraints.javaSetterOperator"
             lang="Java"
             mode="Batch"
             name="Java Setter constraint"
@@ -1097,7 +1097,7 @@
       </constraint>
       <constraint
             class="org.kireibpm.studio.validation.constraints.process.JavaGetterExpressionConstraint"
-            id="org.bonitasoft.studio.validation.constraints.javaGetterOperator"
+            id="org.kireibpm.studio.validation.constraints.javaGetterOperator"
             lang="Java"
             mode="Batch"
             name="Java Getter constraint"
@@ -1112,7 +1112,7 @@
          </constraint>
 		<constraint
             class="org.kireibpm.studio.validation.constraints.process.NameUnicityInProcessScopeValidator"
-            id="org.bonitasoft.studio.validation.constraint.unicityNameInProcess"
+            id="org.kireibpm.studio.validation.constraint.unicityNameInProcess"
             isEnabledByDefault="true"
             lang="Java"
             mode="Batch"
@@ -1131,7 +1131,7 @@
       </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.process.QueryNameValidationConstraint"
-        id="org.bonitasoft.studio.validation.constraint.businessobject.checkQueryName"
+        id="org.kireibpm.studio.validation.constraint.businessobject.checkQueryName"
         isEnabledByDefault="true"
         lang="Java"
         mode="Batch"
@@ -1147,7 +1147,7 @@
   </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.process.ContractLongTypeConstraint"
-        id="org.bonitasoft.studio.validation.constraints.contract.long"
+        id="org.kireibpm.studio.validation.constraints.contract.long"
         isEnabledByDefault="true"
         lang="java"
         mode="Batch"
@@ -1163,7 +1163,7 @@
   </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.process.DeprecatedConnectorConstraint"
-        id="org.bonitasoft.studio.validation.constraints.deprecated.connector"
+        id="org.kireibpm.studio.validation.constraints.deprecated.connector"
         isEnabledByDefault="true"
         lang="java"
         mode="Batch"
@@ -1179,7 +1179,7 @@
   </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.connector.CloudWarningConnectors"
-        id="org.bonitasoft.studio.validation.constraints.cloudWarningConnectors"
+        id="org.kireibpm.studio.validation.constraints.cloudWarningConnectors"
         isEnabledByDefault="true"
         lang="Java"
         mode="Batch"
@@ -1195,7 +1195,7 @@
   </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.process.ProcessLocalConfigurationDependenciesConstraint"
-        id="org.bonitasoft.studio.validation.constraints.process.localconfiguration.dependencies"
+        id="org.kireibpm.studio.validation.constraints.process.localconfiguration.dependencies"
         isEnabledByDefault="true"
         lang="java"
         mode="Batch"
@@ -1211,7 +1211,7 @@
   </constraint>
   <constraint
         class="org.kireibpm.studio.validation.constraints.process.ProcessConfigurationDependenciesConstraint"
-        id="org.bonitasoft.studio.validation.constraints.process.configuration.dependencies"
+        id="org.kireibpm.studio.validation.constraints.process.configuration.dependencies"
         isEnabledByDefault="true"
         lang="java"
         mode="Batch"
@@ -1248,10 +1248,10 @@
                namespaceUri="http://www.bonitasoft.org/ns/bpm/configuration">
          </package>
          <constraints
-               categories="org.bonitasoft.studio.validation.constraints.businessobject">
+               categories="org.kireibpm.studio.validation.constraints.businessobject">
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.BusinessObjectDefinitionValidationConstraint"
-                  id="org.bonitasoft.studio.validation.ex.constraint.businessobject.checkBusinessObjectExist"
+                  id="org.kireibpm.studio.validation.ex.constraint.businessobject.checkBusinessObjectExist"
                   isEnabledByDefault="true"
                   lang="java"
                   mode="Batch"
@@ -1267,7 +1267,7 @@
             </constraint>
             <constraint
                   class="org.kireibpm.studio.validation.constraints.process.QueryExpressionValidationConstraint"
-                  id="org.bonitasoft.studio.validation.ex.constraint.businessobject.checkQueryExpression"
+                  id="org.kireibpm.studio.validation.ex.constraint.businessobject.checkQueryExpression"
                   isEnabledByDefault="true"
                   lang="java"
                   mode="Batch"
@@ -1284,7 +1284,7 @@
          </constraints>
       </constraintProvider>
       <category
-            id="org.bonitasoft.studio.validation.constraints.businessobject"
+            id="org.kireibpm.studio.validation.constraints.businessobject"
             name="Business Data Model">
       </category>
    </extension>
@@ -1292,22 +1292,22 @@
          point="org.eclipse.emf.validation.constraintBindings">
       <clientContext
             default="false"
-            id="org.bonitasoft.studio.validation.bonitaContext">
+            id="org.kireibpm.studio.validation.bonitaContext">
          <selector
                class="org.kireibpm.studio.validation.selector.BonitaClientSelector">
          </selector>
       </clientContext>
       <binding
-            category="org.bonitasoft.studio.validation.constraints"
-            context="org.bonitasoft.studio.validation.bonitaContext">
+            category="org.kireibpm.studio.validation.constraints"
+            context="org.kireibpm.studio.validation.bonitaContext">
       </binding>
       <binding
-            category="org.bonitasoft.studio.validation.forms.constraints"
-            context="org.bonitasoft.studio.validation.bonitaContext">
+            category="org.kireibpm.studio.validation.forms.constraints"
+            context="org.kireibpm.studio.validation.bonitaContext">
       </binding>
       <binding
-            category="org.bonitasoft.studio.validation.constraints.businessobject"
-            context="org.bonitasoft.studio.validation.bonitaContext">
+            category="org.kireibpm.studio.validation.constraints.businessobject"
+            context="org.kireibpm.studio.validation.bonitaContext">
       </binding>
    </extension>
       <extension
@@ -1316,7 +1316,7 @@
             allPopups="false"
             locationURI="popup:org.kireibpm.studio.application.project.explorer?after=additions">
          <command
-               commandId="org.bonitasoft.studio.validation.command.validateDiagram"
+               commandId="org.kireibpm.studio.validation.command.validateDiagram"
                style="push">
             <visibleWhen>
                <and>
@@ -1332,7 +1332,7 @@
             </visibleWhen>
          </command>
          <command
-               commandId="org.bonitasoft.studio.validation.batchValidation"
+               commandId="org.kireibpm.studio.validation.batchValidation"
                label="%batchValidationAction_Label"
                style="push">
             <parameter
@@ -1362,7 +1362,7 @@
       <extension
             point="org.eclipse.ui.commands">
             <command
-            id="org.bonitasoft.studio.validation.batchValidation"
+            id="org.kireibpm.studio.validation.batchValidation"
             name="%batchValidationAction_Label">
                <commandParameter
                      id="diagrams"
@@ -1386,7 +1386,7 @@
                </commandParameter>
       </command>
             <command
-                  id="org.bonitasoft.studio.validation.command.validateDiagram"
+                  id="org.kireibpm.studio.validation.command.validateDiagram"
                   name="%batchValidationAction_Label">
             </command>
       </extension>
@@ -1405,14 +1405,14 @@
       <extension
             point="org.eclipse.ui.handlers">
          <handler
-               commandId="org.bonitasoft.studio.validation.batchValidation">
+               commandId="org.kireibpm.studio.validation.batchValidation">
             <class
                   class="org.kireibpm.studio.validation.handler.BatchValidationHandler">
             </class>
          </handler>
          <handler
                class="org.kireibpm.studio.validation.handler.ValidateDiagramHandler"
-               commandId="org.bonitasoft.studio.validation.command.validateDiagram">
+               commandId="org.kireibpm.studio.validation.command.validateDiagram">
          </handler>
       </extension>
       <extension
@@ -1436,11 +1436,11 @@
       <extension
             point="org.eclipse.ui.commandImages">
          <image
-               commandId="org.bonitasoft.studio.validation.command.validateDiagram"
+               commandId="org.kireibpm.studio.validation.command.validateDiagram"
                icon="icons/validate.png">
          </image>
          <image
-               commandId="org.bonitasoft.studio.validation.batchValidation"
+               commandId="org.kireibpm.studio.validation.batchValidation"
                icon="icons/validate.png">
          </image>
       </extension>

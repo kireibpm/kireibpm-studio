@@ -35,7 +35,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class FormMappingContentConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.formMappingContent";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.formMappingContent";
 
     @Override
     protected String getConstraintId() {

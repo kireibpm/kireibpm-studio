@@ -66,7 +66,7 @@ public class UniqueFlowElementAndBoundaryIdConstraint extends AbstractLiveValida
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.uniqueid";
+        return "org.kireibpm.studio.validation.constraints.uniqueid";
     }
 
 }

@@ -58,7 +58,7 @@ public class LazyLoadedBusinessObjectReferenceConstraint extends AbstractLiveVal
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.ex.constraint.officeConnectorConstraint";
+        return "org.kireibpm.studio.validation.ex.constraint.officeConnectorConstraint";
     }
 
     private boolean isDocumentTemplatingConnector(final Connector connector) {

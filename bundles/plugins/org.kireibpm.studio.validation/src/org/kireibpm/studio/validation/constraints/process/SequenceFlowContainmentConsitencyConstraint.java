@@ -34,7 +34,7 @@ import org.eclipse.emf.validation.IValidationContext;
  */
 public class SequenceFlowContainmentConsitencyConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.sequenceflow.consistency";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.sequenceflow.consistency";
 
     @Override
     protected String getConstraintId() {

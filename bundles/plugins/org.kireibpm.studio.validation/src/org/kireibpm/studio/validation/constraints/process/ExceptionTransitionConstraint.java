@@ -75,7 +75,7 @@ public class ExceptionTransitionConstraint extends AbstractLiveValidationMarkerC
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraint.ExceptionTransition";
+        return "org.kireibpm.studio.validation.constraint.ExceptionTransition";
     }
 
 }

@@ -68,7 +68,7 @@ public class OpeartionReturnTypeWarningConstraint extends AbstractLiveValidation
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.operationreturntype";
+        return "org.kireibpm.studio.validation.constraints.operationreturntype";
     }
 
     @Override

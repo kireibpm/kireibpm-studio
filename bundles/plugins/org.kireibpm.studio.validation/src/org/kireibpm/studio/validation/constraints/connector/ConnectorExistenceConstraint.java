@@ -19,7 +19,7 @@ import org.eclipse.osgi.util.NLS;
 public class ConnectorExistenceConstraint extends AbstractLiveValidationMarkerConstraint {
 
     private static final String JASPER_DEF_ID = "jasper";
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.connectorexistence";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.connectorexistence";
 
     @Override
     protected IStatus performLiveValidation(IValidationContext context) {

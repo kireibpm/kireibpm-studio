@@ -46,7 +46,7 @@ public class ProcessLocalConfigurationDependenciesConstraint extends AbstractPro
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.process.localconfiguration.dependencies";
+        return "org.kireibpm.studio.validation.constraints.process.localconfiguration.dependencies";
     }
 
 }

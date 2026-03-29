@@ -41,7 +41,7 @@ import com.google.common.base.Predicate;
 
 public class JavaSetterOperatorConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.javaSetterOperator";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.javaSetterOperator";
 
     @Override
     protected String getConstraintId() {

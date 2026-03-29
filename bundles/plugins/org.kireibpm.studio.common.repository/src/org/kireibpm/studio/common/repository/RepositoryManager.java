@@ -53,7 +53,7 @@ import org.eclipse.ui.actions.WorkspaceModifyOperation;
  */
 public class RepositoryManager {
 
-    private static final String REPOSITORY_FACTORY_IMPLEMENTATION_ID = "org.bonitasoft.studio.repositoryFactory";
+    private static final String REPOSITORY_FACTORY_IMPLEMENTATION_ID = "org.kireibpm.studio.repositoryFactory";
     private static final String PROJECT_LISTENER_PROVIDER_ID = "org.kireibpm.studio.common.repository.projectListenerProvider";
     private static final String PRIORITY = "priority";
     private static final String CLASS = "class";

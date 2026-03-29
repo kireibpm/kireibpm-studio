@@ -54,7 +54,7 @@ public class NoMessageDefinedConstraint extends AbstractLiveValidationMarkerCons
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.nomessage";
+        return "org.kireibpm.studio.validation.constraints.nomessage";
     }
 
     @Override

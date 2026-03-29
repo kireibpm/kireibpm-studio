@@ -51,7 +51,7 @@ public class DeprecatedConnectorConstraint extends AbstractLiveValidationMarkerC
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.deprecated.connector";
+        return "org.kireibpm.studio.validation.constraints.deprecated.connector";
     }
 
 }

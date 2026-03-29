@@ -38,7 +38,7 @@ public class FakeRepository implements IRepository {
 
     public static final IRepository INSTANCE = new FakeRepository();
 
-    private static final String REPOSITORY_STORE_EXTENSION_POINT_ID = "org.bonitasoft.studio.repositoryStore";
+    private static final String REPOSITORY_STORE_EXTENSION_POINT_ID = "org.kireibpm.studio.repositoryStore";
 
     private SortedMap<Class<?>, IRepositoryStore<? extends IRepositoryFileStore>> stores;
 

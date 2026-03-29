@@ -46,7 +46,7 @@ import com.google.common.base.Predicate;
  */
 public class FormMappingConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.formMapping";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.formMapping";
 
     @Override
     protected String getConstraintId() {

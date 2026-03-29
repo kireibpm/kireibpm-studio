@@ -122,7 +122,7 @@ public class EmptyNameConstraint extends AbstractLiveValidationMarkerConstraint 
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.nonemptynames";
+        return "org.kireibpm.studio.validation.constraints.nonemptynames";
     }
 
     @Override

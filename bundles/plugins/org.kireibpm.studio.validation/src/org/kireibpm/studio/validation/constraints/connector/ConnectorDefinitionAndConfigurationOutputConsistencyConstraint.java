@@ -24,7 +24,7 @@ import org.eclipse.emf.validation.IValidationContext;
 public class ConnectorDefinitionAndConfigurationOutputConsistencyConstraint
         extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.connectorDefAndConfigOutputConsistency";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.connectorDefAndConfigOutputConsistency";
 
     @Override
     protected IStatus performLiveValidation(IValidationContext context) {

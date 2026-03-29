@@ -55,7 +55,7 @@ public class ContractConstraint extends AbstractLiveValidationMarkerConstraint {
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.contract";
+        return "org.kireibpm.studio.validation.constraints.contract";
     }
 
 }

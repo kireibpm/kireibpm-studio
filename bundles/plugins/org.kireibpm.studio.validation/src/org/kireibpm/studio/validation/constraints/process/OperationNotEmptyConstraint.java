@@ -77,7 +77,7 @@ public class OperationNotEmptyConstraint extends
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraint.non.empty.operation";
+        return "org.kireibpm.studio.validation.constraint.non.empty.operation";
     }
 
 }

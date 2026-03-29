@@ -78,7 +78,7 @@ public class AbstractProcessVersionConstraint extends AbstractLiveValidationMark
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.version";
+        return "org.kireibpm.studio.validation.constraints.version";
     }
 
 }

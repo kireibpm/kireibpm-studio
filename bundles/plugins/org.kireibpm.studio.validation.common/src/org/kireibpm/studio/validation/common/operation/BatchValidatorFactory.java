@@ -26,11 +26,11 @@ import org.eclipse.emf.validation.service.ModelValidationService;
 public class BatchValidatorFactory {
     
     private static final Set<String> DEPENDENCY_CONSTRAINTS = Set.of(
-            "org.bonitasoft.studio.validation.constraints.connectorexistence",
-            "org.bonitasoft.studio.validation.constraints.connectorDefAndConfigOutputConsistency",
-            "org.bonitasoft.studio.validation.constraints.connectorDefAndConfigInputConsistency",
-            "org.bonitasoft.studio.validation.constraints.process.configuration.dependencies",
-            "org.bonitasoft.studio.validation.constraints.process.localconfiguration.dependencies"
+            "org.kireibpm.studio.validation.constraints.connectorexistence",
+            "org.kireibpm.studio.validation.constraints.connectorDefAndConfigOutputConsistency",
+            "org.kireibpm.studio.validation.constraints.connectorDefAndConfigInputConsistency",
+            "org.kireibpm.studio.validation.constraints.process.configuration.dependencies",
+            "org.kireibpm.studio.validation.constraints.process.localconfiguration.dependencies"
             );
 
     public IBatchValidator create() {

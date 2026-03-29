@@ -38,7 +38,7 @@ public class ContractLongTypeConstraint extends AbstractLiveValidationMarkerCons
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.contract.long";
+        return "org.kireibpm.studio.validation.constraints.contract.long";
     }
 
 }

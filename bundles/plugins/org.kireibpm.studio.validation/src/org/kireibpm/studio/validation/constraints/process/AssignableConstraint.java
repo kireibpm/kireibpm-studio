@@ -35,7 +35,7 @@ import org.eclipse.gmf.runtime.notation.NotationPackage;
  */
 public class AssignableConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.assignable";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.assignable";
 
     @Override
     protected IStatus performLiveValidation(IValidationContext ctx) {

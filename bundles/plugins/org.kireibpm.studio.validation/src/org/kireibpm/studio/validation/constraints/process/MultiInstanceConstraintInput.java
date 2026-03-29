@@ -54,7 +54,7 @@ public class MultiInstanceConstraintInput extends AbstractLiveValidationMarkerCo
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.multiInstanceInput";
+        return "org.kireibpm.studio.validation.multiInstanceInput";
     }
 
 }

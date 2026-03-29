@@ -27,7 +27,7 @@ public class LoopConditionConstraint extends AbstractLiveValidationMarkerConstra
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.nonemptyloopcondition";
+        return "org.kireibpm.studio.validation.constraints.nonemptyloopcondition";
     }
 
     @Override

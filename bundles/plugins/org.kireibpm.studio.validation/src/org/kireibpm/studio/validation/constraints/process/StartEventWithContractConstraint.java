@@ -73,7 +73,7 @@ public class StartEventWithContractConstraint extends AbstractLiveValidationMark
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.startEventAndContract";
+        return "org.kireibpm.studio.validation.constraints.startEventAndContract";
     }
 
 }

@@ -71,7 +71,7 @@ public class NoIncomingLinkWarningConstraint extends
      */
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.noincomingwarning";
+        return "org.kireibpm.studio.validation.constraints.noincomingwarning";
     }
 
 }

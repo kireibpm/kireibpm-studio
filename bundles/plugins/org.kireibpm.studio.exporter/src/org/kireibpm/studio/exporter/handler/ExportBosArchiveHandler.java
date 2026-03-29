@@ -62,7 +62,7 @@ import org.eclipse.ui.PlatformUI;
  */
 public class ExportBosArchiveHandler {
 
-    private static final String BOS_ARCHIVE_PROVIDERS_EXTENSION_POINT = "org.bonitasoft.studio.bosArchiveProvider";
+    private static final String BOS_ARCHIVE_PROVIDERS_EXTENSION_POINT = "org.kireibpm.studio.bosArchiveProvider";
     private static ArrayList<IBOSArchiveFileStoreProvider> providers;
 
     @Execute

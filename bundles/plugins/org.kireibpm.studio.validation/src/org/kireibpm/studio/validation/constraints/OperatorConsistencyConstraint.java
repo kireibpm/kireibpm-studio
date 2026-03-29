@@ -50,7 +50,7 @@ public class OperatorConsistencyConstraint extends AbstractLiveValidationMarkerC
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.operatorconsistency";
+        return "org.kireibpm.studio.validation.operatorconsistency";
     }
 
 }

@@ -61,7 +61,7 @@ public class SubprocessEventConstraint extends AbstractLiveValidationMarkerConst
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraint.subProcessEvent";
+        return "org.kireibpm.studio.validation.constraint.subProcessEvent";
     }
 
 }

@@ -17,7 +17,7 @@ import org.eclipse.emf.validation.IValidationContext;
 
 public class CMISConnectorDefinitionConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.cmisConnectorConfigurationConstraint";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.cmisConnectorConfigurationConstraint";
     private static final String ATOM_PUB = "atompub";
     private static final String WEB_SERVICES = "webservices";
     private static Set<String> CMIS_DEF_IDS;

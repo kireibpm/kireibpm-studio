@@ -23,7 +23,7 @@ import org.eclipse.emf.validation.IValidationContext;
 
 public class CloudWarningConnectors extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.cloudWarningConnectors";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.cloudWarningConnectors";
 
     @Override
     protected IStatus performLiveValidation(IValidationContext context) {

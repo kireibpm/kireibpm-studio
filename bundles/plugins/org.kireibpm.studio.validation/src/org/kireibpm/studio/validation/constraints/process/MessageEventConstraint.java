@@ -62,7 +62,7 @@ public class MessageEventConstraint extends AbstractLiveValidationMarkerConstrai
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.messageEventConstraint";
+        return "org.kireibpm.studio.validation.messageEventConstraint";
     }
 
     @Override

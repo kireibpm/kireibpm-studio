@@ -28,7 +28,7 @@ import org.eclipse.emf.validation.IValidationContext;
 
 public class ProvidedScriptsDeprecationConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    private static final String CONSTRAINT_ID = "org.bonitasoft.studio.validation.constraint.providedScriptDeprecationConstraint";
+    private static final String CONSTRAINT_ID = "org.kireibpm.studio.validation.constraint.providedScriptDeprecationConstraint";
     private static final String GROOVY_DEF_ID = "scripting-groovy";
     private static final Object SCRIPT_PARAMETER = "script";
 

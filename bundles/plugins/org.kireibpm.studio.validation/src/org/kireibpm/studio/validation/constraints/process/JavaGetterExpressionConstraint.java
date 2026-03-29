@@ -42,7 +42,7 @@ import com.google.common.base.Predicate;
 
 public class JavaGetterExpressionConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.javaGetterExpression";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.javaGetterExpression";
 
     @Override
     protected String getConstraintId() {

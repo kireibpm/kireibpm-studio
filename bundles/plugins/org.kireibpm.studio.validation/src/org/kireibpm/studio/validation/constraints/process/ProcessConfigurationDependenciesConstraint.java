@@ -31,7 +31,7 @@ public class ProcessConfigurationDependenciesConstraint extends AbstractProcessC
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.process.configuration.dependencies";
+        return "org.kireibpm.studio.validation.constraints.process.configuration.dependencies";
     }
 
 }

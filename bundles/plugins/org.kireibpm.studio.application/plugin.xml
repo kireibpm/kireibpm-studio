@@ -687,7 +687,7 @@
       </command>
       <command
             defaultHandler="org.kireibpm.studio.application.handler.ImportArtifactsFromZipHandler"
-            id="org.bonitasoft.studio.repository.importArtifacts"
+            id="org.kireibpm.studio.repository.importArtifacts"
             name="import artifacts">
       </command>
       <command

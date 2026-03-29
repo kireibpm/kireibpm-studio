@@ -141,7 +141,7 @@ public class NameUnicityInProcessScopeValidator extends AbstractLiveValidationMa
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraint.unicityNameInProcess";
+        return "org.kireibpm.studio.validation.constraint.unicityNameInProcess";
     }
 
 }

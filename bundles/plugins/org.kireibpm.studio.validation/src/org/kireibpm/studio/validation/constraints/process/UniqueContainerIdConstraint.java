@@ -71,7 +71,7 @@ public class UniqueContainerIdConstraint extends AbstractLiveValidationMarkerCon
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.uniquecontainerid";
+        return "org.kireibpm.studio.validation.constraints.uniquecontainerid";
     }
 
 }

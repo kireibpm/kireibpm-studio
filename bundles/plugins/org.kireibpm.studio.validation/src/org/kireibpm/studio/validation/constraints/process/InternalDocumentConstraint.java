@@ -33,7 +33,7 @@ public class InternalDocumentConstraint extends AbstractLiveValidationMarkerCons
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.document";
+        return "org.kireibpm.studio.validation.constraints.document";
     }
 
     @Override

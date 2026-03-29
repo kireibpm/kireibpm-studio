@@ -44,7 +44,7 @@ public class EndErrorEventConstraint extends AbstractLiveValidationMarkerConstra
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.EndErrorEvent";
+        return "org.kireibpm.studio.validation.constraints.EndErrorEvent";
     }
 
 }

@@ -33,7 +33,7 @@ public class OperationLeftOperandConsistencyConstraint extends
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.operationleftoperandconsistency";
+        return "org.kireibpm.studio.validation.constraints.operationleftoperandconsistency";
     }
 
     @Override

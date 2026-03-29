@@ -64,7 +64,7 @@ public class ThrowLinkEventConstraint extends AbstractLiveValidationMarkerConstr
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.throwlinkevent";
+        return "org.kireibpm.studio.validation.constraints.throwlinkevent";
     }
 
 }

@@ -239,7 +239,7 @@
                visible="true">
          </separator>
          <command
-               commandId="org.bonitasoft.studio.validation.command.validateDiagram"
+               commandId="org.kireibpm.studio.validation.command.validateDiagram"
                style="push">
          </command>
          <command
@@ -943,7 +943,7 @@
       </fieldEditor>
    </extension>
    <extension
-         point="org.bonitasoft.studio.repositoryStore">
+         point="org.kireibpm.studio.repositoryStore">
       <repositoryStore
             class="org.kireibpm.studio.diagram.custom.repository.DiagramRepositoryStore">
       </repositoryStore>
@@ -952,7 +952,7 @@
       </repositoryStore>
    </extension>
    <extension
-         point="org.bonitasoft.studio.bosArchiveProvider">
+         point="org.kireibpm.studio.bosArchiveProvider">
       <bosArchiveProvider
             providerClass="org.kireibpm.studio.diagram.custom.repository.DiagramFileStoreBOSArchiveProvider">
       </bosArchiveProvider>

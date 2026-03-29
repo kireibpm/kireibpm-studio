@@ -33,7 +33,7 @@
       </scriptLanguage>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.synchronizer">
+         point="org.kireibpm.studio.configuration.synchronizer">
       <synchronier
             class="org.kireibpm.studio.groovy.ui.providers.ProcessGroovyScriptConfigurationSynchronizer">
       </synchronier>
@@ -42,7 +42,7 @@
       </synchronier>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.exportConfigurationAction">
+         point="org.kireibpm.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
             class="org.kireibpm.studio.groovy.ui.providers.ExportGroovyScriptAction">
       </exportConfigurationAction>

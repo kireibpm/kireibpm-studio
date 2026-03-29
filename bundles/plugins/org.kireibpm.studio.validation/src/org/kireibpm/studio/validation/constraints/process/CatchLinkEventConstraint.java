@@ -63,7 +63,7 @@ public class CatchLinkEventConstraint extends AbstractLiveValidationMarkerConstr
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.catchlinkevent";
+        return "org.kireibpm.studio.validation.constraints.catchlinkevent";
     }
 
 }

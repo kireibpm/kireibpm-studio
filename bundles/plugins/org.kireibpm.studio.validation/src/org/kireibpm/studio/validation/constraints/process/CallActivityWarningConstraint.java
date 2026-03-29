@@ -65,7 +65,7 @@ public class CallActivityWarningConstraint extends AbstractLiveValidationMarkerC
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.SubProcessWarning";
+        return "org.kireibpm.studio.validation.constraints.SubProcessWarning";
     }
 
 }

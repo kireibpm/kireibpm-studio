@@ -124,7 +124,7 @@ public abstract class AbstractRepositoryStore<T extends IRepositoryFileStore<?>>
     protected void processDefaultContribution() {
         final IConfigurationElement[] elements = BonitaStudioExtensionRegistryManager.getInstance()
                 .getConfigurationElements(
-                        "org.bonitasoft.studio.repository.fileContribution");
+                        "org.kireibpm.studio.repository.fileContribution");
         for (final IConfigurationElement element : elements) {
             IFileStoreContribution contribution;
             try {

@@ -26,7 +26,7 @@ import org.eclipse.osgi.util.NLS;
 public class ConnectorDefinitionAndConfigurationInputConsistencyConstraint
         extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.constraints.connectorDefAndConfigInputConsistency";
+    public static final String ID = "org.kireibpm.studio.validation.constraints.connectorDefAndConfigInputConsistency";
 
     @Override
     protected IStatus performLiveValidation(IValidationContext context) {

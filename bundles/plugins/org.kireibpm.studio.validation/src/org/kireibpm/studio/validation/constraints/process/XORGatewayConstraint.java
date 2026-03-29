@@ -31,7 +31,7 @@ import org.eclipse.gmf.runtime.notation.NotationPackage;
  */
 public class XORGatewayConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    public static final String ID = "org.bonitasoft.studio.validation.xorGateway";
+    public static final String ID = "org.kireibpm.studio.validation.xorGateway";
 
     @Override
     protected IStatus performLiveValidation(final IValidationContext ctx) {

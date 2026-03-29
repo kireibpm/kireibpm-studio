@@ -105,7 +105,7 @@
       </propertySections>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.wizardPage">
+         point="org.kireibpm.studio.configuration.wizardPage">
       <configurationWizardPage
             priority="0"
             class="org.kireibpm.studio.identity.actors.configuration.ActorMappingConfigurationWizardPage">
@@ -116,13 +116,13 @@
       </configurationWizardPage>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.importConfigurationAction">
+         point="org.kireibpm.studio.configuration.importConfigurationAction">
       <importConfigurationAction
             class="org.kireibpm.studio.identity.actors.action.ImportActorMappingAction">
       </importConfigurationAction>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.exportConfigurationAction">
+         point="org.kireibpm.studio.configuration.exportConfigurationAction">
       <exportConfigurationAction
             class="org.kireibpm.studio.identity.actors.action.ExportActorMappingAction">
       </exportConfigurationAction>
@@ -131,7 +131,7 @@
       </exportConfigurationAction>
    </extension>
    <extension
-         point="org.bonitasoft.studio.repositoryStore">
+         point="org.kireibpm.studio.repositoryStore">
       <repositoryStore
             class="org.kireibpm.studio.identity.organization.repository.OrganizationRepositoryStore">
       </repositoryStore>
@@ -146,13 +146,13 @@
       </repositoryStore>
    </extension>
    <extension
-         point="org.bonitasoft.studio.repository.fileContribution">
+         point="org.kireibpm.studio.repository.fileContribution">
       <fileContribution
             class="org.kireibpm.studio.identity.organization.repository.DefaultOrganizationContribution">
       </fileContribution>
    </extension>
    <extension
-         point="org.bonitasoft.studio.configuration.synchronizer">
+         point="org.kireibpm.studio.configuration.synchronizer">
       <synchronier
             class="org.kireibpm.studio.identity.actors.configuration.ActorFiltersConfigurationSynchronizer">
       </synchronier>
@@ -161,7 +161,7 @@
       </synchronier>
    </extension>
    <extension
-         point="org.bonitasoft.studio.bosArchiveProvider">
+         point="org.kireibpm.studio.bosArchiveProvider">
       <bosArchiveProvider
             providerClass="org.kireibpm.studio.identity.actors.repository.ActorFilterResourceProvider">
       </bosArchiveProvider>

@@ -29,7 +29,7 @@ import org.eclipse.ui.handlers.IHandlerService;
 
 public class ProcessValidationOperation {
 
-    private static final String PROCESS_VALIDATION_CMD = "org.bonitasoft.studio.validation.batchValidation";
+    private static final String PROCESS_VALIDATION_CMD = "org.kireibpm.studio.validation.batchValidation";
     public IStatus status = ValidationStatus.ok();
     private Set<AbstractProcess> processes;
 

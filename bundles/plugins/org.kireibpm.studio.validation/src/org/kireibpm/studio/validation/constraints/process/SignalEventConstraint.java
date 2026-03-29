@@ -54,7 +54,7 @@ public class SignalEventConstraint extends AbstractLiveValidationMarkerConstrain
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.SignalEvent";
+        return "org.kireibpm.studio.validation.constraints.SignalEvent";
     }
 
     @Override

@@ -96,7 +96,7 @@ public class BusinessObjectDefinitionValidationConstraintTest {
     public void shouldPerformBatchValidation_ReturnFailureStatus() throws Exception {
         doReturn(Optional.empty()).when(store).getChildByQualifiedName("org.bonitasoft.hr.LeaveRequest");
 
-        final IStatus failure = new Status(IStatus.ERROR, "org.bonitasoft.studio.validation.ex", "");
+        final IStatus failure = new Status(IStatus.ERROR, "org.kireibpm.studio.validation.ex", "");
         when(context.createFailureStatus(any())).thenReturn(failure);
         assertThat(constraintUnderTest.performBatchValidation(context)).isEqualTo(failure);
     }

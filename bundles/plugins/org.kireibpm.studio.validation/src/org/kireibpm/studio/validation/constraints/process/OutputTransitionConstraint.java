@@ -62,7 +62,7 @@ public class OutputTransitionConstraint extends AbstractLiveValidationMarkerCons
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.outputTransitions";
+        return "org.kireibpm.studio.validation.outputTransitions";
     }
 
     protected boolean existDecisionTable(final SequenceFlow sequenceFlow) {

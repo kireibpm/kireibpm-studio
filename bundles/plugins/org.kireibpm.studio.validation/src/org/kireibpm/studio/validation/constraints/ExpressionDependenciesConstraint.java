@@ -29,7 +29,7 @@ import org.eclipse.osgi.util.NLS;
 
 public class ExpressionDependenciesConstraint extends AbstractLiveValidationMarkerConstraint {
 
-    private static final String CONSTRAINT_ID = "org.bonitasoft.studio.validation.constraint.expressionDependencies";
+    private static final String CONSTRAINT_ID = "org.kireibpm.studio.validation.constraint.expressionDependencies";
 
     private final ExpressionTypeLabelProvider expressionTypeLabelProvider;
 

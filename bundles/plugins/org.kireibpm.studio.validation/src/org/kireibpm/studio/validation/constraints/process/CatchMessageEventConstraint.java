@@ -59,7 +59,7 @@ public class CatchMessageEventConstraint extends AbstractLiveValidationMarkerCon
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraints.nocatchevent";
+        return "org.kireibpm.studio.validation.constraints.nocatchevent";
     }
 
     @Override

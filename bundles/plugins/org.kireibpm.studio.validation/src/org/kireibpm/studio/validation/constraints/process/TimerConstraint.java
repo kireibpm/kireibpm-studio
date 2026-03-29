@@ -90,7 +90,7 @@ public class TimerConstraint extends AbstractLiveValidationMarkerConstraint {
 
     @Override
     protected String getConstraintId() {
-        return "org.bonitasoft.studio.validation.constraint.Timer";
+        return "org.kireibpm.studio.validation.constraint.Timer";
     }
 
 }
