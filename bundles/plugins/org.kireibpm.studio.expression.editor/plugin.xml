@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?eclipse version="3.4"?>
 <plugin>
-   <extension-point id="org.kireibpm.studio.expression.expressionProvider" name="org.kireibpm.studio.expression.expressionProvider" schema="schema/org.bonitasoft.studio.expression.expressionProvider.exsd"/>
-   <extension-point id="org.kireibpm.studio.expression.expressionFilter" name="org.kireibpm.studio.expression.expressionFilter" schema="schema/org.bonitasoft.studio.expression.expressionFilter.exsd"/>
-   <extension-point id="org.kireibpm.studio.expression.operatorEditor" name="org.kireibpm.studio.expression.operatorEditor" schema="schema/org.bonitasoft.studio.expression.operatorEditor.exsd"/>
-   <extension-point id="org.kireibpm.studio.expression.editor.expressionViewerToolbar" name="org.kireibpm.studio.expression.editor.expressionViewerToolbar" schema="schema/org.bonitasoft.studio.expression.editor.expressionViewerToolbar.exsd"/>
-   <extension-point id="org.kireibpm.studio.expression.editor.caretDestroyer" name="org.kireibpm.studio.expression.editor.caretDestroyer" schema="schema/org.bonitasoft.studio.expression.editor.caretDestroyer.exsd"/>
-   <extension-point id="org.kireibpm.studio.expression.proposalListener" name="org.kireibpm.studio.expression.proposalListener" schema="schema/org.bonitasoft.studio.expression.proposalListener.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.expressionProvider" name="org.kireibpm.studio.expression.expressionProvider" schema="schema/org.kireibpm.studio.expression.expressionProvider.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.expressionFilter" name="org.kireibpm.studio.expression.expressionFilter" schema="schema/org.kireibpm.studio.expression.expressionFilter.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.operatorEditor" name="org.kireibpm.studio.expression.operatorEditor" schema="schema/org.kireibpm.studio.expression.operatorEditor.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.editor.expressionViewerToolbar" name="org.kireibpm.studio.expression.editor.expressionViewerToolbar" schema="schema/org.kireibpm.studio.expression.editor.expressionViewerToolbar.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.editor.caretDestroyer" name="org.kireibpm.studio.expression.editor.caretDestroyer" schema="schema/org.kireibpm.studio.expression.editor.caretDestroyer.exsd"/>
+   <extension-point id="org.kireibpm.studio.expression.proposalListener" name="org.kireibpm.studio.expression.proposalListener" schema="schema/org.kireibpm.studio.expression.proposalListener.exsd"/>
    <extension
          point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider

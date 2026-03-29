@@ -1420,7 +1420,7 @@
          </commonSorter>
          <actionProvider
                class="org.eclipse.jdt.internal.ui.navigator.JavaNavigatorRefactorActionProvider"
-               id="org.bonitasoft.studio.navigator.actions.RefactorActions"
+               id="org.kireibpm.studio.navigator.actions.RefactorActions"
                overrides="org.eclipse.ui.navigator.resources.actions.RefactorActions">
             <enablement>
              <and>

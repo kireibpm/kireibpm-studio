@@ -3,7 +3,7 @@
 <schema targetNamespace="org.kireibpm.studio.common.repository" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.kireibpm.studio.common.repository" id="org.bonitasoft.studio.projectListenerProvider" name="org.bonitasoft.studio.projectListenerProvider"/>
+         <meta.schema plugin="org.kireibpm.studio.common.repository" id="org.kireibpm.studio.projectListenerProvider" name="org.kireibpm.studio.projectListenerProvider"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]

@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?eclipse version="3.4"?>
 <plugin>
-      <extension-point id="org.kireibpm.studio.engine.kpityperesolver" name="org.kireibpm.studio.engine.kpityperesolver" schema="schema/org.bonitasoft.studio.engine.kpityperesolver.exsd"/>
+      <extension-point id="org.kireibpm.studio.engine.kpityperesolver" name="org.kireibpm.studio.engine.kpityperesolver" schema="schema/org.kireibpm.studio.engine.kpityperesolver.exsd"/>
    <extension-point id="preEngineAction" name="preEngineAction" schema="schema/preEngineAction.exsd"/>
    <extension-point id="postEngineAction" name="preEngineAction" schema="schema/postEngineAction.exsd"/>
    <extension-point id="bonitaWebServerManager" name="bonitaWebServerManager" schema="schema/bonitaWebServerManager.exsd"/>
-      <extension-point id="org.kireibpm.studio.engine.processDefinitionExporter" name="org.kireibpm.studio.engine.processDefinitionExporter" schema="schema/org.bonitasoft.studio.engine.processDefinitionExporter.exsd"/>
+      <extension-point id="org.kireibpm.studio.engine.processDefinitionExporter" name="org.kireibpm.studio.engine.processDefinitionExporter" schema="schema/org.kireibpm.studio.engine.processDefinitionExporter.exsd"/>
    <extension-point id="bonitaEngineManager" name="bonitaEngineManager" schema="schema/bonitaEngineManager.exsd"/>
       <extension-point id="org.kireibpm.studio.engine.definition.builder" name="org.kireibpm.studio.engine.definition.builder" schema="schema/DefinitionBuilder.exsd"/>
   <extension
@@ -29,7 +29,7 @@
             name="%buildBarLabel">
       </command>
        <commandParameterType
-             id="org.bonitasoft.studio.commandParameterType.abstractProcess"
+             id="org.kireibpm.studio.commandParameterType.abstractProcess"
              type="org.bonitasoft.bpm.model.process.AbstractProcess">
        </commandParameterType>
   </extension>
