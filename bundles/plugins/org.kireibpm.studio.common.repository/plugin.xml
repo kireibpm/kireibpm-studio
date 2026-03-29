@@ -20,9 +20,9 @@
      <extension
        point="org.eclipse.ui.menus">
        <menuContribution
-          locationURI="menu:org.bonitasoft.studio.menu.extensions">
+          locationURI="menu:org.kireibpm.studio.menu.extensions">
        <separator
-             name="org.bonitasoft.studio.repository.separator1"
+             name="org.kireibpm.studio.repository.separator1"
              visible="true">
        </separator>
        <command

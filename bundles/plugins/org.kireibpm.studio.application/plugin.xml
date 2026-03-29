@@ -162,6 +162,28 @@
                </reference>
             </visibleWhen>
          </menu>
+
+               <menu
+                     id="org.kireibpm.studio.menu.run"
+                     label="%Execution">
+                  <visibleWhen
+                        checkEnabled="true">
+                     <reference
+                           definitionId="isBonitaPerspectiveActive">
+                     </reference>
+                  </visibleWhen>
+               </menu>
+
+               <menu
+                     id="org.kireibpm.studio.menu.extensions"
+                     label="%extensionsMenu_label">
+                  <visibleWhen
+                        checkEnabled="true">
+                     <reference
+                           definitionId="isBonitaPerspectiveActive">
+                     </reference>
+                  </visibleWhen>
+               </menu>
         
          <!--menu
                label="%selectProfile">

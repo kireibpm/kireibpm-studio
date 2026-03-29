@@ -42,8 +42,8 @@
    <extension
          point="org.eclipse.ui.menus">
       <menuContribution
-            allPopups="false"
-            locationURI="menu:org.bonitasoft.studio.menu.run?before=org.kireibpm.studio.engine.runCommand">
+                  allPopups="false"
+                  locationURI="menu:org.kireibpm.studio.menu.run?before=org.kireibpm.studio.engine.runCommand">
          <command
                commandId="org.kireibpm.studio.configuration.configure"
                icon="icons/configure.png"
@@ -69,7 +69,7 @@
          point="org.eclipse.ui.menus">
       <menuContribution
             allPopups="false"
-            locationURI="menu:org.bonitasoft.studio.menu.run?after=org.kireibpm.studio.application.openConsole">
+            locationURI="menu:org.kireibpm.studio.menu.run?after=org.kireibpm.studio.application.openConsole">
          <separator
                name="org.kireibpm.studio.configuration.separator"
                visible="true">

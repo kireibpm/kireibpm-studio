@@ -15,7 +15,7 @@
             locationURI="popup:org.kireibpm.studio.application.project.explorer.new?after=org.kireibpm.studio.application.placeholder.organization">
          <dynamic
                class="org.kireibpm.studio.identity.organization.menu.NewOrganizationContributionItem"
-               id="org.bonitasoft.studio.identity.popup.menu.organization.new">
+               id="org.kireibpm.studio.identity.popup.menu.organization.new">
             <visibleWhen
                   checkEnabled="false">
                <with
