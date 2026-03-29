@@ -3,7 +3,7 @@
 <plugin>
    <extension-point id="org.kireibpm.studio.scripting.scriptLanguageProvider" name="org.kireibpm.studio.scripting.scriptLanguageProvider" schema="schema/org.kireibpm.studio.scripting.scriptLanguageProvider.exsd"/>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.scripting.provider.ScriptExpressionProvider">
       </expressionProvider>

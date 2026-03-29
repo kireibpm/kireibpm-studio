@@ -51,7 +51,7 @@
       </javaCompletionProposalComputer>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.contract.core.expression.ContractInputExpressionProvider">
       </expressionProvider>

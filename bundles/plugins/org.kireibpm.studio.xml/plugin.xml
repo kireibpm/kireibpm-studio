@@ -8,7 +8,7 @@
       </repositoryStore>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.operatorEditor">
+         point="org.kireibpm.studio.expression.operatorEditor">
       <operatorEditor
             class="org.kireibpm.studio.xml.ui.XPathOperatorEditor">
       </operatorEditor>
@@ -20,7 +20,7 @@
       </bosArchiveProvider>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.xml.ui.XPathExpressionProvider"></expressionProvider>
    </extension>

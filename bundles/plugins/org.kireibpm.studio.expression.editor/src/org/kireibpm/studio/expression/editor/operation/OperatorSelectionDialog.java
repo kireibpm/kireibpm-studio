@@ -55,7 +55,7 @@ import org.eclipse.ui.forms.widgets.Section;
  */
 public class OperatorSelectionDialog extends Dialog implements ISelectionChangedListener {
 
-    private static final String OPERATOR_EDITOR_CONTRIBUTION_ID = "org.bonitasoft.studio.expression.operatorEditor";
+    private static final String OPERATOR_EDITOR_CONTRIBUTION_ID = "org.kireibpm.studio.expression.operatorEditor";
 
     private final Operation operation;
 

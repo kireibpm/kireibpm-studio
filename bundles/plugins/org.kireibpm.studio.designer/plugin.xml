@@ -175,7 +175,7 @@
    </excludeSources>
 </extension>
 <extension
-      point="org.bonitasoft.studio.expression.proposalListener">
+      point="org.kireibpm.studio.expression.proposalListener">
    <proposalListner
          name="%createNewFormLabel"
          providerClass="org.kireibpm.studio.designer.core.expression.CreateNewFormProposalListener"
@@ -183,7 +183,7 @@
    </proposalListner>
 </extension>
 <extension
-      point="org.bonitasoft.studio.expression.expressionProvider">
+      point="org.kireibpm.studio.expression.expressionProvider">
    <expressionProvider
          providerClass="org.kireibpm.studio.designer.core.expression.FormReferenceExpressionProvider">
    </expressionProvider>

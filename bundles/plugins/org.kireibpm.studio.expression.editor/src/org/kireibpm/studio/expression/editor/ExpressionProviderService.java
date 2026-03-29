@@ -45,8 +45,8 @@ import org.eclipse.jface.viewers.ViewerFilter;
 public class ExpressionProviderService {
 
     private static final String PROVIDER_CLASS_ATTRIBUTE = "providerClass";
-    private static final String EXPRESSION_PROVIDER_ID = "org.bonitasoft.studio.expression.expressionProvider";
-    private static final String EXPRESSION_FILTER_ID = "org.bonitasoft.studio.expression.expressionFilter";
+    private static final String EXPRESSION_PROVIDER_ID = "org.kireibpm.studio.expression.expressionProvider";
+    private static final String EXPRESSION_FILTER_ID = "org.kireibpm.studio.expression.expressionFilter";
     private static final String EXPRESSION_FILTER_CLASS_ATTRIBUTE = "viewerFilterClass";
     private static final String EXPRESSION_FILTER_PRIORITY_ATTRIBUTE = "priority";
     private static final String EXPRESSION_FILTER_ID_ATTRIBUTE = "id";

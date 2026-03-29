@@ -28,7 +28,7 @@
       </propertySections>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.parameters.expression.ParameterExpressionProvider">
       </expressionProvider>
@@ -59,7 +59,7 @@
       </synchronier>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.proposalListener">
+         point="org.kireibpm.studio.expression.proposalListener">
       <proposalListner
             name="%createDataLabel"
             providerClass="org.kireibpm.studio.parameters.wizard.page.CreateParameterProposalListener"

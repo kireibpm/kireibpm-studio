@@ -2,7 +2,7 @@
 <?eclipse version="3.4"?>
 <plugin>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.data.provider.DataExpressionProvider">
       </expressionProvider>
@@ -25,13 +25,13 @@
       </propertyTabs>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.operatorEditor">
+         point="org.kireibpm.studio.expression.operatorEditor">
       <operatorEditor
             class="org.kireibpm.studio.data.provider.JavaSetterOperatorEditor">
       </operatorEditor>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.proposalListener">
+         point="org.kireibpm.studio.expression.proposalListener">
       <proposalListner
             name="%createDataLabel"
             providerClass="org.kireibpm.studio.data.ui.wizard.CreateVariableProposalListener"

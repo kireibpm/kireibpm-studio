@@ -32,7 +32,7 @@ import org.eclipse.jface.databinding.viewers.ObservableListContentProvider;
  */
 public abstract class ObservableListContentProviderWithProposalListeners extends ObservableListContentProvider {
 
-    private static final String PROPOSAL_LISTENER_EXTENSION_ID = "org.bonitasoft.studio.expression.proposalListener";
+    private static final String PROPOSAL_LISTENER_EXTENSION_ID = "org.kireibpm.studio.expression.proposalListener";
     private final List<IProposalListener> proposalListeners = new ArrayList<>();
 
     public ObservableListContentProviderWithProposalListeners(final EObject context) {

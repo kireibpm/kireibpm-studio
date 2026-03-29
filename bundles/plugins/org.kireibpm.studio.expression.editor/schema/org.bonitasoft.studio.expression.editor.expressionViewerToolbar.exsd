@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!-- Schema file written by PDE -->
-<schema targetNamespace="org.bonitasoft.studio.expression.editor" xmlns="http://www.w3.org/2001/XMLSchema">
+<schema targetNamespace="org.kireibpm.studio.expression.editor" xmlns="http://www.w3.org/2001/XMLSchema">
 <annotation>
       <appinfo>
-         <meta.schema plugin="org.kireibpm.studio.expression.editor" id="org.bonitasoft.studio.expression.editor.expressionViewerToolbar" name="org.bonitasoft.studio.expression.editor.expressionViewerToolbar"/>
+         <meta.schema plugin="org.kireibpm.studio.expression.editor" id="org.kireibpm.studio.expression.editor.expressionViewerToolbar" name="org.kireibpm.studio.expression.editor.expressionViewerToolbar"/>
       </appinfo>
       <documentation>
          [Enter description of this extension point.]

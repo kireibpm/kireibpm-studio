@@ -2,7 +2,7 @@
 <plugin>
 
    <extension
-         point="org.bonitasoft.studio.expression.proposalListener">
+         point="org.kireibpm.studio.expression.proposalListener">
       <proposalListner
             name="%createDocumentLabel"
             providerClass="org.kireibpm.studio.document.ui.DocumentProposalListener"
@@ -28,7 +28,7 @@
       </propertySections>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.document.core.expression.DocumentObjectExpressionProvider">
       </expressionProvider>

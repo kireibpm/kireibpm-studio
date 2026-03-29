@@ -767,7 +767,7 @@ public class BonitaContentProposalAdapter implements SWTBotConstants {
 
         private IConfigurationElement[] getProposalListeners() {
             final IConfigurationElement[] configurationElements = BonitaStudioExtensionRegistryManager.getInstance()
-                    .getConfigurationElements("org.bonitasoft.studio.expression.proposalListener");
+                    .getConfigurationElements("org.kireibpm.studio.expression.proposalListener");
             final List<IConfigurationElement> elements = new ArrayList<>();
             // Filters duplicates
             final Set<String> expressionTypes = new HashSet<>();

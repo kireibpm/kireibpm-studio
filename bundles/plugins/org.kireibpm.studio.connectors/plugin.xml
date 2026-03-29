@@ -73,7 +73,7 @@
       </repositoryStore>
    </extension>
    <extension
-         point="org.bonitasoft.studio.expression.expressionProvider">
+         point="org.kireibpm.studio.expression.expressionProvider">
       <expressionProvider
             providerClass="org.kireibpm.studio.connectors.expression.ConnectorOutputExpressionProvider">
       </expressionProvider>
