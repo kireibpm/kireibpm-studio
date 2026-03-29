@@ -200,7 +200,7 @@ public class RunCoolbarItem extends ContributionItem implements IBonitaContribut
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.run";
+        return "org.kireibpm.studio.coolbar.run";
     }
 
     @Override

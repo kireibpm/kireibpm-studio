@@ -69,7 +69,7 @@ public class GitCoolbarItem extends ContributionItem implements IBonitaContribut
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.git";
+        return "org.kireibpm.studio.coolbar.git";
     }
 
     @Override

@@ -112,7 +112,7 @@ public class OpenUIDesignerCoolBarItem extends ContributionItem implements IBoni
      */
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.uiDesigner";
+        return "org.kireibpm.studio.coolbar.uiDesigner";
     }
 
     @Override

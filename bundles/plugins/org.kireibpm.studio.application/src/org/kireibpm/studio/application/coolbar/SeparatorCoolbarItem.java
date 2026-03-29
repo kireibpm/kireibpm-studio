@@ -25,7 +25,7 @@ public class SeparatorCoolbarItem extends ContributionItem implements IBonitaCon
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.separator";
+        return "org.kireibpm.studio.coolbar.separator";
     }
 
     @Override

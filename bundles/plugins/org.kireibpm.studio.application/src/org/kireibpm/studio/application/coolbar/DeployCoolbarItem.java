@@ -48,7 +48,7 @@ public class DeployCoolbarItem extends ContributionItem
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.deploy";
+        return "org.kireibpm.studio.coolbar.deploy";
     }
 
     @Override

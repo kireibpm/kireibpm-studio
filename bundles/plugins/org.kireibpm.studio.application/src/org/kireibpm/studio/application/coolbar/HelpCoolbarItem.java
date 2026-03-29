@@ -45,7 +45,7 @@ public class HelpCoolbarItem extends ContributionItem implements IBonitaContribu
      */
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.help";
+        return "org.kireibpm.studio.coolbar.help";
     }
 
     @Override

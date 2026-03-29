@@ -56,7 +56,7 @@ public class NewCoolbarItem extends ContributionItem implements IBonitaContribut
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.new";
+        return "org.kireibpm.studio.coolbar.new";
     }
 
     class DropdownSelectionListener extends SelectionAdapter {

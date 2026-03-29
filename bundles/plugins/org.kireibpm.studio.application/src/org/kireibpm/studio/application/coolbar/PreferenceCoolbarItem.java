@@ -47,7 +47,7 @@ public class PreferenceCoolbarItem extends ContributionItem implements IBonitaCo
      */
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.preference";
+        return "org.kireibpm.studio.coolbar.preference";
     }
 
     @Override

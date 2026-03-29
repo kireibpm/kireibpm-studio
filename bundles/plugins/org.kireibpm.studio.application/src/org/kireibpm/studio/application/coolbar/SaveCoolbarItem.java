@@ -58,7 +58,7 @@ public class SaveCoolbarItem extends ContributionItem
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.save";
+        return "org.kireibpm.studio.coolbar.save";
     }
 
     @Override

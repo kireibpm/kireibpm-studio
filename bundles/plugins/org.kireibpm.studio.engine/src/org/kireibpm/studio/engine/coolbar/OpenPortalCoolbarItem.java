@@ -44,7 +44,7 @@ public class OpenPortalCoolbarItem extends ContributionItem implements IBonitaCo
 
     @Override
     public String getId() {
-        return "org.bonitasoft.studio.coolbar.userXp";
+        return "org.kireibpm.studio.coolbar.userXp";
     }
 
     @Override
