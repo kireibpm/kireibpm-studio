@@ -682,5 +682,5 @@
       </repositoryList>
     </targlet>
   </setupTask>
-  <description>Bonita Studio - Development environment - Common configuration.\r\nReady for Eclipse IDE for RCP and RAP Developers - 2024-03.</description>
+    <description>Kirei Studio - Development environment - Common configuration.\r\nReady for Eclipse IDE for RCP and RAP Developers - 2024-03.</description>
 </setup:CompoundTask>

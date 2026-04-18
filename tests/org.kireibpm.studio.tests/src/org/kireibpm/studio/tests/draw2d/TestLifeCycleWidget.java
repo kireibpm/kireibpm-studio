@@ -168,7 +168,7 @@ public class TestLifeCycleWidget {
             }
         }
 
-        bot.waitUntil(Conditions.shellIsActive("Bonita Studio"));
+        bot.waitUntil(Conditions.shellIsActive("Kirei Studio"));
 
     }
 }

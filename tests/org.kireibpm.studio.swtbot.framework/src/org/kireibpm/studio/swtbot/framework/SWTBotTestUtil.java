@@ -238,8 +238,8 @@ public class SWTBotTestUtil implements SWTBotConstants {
     }
 
     public static void waitUntilRootShellIsActive(SWTBot bot) {
-        bot.waitUntil(new ShellIsActiveWithThreadSTacksOnFailure("Bonita Studio"), 40000);
-        bot.shell("Bonita Studio").setFocus();
+        bot.waitUntil(new ShellIsActiveWithThreadSTacksOnFailure("Kirei Studio"), 40000);
+        bot.shell("Kirei Studio").setFocus();
     }
 
     /**

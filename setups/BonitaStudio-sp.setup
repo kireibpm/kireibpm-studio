@@ -366,8 +366,8 @@
   <logicalProjectContainer
       xsi:type="setup:ProjectCatalog"
       href="index:/org.eclipse.setup#//@projectCatalogs[name='com.github']"/>
-  <description>
-    Bonita Studio - Development environment.
-    Ready for Eclipse IDE for RCP and RAP Developers - 2024-03.
-  </description>
+    <description>
+        Kirei Studio - Development environment.
+        Ready for Eclipse IDE for RCP and RAP Developers - 2024-03.
+    </description>
 </setup:Project>

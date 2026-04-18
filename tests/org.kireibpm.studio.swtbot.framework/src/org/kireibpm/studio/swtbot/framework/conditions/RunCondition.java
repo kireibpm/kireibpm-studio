@@ -48,7 +48,7 @@ public class RunCondition implements ICondition {
         }
         final boolean finished = shellTitle != null && !shellTitle.equals("Progress Information");
         if (finished) {
-            if (shellTitle.startsWith("Bonita Studio")) {
+            if (shellTitle.startsWith("Kirei Studio")) {
                 status = Status.OK_STATUS;
             } else {
                 status = new Status(IStatus.ERROR, "", "Shell displayed after run : " + shellTitle);

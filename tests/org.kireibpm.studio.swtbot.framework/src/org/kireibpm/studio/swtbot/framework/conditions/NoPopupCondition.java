@@ -14,7 +14,7 @@ public class NoPopupCondition extends DefaultCondition {
     public boolean test() throws Exception {
         try {
             final SWTBotShell shell = Stream.of(bot.shells())
-                    .filter(s -> s.getText() != null && s.getText().startsWith("Bonita Studio") && s.isActive())
+                    .filter(s -> s.getText() != null && s.getText().startsWith("Kirei Studio") && s.isActive())
                     .findFirst().orElse(null);
             if (shell != null) {
                 return UIThreadRunnable.syncExec(new BoolResult() {
@@ -37,14 +37,14 @@ public class NoPopupCondition extends DefaultCondition {
             activeShell = bot.activeShell();
         } catch (WidgetNotFoundException e) {
             activeShell = Stream.of(bot.shells())
-                    .filter(s -> s.getText() != null && s.getText().startsWith("Bonita Studio") && s.isActive())
+                    .filter(s -> s.getText() != null && s.getText().startsWith("Kirei Studio") && s.isActive())
                     .findFirst().orElse(null);
         }
         if (activeShell == null) {
-            return "Shell (now closed) still had focus. Was waiting for main shell 'Bonita Studio' to be active.";
+            return "Shell (now closed) still had focus. Was waiting for main shell 'Kirei Studio' to be active.";
         } else {
             return String.format(
-                    "Shell with text '%s' has still focus. Was waiting for main shell 'Bonita Studio' to be active.",
+                    "Shell with text '%s' has still focus. Was waiting for main shell 'Kirei Studio' to be active.",
                     activeShell.getText());
         }
     }

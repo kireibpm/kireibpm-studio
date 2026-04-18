@@ -36,7 +36,7 @@ You may use it to define your target platform constraints and use the contextual
 * `remote_platform.target` file contains the actual resolved versions and is pointing to the actual p2 update sites. +
 You will be using it typically during development phases.
 * `platform.target` file is used by the Tycho build. +
-In order to ensure reliability of our builds, we mirror the required content of update sites and publish it to `https://update-site.bonitasoft.com/p2/<eclipse_version>/`.
+In order to ensure reliability of our builds, we mirror the required content of update sites and publish it to `https://p2.kireibpm.org/bonita/<eclipse_version>/`.
 This file points to the mirror which must be built and published before the RC version.
 
 In the `remote_platform.tpd` file, do not explicitly set the plugins/features version unless there is a strict compatiblity requirement. It eases the update process. Often eclipse update sites are already versioned (eg: __https://download.eclipse.org/releases/2022-06__, __https://download.eclipse.org/technology/swtbot/releases/4.0.0/__...).
@@ -74,7 +74,7 @@ This command updates the `platform.target` to point to the mirror location.
 
 [source, shell]
 ----
-./mvnw -f platform/pom.xml groovy:execute@generate-mirror-tp -Dmirror.target.filename=platform.target -Dmirror.location=https://update-site.bonitasoft.com/p2/<eclipse_version>/
+./mvnw -f platform/pom.xml groovy:execute@generate-mirror-tp -Dmirror.target.filename=platform.target -Dmirror.location=https://p2.kireibpm.org/bonita/<eclipse_version>/
 ----
 
 NOTE: Do not set `-Dmirror.location` to use the locally generated mirror (in `platform/target/repository`)
