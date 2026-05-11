@@ -1,6 +1,6 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
-Bundle-Name: Bonita Studio models
+Bundle-Name: Kirei Studio models
 Bundle-SymbolicName: org.kireibpm.studio-models;singleton:=true
 Bundle-Version: 10.1.0
 Bundle-Vendor: BonitaSoft S.A.

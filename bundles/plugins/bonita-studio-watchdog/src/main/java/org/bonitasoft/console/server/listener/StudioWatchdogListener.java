@@ -76,7 +76,7 @@ public class StudioWatchdogListener implements ServletContextListener {
                 while (isHealthy(client, request, interval)) {
                 }
             } catch (final IOException | InterruptedException e) {
-                LOGGER.warn("Bonita Studio process has been killed, terminating tomcat process properly");
+                LOGGER.warn("Kirei Studio process has been killed, terminating tomcat process properly");
                 LOGGER.debug("Studio is considered killed due to:", e);
                 shutdownTomcat();
             }

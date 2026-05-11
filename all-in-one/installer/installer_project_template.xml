@@ -310,7 +310,7 @@
             </desktopShortcutList>
             <folderList>
                 <folder>
-                    <description>Bonita Studio Distribution files</description>
+                    <description>Kirei Studio Distribution files</description>
                     <destination>${installdir}</destination>
                     <name>distribution_files</name>
                     <distributionFileList>

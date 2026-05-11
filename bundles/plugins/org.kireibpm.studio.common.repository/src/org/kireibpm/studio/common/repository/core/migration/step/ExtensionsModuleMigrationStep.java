@@ -47,7 +47,7 @@ public class ExtensionsModuleMigrationStep implements MigrationStep {
         var report = MigrationReport.emptyReport();
         report.updated(
                 "Rest API Extensions and Themes projects have been moved in the project layout to benefit from the Maven multi module approach. It means that files location inside the project have changed.  "
-                        + "It is a technical change and will not impact the design usage in Bonita Studio."
+                        + "It is a technical change and will not impact the design usage in Kirei Studio."
                         + "New maven modules and their respective `pom.xml` files are *reserved for internal Studio use*.");
         var extensions = project.resolve(BonitaProject.EXTENSIONS_MODULE);
         try {

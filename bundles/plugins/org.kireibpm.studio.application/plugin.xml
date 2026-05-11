@@ -1120,7 +1120,7 @@
          point="org.eclipse.equinox.security.secureStorage">
       <provider
             class="org.kireibpm.studio.application.security.BonitaStudioPasswordProvider"
-            description="Bonita Studio default password provider"
+            description="Kirei Studio default password provider"
             priority="10">
       </provider>
    </extension>

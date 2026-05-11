@@ -56,7 +56,7 @@ public class MultiModuleMigrationStep implements MigrationStep {
     public MigrationReport run(Path project, IProgressMonitor monitor) throws CoreException {
         var report = MigrationReport.emptyReport();
         report.updated("The project layout has been changed in favor of a multi modules maven project. It means that files location inside the project have changed.  " 
-                       + "It is a technical change and will not impact the design usage in Bonita Studio."
+                       + "It is a technical change and will not impact the design usage in Kirei Studio."
                        + "New maven modules and their respective `pom.xml` files are *reserved for internal Studio use*.");
         var app = project.resolve(BonitaProject.APP_MODULE);
         try {
