@@ -23,8 +23,9 @@ import static org.mockito.Mockito.when;
 import java.io.InputStream;
 import java.util.Optional;
 
-import org.kireibpm.engine.bdm.model.BusinessObject;
+import org.eclipse.core.runtime.Platform;
 import org.eclipse.core.runtime.Status;
+import org.kireibpm.engine.bdm.model.BusinessObject;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -74,6 +75,17 @@ public class BusinessObjectModelRepositoryStoreTest {
     @Test
     public void shouldInstantiateConverterWhenCreatingRepositoryStore() {
         assertThat(new BusinessObjectModelRepositoryStore<>().getConverter()).isNotNull();
+    }
+
+    @Test
+    public void shouldPackageRequiredHK2ImportAndBusinessObjectExports() {
+        var bundle = Platform.getBundle("org.kireibpm.engine.bonita-business-object-model");
+
+        assertThat(bundle).isNotNull();
+        assertThat(bundle.getHeaders().get("Import-Package").toString())
+                .contains("org.glassfish.hk2.osgiresourcelocator;version=\"[2.4,3)\"");
+        assertThat(bundle.getHeaders().get("Export-Package").toString())
+                .contains("org.kireibpm.engine.bdm");
     }
 
     @Test
