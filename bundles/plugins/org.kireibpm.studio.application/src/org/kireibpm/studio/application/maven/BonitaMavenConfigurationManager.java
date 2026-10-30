@@ -48,6 +48,10 @@ import org.eclipse.ui.PlatformUI;
 
 public class BonitaMavenConfigurationManager {
 
+    // Public artifact on Maven Central used only as a connectivity probe; org.kireibpm.engine is not published there.
+    static final GAV MAVEN_CENTRAL_TEST_GAV =
+            new GAV("org.bonitasoft.engine", "bonita-engine", "7.12.1", null, "pom", null);
+
     public static final String BONITA_PROFILE_ID = "Bonita";
     public static final String MAVEN_ID_BAR_SERVER = "bonitasoft-releases";
     public static final String MAVEN_BAR_REPO_NAME = "Bonitasoft Releases";
@@ -168,8 +172,7 @@ public class BonitaMavenConfigurationManager {
     private static boolean isMavenCentralAccessAvailable(IProgressMonitor monitor)
             throws InvocationTargetException, InterruptedException {
         // Use an arbitrary artifact (small) to test maven central access
-        var op = new DependencyGetOperation(
-                new GAV("org.kireibpm.engine", "bonita-engine", "7.12.1", null, "pom", null));
+        var op = new DependencyGetOperation(MAVEN_CENTRAL_TEST_GAV);
         MavenPlugin.getRepositoryRegistry().getRepositories(IRepositoryRegistry.SCOPE_SETTINGS).stream()
                 .map(IRepository::getUrl)
                 .forEach(op::addRemoteRespository);
