@@ -64,6 +64,8 @@ import org.eclipse.ui.intro.config.CustomizableIntroPart;
  */
 public class PlatformUtil {
 
+    public static final String KIREI_COMMUNITY_PRODUCT_ID = "org.kireibpm.studio.product";
+
     private static final String OPEN_DASHBOARD_COMMAND = "org.kireibpm.studio.application.show.overview.command";
     private static final String INTROVIEW_ID = "org.eclipse.ui.internal.introview";
     private static IFileSystem fileSystem; // SINGLETON
@@ -474,17 +476,18 @@ public class PlatformUtil {
 
     public static boolean isABonitaProduct(final String id) {
         if (id != null) {
-            return id.equals("org.kireibpm.studio.product") || id.equals("org.bonitasoft.studioEx.product")
+            return id.equals(KIREI_COMMUNITY_PRODUCT_ID) || id.equals("org.bonitasoft.studioEx.product")
                     || id.equals("org.bonitasoft.talendBPM.product");
         }
         return false;
     }
 
     public static boolean isACommunityBonitaProduct() {
-        if (Platform.getProduct() != null) {
-            return Platform.getProduct().getId().equals("org.kireibpm.studio.product");
-        }
-        return false;
+        return Platform.getProduct() != null && isACommunityBonitaProduct(Platform.getProduct().getId());
+    }
+
+    static boolean isACommunityBonitaProduct(String productId) {
+        return KIREI_COMMUNITY_PRODUCT_ID.equals(productId);
     }
 
     public static boolean isIntroOpen() {

@@ -16,7 +16,7 @@
 
 	<properties>
 		<product.short.name>KireiStudioCommunity</product.short.name>
-		<productId>org.bonitasoft.studio.product</productId>
+		<productId>org.kireibpm.studio.product</productId>
 		<macosx.appName>${product.short.name}-${branding.version}.app</macosx.appName>
         <root.dir>${project.build.directory}/${product.short.name}-${branding.version}</root.dir>
 	</properties>
