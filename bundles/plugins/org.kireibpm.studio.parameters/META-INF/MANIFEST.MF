@@ -23,6 +23,7 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.jdt.core,
  org.eclipse.core.databinding.property,
  org.eclipse.jface,
+ org.eclipse.swt,
  org.kireibpm.studio.diagram.custom,
  org.kireibpm.studio.groovy.ui,
  org.kireibpm.studio.refactoring,
@@ -31,5 +32,6 @@ Require-Bundle: org.eclipse.ui,
  org.kireibpm.studio.preferences
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.kireibpm.studio.parameters.action,org.bonitasoft
- .studio.parameters.i18n,org.kireibpm.studio.parameters.wizard.page
+Export-Package: org.kireibpm.studio.parameters.action,
+ org.kireibpm.studio.parameters.i18n,
+ org.kireibpm.studio.parameters.wizard.page
