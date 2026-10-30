@@ -22,6 +22,7 @@ import java.nio.file.StandardCopyOption;
 import java.util.Optional;
 
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
+import org.kireibpm.studio.common.repository.model.RepositoryFileStoreHelper;
 import org.kireibpm.studio.common.ui.jface.FileActionDialog;
 import org.kireibpm.studio.ui.dialog.ExceptionDialogHandler;
 import org.kireibpm.studio.ui.i18n.Messages;
@@ -42,7 +43,7 @@ public abstract class AbstractExportAction {
             }
             openExportMessageDialog(shell);
             try {
-                Files.copy(fileStore.getResource().getLocation().toFile().toPath(), targetFile.toPath(),
+                Files.copy(RepositoryFileStoreHelper.getResourcePath(fileStore), targetFile.toPath(),
                         StandardCopyOption.REPLACE_EXISTING);
             } catch (final IOException e) {
                 new ExceptionDialogHandler().openErrorDialog(Display.getCurrent().getActiveShell(),

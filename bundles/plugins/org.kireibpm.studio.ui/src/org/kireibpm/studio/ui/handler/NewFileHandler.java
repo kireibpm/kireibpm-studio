@@ -21,6 +21,7 @@ import org.kireibpm.studio.common.repository.RepositoryAccessor;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.model.IRepositoryFileStore;
 import org.kireibpm.studio.common.repository.model.IRepositoryStore;
+import org.kireibpm.studio.common.repository.model.RepositoryFileStoreHelper;
 import org.kireibpm.studio.common.ui.IDisplayable;
 import org.kireibpm.studio.ui.util.StringIncrementer;
 import org.eclipse.core.commands.AbstractHandler;
@@ -43,8 +44,8 @@ public abstract class NewFileHandler extends AbstractHandler {
         List<String> existingFileNameList = getRepositoryStore(repositoryAccessor).getChildren().stream()
                 .map(IDisplayable::toDisplayName).filter(Optional::isPresent).map(Optional::get)
                 .toList();
-        createFileStore(repositoryAccessor,
-                StringIncrementer.getNextIncrement(getDefaultFileName(), existingFileNameList)).open();
+        RepositoryFileStoreHelper.open(createFileStore(repositoryAccessor,
+            StringIncrementer.getNextIncrement(getDefaultFileName(), existingFileNameList)));
     }
 
     protected abstract void openHelpDialog(Shell activeShell);
