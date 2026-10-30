@@ -23,6 +23,7 @@ import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.Page;
 import org.bonitasoft.bpm.connector.model.definition.Widget;
 import org.bonitasoft.bpm.model.process.Connector;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitchBuilder;
 import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
@@ -56,7 +57,7 @@ public abstract class AbstractOfficeConnectorOutputWizardPage extends ConnectorO
         outputFileNameComposite.setLayout(GridLayoutFactory.fillDefaults().numColumns(2).margins(0, 0).create());
         outputFileNameComposite.setLayoutData(GridDataFactory.fillDefaults().grab(false, true).create());
 
-        final ConnectorDefinition connectorDefinition = getDefinition();
+        final ExtendedConnectorDefinition connectorDefinition = getDefinition();
         final Connector connector = getConnector();
 
         final PageComponentSwitch componentSwitch = getPageComponenetSwitch(context, outputFileNameComposite, connector);
@@ -75,7 +76,7 @@ public abstract class AbstractOfficeConnectorOutputWizardPage extends ConnectorO
         return mainComposite;
     }
 
-    protected abstract void doSwitch(final ConnectorDefinition connectorDefinition, final PageComponentSwitch componentSwitch);
+    protected abstract void doSwitch(final ExtendedConnectorDefinition connectorDefinition, final PageComponentSwitch componentSwitch);
 
     protected abstract String getExampleOutputFilenameText();
 

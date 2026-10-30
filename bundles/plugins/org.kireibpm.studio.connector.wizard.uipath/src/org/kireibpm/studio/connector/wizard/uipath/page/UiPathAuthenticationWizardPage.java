@@ -17,6 +17,7 @@ package org.kireibpm.studio.connector.wizard.uipath.page;
 import java.util.Objects;
 
 import org.bonitasoft.bpm.connector.model.definition.Checkbox;
+import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
 import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinitionFactory;
 import org.bonitasoft.bpm.connector.model.definition.Input;
 import org.bonitasoft.bpm.connector.model.definition.Text;
@@ -184,7 +185,8 @@ public class UiPathAuthenticationWizardPage extends GeneratedConnectorWizardPage
         cloudCheckbox.setInputName(CLOUD_INPUT);
         cloudCheckbox.setId(CLOUD_ID);
 
-        Input cloudInput = getDefinition().getInput().stream()
+        ConnectorDefinition definition = getDefinition();
+        Input cloudInput = definition.getInput().stream()
                 .filter(input -> Objects.equals(input.getName(), CLOUD_INPUT))
                 .findFirst().orElseThrow(() -> new RuntimeException("Cloud input not found"));
 

@@ -16,7 +16,7 @@
  */
 package org.kireibpm.studio.connector.wizard.office.templating;
 
-import org.bonitasoft.bpm.connector.model.definition.ConnectorDefinition;
+import org.kireibpm.studio.common.repository.provider.ExtendedConnectorDefinition;
 import org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch;
 import org.kireibpm.studio.connector.wizard.office.AbstractOfficeConnectorOutputWizardPage;
 import org.kireibpm.studio.connector.wizard.office.i18n.Messages;
@@ -36,8 +36,8 @@ public class DocumentTemplatingConnectorOutputWizardPage extends AbstractOfficeC
      * ConnectorDefinition, org.kireibpm.studio.connector.model.definition.wizard.PageComponentSwitch)
      */
     @Override
-    protected void doSwitch(ConnectorDefinition connectorDefinition, PageComponentSwitch componentSwitch) {
-        componentSwitch.doSwitch(findWidgetWithInput(connectorDefinition, OUTPUT_FILE_NAME_INPUT));
+    protected void doSwitch(ExtendedConnectorDefinition connectorDefinition, PageComponentSwitch componentSwitch) {
+        componentSwitch.doSwitch(findWidgetWithInput(connectorDefinition.getConnectorDefinition(), OUTPUT_FILE_NAME_INPUT));
     }
 
     /*
