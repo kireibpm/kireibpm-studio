@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.swtbot.framework.la;
 
-import org.bonitasoft.studio.la.i18n.Messages;
+import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotDialog;
 import org.kireibpm.studio.ui.page.SelectionSinglePage;
 import org.eclipse.jface.dialogs.IDialogConstants;

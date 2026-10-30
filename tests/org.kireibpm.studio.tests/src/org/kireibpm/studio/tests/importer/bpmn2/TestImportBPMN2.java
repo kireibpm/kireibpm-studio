@@ -32,7 +32,7 @@ import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.TextAnnotation;
 import org.kireibpm.studio.common.emf.tools.ModelHelper;
-import org.bonitasoft.studio.importer.bpmn.BPMNToProc;
+import org.kireibpm.studio.importer.bpmn.BPMNToProc;
 import org.kireibpm.studio.tests.util.InitialProjectRule;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.core.runtime.NullProgressMonitor;

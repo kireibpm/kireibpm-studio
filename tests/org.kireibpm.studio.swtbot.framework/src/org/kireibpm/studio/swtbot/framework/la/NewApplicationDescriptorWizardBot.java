@@ -8,7 +8,7 @@
  *******************************************************************************/
 package org.kireibpm.studio.swtbot.framework.la;
 
-import org.bonitasoft.studio.la.i18n.Messages;
+import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotWizardDialog;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;

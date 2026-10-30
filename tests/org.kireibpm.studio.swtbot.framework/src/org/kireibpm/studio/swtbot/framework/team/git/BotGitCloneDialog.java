@@ -9,7 +9,7 @@
 package org.kireibpm.studio.swtbot.framework.team.git;
 
 import org.kireibpm.studio.swtbot.framework.BotWizardDialog;
-import org.bonitasoft.studio.team.git.i18n.Messages;
+import org.kireibpm.studio.team.git.i18n.Messages;
 import org.eclipse.egit.ui.internal.UIText;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;

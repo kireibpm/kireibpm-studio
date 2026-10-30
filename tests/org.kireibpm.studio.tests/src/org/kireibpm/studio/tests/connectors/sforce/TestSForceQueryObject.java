@@ -14,7 +14,7 @@ import static org.junit.Assert.assertTrue;
 
 import java.util.Arrays;
 
-import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sforce.i18n.Messages;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.swt.finder.SWTBot;
 import org.eclipse.swtbot.swt.finder.junit.SWTBotJunit4ClassRunner;

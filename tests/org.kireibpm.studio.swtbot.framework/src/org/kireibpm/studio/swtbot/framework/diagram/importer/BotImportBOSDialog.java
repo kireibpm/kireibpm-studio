@@ -19,7 +19,7 @@ import java.io.IOException;
 import java.net.URL;
 import java.time.Duration;
 
-import org.bonitasoft.studio.importer.bos.i18n.Messages;
+import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotWizardDialog;
 import org.kireibpm.studio.swtbot.framework.application.BotDeployDialog;
 import org.eclipse.core.runtime.FileLocator;
@@ -88,9 +88,9 @@ public class BotImportBOSDialog extends BotWizardDialog {
         // Wait extension resolution
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(Messages.importButtonLabel)), timeout.toMillis());
         bot.button(Messages.importButtonLabel).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.importer.i18n.Messages.importResultTitle),
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.importer.i18n.Messages.importResultTitle),
                 timeout.toMillis());
-        bot.shell(org.bonitasoft.studio.importer.i18n.Messages.importResultTitle).activate();
+        bot.shell(org.kireibpm.studio.importer.i18n.Messages.importResultTitle).activate();
         final SWTBotShell activeShell = bot.activeShell();
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(IDialogConstants.OK_LABEL)));
         bot.button(IDialogConstants.OK_LABEL).click();
@@ -100,11 +100,11 @@ public class BotImportBOSDialog extends BotWizardDialog {
     public BotDeployDialog importAndDeploy() {
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(Messages.importButtonLabel)), 120000);
         bot.button(Messages.importButtonLabel).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.importer.i18n.Messages.importResultTitle), 120000);
-        bot.shell(org.bonitasoft.studio.importer.i18n.Messages.importResultTitle).activate();
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.importer.i18n.Messages.importResultTitle), 120000);
+        bot.shell(org.kireibpm.studio.importer.i18n.Messages.importResultTitle).activate();
         final SWTBotShell activeShell = bot.activeShell();
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(IDialogConstants.OK_LABEL)));
-        bot.button(org.bonitasoft.studio.importer.i18n.Messages.deploy).click();
+        bot.button(org.kireibpm.studio.importer.i18n.Messages.deploy).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));
         return new BotDeployDialog(bot);
     }
@@ -115,8 +115,8 @@ public class BotImportBOSDialog extends BotWizardDialog {
 
     public BotImportBOSDialog newProject(String id, String name) {
         bot.waitUntil(
-                Conditions.widgetIsEnabled(bot.radio(org.bonitasoft.studio.importer.i18n.Messages.aNewRepository)));
-        bot.radio(org.bonitasoft.studio.importer.i18n.Messages.aNewRepository).click();
+                Conditions.widgetIsEnabled(bot.radio(org.kireibpm.studio.importer.i18n.Messages.aNewRepository)));
+            bot.radio(org.kireibpm.studio.importer.i18n.Messages.aNewRepository).click();
         bot.textWithId(SWTBOT_ID_NEW_PROJECT_NAME_TEXT).setText(name);
         bot.waitUntil(Conditions.widgetIsEnabled(bot.toolbarButtonWithId(SWTBOT_ID_TRANSACTIONAL_TEXT_EDIT_BUTTON)));
         bot.toolbarButtonWithId(SWTBOT_ID_TRANSACTIONAL_TEXT_EDIT_BUTTON).click();
@@ -136,7 +136,7 @@ public class BotImportBOSDialog extends BotWizardDialog {
 
     public BotImportBOSDialog currentRepository() {
         SWTBotShell activeShell = bot.activeShell();
-        bot.radio(org.bonitasoft.studio.importer.i18n.Messages.currentRepository).click();
+        bot.radio(org.kireibpm.studio.importer.i18n.Messages.currentRepository).click();
         activeShell.setFocus();
         bot.shell(Messages.importBosArchiveTitle).activate();
         return this;

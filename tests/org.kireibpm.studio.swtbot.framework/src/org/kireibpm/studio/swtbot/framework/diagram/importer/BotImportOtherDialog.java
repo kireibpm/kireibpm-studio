@@ -18,7 +18,7 @@ import java.io.File;
 import java.io.IOException;
 import java.net.URL;
 
-import org.bonitasoft.studio.importer.i18n.Messages;
+import org.kireibpm.studio.importer.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotWizardDialog;
 import org.eclipse.core.runtime.FileLocator;
 import org.eclipse.jface.dialogs.IDialogConstants;
@@ -57,7 +57,7 @@ public class BotImportOtherDialog extends BotWizardDialog {
     public void finish() {
         bot.waitUntil(Conditions.widgetIsEnabled(bot.button(Messages.importButtonLabel)), 10000);
         bot.button(Messages.importButtonLabel).click();
-        bot.waitUntil(Conditions.shellIsActive(org.bonitasoft.studio.importer.i18n.Messages.importResultTitle), 60000);
+        bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.importer.i18n.Messages.importResultTitle), 60000);
         final SWTBotShell activeShell = bot.activeShell();
         bot.button(IDialogConstants.OK_LABEL).click();
         bot.waitUntil(Conditions.shellCloses(activeShell));

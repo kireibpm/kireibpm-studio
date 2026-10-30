@@ -27,7 +27,7 @@ import org.kireibpm.studio.businessobject.core.repository.BusinessObjectModelRep
 import org.kireibpm.studio.common.ZipUtil;
 import org.kireibpm.studio.common.model.ImportAction;
 import org.kireibpm.studio.common.repository.RepositoryManager;
-import org.bonitasoft.studio.importer.bos.i18n.Messages;
+import org.kireibpm.studio.importer.bos.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.application.BotApplicationWorkbenchWindow;
 import org.kireibpm.studio.swtbot.framework.bdm.ImportBdmWizardBot;
 import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;

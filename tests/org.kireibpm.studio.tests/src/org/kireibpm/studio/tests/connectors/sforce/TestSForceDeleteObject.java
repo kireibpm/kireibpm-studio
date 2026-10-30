@@ -10,7 +10,7 @@ package org.kireibpm.studio.tests.connectors.sforce;
 
 import static org.junit.Assert.assertEquals;
 
-import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sforce.i18n.Messages;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.swt.finder.junit.SWTBotJunit4ClassRunner;
 import org.eclipse.swtbot.swt.finder.widgets.SWTBotCombo;

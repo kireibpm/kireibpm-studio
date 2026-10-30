@@ -11,7 +11,7 @@ package org.kireibpm.studio.swtbot.framework.team.git;
 import java.text.MessageFormat;
 
 import org.kireibpm.studio.swtbot.framework.BotDialog;
-import org.bonitasoft.studio.team.git.i18n.Messages;
+import org.kireibpm.studio.team.git.i18n.Messages;
 import org.eclipse.egit.ui.internal.UIText;
 import org.eclipse.swtbot.eclipse.gef.finder.SWTGefBot;
 import org.eclipse.swtbot.swt.finder.waits.Conditions;

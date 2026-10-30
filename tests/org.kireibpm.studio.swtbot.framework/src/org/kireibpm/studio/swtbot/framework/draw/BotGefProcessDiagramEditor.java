@@ -76,7 +76,7 @@ public class BotGefProcessDiagramEditor extends BotGefBaseEditor {
      * Add an element from the contextual palette of one element.
      *
      * @param pSourceElement
-     * @param pContextualPaletteId (see org.bonitasoft.studio.qa.util.SWTBotConstants.java)
+    * @param pContextualPaletteId (see org.kireibpm.studio.qa.util.SWTBotConstants.java)
      * @param pOrientation (org.eclipse.draw2d.PositionConstants)
      */
     public void addElementAfter(final String pSourceElement, final int pContextualPaletteId, final int pOrientation) {
@@ -303,7 +303,7 @@ public class BotGefProcessDiagramEditor extends BotGefBaseEditor {
      * Click on one of the lane size control (+,-)
      *
      * @param pLane
-     * @param pLaneSizeId (see org.bonitasoft.studio.qa.util.SWTBotConstants.java)
+    * @param pLaneSizeId (see org.kireibpm.studio.qa.util.SWTBotConstants.java)
      */
     public void updateLaneSize(final String pLane, final int pLaneSizeId) {
         SWTBotGefEditPart element;

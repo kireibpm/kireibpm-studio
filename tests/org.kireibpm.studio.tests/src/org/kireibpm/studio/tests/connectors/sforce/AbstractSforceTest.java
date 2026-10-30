@@ -16,7 +16,7 @@ import org.kireibpm.studio.common.CommandExecutor;
 import org.kireibpm.studio.common.repository.AbstractRepository;
 import org.kireibpm.studio.common.repository.core.maven.AddDependencyOperation;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.connector.wizard.sforce.i18n.Messages;
+import org.kireibpm.studio.connector.wizard.sforce.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.SWTBotTestUtil;
 import org.kireibpm.studio.swtbot.framework.rule.SWTGefBotRule;
 import org.eclipse.core.runtime.CoreException;

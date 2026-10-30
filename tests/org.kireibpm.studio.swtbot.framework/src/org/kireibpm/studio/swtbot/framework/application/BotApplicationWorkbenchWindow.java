@@ -23,7 +23,7 @@ import org.kireibpm.studio.common.emf.tools.ModelHelper;
 import org.kireibpm.studio.common.log.BonitaStudioLog;
 import org.kireibpm.studio.common.repository.BuildScheduler;
 import org.kireibpm.studio.common.ui.jface.SWTBotConstants;
-import org.bonitasoft.studio.la.i18n.Messages;
+import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.application.editor.BotProjectOverviewEditor;
 import org.kireibpm.studio.swtbot.framework.application.menu.AbstractBotMenu;
 import org.kireibpm.studio.swtbot.framework.bdm.BotBdmEditor;
@@ -68,9 +68,9 @@ public class BotApplicationWorkbenchWindow extends AbstractBotMenu {
         final int nbEditorsBefore = bot.editors().size();
         bot.waitUntil(Conditions.waitForWidget(WithId.withId(SWTBotConstants.SWTBOT_ID_MAIN_SHELL)), 40000);
         bot.waitUntil(Conditions.shellIsActive(bot.shellWithId(SWTBotConstants.SWTBOT_ID_MAIN_SHELL).getText()), 40000);
-        bot.waitUntil(Conditions.widgetIsEnabled(bot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")),
+        bot.waitUntil(Conditions.widgetIsEnabled(bot.toolbarDropDownButtonWithId("org.kireibpm.studio.coolbar.new")),
                 40000);
-        bot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")
+        bot.toolbarDropDownButtonWithId("org.kireibpm.studio.coolbar.new")
                 .menuItem(org.kireibpm.studio.application.i18n.Messages.processDiagram)
                 .click();
         bot.waitUntil(new ICondition() {
@@ -177,27 +177,27 @@ public class BotApplicationWorkbenchWindow extends AbstractBotMenu {
 
     public OpenApplicationWizardBot openApplication() {
         waitForMainShell(bot);
-        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.la.open.command", null));
+        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.la.open.command", null));
         return new OpenApplicationWizardBot(bot, Messages.openExistingApplication);
     }
 
     public void newApplicationDescriptorFile() {
         waitForMainShell(bot);
-        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.la.new.command", null));
+        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.la.new.command", null));
         bot.waitUntil(Conditions.waitForEditor(IsInstanceOf.instanceOf(IEditorReference.class)));
     }
 
     public SelectApplicationToDeployWizardBot deployApplicationFile() {
         waitForMainShell(bot);
         bot.getDisplay()
-                .asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.la.deploy.command", null));
+                .asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.la.deploy.command", null));
         return new SelectApplicationToDeployWizardBot(bot, Messages.deployExistingApplication);
     }
 
     public DeleteApplicationWizardBot deleteApplicationDescriptor() {
         waitForMainShell(bot);
         bot.getDisplay()
-                .asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.la.delete.command", null));
+                .asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.la.delete.command", null));
         return new DeleteApplicationWizardBot(bot, Messages.deleteExistingApplication);
     }
 
@@ -226,7 +226,7 @@ public class BotApplicationWorkbenchWindow extends AbstractBotMenu {
 
     public BotApplicationEditor newApplicationContainer() {
         waitForMainShell(bot);
-        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.bonitasoft.studio.la.new.command", null));
+        bot.getDisplay().asyncExec(() -> commandExecutor.executeCommand("org.kireibpm.studio.la.new.command", null));
         bot.waitUntil(Conditions.waitForEditor(IsInstanceOf.instanceOf(IEditorReference.class)));
         return new BotApplicationEditor(bot, bot.activeEditor());
     }

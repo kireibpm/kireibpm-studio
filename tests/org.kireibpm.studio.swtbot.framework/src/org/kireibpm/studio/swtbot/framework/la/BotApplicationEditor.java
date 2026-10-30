@@ -18,7 +18,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-import org.bonitasoft.studio.la.i18n.Messages;
+import org.kireibpm.studio.la.i18n.Messages;
 import org.kireibpm.studio.swtbot.framework.BotBase;
 import org.eclipse.jface.dialogs.IDialogConstants;
 import org.eclipse.swtbot.eclipse.finder.widgets.SWTBotEditor;
@@ -79,7 +79,7 @@ public class BotApplicationEditor extends BotBase {
      */
     public BotApplicationEditor deploy() {
         editor.save();
-        bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.deploy").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.la.ui.editor.deploy").click();
         bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.application.i18n.Messages.selectArtifactToDeployTitle));
         SWTBotShell activeShell = bot.activeShell();
         bot.button(org.kireibpm.studio.application.i18n.Messages.deploy).click();
@@ -91,7 +91,7 @@ public class BotApplicationEditor extends BotBase {
     }
 
     public void delete() {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.delete").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.la.ui.editor.delete").click();
         bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.deleteConfirmation));
         bot.button(IDialogConstants.YES_LABEL).click();
         bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.deleteDoneTitle));
@@ -100,12 +100,12 @@ public class BotApplicationEditor extends BotBase {
     }
 
     public NewApplicationDescriptorWizardBot add() {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.addDescriptor").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.la.ui.editor.addDescriptor").click();
         return new NewApplicationDescriptorWizardBot(bot, Messages.addApplicationDescriptorTitle);
     }
 
     public BotApplicationEditor rename(String newName) {
-        bot.toolbarButtonWithId("org.bonitasoft.studio.la.ui.editor.rename").click();
+        bot.toolbarButtonWithId("org.kireibpm.studio.la.ui.editor.rename").click();
         bot.waitUntil(Conditions.shellIsActive(org.kireibpm.studio.ui.i18n.Messages.rename));
         bot.textWithLabel(org.kireibpm.studio.ui.i18n.Messages.renameFile).setText(newName);
         bot.button(IDialogConstants.OK_LABEL).click();
@@ -164,7 +164,7 @@ public class BotApplicationEditor extends BotBase {
     }
 
     public SWTBotTree getNavigationTree() {
-        return bot.treeWithId("org.bonitasoft.studio.la.ex.ui.editor.menuTreeViewer");
+        return bot.treeWithId("org.kireibpm.studio.la.ex.ui.editor.menuTreeViewer");
     }
 
     public BotApplicationEditor addOnePageMenu(String menuName) {
@@ -243,13 +243,13 @@ public class BotApplicationEditor extends BotBase {
 
     public BotApplicationEditor removeMenu(String menu) {
         getNavigationTree().select(menu);
-        bot.buttonWithId("org.bonitasoft.studio.la.ex.ui.editor.menuRemove").click();
+        bot.buttonWithId("org.kireibpm.studio.la.ex.ui.editor.menuRemove").click();
         return this;
     }
 
     public BotApplicationEditor removeSubMenu(String parentName, String subMenu) {
         getNavigationTree().getTreeItem(parentName).select(subMenu);
-        bot.buttonWithId("org.bonitasoft.studio.la.ex.ui.editor.menuRemove").click();
+        bot.buttonWithId("org.kireibpm.studio.la.ex.ui.editor.menuRemove").click();
         return this;
     }
 
@@ -278,7 +278,7 @@ public class BotApplicationEditor extends BotBase {
     }
 
     public SWTBotTree getOrphanTree() {
-        return bot.treeWithId("org.bonitasoft.studio.la.ex.ui.editor.orphanPagesTreeViewer");
+        return bot.treeWithId("org.kireibpm.studio.la.ex.ui.editor.orphanPagesTreeViewer");
     }
 
     public BotApplicationEditor addOrphanPage(String pageName) {
@@ -301,7 +301,7 @@ public class BotApplicationEditor extends BotBase {
 
     public BotApplicationEditor removeOrphanPage(String pageName) {
         getOrphanTree().select(pageName);
-        bot.buttonWithId("org.bonitasoft.studio.la.ex.ui.editor.orphanRemove").click();
+        bot.buttonWithId("org.kireibpm.studio.la.ex.ui.editor.orphanRemove").click();
         return this;
     }
 }

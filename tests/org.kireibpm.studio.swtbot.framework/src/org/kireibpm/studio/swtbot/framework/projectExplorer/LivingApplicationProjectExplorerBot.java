@@ -48,7 +48,7 @@ public class LivingApplicationProjectExplorerBot extends ProjectExplorerBot {
 
     public BotDialog exportApplication() {
         clickOnContextualMenu(getApplicationFolderTreeItem(), "Export...");
-        return new BotDialog(bot, org.bonitasoft.studio.la.i18n.Messages.exportApplicationDescriptor);
+        return new BotDialog(bot, org.kireibpm.studio.la.i18n.Messages.exportApplicationDescriptor);
     }
 
     public void openApplication(String application) {

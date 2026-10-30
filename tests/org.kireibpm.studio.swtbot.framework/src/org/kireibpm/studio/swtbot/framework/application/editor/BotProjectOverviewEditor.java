@@ -157,14 +157,14 @@ public class BotProjectOverviewEditor {
     public BotApplicationEditor createApplicationFile() {
         int nbEditorBefore = bot.editors().size();
         bot.toolbarButtonWithId(SWTBotConstants
-                .createArtifactButtonId(org.bonitasoft.studio.la.i18n.Messages.application)).click();
+                .createArtifactButtonId(org.kireibpm.studio.la.i18n.Messages.application)).click();
         waitForEditor(nbEditorBefore, 10000, 100);
         return new BotApplicationEditor(bot, bot.activeEditor());
     }
 
     public BotApplicationEditor openApplicationFile(String applicationFileName) {
         bot.toolbarButtonWithId(
-                SWTBotConstants.extensionCardId(org.bonitasoft.studio.la.i18n.Messages.applicationDescriptorCardTitle))
+                SWTBotConstants.extensionCardId(org.kireibpm.studio.la.i18n.Messages.applicationDescriptorCardTitle))
                 .click();
         waitForToolbarButton(SWTBotConstants.openArtifactButtonId(applicationFileName));
         int nbEditorBefore = bot.editors().size();

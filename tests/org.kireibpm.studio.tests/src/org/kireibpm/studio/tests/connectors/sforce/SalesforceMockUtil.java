@@ -22,7 +22,7 @@ import java.lang.reflect.Field;
 import java.util.Arrays;
 import java.util.List;
 
-import org.bonitasoft.studio.connector.wizard.sforce.tooling.SalesforceTool;
+import org.kireibpm.studio.connector.wizard.sforce.tooling.SalesforceTool;
 import org.mockito.Mockito;
 
 

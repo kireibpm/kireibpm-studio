@@ -103,9 +103,9 @@ public class SWTBotTestUtil implements SWTBotConstants {
         wBot.waitUntil(Conditions.waitForWidget(WithId.withId(SWTBOT_ID_MAIN_SHELL)), 40000);
         wBot.waitUntil(Conditions.shellIsActive(wBot.shellWithId(SWTBOT_ID_MAIN_SHELL).getText()), 40000);
         wBot.waitUntil(
-                Conditions.widgetIsEnabled(wBot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")),
+                Conditions.widgetIsEnabled(wBot.toolbarDropDownButtonWithId("org.kireibpm.studio.coolbar.new")),
                 40000);
-        wBot.toolbarDropDownButtonWithId("org.bonitasoft.studio.coolbar.new")
+        wBot.toolbarDropDownButtonWithId("org.kireibpm.studio.coolbar.new")
                 .menuItem(Messages.processDiagram)
                 .click();
         wBot.waitUntil(new DefaultCondition() {
