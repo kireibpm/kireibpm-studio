@@ -72,6 +72,11 @@ public class BusinessObjectModelRepositoryStoreTest {
     }
 
     @Test
+    public void shouldInstantiateConverterWhenCreatingRepositoryStore() {
+        assertThat(new BusinessObjectModelRepositoryStore<>().getConverter()).isNotNull();
+    }
+
+    @Test
     public void import_should_generate_jar() {
         doReturn(businessObjectFileStore).when(storeUnderTest).superDoImportInputStream("bom.xml", inputStream);
         when(businessObjectFileStore.getName()).thenReturn("bom.xml");
