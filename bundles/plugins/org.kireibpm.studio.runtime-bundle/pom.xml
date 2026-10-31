@@ -57,7 +57,7 @@
 						<configuration>
 							<artifactItems>
 								<artifactItem>
-									<groupId>org.bonitasoft.distrib</groupId>
+									<groupId>org.kireibpm.distrib</groupId>
 									<artifactId>bundle-tomcat</artifactId>
 									<version>${bonita-runtime.version}</version>
 									<type>zip</type>
@@ -113,7 +113,7 @@
 								<!-- Configure tomcat bundle resource -->
 								<move todir="${tomcat.bundle.dir}">
 									<fileset
-										dir="${tomcat.bundle.dir}/BonitaCommunity-${branding.version}/" />
+											dir="${tomcat.bundle.dir}/KireiBPMCommunity-${branding.version}/" />
 								</move>
 								<concat append="true"
 									destfile="${tomcat.bundle.dir}/server/conf/catalina.properties">java.awt.headless=true</concat>
