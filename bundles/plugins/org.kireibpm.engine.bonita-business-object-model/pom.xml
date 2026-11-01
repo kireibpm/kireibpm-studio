@@ -62,7 +62,7 @@
 				<configuration>
 					<archive>
 						<manifestEntries>
-							<Import-Package>org.glassfish.hk2.osgiresourcelocator;version="[2.4,3)"</Import-Package>
+							<Import-Package>javax.xml.bind;version="[2.3,3)",javax.xml.bind.annotation;version="[2.3,3)",org.glassfish.hk2.osgiresourcelocator;version="[2.4,3)"</Import-Package>
 						</manifestEntries>
 					</archive>
 				</configuration>
