@@ -24,6 +24,6 @@ Require-Bundle: org.eclipse.ui,
  org.eclipse.core.databinding.property
 Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
-Export-Package: org.kireibpm.studio.scripting,org.bonitasoft.studio.
+Export-Package: org.kireibpm.studio.scripting,org.kireibpm.studio.
  scripting.extensions,org.kireibpm.studio.scripting.i18n,org.kireibpm.studio.scripting.prov
  ider
