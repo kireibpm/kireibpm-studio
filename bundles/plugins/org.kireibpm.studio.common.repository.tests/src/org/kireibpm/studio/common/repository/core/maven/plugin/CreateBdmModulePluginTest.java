@@ -20,6 +20,8 @@ import static org.kireibpm.studio.assertions.StatusAssert.assertThat;
 import org.kireibpm.studio.common.ProductVersion;
 import org.kireibpm.studio.common.repository.RepositoryManager;
 import org.kireibpm.studio.common.repository.core.BonitaProject;
+import org.kireibpm.studio.common.repository.core.MavenAppModuleModelBuilder;
+import org.kireibpm.studio.common.repository.core.MavenProjectModelBuilder;
 import org.kireibpm.studio.common.repository.core.maven.model.ProjectMetadata;
 import org.eclipse.core.runtime.CoreException;
 import org.eclipse.core.runtime.NullProgressMonitor;
@@ -61,6 +63,37 @@ class CreateBdmModulePluginTest {
         assertThat(projectPath.resolve("bdm").resolve("bom.xml")).exists();
         assertThat(projectPath.resolve("bdm").resolve("model").resolve("pom.xml")).exists();
         assertThat(projectPath.resolve("bdm").resolve("dao-client").resolve("pom.xml")).exists();
+    }
+
+    @Test
+    void appPomUsesBonitaCommonManagedByRuntimeBom() {
+        var parentBuilder = new MavenProjectModelBuilder();
+        parentBuilder.setArtifactId("test-project");
+        parentBuilder.setGroupId("org.bonita.test");
+        parentBuilder.setVersion("1.0.0-SNAPSHOT");
+        parentBuilder.setBonitaVersion(ProductVersion.BONITA_RUNTIME_VERSION);
+        var parentModel = parentBuilder.toMavenModel();
+
+        var appBuilder = new MavenAppModuleModelBuilder();
+        appBuilder.setArtifactId("test-project");
+        appBuilder.setGroupId("org.bonita.test");
+        appBuilder.setVersion("1.0.0-SNAPSHOT");
+        var appModel = appBuilder.toMavenModel();
+        var bonitaCommon = appModel.getDependencies().stream()
+                .filter(dependency -> "bonita-common".equals(dependency.getArtifactId()))
+                .findFirst()
+                .orElseThrow();
+        var runtimeBom = parentModel.getDependencyManagement().getDependencies().stream()
+                .filter(dependency -> "bonita-runtime-bom".equals(dependency.getArtifactId()))
+                .findFirst()
+                .orElseThrow();
+
+        assertThat(bonitaCommon.getGroupId()).isEqualTo("org.bonitasoft.engine");
+        assertThat(bonitaCommon.getVersion()).isNull();
+        assertThat(appModel.getParent().getArtifactId()).isEqualTo(parentModel.getArtifactId());
+        assertThat(runtimeBom.getGroupId()).isEqualTo("org.bonitasoft.runtime");
+        assertThat(runtimeBom.getType()).isEqualTo("pom");
+        assertThat(runtimeBom.getScope()).isEqualTo("import");
     }
 
 }
