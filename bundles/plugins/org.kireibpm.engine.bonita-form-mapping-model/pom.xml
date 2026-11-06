@@ -62,7 +62,7 @@
 				<configuration>
 					<archive>
 						<manifestEntries>
-							<Require-Bundle>jakarta.xml.bind-api</Require-Bundle>
+							<Require-Bundle>jakarta.xml.bind-api,org.glassfish.hk2.osgi-resource-locator</Require-Bundle>
 						</manifestEntries>
 					</archive>
 				</configuration>
