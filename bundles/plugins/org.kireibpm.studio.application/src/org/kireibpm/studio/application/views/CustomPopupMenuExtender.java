@@ -449,7 +449,7 @@ public class CustomPopupMenuExtender implements IMenuListener2,
             for (MMenuElement e : menuModel.getChildren()) {
                 if (!(e instanceof MMenuSeparator || INCLUDES.contains(e.getElementId())
                         || e.getElementId() == null)) {
-                    if (e.getElementId() != null && !e.getElementId().startsWith("org.bonitasoft.studio.")) {
+                    if (e.getElementId() != null && !isStudioContributionId(e.getElementId())) {
                         toRemove.add(e);
                         e.setVisible(false);
                     }
@@ -458,6 +458,11 @@ public class CustomPopupMenuExtender implements IMenuListener2,
             menuModel.getChildren().removeAll(toRemove);
         }
 
+    }
+
+    static boolean isStudioContributionId(String elementId) {
+        return elementId.startsWith("org.bonitasoft.studio.")
+                || elementId.startsWith("org.kireibpm.studio.");
     }
 
     private MPopupMenu menuModel;
