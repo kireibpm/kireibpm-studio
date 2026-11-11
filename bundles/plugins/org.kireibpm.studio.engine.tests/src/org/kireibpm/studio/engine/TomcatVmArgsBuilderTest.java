@@ -69,6 +69,13 @@ public class TomcatVmArgsBuilderTest {
     }
 
     @Test
+    public void testGetVMArgsEnablesKireiWebGetLogin() throws Exception {
+        assertThat(tomcatVmArgsBuilder.getVMArgs(""))
+                .contains("-Dorg.kireibpm.web.login.get.enabled=true")
+                .doesNotContain("org.bonitasoft.web.login.get.enabled");
+    }
+
+    @Test
     public void testLoggingPropertyCanBeOverriden() throws Exception {
         final String overridenValue = "-Dlog4j.configurationFile=test";
         when(preferenceStore.getString(EnginePreferenceConstants.TOMCAT_EXTRA_PARAMS)).thenReturn(overridenValue);
