@@ -13,6 +13,24 @@ In order to build this repository it is required to build its dependencies. To h
 ./mvnw package -DskipTests
 ```
 
+To avoid IDE output interfering with a build, use a separate worktree outside
+any IDE workspace.
+The IDE and Tycho can both write to `target/classes`; concurrent or stale IDE
+output can cause invalid bundles even when Maven uses Java 17.
+
+```shell
+# Run from this repository, with JAVA_HOME set to a JDK 17 installation.
+git worktree add --detach ~/kirei-studio-build HEAD
+cd ~/kirei-studio-build
+"$JAVA_HOME/bin/java" -version
+./mvnw -P 'default,it,!all-in-one' -DskipTests package
+```
+
+This builds the committed `HEAD` only, not uncommitted changes. Do not open the
+build worktree in the IDE. `-DskipTests` compiles but does not run the tests.
+When finished, remove the worktree using `git worktree remove` from the original
+repository, after checking that it contains no changes you need to keep.
+
 ### Build profiles
 
 * _default_
