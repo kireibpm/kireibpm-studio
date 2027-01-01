@@ -21,7 +21,10 @@ import static org.mockito.Mockito.spy;
 
 import java.util.Arrays;
 
+import org.bonitasoft.bpm.model.expression.Expression;
+import org.bonitasoft.bpm.model.expression.ExpressionFactory;
 import org.bonitasoft.bpm.model.process.AbstractProcess;
+import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.junit.Before;
 import org.junit.Test;
 
@@ -59,6 +62,34 @@ public class DiagramRepositoryStoreTest {
                 .isNotNull()
                 .hasFieldOrPropertyWithValue("name", "A")
                 .hasFieldOrPropertyWithValue("version","1.1");
+    }
+
+    @Test
+    public void should_migrate_legacy_api_accessor_reference_without_changing_other_expressions() {
+        Expression script = ExpressionFactory.eINSTANCE.createExpression();
+        script.setContent("apiAccessor.getIdentityAPI()");
+        Expression legacy = engineConstant("apiAccessor", "org.bonitasoft.engine.api.APIAccessor");
+        Expression alreadyMigrated = engineConstant("apiAccessor", "org.kireibpm.engine.api.APIAccessor");
+        Expression otherConstant = engineConstant("other", "org.bonitasoft.engine.api.APIAccessor");
+        Expression userExpression = engineConstant("apiAccessor", "org.bonitasoft.engine.api.APIAccessor");
+        userExpression.setType("TYPE_READ_ONLY_SCRIPT");
+        script.getReferencedElements().addAll(Arrays.asList(legacy, alreadyMigrated, otherConstant, userExpression));
+
+        DiagramRepositoryStore.migrateLegacyApiAccessor(script);
+
+        assertThat(legacy.getReturnType()).isEqualTo("org.kireibpm.engine.api.APIAccessor");
+        assertThat(alreadyMigrated.getReturnType()).isEqualTo("org.kireibpm.engine.api.APIAccessor");
+        assertThat(otherConstant.getReturnType()).isEqualTo("org.bonitasoft.engine.api.APIAccessor");
+        assertThat(userExpression.getReturnType()).isEqualTo("org.bonitasoft.engine.api.APIAccessor");
+        assertThat(script.getContent()).isEqualTo("apiAccessor.getIdentityAPI()");
+    }
+
+    private Expression engineConstant(String name, String returnType) {
+        Expression expression = ExpressionFactory.eINSTANCE.createExpression();
+        expression.setName(name);
+        expression.setType(ExpressionConstants.ENGINE_CONSTANT_TYPE);
+        expression.setReturnType(returnType);
+        return expression;
     }
 
     private AbstractProcess process(String name, String version) {

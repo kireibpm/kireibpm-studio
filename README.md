@@ -43,6 +43,13 @@ By default active profiles are: _default_ and _all-in-one_
 
 * Products archive are located here `all-in-one/target/products`
 
+## Importing legacy processes
+
+When importing a process diagram, Studio migrates the `apiAccessor` engine
+constant's return type from `org.bonitasoft.engine.api.APIAccessor` to
+`org.kireibpm.engine.api.APIAccessor`. This does not migrate other legacy
+references, script contents, or processes already deployed to a runtime.
+
 ## :earth_africa: Include additional localization 
 
 It is possible to include additional localizations but it requires a rebuild of the Studio for now. Above are the instructions to update the source code to include a new localization. Additional languages will be automaticaly detected at runtime.

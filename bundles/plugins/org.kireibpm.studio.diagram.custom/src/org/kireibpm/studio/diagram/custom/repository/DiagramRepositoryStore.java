@@ -32,6 +32,7 @@ import java.util.Set;
 import java.util.stream.Collectors;
 
 import org.bonitasoft.bonita2bar.ProcessRegistry;
+import org.bonitasoft.bpm.model.expression.Expression;
 import org.bonitasoft.bpm.model.process.MainProcess;
 import org.bonitasoft.bpm.model.process.Pool;
 import org.bonitasoft.bpm.model.process.ProcessPackage;
@@ -39,6 +40,7 @@ import org.bonitasoft.bpm.model.process.provider.ProcessItemProviderAdapterFacto
 import org.bonitasoft.bpm.model.process.util.ProcessResourceImpl;
 import org.bonitasoft.bpm.model.process.util.migration.MigrationPolicy;
 import org.bonitasoft.bpm.model.util.ModelLoader;
+import org.bonitasoft.bpm.model.util.ExpressionConstants;
 import org.kireibpm.studio.common.NamingUtils;
 import org.kireibpm.studio.common.editingdomain.BonitaEditingDomainUtil;
 import org.kireibpm.studio.common.emf.tools.EMFResourceUtil;
@@ -329,17 +331,15 @@ public class DiagramRepositoryStore extends AbstractEMFRepositoryStore<DiagramFi
 					.map(MainProcess.class::cast).findFirst().orElseThrow(() -> new IOException(
 							"Resource content is invalid. There should be only one MainProcess per .proc file."));
 
+			migrateLegacyApiAccessor(diagram);
+
 			// Sanitize model
 			new RemoveDanglingReferences(diagram).execute();
 			diagram.eResource().getContents().stream().filter(Diagram.class::isInstance).findFirst()
 					.ifPresent(d -> new RemoveDanglingReferences(d).execute());
 			diagram.eResource().getContents().removeIf(this::isFormDiagram);
 
-			try {
-				diagramResource.save(ProcessDiagramEditorUtil.getSaveOptions());
-			} catch (final IOException e) {
-				BonitaStudioLog.error(e);
-			}
+			diagramResource.save(ProcessDiagramEditorUtil.getSaveOptions());
 			return new FileInputStream(new File(diagramResource.getURI().toFileString()));
 		} finally {
 			if (copyIs != null) {
@@ -347,6 +347,21 @@ public class DiagramRepositoryStore extends AbstractEMFRepositoryStore<DiagramFi
 			}
 			if (diagramResource != null) {
 				diagramResource.delete(Collections.emptyMap());
+			}
+		}
+	}
+
+	static void migrateLegacyApiAccessor(EObject diagram) {
+		var contents = diagram.eAllContents();
+		while (contents.hasNext()) {
+			EObject element = contents.next();
+			if (element instanceof Expression) {
+				Expression expression = (Expression) element;
+				if (ExpressionConstants.ENGINE_CONSTANT_TYPE.equals(expression.getType())
+						&& "apiAccessor".equals(expression.getName())
+						&& "org.bonitasoft.engine.api.APIAccessor".equals(expression.getReturnType())) {
+					expression.setReturnType("org.kireibpm.engine.api.APIAccessor");
+				}
 			}
 		}
 	}
